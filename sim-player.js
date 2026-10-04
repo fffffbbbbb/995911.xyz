@@ -214,21 +214,40 @@
   };
 
   // ---------------------------------------------------------------- 状态
+  // 通用重置：不写死具体 ID，注册演示与购买演示共用同一套逻辑
   SimPlayer.prototype.resetState = function () {
     var st = this.stage;
-    ['#sim-username', '#sim-email', '#sim-password', '#sim-birthday', '#sim-code-input'].forEach(function (sel) {
-      var n = q(sel, st); if (n) n.value = '';
-    });
-    ['#sim-check-news', '#sim-check-terms'].forEach(function (sel) {
-      var n = q(sel, st); if (n) { n.checked = false; n.closest('.sim-check').classList.remove('on'); }
-    });
-    var mail = q('#sim-mail-card', st); if (mail) mail.classList.remove('in');
-    var codeEl = q('#sim-mail-code', st); if (codeEl) codeEl.textContent = '- - - - - -';
-    var succ = q('#sim-success', st); if (succ) succ.classList.remove('on');
-    var layer = q('#sim-arrow-layer', st); if (layer) layer.classList.remove('on');
-    ['#sim-submit', '#sim-verify-btn'].forEach(function (sel) {
-      var n = q(sel, st); if (n) n.classList.remove('loading', 'pressed');
-    });
+    var i, n;
+
+    // 所有文本输入清空
+    var inputs = st.querySelectorAll('input[type="text"]');
+    for (i = 0; i < inputs.length; i++) inputs[i].value = '';
+
+    // 复选框全部取消勾选
+    var boxes = st.querySelectorAll('input[type="checkbox"]');
+    for (i = 0; i < boxes.length; i++) {
+      boxes[i].checked = false;
+      var wrap = boxes[i].closest('.sim-check');
+      if (wrap) wrap.classList.remove('on');
+    }
+
+    // 逐步展开的面板 / 免责声明弹窗 / 价格与保险徽标
+    var revealed = st.querySelectorAll('.sim-panel.on, .sim-disc.on, .sim-card-off.on, .sim-card-lti.on');
+    for (i = 0; i < revealed.length; i++) revealed[i].classList.remove('on');
+
+    // 红笔圈注高亮
+    var glows = st.querySelectorAll('.sim-glow');
+    for (i = 0; i < glows.length; i++) glows[i].classList.remove('sim-glow');
+
+    // 购物车角标、邮件卡、验证码、成功浮层、箭头、按钮按压态
+    n = q('#sim-shop-cartnum', st); if (n) n.textContent = '0';
+    n = q('#sim-mail-card', st); if (n) n.classList.remove('in');
+    n = q('#sim-mail-code', st); if (n) n.textContent = '- - - - - -';
+    n = q('#sim-success', st); if (n) n.classList.remove('on');
+    n = q('#sim-arrow-layer', st); if (n) n.classList.remove('on');
+    var pressed = st.querySelectorAll('.pressed, .loading');
+    for (i = 0; i < pressed.length; i++) pressed[i].classList.remove('pressed', 'loading');
+
     this.arrowOn = false;
     this.setScene(this.cfg.firstScene);
   };
@@ -246,7 +265,7 @@
     var out = q('#sim-sent-to', this.stage);
     if (!out) return;
     var input = q('#sim-email', this.stage);
-    out.textContent = (input && input.value) ? input.value : 'your.name@example.com';
+    out.textContent = (input && input.value) ? input.value : '你的常用邮箱';
   };
 
   // 把第 0..i-1 步的「最终状态」瞬间补齐（用于进度条跳转 / 回看）
@@ -254,7 +273,7 @@
     for (var k = 0; k < i; k++) {
       var step = this.steps[k];
       if (step.scene) this.setScene(step.scene);
-      this.runAction(step, true);
+      this.runStep(step, true);
     }
     var cur = this.steps[i];
     if (cur && cur.scene) this.setScene(cur.scene);
@@ -272,7 +291,7 @@
     this.index = i;
 
     var step = this.steps[i];
-    this.runAction(step, false);
+    this.runStep(step, false);
     this.updateHint();
     this.updateProgress();
 
@@ -381,6 +400,13 @@
     if (this.counterNum) this.counterNum.textContent = (this.index + 1) + '/' + this.steps.length;
   };
 
+  // 一步可以带多个动作（actions 数组）；单动作仍写作 action
+  SimPlayer.prototype.runStep = function (step, instant) {
+    if (!step) return;
+    var list = (step.actions && step.actions.length) ? step.actions : (step.action ? [step.action] : []);
+    for (var i = 0; i < list.length; i++) this.runAction({ action: list[i] }, instant);
+  };
+
   // ---------------------------------------------------------------- 动作执行
   SimPlayer.prototype.runAction = function (step, instant) {
     if (!step || !step.action) return;
@@ -441,13 +467,39 @@
         break;
 
       case 'arrow':
-        this.showArrow(!instant || true);
+        this.showArrow(true, a.from, a.to);
         break;
 
       case 'success':
       case 'finish':
         var succ = q('#sim-success', this.stage);
         if (succ) succ.classList.add('on');
+        break;
+
+      // 展开/收起一个元素（面板、弹窗、徽标…）
+      case 'show':
+      case 'hide':
+        var showList = a.targets || (a.target ? [a.target] : []);
+        for (var si = 0; si < showList.length; si++) {
+          var showEl = q(showList[si], this.stage);
+          if (showEl) showEl.classList[a.type === 'show' ? 'add' : 'remove']('on');
+        }
+        break;
+
+      // 改一段文字（例如购物车角标 0 → 1）
+      case 'text':
+        var textEl = q(a.target, this.stage);
+        if (textEl) textEl.textContent = String(a.text == null ? '' : a.text);
+        break;
+
+      // 红笔圈注高亮（默认互斥：只圈当前这一步要看的元素）
+      case 'tag':
+        if (a.exclusive !== false) {
+          var oldGlow = this.stage.querySelectorAll('.sim-glow');
+          for (var gi = 0; gi < oldGlow.length; gi++) oldGlow[gi].classList.remove('sim-glow');
+        }
+        var glowEl = q(a.target, this.stage);
+        if (glowEl) glowEl.classList.add('sim-glow');
         break;
     }
   };
@@ -478,10 +530,10 @@
     this.hintText.textContent = step.hint;
     this.hintBadge.textContent = String(this.index + 1);
     this.hint.classList.add('on');
-    this.positionHint(step.target);
+    this.positionHint(step.target, step.hintPlace);
   };
 
-  SimPlayer.prototype.positionHint = function (targetSel) {
+  SimPlayer.prototype.positionHint = function (targetSel, place) {
     var stageRect = this.stage.getBoundingClientRect();
     if (!stageRect.width) return;   // 容器被隐藏时测不到，等可见后由 ResizeObserver 补算
     var hint = this.hint;
@@ -491,6 +543,18 @@
     var top, left, below = true, tail = hw / 2, flat = false;
     // 窄屏下不做锚定，改成底部字幕条：避免气泡遮住目标下方的按钮
     var narrow = stageRect.width < 720;
+
+    // 步骤可用 hintPlace 指定固定位置（弹窗类目标用 'top' 免得挡住内容）
+    if (place === 'top' || place === 'bottom') {
+      left = Math.max(8, Math.min((stageRect.width - hw) / 2, stageRect.width - hw - 8));
+      top = place === 'top' ? 8 : Math.max(8, stageRect.height - hh - 8);
+      hint.style.left = Math.round(left) + 'px';
+      hint.style.top = Math.round(top) + 'px';
+      hint.classList.remove('below', 'above');
+      hint.classList.add('flat');
+      hint.style.setProperty('--tail', Math.round(hw / 2) + 'px');
+      return;
+    }
 
     if (!narrow && target && target.offsetParent !== null && target.getBoundingClientRect().width) {
       var r = target.getBoundingClientRect();
@@ -523,8 +587,10 @@
   };
 
   // ---------------------------------------------------------------- 箭头（还原图二那支红箭头）
-  SimPlayer.prototype.showArrow = function (on) {
+  SimPlayer.prototype.showArrow = function (on, fromSel, toSel) {
     this.arrowOn = !!on;
+    this.arrowFrom = fromSel || '#sim-code-input';
+    this.arrowTo = toSel || '#sim-mail-code';
     var layer = q('#sim-arrow-layer', this.stage);
     if (layer) layer.classList.toggle('on', !!on);
     if (on) this.drawArrow();
@@ -533,8 +599,8 @@
   SimPlayer.prototype.drawArrow = function () {
     var path = q('#sim-arrow-path', this.stage);
     var head = q('#sim-arrow-head', this.stage);
-    var from = q('#sim-code-input', this.stage);
-    var to = q('#sim-mail-code', this.stage);
+    var from = q(this.arrowFrom || '#sim-code-input', this.stage);
+    var to = q(this.arrowTo || '#sim-mail-code', this.stage);
     if (!path || !head || !from || !to) return;
     if (this.stage.getBoundingClientRect().width < 720) return;   // 窄屏堆叠布局下不画箭头
 
