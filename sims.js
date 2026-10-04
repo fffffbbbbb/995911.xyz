@@ -197,10 +197,7 @@
         duration: 1800, action: { type: 'press', target: '#sim-verify-btn', loading: true } },
 
       { scene: 'verify', label: '注册成功', target: '#sim-verify-panel',
-        hint: '验证完成才算注册成功', duration: 2600, action: { type: 'success' } },
-
-      { scene: 'verify', label: '完成',
-        hint: null, duration: 0, action: { type: 'finish' } }
+        hint: '验证完成才算注册成功', duration: 2600, action: { type: 'success' } }
     ]
   };
 })();
