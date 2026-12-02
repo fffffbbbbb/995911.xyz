@@ -12,6 +12,8 @@
 // 重要：Cache API 的键必须使用本站自己的域名（同 zone），否则 put/match 会静默失效。
 //       所以缓存键统一形如 https://<你的域名>/api/__rsi-cache/<name>。
 
+import { fetchWithTimeout } from './_http.js';
+
 export const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
 const CACHE_PATH = '/api/__rsi-cache/';
@@ -31,20 +33,27 @@ export function isRetryableStatus(status) {
 export async function fetchWithRetry(url, init = {}, options = {}) {
   const attempts = options.attempts || 5;
   const baseDelay = options.baseDelay == null ? 150 : options.baseDelay;
+  const timeoutMs = options.timeoutMs || 5000;
+  const deadline = Date.now() + (options.totalTimeoutMs || 15000);
   let lastResponse = null;
   let lastError = null;
 
   for (let attempt = 1; attempt <= attempts; attempt++) {
+    const remainingMs = deadline - Date.now();
+    if (remainingMs <= 0) break;
     try {
-      const response = await fetch(url, init);
+      const response = await fetchWithTimeout(url, init, {
+        timeoutMs: Math.min(timeoutMs, remainingMs),
+        maxBytes: options.maxBytes || 1_500_000,
+      });
       if (!isRetryableStatus(response.status)) return response;
       lastResponse = response;
     } catch (error) {
       lastError = error;
     }
-    if (attempt < attempts) {
+    if (attempt < attempts && Date.now() < deadline) {
       // 随机退避：让重试尽量落到不同的出口 IP 上
-      await sleep(baseDelay + Math.random() * baseDelay * 2);
+      await sleep(Math.min(baseDelay + Math.random() * baseDelay * 2, Math.max(0, deadline - Date.now())));
     }
   }
 
@@ -72,7 +81,6 @@ async function cacheWrite(origin, name, body, ttl, contentType) {
       headers: {
         'Content-Type': contentType,
         'Cache-Control': 'public, max-age=' + ttl,
-        'Access-Control-Allow-Origin': '*',
       },
     }));
     return true;
@@ -82,20 +90,18 @@ async function cacheWrite(origin, name, body, ttl, contentType) {
   }
 }
 
+async function cacheIsValid(response, validator) {
+  try {
+    return await validator(response) === true;
+  } catch (error) {
+    return false;
+  }
+}
+
 export function jsonError(message, status = 502) {
   return new Response(JSON.stringify({ error: message }), {
     status,
-    headers: { 'Content-Type': JSON_TYPE, 'Access-Control-Allow-Origin': '*' },
-  });
-}
-
-export function corsPreflight(methods) {
-  return new Response(null, {
-    headers: {
-      'Access-Control-Allow-Origin': '*',
-      'Access-Control-Allow-Methods': methods || 'GET, POST, OPTIONS',
-      'Access-Control-Allow-Headers': 'Content-Type',
-    },
+    headers: { 'Content-Type': JSON_TYPE, 'Cache-Control': 'no-store' },
   });
 }
 
@@ -120,11 +126,12 @@ export async function serveWithCache(options) {
     freshTtl = 900,
     staleTtl = 604800,
     loader,
+    validateCache = async () => true,
     failMessage = 'RSI 服务器暂时拒绝访问（已自动重试），请稍后再试',
   } = options;
 
   const fresh = await cacheRead(origin, name);
-  if (fresh) {
+  if (fresh && await cacheIsValid(fresh.clone(), validateCache)) {
     const body = await fresh.arrayBuffer();
     return new Response(body, {
       status: 200,
@@ -132,7 +139,6 @@ export async function serveWithCache(options) {
         'Content-Type': fresh.headers.get('Content-Type') || JSON_TYPE,
         'Cache-Control': 'public, max-age=' + freshTtl,
         'X-Rsi-Cache': 'hit',
-        'Access-Control-Allow-Origin': '*',
       },
     });
   }
@@ -156,7 +162,6 @@ export async function serveWithCache(options) {
         'Content-Type': contentType,
         'Cache-Control': 'public, max-age=' + freshTtl,
         'X-Rsi-Cache': 'miss',
-        'Access-Control-Allow-Origin': '*',
       },
     });
   }
@@ -166,7 +171,7 @@ export async function serveWithCache(options) {
 
   if (shouldFallback) {
     const backup = await cacheRead(origin, name + '|backup');
-    if (backup) {
+    if (backup && await cacheIsValid(backup.clone(), validateCache)) {
       const contentType = backup.headers.get('Content-Type') || JSON_TYPE;
       const body = await backup.arrayBuffer();
       return new Response(body, {
@@ -176,7 +181,6 @@ export async function serveWithCache(options) {
           'Cache-Control': 'no-store',
           'X-Rsi-Cache': 'stale',
           'X-Data-Stale': '1',
-          'Access-Control-Allow-Origin': '*',
         },
       });
     }
