@@ -1,60 +1,54 @@
-// Cloudflare Pages Function — 汇率查询代理
-// 从中国银行官网获取外汇牌价
+// Cloudflare Pages Function — 中国银行外汇牌价 JSON 接口
 // 访问: /api/exchange-rate?currency=美元
 
-export async function onRequest(context) {
-  const { request } = context;
-  const url = new URL(request.url);
-  const currency = url.searchParams.get('currency') || '美元';
+import { fetchWithTimeout, jsonError } from './_http.js';
 
-  if (request.method === 'OPTIONS') {
-    return new Response(null, {
-      headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type' },
-    });
-  }
+const CURRENCIES = new Set(['美元', '欧元', '日元', '港币', '英镑', '澳大利亚元', '加拿大元', '韩国元', '新台币', '澳门元']);
+
+export async function onRequest(context) {
+  const url = new URL(context.request.url);
+  const currency = url.searchParams.get('currency') || '美元';
+  if (!CURRENCIES.has(currency)) return jsonError('不支持的币种', 400);
 
   try {
-    // 抓取中国银行外汇牌价页面
-    const [html1, html2] = await Promise.allSettled([
-      fetch('https://www.boc.cn/sourcedb/whpj/').then(r => r.text()),
-      fetch('https://www.boc.cn/sourcedb/whpj/index_1.html').then(r => r.text()),
+    const pages = await Promise.allSettled([
+      fetchWithTimeout('https://www.boc.cn/sourcedb/whpj/', {
+        headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'text/html' },
+      }, { timeoutMs: 8000, maxBytes: 1_000_000 }),
+      fetchWithTimeout('https://www.boc.cn/sourcedb/whpj/index_1.html', {
+        headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'text/html' },
+      }, { timeoutMs: 8000, maxBytes: 1_000_000 }),
     ]);
 
-    let html = '';
-    if (html1.status === 'fulfilled') html += html1.value;
-    if (html2.status === 'fulfilled') html += html2.value;
-
-    if (!html) {
-      return new Response(JSON.stringify({ error: '无法获取中国银行汇率数据' }), { status: 500, headers: { 'Content-Type': 'application/json' } });
+    const successfulResponses = pages
+      .filter((result) => result.status === 'fulfilled' && result.value.ok)
+      .map((result) => result.value);
+    const combined = (await Promise.all(successfulResponses.map((response) => response.text()))).join('\n');
+    if (!combined || !/<table\b/i.test(combined)) {
+      return jsonError('无法获取有效的中国银行汇率数据', 502);
     }
 
-    // 正则提取：现汇买入价（第1列）和现汇卖出价（第3列）
     const sellRegex = new RegExp(
-      `<td>${currency}<\\/td>\\s*<td>([\\d.]+)<\\/td>\\s*<td>[\\d.]+<\\/td>\\s*<td>([\\d.]+)<\\/td>`,
-      'i'
+      `<td>${currency}<\\/td>\\s*<td>([\\d.]+)<\\/td>\\s*<td>[\\d.]+<\\/td>\\s*<td>([\\d.]+)<\\/td>`, 'i'
     );
     const buyRegex = new RegExp(
-      `<td>${currency}<\\/td>\\s*<td>([\\d.]+)<\\/td>\\s*<td>[\\d.]+<\\/td>\\s*<td>[\\d.]+<\\/td>\\s*<td>([\\d.]+)<\\/td>`,
-      'i'
+      `<td>${currency}<\\/td>\\s*<td>([\\d.]+)<\\/td>\\s*<td>[\\d.]+<\\/td>\\s*<td>[\\d.]+<\\/td>\\s*<td>([\\d.]+)<\\/td>`, 'i'
     );
-
-    const sellMatch = html.match(sellRegex);
-    const buyMatch = html.match(buyRegex);
-
-    if (!sellMatch || !buyMatch) {
-      return new Response(JSON.stringify({ error: `找不到 ${currency} 的汇率数据` }), { status: 404, headers: { 'Content-Type': 'application/json' } });
+    const sellMatch = combined.match(sellRegex);
+    const buyMatch = combined.match(buyRegex);
+    const buy = buyMatch ? Number(buyMatch[1]) : NaN;
+    const sell = sellMatch ? Number(sellMatch[2]) : NaN;
+    if (!Number.isFinite(buy) || buy <= 0 || !Number.isFinite(sell) || sell <= 0) {
+      return jsonError(`找不到 ${currency} 的有效汇率数据`, 404);
     }
 
-    return new Response(JSON.stringify({
-      currency,
-      buy: parseFloat(buyMatch[1]),
-      sell: parseFloat(sellMatch[2]),
-      updateTime: new Date().toISOString(),
-    }), {
-      headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+    return new Response(JSON.stringify({ currency, buy, sell, updateTime: new Date().toISOString() }), {
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 'public, max-age=300',
+      },
     });
-
   } catch (error) {
-    return new Response(JSON.stringify({ error: error.message }), { status: 500, headers: { 'Content-Type': 'application/json' } });
+    return jsonError('中国银行汇率请求超时或暂时不可用', 502);
   }
 }

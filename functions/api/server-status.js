@@ -1,33 +1,31 @@
 // Cloudflare Pages Function — RSI 服务器状态代理
 // 访问: /api/server-status (GET)
-// 服务端直接拉 RSI 官方状态 JSON，无 CORS 问题
 
-export async function onRequest(context) {
-  const { request } = context;
+import { fetchWithTimeout, jsonError } from './_http.js';
 
-  if (request.method === 'OPTIONS') {
-    return new Response(null, {
-      headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, OPTIONS' },
-    });
-  }
-
+export async function onRequest() {
   try {
-    const resp = await fetch('https://status.robertsspaceindustries.com/index.json', {
+    const response = await fetchWithTimeout('https://status.robertsspaceindustries.com/index.json', {
       headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json' },
-    });
+    }, { timeoutMs: 8000, maxBytes: 500_000 });
+    if (!response.ok) return jsonError('RSI 服务器状态暂时不可用', 502);
 
-    const data = await resp.text();
+    let payload;
+    try { payload = await response.json(); } catch (error) {
+      return jsonError('RSI 服务器状态响应格式异常', 502);
+    }
+    const hasValidSystem = Array.isArray(payload?.systems) && payload.systems.some((system) =>
+      system && typeof system.name === 'string' && typeof system.status === 'string'
+    );
+    if (!hasValidSystem) return jsonError('RSI 服务器状态响应格式异常', 502);
 
-    return new Response(data, {
-      status: resp.status,
+    return new Response(JSON.stringify(payload), {
       headers: {
-        'Content-Type': 'application/json',
-        'Access-Control-Allow-Origin': '*',
+        'Content-Type': 'application/json; charset=utf-8',
         'Cache-Control': 'public, max-age=120',
       },
     });
-
   } catch (error) {
-    return new Response(JSON.stringify({ error: error.message }), { status: 500, headers: { 'Content-Type': 'application/json' } });
+    return jsonError('RSI 服务器状态请求超时或暂时不可用', 502);
   }
 }

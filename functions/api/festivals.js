@@ -1,32 +1,33 @@
 // Cloudflare Pages Function — 星际公民节日倒计时数据
 // 访问: /api/festivals (GET)
 
-export async function onRequest(context) {
-  const { request } = context;
+import { fetchWithTimeout, jsonError } from './_http.js';
 
-  if (request.method === 'OPTIONS') {
-    return new Response(null, {
-      headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, OPTIONS' },
-    });
-  }
-
+export async function onRequest() {
   try {
-    const resp = await fetch('https://eahi.org/api/eventsTracker/zh/', {
+    const response = await fetchWithTimeout('https://eahi.org/api/eventsTracker/zh/', {
       headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json' },
-    });
+    }, { timeoutMs: 8000, maxBytes: 500_000 });
+    if (!response.ok) return jsonError('节日数据服务暂时不可用', 502);
 
-    const data = await resp.text();
+    let payload;
+    try { payload = await response.json(); } catch (error) {
+      return jsonError('节日数据响应格式异常', 502);
+    }
+    const hasValidEvent = Array.isArray(payload?.data) && payload.data.some((event) =>
+      event && typeof event.en === 'string'
+      && Number.isFinite(Date.parse(event.start))
+      && Number.isFinite(Date.parse(event.end))
+    );
+    if (!hasValidEvent) return jsonError('节日数据响应格式异常', 502);
 
-    return new Response(data, {
-      status: resp.status,
+    return new Response(JSON.stringify(payload), {
       headers: {
-        'Content-Type': 'application/json',
-        'Access-Control-Allow-Origin': '*',
+        'Content-Type': 'application/json; charset=utf-8',
         'Cache-Control': 'public, max-age=300',
       },
     });
-
   } catch (error) {
-    return new Response(JSON.stringify({ error: error.message }), { status: 500, headers: { 'Content-Type': 'application/json' } });
+    return jsonError('节日数据服务超时或暂时不可用', 502);
   }
 }
