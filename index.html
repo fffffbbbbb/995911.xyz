@@ -226,20 +226,7 @@
     <!-- ===== FLOATING TOOLTIP ===== -->
     <div id="floating-tip"></div>
 
-    <!-- 教学模拟播放器（场景模板 + 时间轴 / 播放引擎）
-         注意：这两个文件的浏览器缓存是 4 小时，改完它们后请把下面的 ?v=N 数字 +1，
-         否则访客会在最长 4 小时内继续用到旧版。 -->
-    <script defer src="sims.js?v=5"></script>
-    <script defer src="sim-player.js?v=5"></script>
-
-    <script defer src="/scripts/data/site-data.js"></script>
-    <script defer src="/scripts/navigation/tree.js"></script>
-    <script defer src="/scripts/effects/stars.js"></script>
-    <script defer src="/scripts/services/live-widgets.js"></script>
-    <script defer src="/scripts/effects/music.js"></script>
-    <script defer src="/scripts/components/image-viewer.js"></script>
-    <script defer src="/scripts/navigation/search.js"></script>
-    <script defer src="/scripts/components/toolbox.js"></script>
-    <script defer src="/scripts/app.js"></script>
+    <!-- 页面模块入口；其他功能由启动模块按依赖关系导入。 -->
+    <script type="module" src="/js/页面/启动.js"></script>
 </body>
 </html>

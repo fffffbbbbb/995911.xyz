@@ -264,3 +264,10 @@
         else startSyntheticMusic();
     }
 
+    export function initMusic() {
+        document.getElementById('music-control')?.addEventListener('click', (event) => {
+            event.stopPropagation();
+            toggleSyntheticMusic();
+        });
+    }
+

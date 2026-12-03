@@ -1,168 +1,60 @@
-    // =====================================================================
-    // TOOLBOX MODAL
-    // =====================================================================
-    const modalOverlay = document.getElementById('modal-overlay');
-    const modalCloseBtn = document.getElementById('modal-close-btn');
-    const modalBody = document.getElementById('modal-body');
-    let currentTool = null;
+import { fetchWithTimeout, setToolMessage } from '../公共/接口请求.js';
 
-    function setToolMessage(container, className, message) {
-        const messageEl = document.createElement('div');
-        messageEl.className = className;
-        messageEl.textContent = message;
-        container.replaceChildren(messageEl);
-    }
+export function openCitizenTool(container) {
+    container.innerHTML = `
+        <div style="padding:20px 0;text-align:center;">
+            <div style="font-size:42px;margin-bottom:12px;">👤</div>
+            <div style="color:#fff;font-size:18px;font-weight:600;margin-bottom:16px;font-family:var(--font-display);letter-spacing:1px;">RSI 公民档案查询</div>
+            <div style="display:flex;gap:10px;max-width:420px;margin:0 auto;">
+                <input type="text" id="citizen-handle" placeholder="输入玩家ID" style="flex:1;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:#fff;padding:12px 16px;border-radius:8px;font-size:15px;outline:none;transition:border-color 0.3s;">
+                <button id="citizen-search-btn" style="background:linear-gradient(135deg,#4CAF50,#00d4ff);color:#fff;border:none;padding:12px 24px;border-radius:8px;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;white-space:nowrap;">查询</button>
+            </div>
+            <div style="color:rgba(255,255,255,0.3);font-size:12px;margin-top:10px;">不区分大小写，每分钟限制查询6次</div>
+        </div>
+        <div id="citizen-result" style="display:none;"></div>
+    `;
 
-    // Right sidebar tool items — click directly opens modal WITH results (no extra button)
-    document.querySelectorAll('#right-sidebar .tool-item').forEach(item => {
-        item.addEventListener('click', async () => {
-            const tool = item.dataset.tool;
-            currentTool = tool;
-            modalOverlay.classList.add('show');
-            const modalTitleEl = document.querySelector('#modal-title');
-            const modalBodyEl = document.getElementById('modal-body');
-            if (modalTitleEl) modalTitleEl.textContent = tool === 'wbccu' ? 'WBCCU 查询' : tool === 'exchange' ? '汇率查询' : tool === 'invoice' ? '发票下载器' : '玩家查询';
-            if (!modalBodyEl) return;
-
-            if (tool === 'invoice') {
-                modalBodyEl.innerHTML = '<div style="text-align:center;padding:30px 16px;"><div style="font-size:48px;margin-bottom:10px;">📄</div><div style="color:#FFC107;font-size:18px;font-weight:bold;margin-bottom:12px;">星际公民账单发票下载器</div><div style="color:rgba(255,255,255,0.7);font-size:14px;margin-bottom:20px;line-height:1.6;">点击下方按钮下载发票 PDF<br>解压密码: <strong style="color:#FFC107;">Tkz02</strong></div><a href="https://wwaor.lanzout.com/iGYZt3pdsira" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#4CAF50,#45a049);color:#fff;font-size:18px;font-weight:bold;padding:14px 40px;border-radius:8px;text-decoration:none;box-shadow:0 4px 12px rgba(76,175,80,0.3);">⬇ 下载发票</a><div style="color:rgba(255,255,255,0.3);font-size:11px;margin-top:14px;">文件来自蓝奏云</div></div>';
-                return;
-            }
-
-            // Show loading, auto-execute query, display results directly
-            modalBodyEl.innerHTML = '<div class="tool-loading">查询中…</div>';
-
-            if (tool === 'wbccu') {
-                const rl = checkWbccuRateLimit();
-                if (!rl.ok) { modalBodyEl.innerHTML = '<div class="tool-error">频率限制，请 ' + rl.waitSec + ' 秒后再试</div>'; return; }
-                try {
-                    const proxyResp = await fetch('/api/wbccu', { method: 'POST' });
-                    if (!proxyResp.ok) throw new Error(await readApiError(proxyResp, 'RSI 服务器暂时不可用'));
-                    const pd = await proxyResp.json();
-                    if (pd?.error) throw new Error(pd.error);
-                    let shipsData = pd?.[0]?.data?.to?.ships || pd?.data?.to?.ships || pd?.ships;
-                    if (!shipsData) throw new Error('RSI 查询失败');
-                    const filtered = shipsData.filter(s => new Set(s.skus.map(x => x.price)).size >= 2);
-                    let out = ['======= WBCCU 价格查询结果 =======', ''];
-                    const fmt = filtered.map(s => {
-                        const p = [...new Set(s.skus.map(x => Math.floor(x.price / 100)))];
-                        return { name: shipIdToNameMap[s.id] || 'ID-' + s.id, p1: p[0] || 0, p2: p[1] || 0 };
-                    }).sort((a,b) => a.p2 - b.p2);
-                    if (!fmt.length) out.push('当前没有 WBCCU 数据');
-                    else for (const x of fmt) out.push(x.name + '  >  $' + x.p2 + ' -> $' + x.p1 + '  省 $' + (x.p2 - x.p1));
-                    out.push('', '共 ' + fmt.length + ' 条 WBCCU 方案', '数据来源: RSI API');
-                    modalBodyEl.innerHTML = '<pre class="tool-result-out">' + out.join('\n') + '</pre><div style="text-align:center;margin-top:12px;"><button class="tool-refresh-btn" onclick="runWbccuRefresh()">🔄 刷新</button></div>';
-                } catch (e) {
-                    setToolMessage(modalBodyEl, 'tool-error', '[错误] ' + e.message);
-                }
-            } else if (tool === 'exchange') {
-                const now = Date.now();
-                if (!window._exchangeRateLimit) window._exchangeRateLimit = [];
-                window._exchangeRateLimit = window._exchangeRateLimit.filter(t => now - t < 60000);
-                if (window._exchangeRateLimit.length >= 60) {
-                    modalBodyEl.innerHTML = '<div class="tool-error">频率限制，请稍后再试</div>'; return;
-                }
-                window._exchangeRateLimit.push(now);
-                try {
-                    if (location.protocol === 'file:') throw new Error('请部署后使用');
-                    const resp = await fetchWithTimeout('/api/boc-rates', {}, 20000);
-                    if (!resp.ok) throw new Error('无法获取汇率数据');
-                    const rawHtml = await resp.text();
-                    let rates = {};
-                    for (const ccy of exchangeCurrencies) {
-                        const sr = new RegExp('<td>' + ccy + '</td>\\s*<td>([\\d.]+)</td>\\s*<td>[\\d.]+</td>\\s*<td>([\\d.]+)</td>', 'i');
-                        const br = new RegExp('<td>' + ccy + '</td>\\s*<td>([\\d.]+)</td>\\s*<td>[\\d.]+</td>\\s*<td>[\\d.]+</td>\\s*<td>([\\d.]+)</td>', 'i');
-                        const sm = rawHtml.match(sr); const bm = rawHtml.match(br);
-                        if (sm && bm) rates[ccy] = { buy: parseFloat(bm[1]), sell: parseFloat(sm[2]) };
-                    }
-                    showExchangeRates(rates, modalBodyEl);
-                } catch (e) {
-                    setToolMessage(modalBodyEl, 'tool-error', '[错误] ' + e.message);
-                }
-            } else if (tool === 'citizen') {
-                // 玩家查询 — 显示输入框
-                modalBodyEl.innerHTML = `
-                    <div style="padding:20px 0;text-align:center;">
-                        <div style="font-size:42px;margin-bottom:12px;">👤</div>
-                        <div style="color:#fff;font-size:18px;font-weight:600;margin-bottom:16px;font-family:var(--font-display);letter-spacing:1px;">RSI 公民档案查询</div>
-                        <div style="display:flex;gap:10px;max-width:420px;margin:0 auto;">
-                            <input type="text" id="citizen-handle" placeholder="输入玩家ID"
-                                style="flex:1;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:#fff;padding:12px 16px;border-radius:8px;font-size:15px;outline:none;transition:border-color 0.3s;"
-                                oninput="this.style.borderColor = this.value ? 'rgba(0,212,255,0.3)' : 'rgba(255,255,255,0.1)'"
-                                onkeydown="if(event.key==='Enter') document.getElementById('citizen-search-btn').click()">
-                            <button id="citizen-search-btn" style="background:linear-gradient(135deg,#4CAF50,#00d4ff);color:#fff;border:none;padding:12px 24px;border-radius:8px;font-size:15px;font-weight:600;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;white-space:nowrap;"
-                                onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">查询</button>
-                        </div>
-                        <div style="color:rgba(255,255,255,0.3);font-size:12px;margin-top:10px;">不区分大小写，每分钟限制查询6次</div>
-                    </div>
-                    <div id="citizen-result" style="display:none;"></div>
-                `;
-                document.getElementById('citizen-search-btn').addEventListener('click', async () => {
-                    const input = document.getElementById('citizen-handle');
-                    const resultDiv = document.getElementById('citizen-result');
-                    const handle = input.value.trim();
-                    if (!handle) { input.style.borderColor = '#f44336'; input.focus(); return; }
-                    // 频率限制：每分钟6次
-                    const now = Date.now();
-                    if (!window._citizenRateLimit) window._citizenRateLimit = [];
-                    window._citizenRateLimit = window._citizenRateLimit.filter(t => now - t < 60000);
-                    if (window._citizenRateLimit.length >= 6) {
-                        resultDiv.style.display = 'block';
-                        resultDiv.innerHTML = '<div class="tool-error">⏱ 查询过于频繁，请稍后再试（每分钟限制6次）</div>';
-                        return;
-                    }
-                    window._citizenRateLimit.push(now);
-                    input.style.borderColor = 'rgba(0,212,255,0.3)';
-                    resultDiv.style.display = 'block';
-                    setToolMessage(resultDiv, 'tool-loading', '🔍 正在查询 ' + handle + '…');
-                    try {
-                        if (location.protocol === 'file:') throw new Error('请部署后使用');
-                        const resp = await fetchWithTimeout('/api/citizen?handle=' + encodeURIComponent(handle), {}, 15000);
-                        if (!resp.ok) {
-                            const err = await resp.json().catch(() => ({}));
-                            throw new Error(err.error || ('请求失败: ' + resp.status));
-                        }
-                        const html = await resp.text();
-                        const data = parseCitizenHtml(html, handle);
-                        renderCitizenCard(data, resultDiv);
-                    } catch (e) {
-                        setToolMessage(resultDiv, 'tool-error', '[错误] ' + e.message);
-                    }
-                });
-            }
-        });
+    const input = container.querySelector('#citizen-handle');
+    const button = container.querySelector('#citizen-search-btn');
+    const result = container.querySelector('#citizen-result');
+    input.addEventListener('input', () => {
+        input.style.borderColor = input.value ? 'rgba(0,212,255,0.3)' : 'rgba(255,255,255,0.1)';
     });
+    input.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') button.click();
+    });
+    button.addEventListener('mouseover', () => { button.style.transform = 'scale(1.05)'; });
+    button.addEventListener('mouseout', () => { button.style.transform = 'scale(1)'; });
+    button.addEventListener('click', async () => {
+        const handle = input.value.trim();
+        if (!handle) { input.style.borderColor = '#f44336'; input.focus(); return; }
 
-    modalCloseBtn.addEventListener('click', () => modalOverlay.classList.remove('show'));
-    modalOverlay.addEventListener('click', (e) => { if (e.target === modalOverlay) modalOverlay.classList.remove('show'); });
-
-    // 读取函数端返回的中文错误信息（配合 Cloudflare 函数的重试 / 缓存兜底改造）
-    async function readApiError(resp, fallback) {
-        try {
-            const data = await resp.json();
-            if (data && data.error) return data.error;
-        } catch (e) {}
-        return fallback + '（HTTP ' + resp.status + '）';
-    }
-
-    // WBCCU rate limit
-    const wbccuRateLimit = { timestamps: [], max: 10, windowMs: 60000 };
-    function checkWbccuRateLimit() {
         const now = Date.now();
-        wbccuRateLimit.timestamps = wbccuRateLimit.timestamps.filter(t => now - t < wbccuRateLimit.windowMs);
-        if (wbccuRateLimit.timestamps.length >= wbccuRateLimit.max) {
-            const waitSec = Math.ceil((wbccuRateLimit.windowMs - (now - wbccuRateLimit.timestamps[0])) / 1000);
-            return { ok: false, waitSec };
+        if (!window._citizenRateLimit) window._citizenRateLimit = [];
+        window._citizenRateLimit = window._citizenRateLimit.filter((time) => now - time < 60000);
+        if (window._citizenRateLimit.length >= 6) {
+            result.style.display = 'block';
+            setToolMessage(result, 'tool-error', '⏱ 查询过于频繁，请稍后再试（每分钟限制6次）');
+            return;
         }
-        wbccuRateLimit.timestamps.push(now);
-        return { ok: true };
-    }
-
-    const exchangeCurrencies = ['美元','欧元','日元','港币','英镑','澳大利亚元','加拿大元','韩国元','新台币','澳门元'];
-    const exchangeLabels = { '美元':'USD','欧元':'EUR','日元':'JPY','港币':'HKD','英镑':'GBP','澳大利亚元':'AUD','加拿大元':'CAD','韩国元':'KRW','新台币':'TWD','澳门元':'MOP' };
-
-    // ===== 公民查询解析 & 渲染 =====
-    function parseCitizenHtml(html, fallbackHandle) {
+        window._citizenRateLimit.push(now);
+        input.style.borderColor = 'rgba(0,212,255,0.3)';
+        result.style.display = 'block';
+        setToolMessage(result, 'tool-loading', '🔍 正在查询 ' + handle + '…');
+        try {
+            if (location.protocol === 'file:') throw new Error('请部署后使用');
+            const response = await fetchWithTimeout('/api/citizen?handle=' + encodeURIComponent(handle), {}, 15000);
+            if (!response.ok) {
+                const error = await response.json().catch(() => ({}));
+                throw new Error(error.error || ('请求失败: ' + response.status));
+            }
+            const html = await response.text();
+            renderCitizenCard(parseCitizenHtml(html, handle), result);
+        } catch (error) {
+            setToolMessage(result, 'tool-error', '[错误] ' + error.message);
+        }
+    });
+}function parseCitizenHtml(html, fallbackHandle) {
         const data = {
             name: '', handle: fallbackHandle, rank: '',
             organization: '', sid: '', orgRank: '',
@@ -402,54 +294,3 @@
         d.textContent = str;
         return d.innerHTML;
     }
-
-    function showExchangeRates(rates, resultEl) {
-        const ccyList = Object.keys(rates);
-        if (!ccyList.length) {
-            resultEl.innerHTML = '<span class="error-msg">未获取到汇率数据</span>';
-            resultEl.className = 'error';
-            return;
-        }
-        let html = '<div class="exchange-result">';
-        html += '<div class="er-title">中国银行外汇牌价</div>';
-        html += '<table class="er-table"><tr><th>货币</th><th>1 货币 → 人民币</th><th>人民币 → 1货币</th></tr>';
-        for (const ccy of ccyList) {
-            const r = rates[ccy];
-            html += '<tr><td>' + ccy + ' (' + (exchangeLabels[ccy]||ccy) + ')</td><td class="er-rate">' + (r.buy/100).toFixed(4) + '</td><td class="er-inverse">' + (r.sell/100).toFixed(4) + '</td></tr>';
-        }
-        html += '</table>';
-        const firstCcy = ccyList[0];
-        html += '<div class="er-converter"><div class="er-subtitle">兑换计算器</div><div class="er-conv-row">';
-        html += '<input type="number" id="er-amount" value="1" min="0" step="any">';
-        html += '<select id="er-currency">';
-        for (const ccy of ccyList) {
-            html += '<option value="' + ccy + '" ' + (ccy === firstCcy ? 'selected' : '') + '>' + ccy + ' (' + (exchangeLabels[ccy]||ccy) + ')</option>';
-        }
-        html += '</select>';
-        html += '<span id="er-result">= ' + (rates[firstCcy].buy/100).toFixed(4) + ' 人民币</span>';
-        html += '</div><div class="er-note">按现汇买入价计算，仅供参考</div>';
-        html += '<div class="er-source">数据来源: 中国银行</div></div>';
-        html += '<div style="text-align:center;margin-top:12px;"><button class="tool-refresh-btn" onclick="refreshExchangeRates()">🔄 刷新</button></div></div>';
-        resultEl.innerHTML = html;
-        resultEl.className = '';
-
-        const amt = document.getElementById('er-amount');
-        const sel = document.getElementById('er-currency');
-        const res = document.getElementById('er-result');
-        function updateCalc() {
-            const ccy = sel.value;
-            const a = parseFloat(amt.value) || 0;
-            const rate = rates[ccy] ? rates[ccy].buy / 100 : 0;
-            res.textContent = '= ' + (a * rate).toFixed(4) + ' 人民币';
-        }
-        amt.addEventListener('input', updateCalc);
-        sel.addEventListener('change', updateCalc);
-        amt.addEventListener('wheel', (e) => {
-            e.preventDefault(); e.stopPropagation();
-            const step = e.deltaY > 0 ? -1 : 1;
-            const cur = parseFloat(amt.value) || 0;
-            amt.value = Math.max(0, cur + step);
-            updateCalc();
-        }, { passive: false });
-    }
-
