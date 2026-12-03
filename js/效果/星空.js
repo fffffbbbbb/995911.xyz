@@ -1,12 +1,10 @@
-    // =====================================================================
-    // STARS
-    // =====================================================================
-    function createStars() {
+// 星空背景粒子
+function createStars() {
         const container = document.getElementById('stars-container');
         if (!container) return;
         container.innerHTML = '';
         const colorPool = ['#fff', '#fff', '#fff', '#fff', '#fff', '#fff', '#b3d9ff', '#ffe0b3', '#ffcccc'];
-        
+
         // Layer 1: Distant small stars (200)
         for (let i = 0; i < 200; i++) {
             const star = document.createElement('div');
@@ -55,36 +53,7 @@
     }
 
     // ===== Shooting stars =====
-    function createShootingStar() {
-        const el = document.createElement('div');
-        el.className = 'shooting-star';
-        const startX = Math.random() * 70 + 10;
-        const startY = Math.random() * 40 + 5;
-        const angle = -35 + Math.random() * 20;
-        const distance = 120 + Math.random() * 80;
-        const duration = 0.8 + Math.random() * 0.6;
-        el.style.left = startX + 'vw';
-        el.style.top = startY + 'vh';
-        el.style.transform = `rotate(${angle}deg)`;
-        document.body.appendChild(el);
-        
-        el.animate([
-            { opacity: 0, transform: `rotate(${angle}deg) translateX(0)` },
-            { opacity: 1, transform: `rotate(${angle}deg) translateX(0)`, offset: 0.05 },
-            { opacity: 0, transform: `rotate(${angle}deg) translateX(${distance}px)` }
-        ], { duration: duration * 1000, easing: 'ease-out' }).onfinish = () => el.remove();
-    }
 
-    // Schedule shooting stars
-    function scheduleShootingStars() {
-        const delay = 8000 + Math.random() * 20000;
-        setTimeout(() => {
-            createShootingStar();
-            // Sometimes spawn two in quick succession
-            if (Math.random() < 0.3) {
-                setTimeout(createShootingStar, 200 + Math.random() * 600);
-            }
-            scheduleShootingStars();
-        }, delay);
-    }
-
+export function initStars() {
+    createStars();
+}

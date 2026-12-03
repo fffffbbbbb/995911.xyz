@@ -1,4 +1,7 @@
-    // =====================================================================
+import { treeData } from '../数据/教程数据.js';
+
+export function initSearch() {
+// =====================================================================
     // SEARCH
     // =====================================================================
     const searchInput = document.getElementById('search-input');
@@ -144,7 +147,7 @@
     function highlightAndFocus(card) {
         // No article card highlighting — search uses directory tree yellow highlights instead
         card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        
+
         if (searchResults.length > 1) {
             const hint = document.createElement('div');
             hint.id = 'search-result-hint';
@@ -181,3 +184,10 @@
         }
     });
 
+    return function clearSearch() {
+        searchInput.value = '';
+        document.querySelectorAll('.tree-node-content').forEach(el => el.classList.remove('search-active'));
+        searchResults = [];
+        currentSearchIndex = -1;
+    };
+}

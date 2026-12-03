@@ -1,0 +1,40 @@
+import { openCitizenTool } from './公民查询.js';
+import { openExchangeRateTool } from './汇率查询.js';
+import { openWbccuTool } from './WBCCU查询.js';
+import { openToolModal } from './弹窗.js';
+import { setToolMessage } from '../公共/接口请求.js';
+
+const toolTitles = {
+    wbccu: 'WBCCU 查询',
+    exchange: '汇率查询',
+    invoice: '发票下载器',
+    citizen: '玩家查询',
+};
+
+const invoiceContent = '<div style="text-align:center;padding:30px 16px;">'
+    + '<div style="font-size:48px;margin-bottom:10px;">📄</div>'
+    + '<div style="color:#FFC107;font-size:18px;font-weight:bold;margin-bottom:12px;">星际公民账单发票下载器</div>'
+    + '<div style="color:rgba(255,255,255,0.7);font-size:14px;margin-bottom:20px;line-height:1.6;">点击下方按钮下载发票 PDF<br>解压密码: <strong style="color:#FFC107;">Tkz02</strong></div>'
+    + '<a href="https://wwaor.lanzout.com/iGYZt3pdsira" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#4CAF50,#45a049);color:#fff;font-size:18px;font-weight:bold;padding:14px 40px;border-radius:8px;text-decoration:none;box-shadow:0 4px 12px rgba(76,175,80,0.3);">⬇ 下载发票</a>'
+    + '<div style="color:rgba(255,255,255,0.3);font-size:11px;margin-top:14px;">文件来自蓝奏云</div></div>';
+
+export function initToolMenu() {
+    document.querySelectorAll('#right-sidebar .tool-item').forEach((item) => {
+        item.addEventListener('click', () => {
+            const tool = item.dataset.tool;
+            const body = openToolModal(toolTitles[tool] || '工具箱', '');
+            if (!body) return;
+
+            if (tool === 'invoice') {
+                body.innerHTML = invoiceContent;
+                return;
+            }
+
+            setToolMessage(body, 'tool-loading', '查询中…');
+            if (tool === 'wbccu') openWbccuTool(body);
+            else if (tool === 'exchange') openExchangeRateTool(body);
+            else if (tool === 'citizen') openCitizenTool(body);
+            else setToolMessage(body, 'tool-error', '未找到此工具');
+        });
+    });
+}

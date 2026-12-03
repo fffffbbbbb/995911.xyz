@@ -7,10 +7,7 @@
 //   · 提示开关：关闭后所有提示词完全透明（opacity:0，不改变布局）
 //   · 降级：系统开启"减少动态效果"时直接停在首屏，不自动播放
 //
-// 用法：window.createSimPlayer(宿主元素, window.SIM_TUTORIALS.register)
-
-(function () {
-  'use strict';
+// 由教程卡片模块导入 createSimPlayer，并传入对应模拟流程配置
 
   var MASK = '••••••••••';
 
@@ -635,7 +632,6 @@
     });
   };
 
-  window.createSimPlayer = function (host, cfg) {
+  export function createSimPlayer(host, cfg) {
     return new SimPlayer(host, cfg);
-  };
-})();
+  }

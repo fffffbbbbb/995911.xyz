@@ -1,4 +1,7 @@
-    // =====================================================================
+import { taskCarouselImages } from '../数据/图片数据.js';
+
+export function initImageViewer() {
+// =====================================================================
     // FULLSCREEN VIEWER
     // =====================================================================
     const fullscreenViewer = document.getElementById('fullscreen-viewer');
@@ -116,3 +119,5 @@
         }
     });
 
+    return openFullscreenViewer;
+}
