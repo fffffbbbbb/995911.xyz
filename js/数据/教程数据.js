@@ -9,6 +9,7 @@ export const treeData = [
                         { name: '常用网站', id: '常用网站' },
                         {
                             name: '准备启动器', id: '准备启动器', children: [
+                                { name: '认识启动器', id: '认识启动器' },
                                 {
                                     name: '社区', id: '社区', children: [
                                         {
@@ -85,36 +86,80 @@ export const taskContent = {
             title: '准备启动器',
             intro: '下载并安装星际公民启动器，这是进入游戏的第一步。',
             slides: [],
-            action: { text: '下载启动器', url: 'https://install.robertsspaceindustries.com/rel/2/RSI%20Launcher-Setup-2.3.1.exe' }
+            action: { text: '前往 RSI 官网下载启动器', url: 'https://robertsspaceindustries.com/en/download' }
+        },
+        '认识启动器': {
+            title: '认识启动器',
+            intro: '通过模拟界面认识 RSI 启动器的主要区域，了解游戏库、LIVE/PTU 通道、安装与更新、文件校验和下载设置。此动画是教学示意，不连接真实启动器，不需要输入账号，也不会下载或修改游戏文件；实际界面可能随启动器版本更新。',
+            slides: [
+                { type: 'sim', sim: 'launcher' }
+            ],
+            action: { text: '查看 RSI 官方启动器安装说明', url: 'https://support.robertsspaceindustries.com/hc/en-us/articles/115013373508-Install-the-RSI-Star-Citizen-Launcher' }
         },
         '汉化': {
             title: '汉化',
-            intro: '使用汉化补丁让游戏界面和文字显示为中文。',
+            intro: '跟随动画查看 SC 汉化盒子中的安装路径、汉化管理和游戏汉化包安装步骤。',
             slides: [
-                { image: '汉化1.avif', text: '新手推荐选择汉化组官网的&lt;sc汉化盒子&gt;来完成启动器和游戏本体的汉化。' },
-                { image: '汉化2.avif', text: '如果网站抽风，直接在系统的微软商店里下载汉化工具即可。' }
+                { type: 'sim', sim: 'localization' },
+                { type: 'warning', text: '此汉化由非官方的伟大的第三方汉化组制作（盒子官方网站：<a href="https://scbox.org/" target="_blank" rel="noopener noreferrer">https://scbox.org/</a>），属于灰色地带，请自行判断是否使用。' }
             ],
-            action: { text: '汉化组官网', url: 'https://citizenwiki.cn/Localization' }
+            action: { text: 'SC 汉化盒子官网', url: 'https://scbox.org/' }
         },
         '常见错误码': {
             title: '常见错误码',
-            intro: '查询星际公民常见错误码及其解决方法。',
+            intro: '速查能在 RSI 官方支持资料中核对的常见错误。错误码通常有多种可能原因；先看报错长什么样，再按低风险步骤排查。',
             slides: [
-                { text: '<span class="highlight-red" style="font-size:18px;">⚠ 免责声明：</span>以下错误码信息由玩家社区整理，仅供参考。解决方法可能因游戏版本更新而发生变化，如遇问题建议优先查阅 <a href="https://robertsspaceindustries.com/en/telemetry" target="_blank" style="color:#4CAF50;">RSI 官网</a> 或 <a href="https://support.robertsspaceindustries.com/hc/en-us" target="_blank" style="color:#4CAF50;">官方支持中心</a> 获取最新信息。<br><br>' },
-                { text: '<span class="highlight-red">错误码 10001 / 10002</span> — <span class="highlight-purple">网络连接超时</span>。检查网络连接，尝试重启路由器或使用加速器。如果持续出现，可能是服务器端问题，查看 RSI 官网状态。' },
-                { text: '<span class="highlight-red">错误码 10004</span> — <span class="highlight-purple">令牌验证失败</span>。退出启动器，删除 %AppData%\\RSI Launcher 目录下的 cookies 文件，重新登录。' },
-                { text: '<span class="highlight-red">错误码 10005</span> — <span class="highlight-purple">服务器拒绝连接</span>。启动器或游戏版本可能过旧，完全退出后重新打开启动器更新至最新版本。' },
-                { text: '<span class="highlight-red">错误码 15003 / 15004</span> — <span class="highlight-purple">账号认证失败</span>。退出启动器，清除登录缓存后重新输入账号密码登录。' },
-                { text: '<span class="highlight-red">错误码 16000 / 16001 / 16003</span> — <span class="highlight-purple">启动器更新失败</span>。完全退出启动器，结束后台 RSI Launcher 进程，以管理员身份重新运行启动器。' },
-                { text: '<span class="highlight-red">错误码 16008</span> — <span class="highlight-purple">启动器组件损坏</span>。卸载 RSI Launcher，重新从官网下载安装最新版启动器。' },
-                { text: '<span class="highlight-red">错误码 19000</span> — <span class="highlight-purple">Easy Anti-Cheat (EAC) 加载失败</span>。以管理员身份运行启动器，检查杀毒软件是否拦截 EAC，尝试关闭杀软或添加 EAC 到白名单。' },
-                { text: '<span class="highlight-red">错误码 19001 / 20005</span> — <span class="highlight-purple">游戏文件损坏或缺失</span>。在启动器设置中点击 "Verify" 验证游戏文件完整性，等待自动修复。' },
-                { text: '<span class="highlight-red">错误码 20006 / 20007</span> — <span class="highlight-purple">着色器缓存损坏</span>。删除 %LocalAppData%\\Star Citizen\\shaders 文件夹，重新启动游戏。' },
-                { text: '<span class="highlight-red">错误码 20010 / 30000</span> — <span class="highlight-purple">显卡/驱动兼容问题</span>。更新显卡驱动至最新版本，检查显卡是否达到最低配置要求（最低 GTX 1060 / RX 580）。' },
-                { text: '<span class="highlight-red">错误码 30001 / 30002</span> — <span class="highlight-purple">内存不足</span>。星际公民推荐 32GB 内存，至少需 16GB。关闭后台其他程序，检查虚拟内存设置（建议 1.5 倍物理内存）。' },
-                { text: '<span class="highlight-red">错误码 40000 / 40001</span> — <span class="highlight-purple">PTU 版本访问受限</span>。确认您是否拥有 PTU 访问权限（订阅/活跃账号），检查启动器登录通道是否已切换至 PTU。' },
-                { text: '<span class="highlight-red">错误 CODE 2 / CODE 3</span> — <span class="highlight-purple">游戏崩溃</span>。检查游戏日志文件（%USERPROFILE%\\AppData\\Local\\Star Citizen\\game.log），根据最后几行错误信息排查具体原因。' },
-                { text: '<span class="highlight-red">无限加载/卡在加载界面</span> — <span class="highlight-purple">服务器排队或连接问题</span>。等待 2-3 分钟后强制退出，切到启动器设置中点击 "Verify" 验证后重进。可尝试切换服务器区域（EU/US/ASIA）。' }
+                { type: 'warning', text: '截图标注“RSI 官方截图”时，图片来自对应 RSI 支持文章；标注“模拟示意 · 非实拍”时，窗口是本站重绘，仅帮助辨认报错类型。RSI 说明中的原因多为排查方向，不一定是唯一根因。' },
+                {
+                    type: 'error', code: '10002', product: '连接错误', title: '连接服务失败',
+                    dialogTitle: '连接错误 — 10002', dialogMessage: '无法正常连接游戏服务。请先检查网络、代理、防火墙和服务状态。',
+                    cause: 'RSI 将 10002 列为连接错误。官方资料指出，网络配置、运营商线路或端口限制都可能影响连接；单凭错误码不能断定是“超时”或服务器故障。',
+                    actions: ['查看 RSI 服务状态，确认是否有已知故障。', '检查代理、VPN、防火墙或安全软件是否拦截 RSI Launcher.exe 与 StarCitizen.exe。', '若持续发生，按 RSI 网络配置说明检查所需出站端口；不要盲目设置端口转发。'],
+                    sourceLabel: 'RSI 启动器排障与网络配置说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360000161747-Troubleshoot-the-RSI-Launcher'
+                },
+                {
+                    type: 'error', code: '19000 / 19005', product: 'CIG 服务', title: '账号登录认证失败',
+                    image: '/图片/错误码/错误码19000-官方截图.png', imageAlt: 'RSI 官方错误 19000 登录认证失败窗口截图',
+                    cause: '这不是双重验证（MFA）错误。RSI 列出的可能原因包括账号没有游戏资格包、网络或运营商问题、安全软件拦截、文件损坏，以及服务器负载过高。',
+                    actions: ['先检查 RSI 服务状态；刚更新或活动期间也可以稍后重试。', '确认启动的是 RSI Launcher.exe，并确保没有同时运行多个启动器。', '仍无法登录时，在启动器设置中验证游戏文件；避免先删除账号缓存或重装。'],
+                    sourceLabel: 'RSI 错误码 19000 / 19005 说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/36547864392471-Error-Code-19000-19005'
+                },
+                {
+                    type: 'error', code: '30000', product: '游戏连接', title: '与游戏服务器的连接中断',
+                    image: '/图片/错误码/错误码30000-官方截图.jpg', imageAlt: 'RSI 官方错误 30000 连接中断窗口截图',
+                    cause: 'RSI 将 30000 定义为通用超时：玩家可能与游戏服务器断开，或连接游戏服务器超时但仍连着 Hub。它不是显卡驱动错误。',
+                    actions: ['先检查 RSI 服务状态，并重新尝试进入游戏。', '完全退出 RSI Launcher 后重新登录，确认没有多个启动器实例。', '持续发生时再验证游戏文件；若使用 VPN，可临时关闭后对比。'],
+                    sourceLabel: 'RSI 错误码 30000 说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360053608633-Error-Code-30000'
+                },
+                {
+                    type: 'error', code: '30003', product: '网络错误', title: '网络数据包异常',
+                    image: '/图片/错误码/错误码30003-官方截图.png', imageAlt: 'RSI 官方错误 30003 网络数据包异常窗口截图',
+                    cause: 'RSI 表示该问题仍在调查。报告多指向网络问题及可能随之出现的文件损坏；管理网络流量的软件也可能造成干扰，因此不应简单归结成某一种原因。',
+                    actions: ['先在启动器设置中验证游戏文件。', '检查 cFosSpeed、Gigabyte Speed、XFast LAN 等网络流量管理功能是否干扰连接。', '排查网络或防火墙；如需检查端口，只配置必要的出站规则，不做端口转发。'],
+                    sourceLabel: 'RSI 错误码 30003 说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360002285233-Error-Code-30003'
+                },
+                {
+                    type: 'error', code: '4000', product: 'RSI Launcher', title: '无法获取更新清单',
+                    dialogTitle: 'RSI Launcher — Error Code 4000',
+                    dialogMessage: 'Something went wrong when downloading the Manifest, please try again.',
+                    cause: '启动器无法获取更新清单，RSI 将其列为访问问题。网络、路由器/防火墙规则或运营商端口限制都可能相关。',
+                    actions: ['重开启动器后重试，并确认安装目录所在磁盘仍有可用空间。', '检查防火墙或安全软件是否允许 RSI Launcher.exe 与 StarCitizen.exe 联网。', '若同一网络持续失败，参考 RSI 的网络配置说明联系运营商排查。'],
+                    sourceLabel: 'RSI 启动器排障（错误码 4000）',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360000161747-Troubleshoot-the-RSI-Launcher'
+                },
+                {
+                    type: 'error', code: '2000 / 50XX', product: 'RSI Launcher', title: '启动器操作失败（通用错误）',
+                    dialogTitle: 'RSI Launcher — Error 2000 / 50XX',
+                    dialogMessage: '启动器在处理当前操作时遇到问题。请重启后重试；若重复出现，请查看日志。',
+                    cause: 'RSI 将这类错误描述为通用故障：启动器尝试执行某项操作时失败，代码本身不足以指出单一原因。具体线索可能记在 log.log 或游戏日志中。',
+                    actions: ['完全退出 RSI Launcher（包括系统托盘中的实例）后重新打开。', '如果发生在下载、更新或启动游戏时，可先验证游戏文件。', '记录出现错误的操作和日志内容；问题持续时提交 RSI Issue Council 或支持工单。'],
+                    sourceLabel: 'RSI 错误码 2000 / 50XX 说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/22514899089431-Error-2000-or-50XX'
+                }
             ]
         },
         '社区': {
@@ -330,19 +375,42 @@ export const taskContent = {
         },
         '常用网站': {
             title: '常用网站',
-            intro: '收集整理国内外大神写的星际公民玩家常用的工具和资源网站（点击跳转）（好人一生平安.jpg）。',
+            intro: '按用途整理 RSI 官方信息与玩家社区工具。除标注“RSI 官方”外，其余均为第三方网站；版本、价格、库存和地点数据可能有延迟，重要操作前请以官网或游戏内信息为准。',
             slides: [
-                { text: '<span class="highlight-red">Wiki</span>: <a href="https://starcitizen.tools/" target="_blank">Wiki</a>或<a href="https://citizenwiki.cn/" target="_blank">中文Wiki</a> — 星际公民非官方百科' },
-                { text: '<span class="highlight-red">计算装配</span>: <a href="https://www.erkul.games/live/calculator" target="_blank">DPScalculator</a> — 飞船配装模拟器/DPS计算器' },
-                { text: '<span class="highlight-red">升级规划</span>: <a href="https://ccugame.app" target="_blank">ccugame</a> — CCU升级链规划工具' },
-                { text: '<span class="highlight-red">舰船数据</span>: <a href="https://www.spviewer.eu" target="_blank">spviewer</a> — 全舰船性能参数/蓝图数据查询对比' },
-                { text: '<span class="highlight-red">蓝图</span>: <a href="https://scm.flowcld.com/tools/blueprint" target="_blank">蓝图</a> — 蓝图制造查询' },
-                { text: '<span class="highlight-red">跑商规划计算</span>: <a href="https://sc-trade.tools" target="_blank">trade</a> — 贸易路线规划与利润计算' },
-                { text: '<span class="highlight-red">货舱规划</span>: <a href="https://sc-cargo.space" target="_blank">sc-cargo</a> — 货舱可视化布局规划' },
-                { text: '<span class="highlight-red">查找物品</span>: <a href="https://finder.cstone.space" target="_blank">finder</a> — 全物品位置查找器' },
-                { text: '<span class="highlight-red">路线导航</span>: <a href="https://verseguide.com" target="_blank">verseguide</a> — 全星球/空间站导航与路线规划' },
-                { text: '<span class="highlight-red">挖矿</span>: <a href="https://regolith.rocks/" target="_blank">gallog.co</a> — 查询挖矿相关的矿物分布/价格/挖矿效率等数据' },
-                { text: '<span class="highlight-red">捏脸</span>: <a href="https://www.star-citizen-characters.com/" target="_blank">捏脸</a> — 星际公民公共捏脸共享平台' }
+                {
+                    type: 'website-group', title: '官方信息', sites: [
+                        { name: 'RSI 服务状态', url: 'https://status.robertsspaceindustries.com/', kind: 'official', description: '查看 RSI 平台、持续宇宙和竞技指挥官的服务状态；遇到登录或连接问题时，可先确认是否正在维护或发生服务故障。' },
+                        { name: 'RSI 官方支持中心', url: 'https://support.robertsspaceindustries.com/hc/en-us', kind: 'official', description: '查找账号、启动器、游戏错误和网络问题的官方排查文章，也可从这里进入技术支持。' }
+                    ]
+                },
+                {
+                    type: 'website-group', title: '百科与版本资料', sites: [
+                        { name: 'Star Citizen Wiki（英文）', url: 'https://starcitizen.tools/', kind: 'community', description: '社区维护的英文百科，适合查飞船、组件、装备、地点、任务、商品、背景设定和更新资料；页面可区分 LIVE 与 PTU 内容。', note: '非官方资料；涉及当前版本数值时，留意页面标注的游戏版本。' },
+                        { name: '星际公民中文百科', url: 'https://citizenwiki.cn/', kind: 'community', description: '中文百科和本地化资料入口，包含游戏名词、已知问题、教程与社区资讯，适合先用中文了解概念。', note: '社区维护；补丁更新后，部分页面可能需要时间同步。' }
+                    ]
+                },
+                {
+                    type: 'website-group', title: '舰船配置与升级', sites: [
+                        { name: 'Erkul DPS Calculator', url: 'https://erkul.games/calculator', kind: 'community', description: '为舰船搭配武器、护盾等组件，并对比伤害、防御和飞行数据；适合改装前模拟配置。', note: '计算结果用于方案比较，不代表游戏内实战表现。' },
+                        { name: 'CCU Game', url: 'https://ccugame.app/', kind: 'community', description: '整理机库与回购项，规划 CCU 升级链和目标舰队，适合比较不同升级路线。', note: '导入 RSI 机库需要浏览器扩展；安装前查看扩展权限和隐私说明，不要向第三方提供账号密码。网站说明提供本地模式。' },
+                        { name: 'SC Ships Performances Viewer', url: 'https://www.spviewer.eu/', kind: 'community', description: '查询并对比舰船性能、组件和版本数据，适合购船或改装前横向比较指标。', note: '不同游戏版本的数据可能不同，查看页面当前选择的 LIVE 或 PTU 版本。' }
+                    ]
+                },
+                {
+                    type: 'website-group', title: '交易、物品与探索', sites: [
+                        { name: 'SC Trade Tools', url: 'https://sc-trade.tools/', kind: 'community', description: '规划贸易路线、查找最佳买家和顺路交易；也提供商品、商店、物品、蓝图与声望奖励查询。', note: '价格和库存依赖玩家报告并可能有延迟；大额贸易前建议在游戏内核实。' },
+                        { name: 'CStone Universal Item Finder', url: 'https://finder.cstone.space/', kind: 'community', description: '按装备、武器或舰船组件名称查找可能的购买地点和价格，适合快速定位物品。', note: '商店库存和价格不一定实时；请核对页面数据后再前往游戏内购买。' },
+                        { name: 'Cargo Grid Viewer', url: 'https://sc-cargo.space/', kind: 'community', description: '选择舰船并查看货舱格栅，帮助规划货物摆放和装载空间。' },
+                        { name: 'VerseGuide', url: 'https://verseguide.com/', kind: 'community', description: '提供 Stanton、Pyro、Nyx 的地点搜索、探索资料、挑战和导航工具，适合查找目的地与探索信息。', note: '地点说明、截图和其他现场资料由玩家社区贡献。' }
+                    ]
+                },
+                {
+                    type: 'website-group', title: '制造、采矿与玩家创作', sites: [
+                        { name: 'SCM 制造蓝图', url: 'https://scm.flowcld.com/search/blueprint', kind: 'community', description: '中文蓝图查询，可按物品查看制造材料、槽位和属性信息。' },
+                        { name: 'SC-Toolbox', url: 'https://sc-toolbox.com/', kind: 'community', description: '综合查询工具，包含制造蓝图、任务、舰船数据库、采矿地点与矿物品质；公开网页工具无需账号。', note: '个人机库、游戏日志等同步功能属于可选账号功能；启用前阅读其隐私说明。' },
+                        { name: 'Star Citizen Characters', url: 'https://www.star-citizen-characters.com/', kind: 'community', description: '浏览、搜索和分享玩家制作的角色预设，部分预设可下载为 CHF 文件导入游戏。', note: '内容由玩家上传；导入前确认文件来源可信，上传和点赞需要账号。' }
+                    ]
+                }
             ]
         }
     };

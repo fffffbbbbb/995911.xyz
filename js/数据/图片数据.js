@@ -2,7 +2,6 @@
 export const taskCarouselImages = {
         '注册账号': ['注册账号1.avif', '注册账号2.avif'],
         '购买资格包': ['购买资格包1.avif','购买资格包2.avif'],
-        '汉化': ['汉化1.avif', '汉化2.avif'],
         '42中队': ['42中队.avif'],
         '舰队': ['舰队.avif'],
         '官网购买': ['官网购买1.avif', '官网购买2.avif', '官网购买3.avif', '官网购买4.avif', '官网购买5.avif', '官网购买6.avif'],

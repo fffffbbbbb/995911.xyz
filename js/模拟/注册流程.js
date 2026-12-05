@@ -99,7 +99,7 @@ export const registerFlow = {
     },
     steps: [
       { scene: 'register', label: '进入注册页',
-        hint: '这是账号注册页（模拟演示，不是官网）', duration: 1400 },
+        hint: '教学模拟页面，非官网', duration: 1400 },
 
       { scene: 'register', label: '帐户名称', target: '#sim-username',
         hint: '① 帐户名称：注册后改名要花钱，想好再填',
