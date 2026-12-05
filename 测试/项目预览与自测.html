@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1c27">
+  <title>项目预览与自测</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { min-width: 320px; min-height: 100vh; margin: 0; padding: 16px; background: #0c1c27; color: #e8f2f8; font-family: "Microsoft YaHei", "Segoe UI", sans-serif; }
+    .test-shell { width: min(1500px, 100%); margin: 0 auto; }
+    .test-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
+    .test-head h1 { margin: 0 0 4px; font-size: clamp(20px, 3vw, 28px); }
+    .test-head p { margin: 0; color: #9cb8c9; font-size: 13px; line-height: 1.6; }
+    .test-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .test-actions a, .test-actions button { border: 1px solid #49728d; border-radius: 6px; padding: 9px 12px; background: #173449; color: #eaf5fb; font: inherit; font-size: 13px; text-decoration: none; cursor: pointer; }
+    .test-actions a:hover, .test-actions button:hover { background: #204660; }
+    .test-actions .run-tests { border-color: #d97721; background: #d97721; color: #101820; font-weight: 700; }
+    .test-summary { color: #a9c5d8; font-size: 13px; }
+    .test-summary[data-state="pass"] { color: #8fe0b3; }
+    .test-summary[data-state="fail"] { color: #ff9c91; }
+    .preview-frame { width: 100%; height: min(78vh, 900px); min-height: 480px; overflow: hidden; border: 1px solid #29495e; border-radius: 8px; background: #0a0e1a; box-shadow: 0 10px 34px rgba(0,0,0,.28); }
+    .preview-frame iframe { display: block; width: 100%; height: 100%; border: 0; background: #0a0e1a; }
+    .test-report { margin: 14px 0 0; border: 1px solid #29495e; border-radius: 8px; padding: 13px 15px; background: #112a3a; }
+    .test-report h2 { display: inline; margin: 0; font-size: 15px; }
+    .test-report-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+    .test-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 6px 16px; margin: 0; padding: 0; list-style: none; }
+    .test-results li { display: flex; align-items: baseline; gap: 7px; color: #b6ccda; font-size: 12px; line-height: 1.5; }
+    .test-results li::before { content: "…"; color: #87abc1; font-weight: 700; }
+    .test-results li[data-state="pass"]::before { content: "✓"; color: #8fe0b3; }
+    .test-results li[data-state="fail"]::before { content: "×"; color: #ff9c91; }
+    .test-results b { color: #e7f1f7; font-weight: 600; }
+    .test-results small { color: #90adbf; }
+    .test-note { margin: 9px 0 0; color: #86a5b8; font-size: 11px; line-height: 1.6; }
+    .file-warning { display: none; margin: 28px 0; border: 1px solid #b5683b; border-radius: 8px; padding: 22px; background: #2b211b; color: #f4dfd2; line-height: 1.8; }
+    .file-warning h2 { margin: 0 0 8px; color: #ffd2ad; font-size: 21px; }
+    .file-warning p { margin: 8px 0; }
+    .file-warning code { color: #ffe4ca; }
+    .file-open .test-actions a, .file-open #reload-preview, .file-open #run-tests,
+    .file-open .preview-frame, .file-open .test-report { display: none !important; }
+    .file-open .file-warning { display: block; }
+    @media (max-width: 640px) { body { padding: 10px; } .preview-frame { height: 74vh; min-height: 420px; } .test-report { padding: 11px; } }
+  </style>
+  <script>if (location.protocol === 'file:') document.documentElement.classList.add('file-open');</script>
+</head>
+<body>
+  <main class="test-shell">
+    <header class="test-head">
+      <div>
+        <h1>整个项目预览</h1>
+        <p>预览区加载项目首页及其真实页面模块；自测只检查功能装配，不会购买或提交账号信息。</p>
+      </div>
+      <div class="test-actions">
+        <a href="/" target="_blank" rel="noopener">新标签打开完整首页 ↗</a>
+        <button type="button" id="reload-preview">刷新首页预览</button>
+        <button type="button" class="run-tests" id="run-tests">重新运行自测</button>
+        <span class="test-summary" id="test-summary" data-state="running">等待首页加载…</span>
+      </div>
+    </header>
+
+    <section class="file-warning" role="alert">
+      <h2>请通过项目启动脚本打开预览</h2>
+      <p>你现在是直接从磁盘打开这个 HTML。浏览器会把页面中的站点根路径误当成磁盘根目录，所以无法加载整个项目。</p>
+      <p>请回到项目文件夹，双击 <code>测试\打开项目预览与测试.bat</code>。如果启动失败，黑色窗口会保留并显示错误信息；把错误文字发给我即可继续排查。</p>
+    </section>
+
+    <section class="preview-frame" aria-label="项目首页预览">
+      <iframe id="project-preview" title="星际公民中文教学站完整项目预览"></iframe>
+    </section>
+
+    <section class="test-report" aria-live="polite" aria-labelledby="test-title">
+      <div class="test-report-head">
+        <h2 id="test-title">项目自测结果</h2>
+        <span class="test-summary" id="report-summary" data-state="running">正在等待首页初始化</span>
+      </div>
+      <ul class="test-results" id="test-results"></ul>
+      <p class="test-note">自测不会探测或调用上游 API；首页中的服务器状态、众筹和活动组件仍会依网站原有逻辑请求数据。需要完整浏览页面时，可在预览区内滚动，或用上方按钮在新标签打开首页。</p>
+    </section>
+  </main>
+
+  <script>
+    const frame = document.getElementById('project-preview');
+    const summary = document.getElementById('test-summary');
+    const reportSummary = document.getElementById('report-summary');
+    const results = document.getElementById('test-results');
+    let testedFrameWindow = null;
+
+    function check(name, fn) {
+      try {
+        const detail = fn();
+        return { name, ok: true, detail: detail || '符合预期' };
+      } catch (error) {
+        return { name, ok: false, detail: error instanceof Error ? error.message : String(error) };
+      }
+    }
+
+    function assert(condition, message) {
+      if (!condition) throw new Error(message);
+    }
+
+    function render(items) {
+      results.replaceChildren(...items.map(item => {
+        const row = document.createElement('li');
+        row.dataset.state = item.ok ? 'pass' : 'fail';
+        const title = document.createElement('b');
+        title.textContent = item.name;
+        const detail = document.createElement('small');
+        detail.textContent = item.detail;
+        row.append(title, detail);
+        return row;
+      }));
+      const failed = items.filter(item => !item.ok).length;
+      const text = failed ? `${failed} 项未通过 / ${items.length} 项` : `${items.length} 项全部通过`;
+      for (const el of [summary, reportSummary]) {
+        el.dataset.state = failed ? 'fail' : 'pass';
+        el.textContent = text;
+      }
+    }
+
+    async function waitForPage(doc, timeoutMs = 10000) {
+      const started = Date.now();
+      while (Date.now() - started < timeoutMs) {
+        if (doc && doc.querySelectorAll('.tree-node-content').length && doc.querySelectorAll('.article-card').length) return true;
+        await new Promise(resolve => setTimeout(resolve, 100));
+      }
+      return false;
+    }
+
+    async function runTests() {
+      summary.dataset.state = 'running';
+      reportSummary.dataset.state = 'running';
+      summary.textContent = '正在检查…';
+      reportSummary.textContent = '正在检查…';
+      results.replaceChildren();
+      const checks = [];
+
+      let doc;
+      let win;
+      try {
+        doc = frame.contentDocument;
+        win = frame.contentWindow;
+        assert(doc && doc.documentElement, '无法读取首页。请用“打开项目预览与测试.bat”启动，不要直接用 file:// 打开 HTML。');
+        await waitForPage(doc);
+      } catch (error) {
+        render([{ name: '项目首页加载', ok: false, detail: error.message }]);
+        return;
+      }
+
+      checks.push(check('首页文档加载', () => {
+        assert(doc.title.includes('星际公民中文教学站'), `首页标题异常：${doc.title || '空标题'}`);
+        return doc.title;
+      }));
+
+      checks.push(check('页面主结构完整', () => {
+        for (const selector of ['#top-bar', '#app-layout', '#tree-container', '#main-content', '#right-sidebar', '#search-input']) {
+          assert(doc.querySelector(selector), `缺少页面容器：${selector}`);
+        }
+        return '顶栏、三栏布局、搜索框均存在';
+      }));
+
+      checks.push(check('导航树已由数据生成', () => {
+        const count = doc.querySelectorAll('#tree-container .tree-node-content').length;
+        assert(count > 0, '导航节点为空，页面启动模块可能没有运行');
+        return `${count} 个目录节点`;
+      }));
+
+      checks.push(check('教程正文、图片和页脚已生成', () => {
+        const cards = doc.querySelectorAll('#main-content .article-card').length;
+        const images = doc.querySelectorAll('#main-content .article-card img').length;
+        assert(cards > 0, '没有生成教程卡片');
+        assert(images > 0, '教程图片没有生成');
+        assert(doc.querySelector('#main-content .site-footer'), '没有生成网站页脚');
+        return `${cards} 篇教程、${images} 张教程图片和页脚`;
+      }));
+
+      checks.push(check('工具箱与交互容器已装配', () => {
+        const tools = doc.querySelectorAll('#right-sidebar .tool-item').length;
+        assert(tools >= 4, `工具箱入口不足：${tools}`);
+        for (const selector of ['#modal-overlay', '#fullscreen-viewer', '#floating-tip']) {
+          assert(doc.querySelector(selector), `缺少交互容器：${selector}`);
+        }
+        return `${tools} 个工具入口，弹窗、图片查看器和提示框容器存在`;
+      }));
+
+      checks.push(check('工具弹窗可以打开和关闭', () => {
+        const invoiceTool = doc.querySelector('#right-sidebar .tool-item[data-tool="invoice"]');
+        const overlay = doc.querySelector('#modal-overlay');
+        const closeButton = doc.querySelector('#modal-close-btn');
+        assert(invoiceTool && overlay && closeButton, '发票工具或弹窗控件不存在');
+        invoiceTool.click();
+        assert(overlay.classList.contains('show'), '点击发票工具后弹窗没有打开');
+        assert(doc.querySelector('#modal-title')?.textContent.includes('发票'), '弹窗标题没有更新');
+        closeButton.click();
+        assert(!overlay.classList.contains('show'), '弹窗关闭按钮没有生效');
+        return '打开/关闭正常，没有启动下载';
+      }));
+
+      checks.push(check('教程模拟器已初始化', () => {
+        const players = doc.querySelectorAll('#main-content .sim-window').length;
+        assert(players > 0, '教程中的模拟播放器没有初始化');
+        return `${players} 个模拟播放器`;
+      }));
+
+      checks.push(await (async () => {
+        try {
+          const input = doc.querySelector('#search-input');
+          const button = doc.querySelector('#search-btn');
+          assert(input && button, '搜索控件不存在');
+          const oldScrollIntoView = win.HTMLElement.prototype.scrollIntoView;
+          win.HTMLElement.prototype.scrollIntoView = function () {};
+          try {
+          input.value = '购买资格包';
+          button.click();
+          const matches = doc.querySelectorAll('.tree-node-content.search-active').length;
+          const visibleCards = Array.from(doc.querySelectorAll('.article-card')).filter(card => card.style.display !== 'none').length;
+          assert(matches > 0 && visibleCards > 0, '搜索没有定位到教程内容');
+
+          input.value = '';
+          const root = doc.querySelector('#tree-container .tree-node-content');
+          if (root) {
+            root.click();
+            const children = root.closest('.tree-node')?.querySelector('.tree-children');
+            const toggle = root.querySelector('.toggle');
+            if (children) children.classList.add('open');
+            if (toggle) { toggle.classList.add('expanded'); toggle.textContent = '▾'; }
+          }
+          doc.getElementById('search-result-hint')?.remove();
+          win.scrollTo(0, 0);
+          return { name: '搜索可定位教程并恢复首页视图', ok: true, detail: `匹配到 ${matches} 个目录结果` };
+          } finally {
+            win.HTMLElement.prototype.scrollIntoView = oldScrollIntoView;
+          }
+        } catch (error) {
+          return { name: '搜索可定位教程并恢复首页视图', ok: false, detail: error instanceof Error ? error.message : String(error) };
+        }
+      })());
+
+      checks.push(check('页面模块入口已加载', () => {
+        const entry = doc.querySelector('script[type="module"][src="/js/页面/启动.js"]');
+        assert(entry, '找不到页面模块入口');
+        assert(doc.querySelectorAll('.tree-node-content').length > 0 && doc.querySelectorAll('.article-card').length > 0, '模块入口没有完成页面初始化');
+        return '启动.js 已运行并生成导航与教程';
+      }));
+
+      render(checks);
+    }
+
+    function handleFrameLoad() {
+      try {
+        if (frame.contentWindow.location.pathname !== '/') return;
+        if (testedFrameWindow === frame.contentWindow) return;
+        testedFrameWindow = frame.contentWindow;
+        runTests();
+      } catch (_) {
+        summary.dataset.state = 'fail';
+        summary.textContent = '无法读取首页，请使用项目启动脚本';
+        reportSummary.dataset.state = 'fail';
+        reportSummary.textContent = '无法读取首页';
+      }
+    }
+
+    frame.addEventListener('load', handleFrameLoad);
+    if (location.protocol === 'file:') {
+      summary.dataset.state = 'fail';
+      summary.textContent = '需要启动本地服务';
+      reportSummary.dataset.state = 'fail';
+      reportSummary.textContent = '请双击项目启动脚本';
+    } else {
+      document.getElementById('reload-preview').addEventListener('click', () => frame.contentWindow.location.reload());
+      document.getElementById('run-tests').addEventListener('click', runTests);
+      frame.src = '/';
+      handleFrameLoad();
+    }
+  </script>
+</body>
+</html>

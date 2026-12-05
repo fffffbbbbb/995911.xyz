@@ -42,72 +42,75 @@ function sceneStore() {
       '<div class="sim-scene" data-scene="checkout">' +
         '<div class="sim-stars" aria-hidden="true"></div>' +
         '<div class="sim-co">' +
+          '<div class="sim-checkout-sitebar"><span>ROBERTS SPACE INDUSTRIES®</span><span>首页 › 商店 › Pledge Store › 承诺 › 购物袋</span></div>' +
+          '<div class="sim-checkout-nav"><b>RSI</b><strong>Pledge Store</strong><span>所有产品　⌄</span><span>船舶　⌄</span><span>齿轮　⌄</span><span>订阅者　⌄</span><span class="sim-checkout-cart">🛒 1</span><span>美元 / 英语</span></div>' +
           '<div class="sim-co-top">' +
-            '<span class="sim-co-crumb">PLEDGE STORE / CHECKOUT</span>' +
+            '<span class="sim-co-crumb">购物袋 / 结账流程</span>' +
             '<span class="sim-co-demo">🔒 教学演示：不会真的扣款</span>' +
           '</div>' +
           '<div class="sim-co-grid">' +
             '<div class="sim-co-col">' +
 
+              '<div class="sim-flow-heading"><span class="sim-flow-check" id="sim-cart-check">✓</span><b>购物袋</b><em>1 个项目</em><span class="sim-flow-edit">编辑</span></div>' +
               '<section class="sim-panel on" id="sim-panel-cart">' +
-                '<div class="sim-panel-title">Your cart <em>(1 item)</em></div>' +
+                '<div class="sim-cart-heading"><b>购物车中的商品 [1]</b><span class="sim-remove-all">移除所有项目</span></div>' +
                 '<div class="sim-cart-row" id="sim-cart-row">' +
-                  '<span class="sim-cart-thumb"></span>' +
-                  '<span class="sim-cart-name">Citizen Starter Pack<em>游戏资格 + 一艘基础飞船</em></span>' +
-                  '<span class="sim-cart-price">$45.00 USD</span>' +
-                  '<span class="sim-cart-x">✕</span>' +
+                  '<span class="sim-cart-thumb" aria-hidden="true"><b>RSI</b><i>✦</i></span>' +
+                  '<span class="sim-cart-name"><b>Star Citizen 游戏资格包</b><em>游戏资格 + 一艘基础飞船</em><small>游戏资格包</small></span>' +
+                  '<span class="sim-quantity"><span>🗑</span><b>1</b><span>＋</span></span>' +
+                  '<span class="sim-cart-price"><b>$45.00 USD</b></span>' +
                 '</div>' +
-                '<div class="sim-subtotal"><span>SubTotal</span><b>$45.00 USD</b></div>' +
-                '<button type="button" class="sim-btn-orange" id="sim-checkout-btn">CHECKOUT</button>' +
               '</section>' +
 
+              '<div class="sim-flow-heading"><span class="sim-flow-check" id="sim-address-check">✓</span><b>地址</b><span class="sim-flow-edit">编辑</span></div>' +
               '<section class="sim-panel" id="sim-panel-addr">' +
-                '<div class="sim-panel-title">1. Address</div>' +
                 '<div class="sim-addr" id="sim-addr-new">' +
-                  '<div class="sim-addr-head">Create new address <span>✕</span></div>' +
+                  '<div class="sim-addr-head"><b>账单信息</b><span class="sim-add-address">＋ 添加新地址</span></div>' +
+                  '<div class="sim-addr-note">首次购买资格包需要先填写账单地址</div>' +
                   '<div class="sim-addr-grid">' +
-                    addrField('First Name', 'sim-addr-first', 'Ming') +
-                    addrField('Last Name', 'sim-addr-last', 'Zhang') +
-                    addrField('Company', 'sim-addr-company', '可选') +
-                    addrField('Address', 'sim-addr-line', '1 Anvil 250000') +
-                    addrField('City', 'sim-addr-city', 'Beijing') +
-                    addrField('State / Province', 'sim-addr-state', 'Beijing') +
-                    addrField('Country', 'sim-addr-country', 'China') +
-                    addrField('ZIP / Postal Code', 'sim-addr-zip', '100000') +
-                    addrField('Phone', 'sim-addr-phone', '13800000000') +
+                    addrField('名字', 'sim-addr-first', 'Ming') +
+                    addrField('姓氏', 'sim-addr-last', 'Zhang') +
+                    addrField('公司（可选）', 'sim-addr-company', '可选') +
+                    addrField('街道地址', 'sim-addr-line', '1 Anvil 250000') +
+                    addrField('城市', 'sim-addr-city', 'Beijing') +
+                    addrField('省 / 州', 'sim-addr-state', 'Beijing') +
+                    addrField('国家 / 地区', 'sim-addr-country', 'China') +
+                    addrField('邮政编码', 'sim-addr-zip', '100000') +
+                    addrField('电话', 'sim-addr-phone', '13800000000') +
                   '</div>' +
-                  '<div class="sim-addr-btns"><span class="sim-ghost">Cancel</span><span class="sim-orange-sm">Save</span></div>' +
+                  '<div class="sim-addr-btns"><span class="sim-ghost">取消</span><span class="sim-orange-sm">保存地址</span></div>' +
                 '</div>' +
               '</section>' +
 
+              '<div class="sim-flow-heading"><span class="sim-flow-check" id="sim-payment-check">✓</span><b>付款</b></div>' +
               '<section class="sim-panel" id="sim-panel-pay">' +
-                '<div class="sim-panel-title">2. Payment</div>' +
-                '<div class="sim-pay-num">Your order number is <b>#HC048WT4WGFQ</b></div>' +
-                '<div class="sim-pay-tabs" id="sim-pay-tabs">' +
-                  '<span class="sim-pay-tab on" id="sim-pay-alipay">◆ Alipay</span>' +
-                  '<span class="sim-pay-tab">WeChat Pay</span>' +
-                  '<span class="sim-pay-tab">Credit Card</span>' +
-                  '<span class="sim-pay-tab">PayPal</span>' +
-                '</div>' +
-                '<div class="sim-pay-foot">' +
-                  '<span class="sim-pay-total">Total <b>$45.00 USD</b></span>' +
-                  '<button type="button" class="sim-btn-orange" id="sim-pay-btn">PAY WITH ALIPAY</button>' +
+                '<div class="sim-pay-options" id="sim-pay-tabs">' +
+                  '<div class="sim-pay-option on" id="sim-pay-alipay"><span class="sim-pay-icon">支</span><b>支付宝</b><span class="sim-radio on"></span><button type="button" class="sim-btn-orange" id="sim-pay-btn">使用支付宝付款</button></div>' +
+                  '<div class="sim-pay-option"><span class="sim-pay-icon">微</span><b>微信支付</b><span class="sim-radio"></span></div>' +
+                  '<div class="sim-pay-option"><span class="sim-pay-icon">▰</span><b>信用卡</b><span class="sim-radio"></span></div>' +
+                  '<div class="sim-pay-option"><span class="sim-pay-icon">P</span><b>PayPal</b><span class="sim-radio"></span></div>' +
                 '</div>' +
               '</section>' +
 
             '</div>' +
             '<aside class="sim-co-sum">' +
-              '<div class="sim-panel-title">Order summary</div>' +
-              '<div class="sim-sum-row"><span>Citizen Starter Pack</span><b>$45.00</b></div>' +
-              '<div class="sim-sum-row"><span>Tax</span><b>$0.00</b></div>' +
-              '<div class="sim-sum-row sim-sum-total"><span>Total</span><b>$45.00 USD</b></div>' +
+              '<div class="sim-summary-title">订单摘要</div>' +
+              '<div class="sim-summary-subtotal"><span>小计 <em>[1 项]</em></span><b>$45.00 USD</b></div>' +
+              '<div class="sim-summary-items"><div class="sim-summary-items-head"><b>您订单中的商品</b><span>⌃</span></div><div class="sim-summary-item"><span>Star Citizen 游戏资格包</span><b>$45.00 USD</b></div></div>' +
+              '<div class="sim-coupon">添加优惠券 <span>⌄</span></div>' +
+              '<div class="sim-summary-total"><b>总计</b><strong>$45.00 USD</strong></div>' +
+              '<button type="button" class="sim-btn-orange sim-summary-action on" id="sim-continue-cart">继续结账</button>' +
+              '<button type="button" class="sim-btn-orange sim-summary-action" id="sim-continue-address">继续付款</button>' +
+              '<div class="sim-summary-terms" id="sim-summary-terms">下单即表示您接受我们的服务条款和承诺政策。</div>' +
+              '<div class="sim-return-store">返回商店</div>' +
+              '<div class="sim-gift-block on" id="sim-gift-block"><span class="sim-gift-icon">🎁</span><b>买来送人？</b><span class="sim-gift-arrow">›</span></div>' +
             '</aside>' +
           '</div>' +
 
           '<div class="sim-disc" id="sim-disc">' +
             '<div class="sim-disc-box">' +
-              '<div class="sim-disc-head"><b>Disclaimer</b><span>✕</span></div>' +
-              '<div class="sim-disc-jump" id="sim-disc-jump">⌄ JUMP TO BOTTOM</div>' +
+              '<div class="sim-disc-head"><b>免责声明</b><span>✕</span></div>' +
+              '<div class="sim-disc-jump" id="sim-disc-jump">⌄ 跳转到底部</div>' +
               '<div class="sim-disc-body">' +
                 '<p class="sim-disc-lead">⚠ 以下为教学演示文本，不是官网原文。</p>' +
                 '<p>本次认购将为你开通《星际公民》Alpha 测试资格。游戏仍在开发中，部分功能、内容与技术尚未完成，正式版可能与当前版本存在差异。</p>' +
@@ -116,11 +119,11 @@ function sceneStore() {
               '</div>' +
               '<label class="sim-check sim-disc-agree" id="sim-agree-wrap">' +
                 '<input type="checkbox" id="sim-agree" disabled><span class="sim-box"></span>' +
-                '<span class="sim-check-text">I agree to the Terms of Service and Privacy Policy</span>' +
+                '<span class="sim-check-text">我同意服务条款和隐私政策。</span>' +
               '</label>' +
               '<div class="sim-disc-btns">' +
-                '<span class="sim-ghost">Cancel</span>' +
-                '<button type="button" class="sim-btn-orange" id="sim-disc-agree-btn">I AGREE</button>' +
+                '<span class="sim-ghost">取消</span>' +
+                '<button type="button" class="sim-btn-orange" id="sim-disc-agree-btn">我同意</button>' +
               '</div>' +
             '</div>' +
           '</div>' +
@@ -151,27 +154,27 @@ export const packageFlow = {
         hint: '官网顶部导航点 Pledge Store 进入商店（模拟演示，不是官网）', duration: 1600 },
 
       { scene: 'store', label: '选分类', target: '#sim-cat-sel',
-        hint: '① 分类选 Game Packages（资格包都在这个分类里）', duration: 2600,
+        hint: '分类选 Game Packages（资格包都在这个分类里）', duration: 2600,
         action: { type: 'tag', target: '#sim-cat-sel' } },
 
       { scene: 'store', label: '看卡片标签', target: '#sim-pkg-1',
-        hint: '② Warbond = 打折包，Bonus Item = 额外赠品', duration: 2800,
+        hint: 'Warbond = 打折包，Bonus Item = 额外赠品', duration: 2800,
         action: { type: 'tag', target: '.sim-tag-wb' } },
 
       { scene: 'store', label: '选最便宜的', target: '#sim-pkg-3',
-        hint: '③ 新手一般选最便宜的 45 USD 包（Citizen Starter Pack）', duration: 3000,
+        hint: '新手一般选最便宜的 45 USD 包（Citizen Starter Pack）', duration: 3000,
         action: { type: 'tag', target: '#sim-pkg-3' } },
 
       { scene: 'store', label: '节日折扣', target: '#sim-off-badge',
-        hint: '④ 官方节日活动会打折：45 → 40.50 USD', duration: 2600,
+        hint: '官方节日活动会打折：45 → 40.50 USD', duration: 2600,
         action: { type: 'show', target: '#sim-off-badge' } },
 
       { scene: 'store', label: 'LTI 优先', target: '#sim-lti-badge',
-        hint: '⑤ 带 LTI（永久保险）标志的包优先选，保险不会过期', duration: 2800,
+        hint: '带 LTI（永久保险）标志的包优先选，保险不会过期', duration: 2800,
         action: { type: 'show', target: '#sim-lti-badge' } },
 
       { scene: 'store', label: '加入购物车', target: '#sim-cart-3',
-        hint: '⑥ 点橙色购物车按钮，把资格包加入购物车', duration: 2400,
+        hint: '点橙色购物车按钮，把资格包加入购物车', duration: 2400,
         actions: [
           { type: 'press', target: '#sim-cart-3' },
           { type: 'text', target: '#sim-shop-cartnum', text: '1' },
@@ -179,55 +182,67 @@ export const packageFlow = {
         ] },
 
       { scene: 'checkout', label: '进入结算',
-        hint: '⑦ 加入购物车后点 CHECKOUT 进入结算', duration: 1800,
+        hint: '加入购物袋后，点击“继续结账”进入流程', duration: 1800,
         actions: [
           { type: 'scene', to: 'checkout' },
-          { type: 'show', target: '#sim-panel-cart' }
+          { type: 'show', targets: ['#sim-panel-cart', '#sim-continue-cart', '#sim-gift-block'] }
         ] },
 
-      { scene: 'checkout', label: '核对购物车', target: '#sim-panel-cart',
-        hint: '⑧ 核对商品与金额：新手只需要这一个包', duration: 2400 },
+      { scene: 'checkout', label: '核对购物车', target: '#sim-gift-block',
+        hint: '核对资格包和金额。本篇按自用购买，保持默认即可，不要点“买来送人？”；赠礼机制后面单独讲。', duration: 3200 },
 
       { scene: 'checkout', label: '新增地址', target: '#sim-addr-new',
-        hint: '⑨ 第一次购买要新增地址；随便填，格式合法即可（不核查）', duration: 3000,
+        hint: '首次购买资格包需要添加账单地址；按页面填写，格式合法即可（模拟不会核查）', duration: 3000,
         actions: [
+          { type: 'show', target: '#sim-cart-check' },
+          { type: 'hide', target: '#sim-panel-cart' },
           { type: 'show', target: '#sim-panel-addr' },
+          { type: 'hide', target: '#sim-continue-cart' },
+          { type: 'show', target: '#sim-continue-address' },
           { type: 'type', target: '#sim-addr-first', text: 'Ming' },
           { type: 'type', target: '#sim-addr-last', text: 'Zhang' },
           { type: 'type', target: '#sim-addr-line', text: '1 Anvil 250000' },
           { type: 'type', target: '#sim-addr-country', text: 'China' }
         ] },
 
-      { scene: 'checkout', label: '拉到底部', target: '#sim-disc-jump', hintPlace: 'top',
-        hint: '⑩ 结算前会弹免责声明，点 JUMP TO BOTTOM 拉到底', duration: 2600,
+      { scene: 'checkout', label: '查看免责声明', target: '#sim-disc-jump',
+        hint: '点击继续付款后会显示免责声明，点“跳转到底部”查看并勾选同意', duration: 2600,
         action: { type: 'show', target: '#sim-disc' } },
 
-      { scene: 'checkout', label: '同意条款', target: '#sim-agree-wrap', hintPlace: 'top',
-        hint: '⑪ 必须勾选同意服务条款才能继续', duration: 2400,
+      { scene: 'checkout', label: '同意条款', target: '#sim-agree-wrap',
+        hint: '必须勾选同意服务条款才能继续', duration: 2400,
         actions: [
           { type: 'check', targets: ['#sim-agree'] },
           { type: 'arrow', from: '#sim-disc-jump', to: '#sim-agree-wrap' }
         ] },
 
       { scene: 'checkout', label: '关闭声明', target: '#sim-disc-agree-btn', hintPlace: 'top',
-        hint: '⑫ 点 I AGREE 关闭声明，进入支付', duration: 2200,
+        hint: '勾选条款并点击“我同意”，进入付款方式选择', duration: 2200,
         actions: [
           { type: 'press', target: '#sim-disc-agree-btn' },
           { type: 'hide', target: '#sim-disc' },
           { type: 'hide', target: '#sim-arrow-layer' },
-          { type: 'show', target: '#sim-panel-pay' }
+          { type: 'hide', target: '#sim-panel-addr' },
+          { type: 'show', target: '#sim-address-check' },
+          { type: 'show', target: '#sim-panel-pay' },
+          { type: 'hide', target: '#sim-continue-address' },
+          { type: 'show', target: '#sim-summary-terms' },
+          { type: 'hide', target: '#sim-gift-block' }
         ] },
 
       { scene: 'checkout', label: '选支付方式', target: '#sim-pay-tabs',
-        hint: '⑬ 支付方式任选：支付宝 / 微信 / 信用卡 / PayPal', duration: 2600,
+        hint: '选择付款方式：支付宝、微信支付、信用卡或 PayPal', duration: 2600,
         action: { type: 'tag', target: '#sim-pay-alipay' } },
 
       { scene: 'checkout', label: '确认付款', target: '#sim-pay-btn',
-        hint: '⑭ 确认 Total 是 $45.00 USD 再付款', duration: 2400,
+        hint: '核对总价后点击所选付款方式的按钮（教学演示不会真实扣款）', duration: 2400,
         action: { type: 'press', target: '#sim-pay-btn' } },
 
       { scene: 'checkout', label: '购买成功', target: '#sim-panel-pay',
         hint: '付款后资格包进入机库，可在 My Hangar 查看', duration: 3000,
-        action: { type: 'success' } }
+        actions: [
+          { type: 'show', target: '#sim-payment-check' },
+          { type: 'success' }
+        ] }
     ]
   };

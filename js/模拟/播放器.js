@@ -22,6 +22,7 @@
   function q(sel, root) { return (root || document).querySelector(sel); }
 
   function SimPlayer(host, cfg) {
+    var self = this;
     this.host = host;
     this.cfg = cfg;
     this.steps = cfg.steps;
@@ -85,7 +86,7 @@
         // 已按要求删除"浏览器伪装栏"（地址栏 + 红黄绿圆点），消除视觉钓鱼嫌疑
         '<div class="sim-warn">' +
           '<span class="sim-warn-ic">⚠</span>' +
-          '<span class="sim-warn-text">这是<b>教学模拟页面</b>，不是官网，<b>不会真的注册账号</b>' +
+          '<span class="sim-warn-text"><b>教学模拟页面，非官网</b>' +
             '<em class="sim-warn-en">This is a simulated tutorial page, NOT the official website.</em></span>' +
           '<a class="sim-warn-link" href="https://robertsspaceindustries.com" target="_blank" rel="noopener">打开真正的官网 ↗</a>' +
         '</div>' +
@@ -229,7 +230,7 @@
     }
 
     // 逐步展开的面板 / 免责声明弹窗 / 价格与保险徽标
-    var revealed = st.querySelectorAll('.sim-panel.on, .sim-disc.on, .sim-card-off.on, .sim-card-lti.on');
+    var revealed = st.querySelectorAll('.sim-panel.on, .sim-disc.on, .sim-card-off.on, .sim-card-lti.on, .sim-flow-check.on, .sim-summary-action.on, .sim-summary-terms.on, .sim-gift-block.on');
     for (i = 0; i < revealed.length; i++) revealed[i].classList.remove('on');
 
     // 红笔圈注高亮
