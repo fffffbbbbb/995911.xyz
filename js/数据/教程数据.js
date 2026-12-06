@@ -164,11 +164,11 @@ export const taskContent = {
         },
         '社区': {
             title: '社区',
-            intro: '了解星际公民的玩家社区生态。',
+            intro: '星际公民社区以玩家之间的交流与协作为主，常见内容包括：',
             slides: [
-                { text: '社区主要涉及三大板块➊：玩家间自发组织的游戏交易的二级市场' },
-                { text: '➋玩家间通过长时间游戏实践总结的约定俗成的一些规则' },
-                { text: '➌玩家间自发组织的舰队/聊天群/频道/比赛等交流' }
+                { text: '① 二级市场：玩家间会出现非官方交易信息。这不属于 RSI 官方商店；RSI 提醒玩家不要从二级或灰色市场购买虚拟物品。' },
+                { text: '② 玩家约定：玩家在长期交流中形成的习惯和约定；不同舰队、群组的要求可能不同，不等同于 RSI 官方规则。' },
+                { text: '③ 舰队与交流：玩家自发组建的舰队、聊天群、频道，以及活动和比赛，方便组队游玩、分享信息和协作。' }
             ]
         },
         '官网': {
@@ -287,11 +287,11 @@ export const taskContent = {
         },
         '市场': {
             title: '市场',
-            intro: '了解星际公民二级交易市场的注意事项。',
+            intro: 'RSI 将玩家间第三方交易称为 Grey Market（灰色市场，玩家也常称“黑市”）。官方不授权、不支持也不认可此类交易，并强烈建议玩家不要参与。',
             slides: [
-                { text: '<span class="highlight-red">市场有风险！市场有风险！市场有风险！不要买金！</span>' },
-                { text: '国内的星际公民二级市场规模较大的是<span class="highlight-red">咸鱼</span>（淘宝和贴吧也有，占比较少）' },
-                { text: '<a href="https://www.goofish.com/search?q=%E6%98%9F%E9%99%85%E5%85%AC%E6%B0%91ccu" target="_blank">咸鱼星际公民市场示例（点击查看/仅做示例，无引导，注意甄别，防止被骗）</a>' }
+                { text: '<span class="highlight-red">⚠ 高风险提醒：RSI 不授权、不支持也不认可第三方灰色市场交易。通过第三方买卖虚拟物品可能违反 RSI 条款；若涉及欺诈或失窃，物品可能被追回，相关账号也存在被暂停或终止服务的风险。请勿通过第三方市场买卖虚拟物品或账号。</span>' },
+                { text: 'RSI 官方说明：第三方交易获得的虚拟物品可能来自欺诈或被盗账号；核实为失窃的 pledge 可能会被追回。若第三方交易失败或涉及未授权方式，RSI 不会代为处理。<a href="https://support.robertsspaceindustries.com/hc/en-us/articles/115013325608-Gifting-FAQs" target="_blank" rel="noopener noreferrer">查看 RSI 礼物 FAQ ↗</a>　<a href="https://robertsspaceindustries.com/en/tos/57" target="_blank" rel="noopener noreferrer">查看 RSI 国际版服务条款 ↗</a>' },
+                { text: '社区有买家通过工单求助后，买卖双方账号均被处理的个案反馈。RSI 官方没有公布“提交工单就自动双方封号”的统一规则；具体是否追回物品或处理账号，以官方调查结果为准。' }
             ]
         },
         '村规': {
@@ -326,18 +326,9 @@ export const taskContent = {
         },
         '商品介绍': {
             title: '商品介绍',
-            intro: '了解星际公民社区交易中常见的商品术语。',
+            intro: '点选商品卡片播放对应的图片与动画讲解。图片是教程素材示例；具体商品、价格和规则以 RSI 当前页面为准。',
             slides: [
-                { image: '商品介绍1.avif', text: '<span class="highlight-red">CCU（舰船升级包）</span>: <span class="highlight-purple">除涨价外大多数情况无任何折扣的用于升级官网机库入库飞船的升级包</span>。可在商店中点击<span class="highlight-rainbow">OTHER（其他）——>Ship Upgrade（舰船升级）</span>购买。' },
-                { image: '商品介绍2.avif', text: '<span class="highlight-red">WBCCU（省钱舰船升级包）</span>: <span class="highlight-purple">有明显折扣优惠的用于升级官网机库入库飞船的省钱升级包</span>。WBCCU通常在游戏官方节日时限时放出，选择<span class="highlight-rainbow">Warbond Edition（战争债券版）</span>进行购买。' },
-                { image: '商品介绍3.avif', text: '<span class="highlight-red">链子</span>: <span class="highlight-purple">多个CCU或WBCCU组成的连续的升级组合</span>。部分链子可能不完全完美，可能需要现金和信用点的组合来完成升级。' },
-                { image: '商品介绍4.avif', text: '<span class="highlight-red">CCU\'d / 直升机</span>: CCU\'d是使用多个连续CCU升级到的目标整船；直升机是直接现金无折扣购买的单个CCU升级到的目标整船。' },
-                { image: '商品介绍5.avif', text: '<span class="highlight-red">信用点</span>: <span class="highlight-purple">可用于官网商店1：1等值抵扣美元进行消费的商店点数</span>。溶解购买的商品可转化为信用点，但不支持购买WBCCU。' },
-                { image: '商品介绍6.avif', text: '<span class="highlight-red">资格包/组合包</span>: 资格包具有游戏资格的单船或多船组合包；组合包为多艘舰船捆绑售卖的舰船包，内舰船可单独升级但不可单独融化。' },
-                { image: '商品介绍7.avif', text: '<span class="highlight-red">时尚小垃圾/邀请点数</span>: 包含护甲、武器、装饰、皮肤等物品。邀请点数通过新账号填写邀请码并消费40美元获得。' },
-                { image: '商品介绍8.avif', text: '<span class="highlight-red">任务代肝/代抢</span>: 需要给他人账号和密码上号，有较高风险，推荐自行完成。' },
-                { image: '商品介绍9.avif', text: '<span class="highlight-red">AUEC</span>: <span class="highlight-red">星际公民官方和玩家社区严禁交易的游戏内货币。市场上所有AUEC都是违规售卖，且绝大多数AUEC是由脚本/工作室/外挂等非正常渠道获取的"黑金"，购买大概率封号，切勿购买任何AUEC！</span>' },
-                { image: '商品介绍10.avif', text: '<span class="highlight-red">OC</span>: <span class="highlight-purple">直接使用现金在舰船首次发售时购买的通常含有LTI(永久保险)的原始概念船</span>。原始概念相较正式售卖时附加物品更加丰富。' }
+                { type: 'product-catalog' }
             ]
         },
         '商家避雷表': {
