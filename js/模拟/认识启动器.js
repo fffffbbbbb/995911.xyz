@@ -216,7 +216,10 @@ export const launcherFlow = {
     {
       scene: 'launcher', label: '进入游戏库首页', target: '#sim-launcher-library',
       hint: '登录有 Game Package 的账号后，Star Citizen 会显示在游戏库。若没有显示，先核对账号和机库资格。', duration: 4300,
-      action: { type: 'tag', target: '#sim-launcher-library' }
+      actions: [
+        { type: 'hide', target: '#sim-launcher-home-account-menu' },
+        { type: 'tag', target: '#sim-launcher-library' }
+      ]
     },
     {
       scene: 'launcher', label: '选择游戏通道', target: '#sim-launcher-channel',

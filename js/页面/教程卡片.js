@@ -6,6 +6,7 @@ import { registerFlow } from '../模拟/注册流程.js';
 import { packageFlow } from '../模拟/资格包购买.js';
 import { localizationFlow } from '../模拟/汉化流程.js';
 import { launcherFlow } from '../模拟/认识启动器.js';
+import { mountProductCatalog } from '../模拟/商品介绍.js';
 
 const simulatorConfigs = { register: registerFlow, package: packageFlow, localization: localizationFlow, launcher: launcherFlow };
 
@@ -159,6 +160,7 @@ function createWebsiteGroup(slide) {
     export function generateArticles(openFullscreenViewer) {
         const mainContent = document.getElementById('main-content');
         const simQueue = [];   // 待初始化的教学模拟播放器
+        const productCatalogQueue = [];   // 待初始化的商品类型卡片目录
 
         // Collect all task IDs in order from treeData
         const taskOrder = [];
@@ -219,6 +221,13 @@ function createWebsiteGroup(slide) {
                         simHost.className = 'sim-host';
                         body.appendChild(simHost);
                         simQueue.push({ host: simHost, sim: slide.sim });
+                        return;
+                    }
+                    if (slide.type === 'product-catalog') {
+                        const catalogHost = document.createElement('div');
+                        catalogHost.className = 'sim-host';
+                        body.appendChild(catalogHost);
+                        productCatalogQueue.push(catalogHost);
                         return;
                     }
                     if (slide.type === 'warning') {
@@ -292,6 +301,7 @@ function createWebsiteGroup(slide) {
             if (!cfg) return;
             createSimPlayer(item.host, cfg);
         });
+        productCatalogQueue.forEach(mountProductCatalog);
 
         appendSiteFooter(mainContent);
     }
