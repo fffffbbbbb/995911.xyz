@@ -14,9 +14,9 @@ export const treeData = [
                                     name: '社区', id: '社区', children: [
                                         {
                                             name: '市场', id: '市场', children: [
-                                                { name: '商品介绍', id: '商品介绍', children: [
-                                                    { name: '礼物领取', id: '礼物领取' }
-                                                ] },
+                                                { name: '商品介绍', id: '商品介绍' },
+                                                { name: '礼物发送', id: '礼物发送' },
+                                                { name: '礼物领取', id: '礼物领取' },
                                                 { name: '商家避雷表', id: '商家避雷表' }
                                             ]
                                         },
@@ -357,11 +357,18 @@ export const taskContent = {
         },
         '礼物领取': {
             title: '礼物领取',
-            intro: '了解如何领取他人赠送的游戏物品。',
+            intro: '按物品最初购入日期区分新旧赠礼流程。规则分界点是 2026-10-30：此前购入的符合条件物品仍走机库转赠；当天及之后购买的礼物要在结账时选择赠送。点击卡片后会弹窗播放对应动画。',
             slides: [
-                { image: '礼物领取.avif', text: '<span class="highlight-rainbow">WBCCU/CCU/整船/资格包/组合包/时尚小垃圾</span>: 购买后只向商家提供注册星际公民账号的邮箱即可。随后查看邮箱中标题为Roberts Space Industries - Gift Received的邮件，点击蓝色的Redeem Gift（兑换礼物）按钮后登录账号即可收到礼物。' },
+                { type: 'gift-guide' },
                 { text: '<span class="highlight-rainbow">邀请点数</span>: 在主页资料页找到自己的邀请码，发送给商家就行了，完成后邀请点数会直接加到账号里，无需兑换。' },
-                { text: '<span class="highlight-rainbow">代肝/代抢</span>: 需要给与对方账号密码以及验证码等相关信息上号，风险较高，推荐自行完成。' }
+                { text: '<span class="highlight-rainbow">代肝/代抢</span>: 通常需要向他人提供账号密码、多因素验证码或邮箱权限，风险较高，建议自行操作，不要交出账号控制权。' }
+            ]
+        },
+        '礼物发送': {
+            title: '礼物发送',
+            intro: '赠送流程按物品购入时间区分：2026-10-30 前购入的合资格旧物品仍从 My Hangar 发起赠送；当天及之后购入的物品要在购物车选择作为礼物购买。点击卡片可弹窗播放模拟动画。',
+            slides: [
+                { type: 'gift-send-guide' }
             ]
         },
         '常用网站': {
