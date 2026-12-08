@@ -116,6 +116,7 @@ export function mountGiftGuide(host) {
   root.setAttribute('aria-label', '新旧礼物领取方式');
   root.innerHTML =
     '<div class="sim-gift-guide-top"><b>规则分界：2026-10-30</b><span>按物品最初购入日期选择流程</span></div>' +
+    '<div class="sim-gift-guide-mail-hint" role="note"><b>收礼提示</b><span>礼物领取邮件请到注册 RSI 账号时使用的邮箱中查找。</span></div>' +
     '<div class="sim-gift-card-grid"></div>' +
     '<div class="sim-gift-guide-warning"><b>交易提醒</b><span>RSI 不支持第三方交易；新条款禁止以礼物换取款项、商品、服务或其他价值。欺诈或盗号来源的物品可能被追回，相关交易纠纷官方不代为处理。</span></div>' +
     '<div class="sim-gift-guide-links"><a href="https://support.robertsspaceindustries.com/hc/en-us/articles/115010056868-Gift-a-Ship-or-Game-Package-to-a-Friend" target="_blank" rel="noopener noreferrer">RSI 礼物领取说明 ↗</a><a href="https://support.robertsspaceindustries.com/hc/en-us/articles/115013325608-Gifting-FAQs" target="_blank" rel="noopener noreferrer">RSI 礼物 FAQ ↗</a><a href="https://robertsspaceindustries.com/en/tos/" target="_blank" rel="noopener noreferrer">RSI 服务条款 ↗</a></div>' +

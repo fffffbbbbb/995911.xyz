@@ -102,6 +102,68 @@ function createErrorGuide(slide) {
     return card;
 }
 
+function createMerchantReportCards(slide) {
+    const section = document.createElement('section');
+    section.className = 'merchant-report-section';
+
+    const warning = document.createElement('p');
+    warning.className = 'merchant-report-warning';
+    warning.textContent = slide.warning;
+    section.appendChild(warning);
+
+    const grid = document.createElement('div');
+    grid.className = 'merchant-report-grid';
+    slide.reports.forEach((report) => {
+        const card = document.createElement('article');
+        card.className = 'merchant-report-card';
+        const heading = document.createElement('div');
+        heading.className = 'merchant-report-card-heading';
+        const seller = document.createElement('h3');
+        seller.textContent = report.seller;
+        const badge = document.createElement('span');
+        badge.textContent = '社区反馈';
+        heading.append(seller, badge);
+        const copy = document.createElement('p');
+        copy.textContent = report.report;
+        card.append(heading, copy);
+        if (report.meta && report.meta.length) {
+            const meta = document.createElement('div');
+            meta.className = 'merchant-report-meta';
+            const metaLabel = document.createElement('span');
+            metaLabel.className = 'merchant-report-meta-label';
+            metaLabel.textContent = '模拟资料';
+            meta.appendChild(metaLabel);
+
+            report.meta.forEach((value) => {
+                const field = document.createElement('span');
+                field.className = 'merchant-report-meta-field';
+                field.textContent = value;
+                meta.appendChild(field);
+            });
+            card.appendChild(meta);
+        }
+        grid.appendChild(card);
+    });
+    section.appendChild(grid);
+
+    const note = document.createElement('p');
+    note.className = 'merchant-report-note';
+    note.textContent = slide.note;
+    section.appendChild(note);
+
+    const official = document.createElement('aside');
+    official.className = 'merchant-report-official';
+    const officialText = document.createElement('p');
+    officialText.textContent = slide.officialText;
+    const source = document.createElement('a');
+    source.href = slide.sourceUrl;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    source.textContent = 'RSI 官方说明：' + slide.sourceLabel + ' ↗';
+    official.append(officialText, source);
+    section.appendChild(official);
+    return section;
+}
 function createWebsiteGroup(slide) {
     const group = document.createElement('section');
     group.className = 'website-group';
@@ -246,6 +308,10 @@ function createWebsiteGroup(slide) {
                         giftSendHost.className = 'sim-host';
                         body.appendChild(giftSendHost);
                         giftSendGuideQueue.push(giftSendHost);
+                        return;
+                    }
+                    if (slide.type === 'merchant-report-cards') {
+                        body.appendChild(createMerchantReportCards(slide));
                         return;
                     }
                     if (slide.type === 'warning') {
