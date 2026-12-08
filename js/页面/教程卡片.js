@@ -131,7 +131,7 @@ function createMerchantReportCards(slide) {
             meta.className = 'merchant-report-meta';
             const metaLabel = document.createElement('span');
             metaLabel.className = 'merchant-report-meta-label';
-            metaLabel.textContent = '模拟资料';
+            metaLabel.textContent = '社区玩家反馈 · 账号资料示例';
             meta.appendChild(metaLabel);
 
             report.meta.forEach((value) => {
