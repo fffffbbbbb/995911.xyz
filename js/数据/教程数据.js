@@ -4,12 +4,10 @@ export const treeData = [
             name: '注册账号', id: '注册账号', children: [
                 {
                     name: '购买资格包', id: '购买资格包', children: [
-                        { name: '汉化', id: '汉化' },
-                        { name: '常见错误码', id: '常见错误码' },
-                        { name: '常用网站', id: '常用网站' },
                         {
                             name: '准备启动器', id: '准备启动器', children: [
                                 { name: '认识启动器', id: '认识启动器' },
+                                { name: '汉化', id: '汉化' },
                                 {
                                     name: '社区', id: '社区', children: [
                                         {
@@ -17,15 +15,13 @@ export const treeData = [
                                                 { name: '商品介绍', id: '商品介绍' },
                                                 { name: '礼物发送', id: '礼物发送' },
                                                 { name: '礼物领取', id: '礼物领取' },
-                                                { name: '商家避雷表', id: '商家避雷表' }
+                                                { name: '交易避雷表', id: '交易避雷表' }
                                             ]
                                         },
                                         { name: '村规', id: '村规' },
                                         { name: '舰队', id: '舰队' }
                                     ]
                                 },
-                                { name: '星际公民', id: '星际公民' },
-                                { name: '42中队', id: '42中队' },
                                 {
                                     name: '官网', id: '官网', children: [
                                         {
@@ -47,7 +43,9 @@ export const treeData = [
                                             ]
                                         }
                                     ]
-                                }
+                                },
+                                { name: '星际公民', id: '星际公民' },
+                                { name: '42中队', id: '42中队' }
                             ]
                         },
                     ]
@@ -159,6 +157,78 @@ export const taskContent = {
                     actions: ['完全退出 RSI Launcher（包括系统托盘中的实例）后重新打开。', '如果发生在下载、更新或启动游戏时，可先验证游戏文件。', '记录出现错误的操作和日志内容；问题持续时提交 RSI Issue Council 或支持工单。'],
                     sourceLabel: 'RSI 错误码 2000 / 50XX 说明',
                     sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/22514899089431-Error-2000-or-50XX'
+                },
+                {
+                    type: 'error', code: '15006 / 30007', product: '连接错误', title: '连接或会话中断',
+                    dialogTitle: 'Connection Error — 15006 / 30007',
+                    dialogMessage: '无法完成与游戏服务的连接。请检查服务状态，稍后重试。',
+                    cause: 'RSI 将 15006 和 30007 列入启动器的连接错误类别。代码本身不能确定是服务器暂时不可用还是连接路径问题。',
+                    actions: ['先查看 RSI 服务状态，稍后重新连接。', '暂时关闭 VPN 或网络代理后重试，并确认防火墙允许 RSI Launcher.exe 与 StarCitizen.exe 联网。', '问题持续时记录完整报错文字并提交 Issue Council，避免只凭代码改动路由器设置。'],
+                    sourceLabel: 'RSI 启动器排障与连接错误列表',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360000161747-Troubleshoot-the-RSI-Launcher'
+                },
+                {
+                    type: 'error', code: '3004 / 3005', product: '安装与更新', title: '游戏文件损坏或下载中断',
+                    dialogTitle: 'Install Error — 3004 / 3005',
+                    dialogMessage: '安装的游戏文件可能损坏，或下载过程中发生网络问题。',
+                    cause: 'RSI 指出，3004 / 3005 常与损坏的游戏文件或下载期间的网络问题有关；不一定是硬件故障。',
+                    actions: ['在 Settings > Games 选中出错通道，核对安装路径后运行 Verify 并等待完成。', '若错误发生在下载或更新期间，可降低并发下载数和限速后重试。', '先检查网络与 RSI 服务状态；不要一开始就删除整个游戏目录。'],
+                    sourceLabel: 'RSI 错误 3004 / 3005 说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/22531092903319-Error-3004-3005'
+                },
+                {
+                    type: 'error', code: '8001 / 8004', product: '安装权限', title: '游戏目录权限不足',
+                    dialogTitle: 'Install Error — 8001 / 8004',
+                    dialogMessage: '启动器无法验证、安装或写入 StarCitizen 游戏目录。',
+                    cause: 'RSI 将 8001 / 8004 与游戏安装目录权限问题关联；可能导致验证或安装失败，甚至安装完成后启动即崩溃。',
+                    actions: ['确认启动器设置中的游戏路径指向实际安装位置。', '检查 StarCitizen 文件夹的 Windows 写入权限和安全软件拦截。', '完全退出启动器后，可尝试以管理员身份重新打开；仍失败时再查官方权限步骤。'],
+                    sourceLabel: 'RSI 错误码 8001 / 8004 说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360012273294-Error-Code-8001-8004'
+                },
+                {
+                    type: 'error', code: '5009 / 5010 / 5015–5018', product: 'RSI Launcher 更新器', title: '写入、游戏文件或网络错误',
+                    dialogTitle: 'RSI Launcher — Error 5009 / 5010 / 5015–5018',
+                    dialogMessage: '更新器无法写入目标文件、发现 P4K 文件异常，或多次下载失败。',
+                    cause: 'RSI 将 5009 描述为 I/O 写入问题，5010 为 P4K 文件错误，5015–5018 为网络类错误。它们属于不同故障类型，不能用同一原因解释。',
+                    actions: ['5009：核对安装目录是否可写、磁盘是否有空间；确认安全软件没有拦截。', '5010：先用启动器 Verify 检查并修复游戏文件。', '5015–5018：检查 RSI 服务与网络连接后重试；若持续发生，查看 log.log 并提交 Issue Council。'],
+                    sourceLabel: 'RSI 错误码 2000 / 50XX 说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/22514899089431-Error-2000-or-50XX'
+                },
+                {
+                    type: 'error', code: '3221225477 / 732823385 / 732823393', product: 'Star Citizen game.log', title: '崩溃日志中的访问、显卡或内存代码',
+                    dialogTitle: 'Star Citizen has Stopped Running Unexpectedly',
+                    dialogMessage: 'Crash codes: 0xC0000005 · 0x2BADFF59 · 0x2BADFF61',
+                    cause: '这些数字出现在 game.log，不是启动器弹窗错误。RSI 将它们分别关联到访问冲突、GPU 崩溃和系统内存不足；代码提供线索，但不单独证明根因。',
+                    actions: ['崩溃后尽快打开游戏安装目录中的 game.log，查看文件末尾的错误信息。', '0x2BADFF59 可先确认显卡驱动状态；0x2BADFF61 则检查系统和显卡内存占用。', '保留 game.log 与系统信息；持续崩溃时附上日志联系 RSI 支持或 Issue Council。'],
+                    sourceLabel: 'RSI 启动器排障：查找 game.log 崩溃码',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360000161747-Troubleshoot-the-RSI-Launcher'
+                },
+                {
+                    type: 'error', code: '732823392 / 732819469', product: 'Star Citizen game.log', title: '引擎看门狗或致命错误',
+                    dialogTitle: 'Star Citizen has Stopped Running Unexpectedly',
+                    dialogMessage: 'Crash codes: 0x2BADFF60 · 0x2BADF00D',
+                    cause: 'RSI 将其对应为 WATCH_DOG 与 FATAL_ERROR。它们通常是引擎崩溃线索，有时与网络有关，但不能仅凭代码判断根因。',
+                    actions: ['崩溃后立即打开安装目录中的 game.log，查看文件末尾及 crash 附近的内容。', '确认游戏已更新；若近期版本多人遇到同类问题，先查看 RSI 服务状态和 Issue Council 已知报告。', '记录复现步骤并附上 game.log 提交 Issue Council 或 RSI 支持。'],
+                    sourceLabel: 'RSI 启动器排障：查找 game.log 崩溃码',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360000161747-Troubleshoot-the-RSI-Launcher'
+                },
+                {
+                    type: 'error', code: '2147483651 / 3489660927', product: 'Star Citizen game.log', title: '程序中断或冻结后关闭',
+                    dialogTitle: 'Star Citizen has Stopped Running Unexpectedly',
+                    dialogMessage: 'Crash codes: 0x80000003 · 0xCFFFFFFF',
+                    cause: 'RSI 将 2147483651 记为 EXCEPTION_BREAKPOINT（0x80000003）；3489660927（0xCFFFFFFF）通常表示程序冻结后被关闭。这些代码本身没有指出具体故障部件。',
+                    actions: ['立即保存最新 game.log，并检查文件末尾的错误详情。', '记录关闭前的操作、是否冻结以及当时运行的程序，便于区分偶发退出和可复现崩溃。', '持续发生时将日志和复现步骤提交 RSI 支持或 Issue Council。'],
+                    sourceLabel: 'RSI 启动器排障：查找 game.log 崩溃码',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360000161747-Troubleshoot-the-RSI-Launcher'
+                },
+                {
+                    type: 'error', code: '206 / 207', product: 'Easy Anti-Cheat · game.log', title: '可能与反作弊组件有关',
+                    dialogTitle: 'Star Citizen — Easy Anti-Cheat',
+                    dialogMessage: 'RSI 文档将 game.log 中的 206 或 207 与 Easy Anti-Cheat 关联。',
+                    cause: '这是日志里的关联提示，不足以单独证明反作弊组件损坏；需结合完整报错文字和发生场景判断。',
+                    actions: ['在游戏安装目录的 game.log 中查看代码附近的 EAC 错误详情。', '先通过启动器 Verify 核对游戏文件，再重新启动电脑和 RSI Launcher。', '若仍出现，保留日志并联系 RSI 支持；不要下载来源不明的 EAC 修复文件。'],
+                    sourceLabel: 'RSI 启动器排障：game.log 与 Easy Anti-Cheat',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360000161747-Troubleshoot-the-RSI-Launcher'
                 }
             ]
         },
@@ -331,8 +401,8 @@ export const taskContent = {
                 { type: 'product-catalog' }
             ]
         },
-        '商家避雷表': {
-            title: '商家避雷表',
+        '交易避雷表': {
+            title: '交易避雷表',
             intro: '以下内容根据你提供的闲鱼社区避雷图拆成单商家卡片。昵称和反馈按原图整理，来源时间未注明，所有个案均未经本站或 RSI 独立核实。',
             slides: [
                 {

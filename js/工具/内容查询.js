@@ -1,0 +1,206 @@
+import { taskContent } from '../数据/教程数据.js';
+
+function createLookupFrame(container, options) {
+    const frame = document.createElement('section');
+    frame.className = 'tool-query';
+
+    const intro = document.createElement('p');
+    intro.className = 'tool-query-intro';
+    intro.textContent = options.intro;
+    frame.appendChild(intro);
+
+    if (options.notice) {
+        const notice = document.createElement('p');
+        notice.className = 'tool-query-notice';
+        notice.textContent = options.notice;
+        frame.appendChild(notice);
+    }
+
+    const searchLabel = document.createElement('label');
+    searchLabel.className = 'tool-query-label';
+    searchLabel.textContent = options.label;
+    const search = document.createElement('input');
+    search.className = 'tool-query-input';
+    search.type = 'search';
+    search.placeholder = options.placeholder;
+    search.autocomplete = 'off';
+    search.setAttribute('aria-label', options.label);
+    searchLabel.appendChild(search);
+    frame.appendChild(searchLabel);
+
+    const status = document.createElement('p');
+    status.className = 'tool-query-status';
+    status.setAttribute('aria-live', 'polite');
+    frame.appendChild(status);
+
+    const results = document.createElement('div');
+    results.className = 'tool-query-results';
+    frame.appendChild(results);
+
+    function render() {
+        const term = search.value.trim().toLocaleLowerCase();
+        const matches = options.items.filter((item) => !term || options.searchText(item).toLocaleLowerCase().includes(term));
+        status.textContent = term
+            ? `找到 ${matches.length} 项。`
+            : `共 ${matches.length} 项，可输入关键词筛选。`;
+        results.replaceChildren();
+
+        if (!matches.length) {
+            const empty = document.createElement('p');
+            empty.className = 'tool-query-empty';
+            empty.textContent = '没有找到匹配内容，试试错误码、症状或网站名称。';
+            results.appendChild(empty);
+            return;
+        }
+        matches.forEach((item) => results.appendChild(options.renderItem(item)));
+    }
+
+    search.addEventListener('input', render);
+    container.replaceChildren(frame);
+    render();
+    search.focus({ preventScroll: true });
+}
+
+function createErrorCard(error) {
+    const card = document.createElement('article');
+    card.className = 'tool-query-card';
+
+    const header = document.createElement('div');
+    header.className = 'tool-query-card-heading';
+    const code = document.createElement('code');
+    code.className = 'tool-query-code';
+    code.textContent = error.code;
+    const headingText = document.createElement('div');
+    const product = document.createElement('span');
+    product.className = 'tool-query-category';
+    product.textContent = error.product;
+    const title = document.createElement('h3');
+    title.textContent = error.title;
+    headingText.append(product, title);
+    header.append(code, headingText);
+    card.appendChild(header);
+
+    const cause = document.createElement('p');
+    cause.className = 'tool-query-copy';
+    cause.textContent = error.cause;
+    card.appendChild(cause);
+
+    const guide = document.createElement('section');
+    guide.className = 'tool-query-details';
+    guide.setAttribute('aria-label', '报错示意与排查步骤');
+    const guideTitle = document.createElement('h4');
+    guideTitle.className = 'tool-query-details-title';
+    guideTitle.textContent = '报错示意与排查步骤';
+    guide.appendChild(guideTitle);
+
+    const evidence = document.createElement('div');
+    evidence.className = 'tool-query-evidence';
+    const evidenceLabel = document.createElement('span');
+    evidenceLabel.className = 'tool-query-evidence-label' + (error.image ? ' is-official' : ' is-simulated');
+    evidenceLabel.textContent = error.image ? 'RSI 官方截图' : '模拟示意 · 非实拍';
+    evidence.appendChild(evidenceLabel);
+    if (error.image) {
+        const image = document.createElement('img');
+        image.src = error.image;
+        image.alt = error.imageAlt || (error.code + ' 报错截图');
+        image.loading = 'lazy';
+        evidence.appendChild(image);
+    } else {
+        const mock = document.createElement('div');
+        mock.className = 'tool-query-mock';
+        const mockTitle = document.createElement('strong');
+        mockTitle.textContent = error.dialogTitle || error.title;
+        const mockMessage = document.createElement('p');
+        mockMessage.textContent = error.dialogMessage || error.cause;
+        const mockButton = document.createElement('span');
+        mockButton.textContent = 'OK';
+        mock.append(mockTitle, mockMessage, mockButton);
+        evidence.appendChild(mock);
+    }
+    guide.appendChild(evidence);
+
+    const actions = document.createElement('ul');
+    actions.className = 'tool-query-actions';
+    error.actions.forEach((action) => {
+        const item = document.createElement('li');
+        item.textContent = action;
+        actions.appendChild(item);
+    });
+    guide.appendChild(actions);
+    card.appendChild(guide);
+
+    const source = document.createElement('a');
+    source.className = 'tool-query-link';
+    source.href = error.sourceUrl;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    source.textContent = '查看 RSI 来源：' + error.sourceLabel + ' ↗';
+    card.appendChild(source);
+    return card;
+}
+
+function createWebsiteCard(entry) {
+    const card = document.createElement('article');
+    card.className = 'tool-query-card tool-query-website';
+
+    const heading = document.createElement('div');
+    heading.className = 'tool-query-website-heading';
+    const category = document.createElement('span');
+    category.className = 'tool-query-category';
+    category.textContent = entry.category;
+    const kind = document.createElement('span');
+    kind.className = 'tool-query-kind' + (entry.site.kind === 'official' ? ' is-official' : '');
+    kind.textContent = entry.site.kind === 'official' ? 'RSI 官方' : '社区工具';
+    heading.append(category, kind);
+    card.appendChild(heading);
+
+    const name = document.createElement('a');
+    name.className = 'tool-query-site-name';
+    name.href = entry.site.url;
+    name.target = '_blank';
+    name.rel = 'noopener noreferrer';
+    name.textContent = entry.site.name;
+    card.appendChild(name);
+
+    const description = document.createElement('p');
+    description.className = 'tool-query-copy';
+    description.textContent = entry.site.description;
+    card.appendChild(description);
+    if (entry.site.note) {
+        const note = document.createElement('p');
+        note.className = 'tool-query-note';
+        note.textContent = entry.site.note;
+        card.appendChild(note);
+    }
+    return card;
+}
+
+export function openErrorCodeLookup(container) {
+    const data = taskContent['常见错误码'];
+    const notice = data.slides.find((slide) => slide.type === 'warning')?.text;
+    const errors = data.slides.filter((slide) => slide.type === 'error');
+    createLookupFrame(container, {
+        intro: '输入错误码或症状，快速筛选原因、报错示意和建议排查步骤。',
+        notice,
+        label: '错误码或症状',
+        placeholder: '例如：10002、登录失败、连接中断',
+        items: errors,
+        searchText: (error) => [error.code, error.product, error.title, error.cause, ...error.actions].join(' '),
+        renderItem: createErrorCard
+    });
+}
+
+export function openWebsiteLookup(container) {
+    const data = taskContent['常用网站'];
+    const entries = data.slides
+        .filter((slide) => slide.type === 'website-group')
+        .flatMap((group) => group.sites.map((site) => ({ category: group.title, site })));
+    createLookupFrame(container, {
+        intro: '按网站名称、用途或关键词筛选；RSI 官方入口与社区工具会分别标注。',
+        label: '搜索网站或用途',
+        placeholder: '例如：舰船配置、蓝图、贸易、官方支持',
+        items: entries,
+        searchText: (entry) => [entry.category, entry.site.name, entry.site.url, entry.site.description, entry.site.note].join(' '),
+        renderItem: createWebsiteCard
+    });
+}

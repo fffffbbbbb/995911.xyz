@@ -1,8 +1,45 @@
 import { treeData } from '../数据/教程数据.js';
 
+function updateTreeConnectors(container) {
+    const layer = container.querySelector('.tree-connector-layer');
+    if (!layer) return;
+
+    layer.replaceChildren();
+    const active = container.querySelector('.tree-node-content.active');
+    const height = Math.max(container.scrollHeight, container.clientHeight, 1);
+    const width = Math.max(container.clientWidth, 1);
+    layer.setAttribute('viewBox', `0 0 ${width} ${height}`);
+    layer.setAttribute('width', width);
+    layer.setAttribute('height', height);
+
+    if (!active) return;
+    const contents = Array.from(container.querySelectorAll('.tree-node-content'));
+    const pathParts = active.dataset.path.split(' > ');
+    const pathNodes = pathParts.map((_, index) => {
+        const partialPath = pathParts.slice(0, index + 1).join(' > ');
+        return contents.find((node) => node.dataset.path === partialPath);
+    });
+    if (pathNodes.some((node) => !node)) return;
+
+    const containerTop = container.getBoundingClientRect().top;
+    const points = pathNodes.map((node, index) => ({
+        x: 10 + index * 10,
+        y: node.getBoundingClientRect().top - containerTop + node.offsetHeight / 2
+    }));
+    let pathData = `M ${points[0].x} ${points[0].y}`;
+    for (let index = 1; index < points.length; index += 1) {
+        pathData += ` V ${points[index].y} H ${points[index].x}`;
+    }
+
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.classList.add('tree-connector-path');
+    path.setAttribute('d', pathData);
+    layer.appendChild(path);
+}
+
 // BUILD TREE
     // =====================================================================
-    function buildTree(container, nodes, parentPath, onNodeSelect) {
+    function buildTree(container, nodes, parentPath, onNodeSelect, rootContainer = container) {
         nodes.forEach(node => {
             const wrapper = document.createElement('div');
             wrapper.className = 'tree-node';
@@ -78,12 +115,14 @@ import { treeData } from '../数据/教程数据.js';
                         toggle.textContent = childContainer.classList.contains('open') ? '▾' : '▶';
                     }
                 }
+                updateTreeConnectors(rootContainer);
+                window.setTimeout(() => updateTreeConnectors(rootContainer), 360);
             });
 
             if (hasChildren) {
                 const childContainer = document.createElement('div');
                 childContainer.className = 'tree-children';
-                buildTree(childContainer, node.children, (parentPath ? parentPath + ' > ' : '') + node.name, onNodeSelect);
+                buildTree(childContainer, node.children, (parentPath ? parentPath + ' > ' : '') + node.name, onNodeSelect, rootContainer);
                 wrapper.appendChild(childContainer);
             }
 
@@ -95,5 +134,13 @@ import { treeData } from '../数据/教程数据.js';
 
 export function initTree(onNodeSelect) {
     const container = document.getElementById('tree-container');
-    if (container) buildTree(container, treeData, '', onNodeSelect);
+    if (container) {
+        container.querySelector('.tree-connector-layer')?.remove();
+        const layer = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        layer.classList.add('tree-connector-layer');
+        layer.setAttribute('aria-hidden', 'true');
+        container.appendChild(layer);
+        buildTree(container, treeData, '', onNodeSelect);
+        updateTreeConnectors(container);
+    }
 }

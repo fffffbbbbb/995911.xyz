@@ -2,9 +2,12 @@ import { openCitizenTool } from './公民查询.js';
 import { openExchangeRateTool } from './汇率查询.js';
 import { openWbccuTool } from './WBCCU查询.js';
 import { openToolModal } from './弹窗.js';
+import { openErrorCodeLookup, openWebsiteLookup } from './内容查询.js';
 import { setToolMessage } from '../公共/接口请求.js';
 
 const toolTitles = {
+    errors: '常见错误码查询',
+    websites: '常用网站查询',
     wbccu: 'WBCCU 查询',
     exchange: '汇率查询',
     invoice: '发票下载器',
@@ -19,12 +22,20 @@ const invoiceContent = '<div style="text-align:center;padding:30px 16px;">'
     + '<div style="color:rgba(255,255,255,0.3);font-size:11px;margin-top:14px;">文件来自蓝奏云</div></div>';
 
 export function initToolMenu() {
-    document.querySelectorAll('#right-sidebar .tool-item').forEach((item) => {
+    document.querySelectorAll('#right-sidebar .tool-item, .modal-tool-list .modal-tool-item').forEach((item) => {
         item.addEventListener('click', () => {
             const tool = item.dataset.tool;
             const body = openToolModal(toolTitles[tool] || '工具箱', '');
             if (!body) return;
 
+            if (tool === 'errors') {
+                openErrorCodeLookup(body);
+                return;
+            }
+            if (tool === 'websites') {
+                openWebsiteLookup(body);
+                return;
+            }
             if (tool === 'invoice') {
                 body.innerHTML = invoiceContent;
                 return;
