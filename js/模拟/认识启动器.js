@@ -122,6 +122,17 @@ function sceneLauncherLogin() {
             <div class="sim-launcher-login-field" aria-label="邮箱或 Login ID 示例">Email</div>
             <div class="sim-launcher-login-field" aria-label="密码输入示意">Password <i>◉</i></div>
             <div class="sim-launcher-login-options"><span>□　Remember me</span><u>Forgot password?</u></div>
+            <div class="sim-launcher-login-providers" role="img" aria-label="Google、Twitch、Steam 登录图标示意">
+              <span class="sim-launcher-login-provider" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23.49 12.27c0-.78-.07-1.53-.2-2.25H12v4.26h6.44a5.5 5.5 0 0 1-2.39 3.61v2.77h3.87c2.26-2.08 3.57-5.14 3.57-8.39z"/><path fill="#34A853" d="M12 24c3.24 0 5.96-1.08 7.95-2.94l-3.87-2.99c-1.08.72-2.46 1.15-4.08 1.15-3.14 0-5.8-2.12-6.75-4.97H1.25v3.09A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.25 14.25a7.2 7.2 0 0 1 0-4.5V6.66H1.25a12 12 0 0 0 0 10.68l4-3.09z"/><path fill="#EA4335" d="M12 4.78c1.77 0 3.36.61 4.61 1.82l3.45-3.45C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.25 6.66l4 3.09c.95-2.85 3.61-4.97 6.75-4.97z"/></svg>
+              </span>
+              <span class="sim-launcher-login-provider sim-launcher-login-provider--twitch" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 2h19v13l-5 5h-4l-3 3v-3H6v-3H3V5l1-3zm2 2v11h4v3l3-3h4l4-4V4H6z"/><path fill="#fff" d="M10 7h2v5h-2zm5 0h2v5h-2z"/></svg>
+              </span>
+              <span class="sim-launcher-login-provider sim-launcher-login-provider--steam" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="15.5" cy="7.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="15.5" cy="7.5" r="2.1" fill="currentColor"/><circle cx="6.2" cy="17.5" r="3.4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="m8.7 15.6 3.2-3.1m-6.1 1.7 3.8 1.7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.7"/></svg>
+              </span>
+            </div>
             <div class="sim-launcher-login-bottom"><span>No account?<br><u>Create one!</u></span><b>SIGN IN</b></div>
             <p>示意界面：请勿在此输入账号、密码或验证码。</p>
           </section>
