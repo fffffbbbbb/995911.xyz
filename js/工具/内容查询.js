@@ -136,6 +136,15 @@ function createErrorCard(error) {
     source.rel = 'noopener noreferrer';
     source.textContent = '查看 RSI 来源：' + error.sourceLabel + ' ↗';
     card.appendChild(source);
+    (error.additionalSources || []).forEach((entry) => {
+        const extraSource = document.createElement('a');
+        extraSource.className = 'tool-query-link';
+        extraSource.href = entry.url;
+        extraSource.target = '_blank';
+        extraSource.rel = 'noopener noreferrer';
+        extraSource.textContent = '查看来源：' + entry.label + ' ↗';
+        card.appendChild(extraSource);
+    });
     return card;
 }
 
