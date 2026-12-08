@@ -130,7 +130,7 @@ export const taskContent = {
                 {
                     type: 'error', code: '1034', product: 'RSI 账号登录', title: '短时间内登录失败次数过多',
                     dialogTitle: 'Error Code 1034 — Maximum number of failed login attempts exceeded',
-                    dialogMessage: '登录失败次数过多，账号访问会被临时限制。',
+                    dialogMessage: 'You have exceeded the maximum number of failed login attempts. Please try again later.',
                     cause: 'RSI 说明，该错误通常由短时间内连续登录失败触发，限制一般是临时的；收到提示后继续尝试可能再次触发限制。',
                     actions: ['先停止登录尝试，等待约一小时后再试。', '重试前核对邮箱或 Login ID、密码及双重验证代码；若信息已保存，先清空再手动输入。', '如果忘记密码，使用 RSI Account Recovery；持续无法访问时联系 RSI Support。'],
                     sourceLabel: 'RSI 错误码 1034 官方说明',
@@ -138,7 +138,7 @@ export const taskContent = {
                 },
                 {
                     type: 'error', code: '10002', product: '连接错误', title: '连接服务失败',
-                    dialogTitle: '连接错误 — 10002', dialogMessage: '无法正常连接游戏服务。请先检查网络、代理、防火墙和服务状态。',
+                    dialogTitle: 'Connection Error — 10002', dialogMessage: 'Unable to connect to the game service. Check your connection and try again.',
                     cause: 'RSI 将 10002 列为连接错误。官方资料指出，网络配置、运营商线路或端口限制都可能影响连接；单凭错误码不能断定是“超时”或服务器故障。',
                     actions: ['查看 RSI 服务状态，确认是否有已知故障。', '检查代理、VPN、防火墙或安全软件是否拦截 RSI Launcher.exe 与 StarCitizen.exe。', '若持续发生，按 RSI 网络配置说明检查所需出站端口；不要盲目设置端口转发。'],
                     sourceLabel: 'RSI 启动器排障与网络配置说明',
@@ -180,7 +180,7 @@ export const taskContent = {
                 {
                     type: 'error', code: '2000 / 50XX', product: 'RSI Launcher', title: '启动器操作失败（通用错误）',
                     dialogTitle: 'RSI Launcher — Error 2000 / 50XX',
-                    dialogMessage: '启动器在处理当前操作时遇到问题。请重启后重试；若重复出现，请查看日志。',
+                    dialogMessage: 'The launcher encountered an error while processing this operation. Restart it and try again. Check the logs if the issue persists.',
                     cause: 'RSI 将这类错误描述为通用故障：启动器尝试执行某项操作时失败，代码本身不足以指出单一原因。具体线索可能记在 log.log 或游戏日志中。',
                     actions: ['完全退出 RSI Launcher（包括系统托盘中的实例）后重新打开。', '如果发生在下载、更新或启动游戏时，可先验证游戏文件。', '记录出现错误的操作和日志内容；问题持续时提交 RSI Issue Council 或支持工单。'],
                     sourceLabel: 'RSI 错误码 2000 / 50XX 说明',
@@ -189,7 +189,7 @@ export const taskContent = {
                 {
                     type: 'error', code: '15006 / 30007', product: '连接错误', title: '连接或会话中断',
                     dialogTitle: 'Connection Error — 15006 / 30007',
-                    dialogMessage: '无法完成与游戏服务的连接。请检查服务状态，稍后重试。',
+                    dialogMessage: 'Unable to connect to the game service. Check the server status and try again later.',
                     cause: 'RSI 将 15006 和 30007 列入启动器的连接错误类别。代码本身不能确定是服务器暂时不可用还是连接路径问题。',
                     actions: ['先查看 RSI 服务状态，稍后重新连接。', '暂时关闭 VPN 或网络代理后重试，并确认防火墙允许 RSI Launcher.exe 与 StarCitizen.exe 联网。', '问题持续时记录完整报错文字并提交 Issue Council，避免只凭代码改动路由器设置。'],
                     sourceLabel: 'RSI 启动器排障与连接错误列表',
@@ -198,7 +198,7 @@ export const taskContent = {
                 {
                     type: 'error', code: '3004 / 3005', product: '安装与更新', title: '游戏文件损坏或下载中断',
                     dialogTitle: 'Install Error — 3004 / 3005',
-                    dialogMessage: '安装的游戏文件可能损坏，或下载过程中发生网络问题。',
+                    dialogMessage: 'Game files may be corrupted, or a network issue occurred during the download.',
                     cause: 'RSI 指出，3004 / 3005 常与损坏的游戏文件或下载期间的网络问题有关；不一定是硬件故障。',
                     actions: ['在 Settings > Games 选中出错通道，核对安装路径后运行 Verify 并等待完成。', '若错误发生在下载或更新期间，可降低并发下载数和限速后重试。', '先检查网络与 RSI 服务状态；不要一开始就删除整个游戏目录。'],
                     sourceLabel: 'RSI 错误 3004 / 3005 说明',
@@ -207,7 +207,7 @@ export const taskContent = {
                 {
                     type: 'error', code: '8001 / 8004', product: '安装权限', title: '游戏目录权限不足',
                     dialogTitle: 'Install Error — 8001 / 8004',
-                    dialogMessage: '启动器无法验证、安装或写入 StarCitizen 游戏目录。',
+                    dialogMessage: 'The launcher cannot verify, install, or write to the Star Citizen game directory.',
                     cause: 'RSI 将 8001 / 8004 与游戏安装目录权限问题关联；可能导致验证或安装失败，甚至安装完成后启动即崩溃。',
                     actions: ['确认启动器设置中的游戏路径指向实际安装位置。', '检查 StarCitizen 文件夹的 Windows 写入权限和安全软件拦截。', '完全退出启动器后，可尝试以管理员身份重新打开；仍失败时再查官方权限步骤。'],
                     sourceLabel: 'RSI 错误码 8001 / 8004 说明',
@@ -216,7 +216,7 @@ export const taskContent = {
                 {
                     type: 'error', code: '5009 / 5010 / 5015–5018', product: 'RSI Launcher 更新器', title: '写入、游戏文件或网络错误',
                     dialogTitle: 'RSI Launcher — Error 5009 / 5010 / 5015–5018',
-                    dialogMessage: '更新器无法写入目标文件、发现 P4K 文件异常，或多次下载失败。',
+                    dialogMessage: 'The updater could not write a target file, detected a P4K issue, or failed to download files.',
                     cause: 'RSI 将 5009 描述为 I/O 写入问题，5010 为 P4K 文件错误，5015–5018 为网络类错误。它们属于不同故障类型，不能用同一原因解释。',
                     actions: ['5009：核对安装目录是否可写、磁盘是否有空间；确认安全软件没有拦截。', '5010：先用启动器 Verify 检查并修复游戏文件。', '5015–5018：检查 RSI 服务与网络连接后重试；若持续发生，查看 log.log 并提交 Issue Council。'],
                     sourceLabel: 'RSI 错误码 2000 / 50XX 说明',
@@ -252,7 +252,7 @@ export const taskContent = {
                 {
                     type: 'error', code: '206 / 207', product: 'Easy Anti-Cheat · game.log', title: '可能与反作弊组件有关',
                     dialogTitle: 'Star Citizen — Easy Anti-Cheat',
-                    dialogMessage: 'RSI 文档将 game.log 中的 206 或 207 与 Easy Anti-Cheat 关联。',
+                    dialogMessage: 'Easy Anti-Cheat encountered an issue. Check the game log for more information.',
                     cause: '这是日志里的关联提示，不足以单独证明反作弊组件损坏；需结合完整报错文字和发生场景判断。',
                     actions: ['在游戏安装目录的 game.log 中查看代码附近的 EAC 错误详情。', '先通过启动器 Verify 核对游戏文件，再重新启动电脑和 RSI Launcher。', '若仍出现，保留日志并联系 RSI 支持；不要下载来源不明的 EAC 修复文件。'],
                     sourceLabel: 'RSI 启动器排障：game.log 与 Easy Anti-Cheat',

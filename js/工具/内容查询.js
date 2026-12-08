@@ -109,9 +109,9 @@ function createErrorCard(error) {
         const mock = document.createElement('div');
         mock.className = 'tool-query-mock';
         const mockTitle = document.createElement('strong');
-        mockTitle.textContent = error.dialogTitle || error.title;
+        mockTitle.textContent = error.dialogTitle || ('Star Citizen — Error ' + error.code);
         const mockMessage = document.createElement('p');
-        mockMessage.textContent = error.dialogMessage || error.cause;
+        mockMessage.textContent = error.dialogMessage || 'An error occurred. Please check the RSI support article for troubleshooting steps.';
         const mockButton = document.createElement('span');
         mockButton.textContent = 'OK';
         mock.append(mockTitle, mockMessage, mockButton);
