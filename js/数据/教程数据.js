@@ -337,7 +337,7 @@ export const taskContent = {
             slides: [
                 {
                     type: 'merchant-report-cards',
-                    warning: '⚠ 社区用户整理 · 非 RSI 官方名单 · 个案未经独立核实。卡片展示的是原图中的社区说法，仅作交易风险线索，不代表已证实事实；请自行核对证据。QQ、会员名和 IP/所在地均为随机模拟资料，不对应真实个人或账户。',
+                    warning: '⚠ 社区用户整理 · 非 RSI 官方名单 · 个案未经独立核实。卡片展示的是原图中的社区说法，仅作交易风险线索，不代表已证实事实；请自行核对证据。',
                     reports: [
                         { seller: '大青山', report: '原图反馈“坑蒙拐骗”，并称信用点被找回。' },
                         { seller: '旅途优选（星际公民交易中心）', report: '原图记录“黑卡找回”，未注明具体交易经过。' },
@@ -368,7 +368,7 @@ export const taskContent = {
                         { seller: '中间介绍人', report: '原图称其为黑卡交易中间人；该说法未经核实。', meta: ['QQ 昵称：GernOo', 'QQ 号：1083241808'] },
                         { seller: '闪光皮皮虾', report: '原图称卖号后被找回。', meta: ['会员名：h****n', 'IP：天津'] }
                     ],
-                    note: '商家昵称和反馈描述按用户提供的图片整理；QQ、会员名和 IP/所在地是随机模拟资料，不对应真实个人或账户。个案说法未经独立核实。',
+                    note: '商家昵称和反馈描述按用户提供的图片整理；个案说法未经独立核实。',
                     officialText: 'RSI 不授权、不支持也不认可 Grey Market（灰色市场）交易，并强烈建议玩家不要参与。涉及欺诈或盗窃的物品可能被追回；第三方交易失败或涉及未经授权方式的纠纷，RSI 不代为处理。',
                     sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/115013325608-Gifting-FAQs',
                     sourceLabel: 'RSI 礼物常见问题'
