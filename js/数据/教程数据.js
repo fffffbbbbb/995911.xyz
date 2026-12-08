@@ -105,9 +105,37 @@ export const taskContent = {
         },
         '常见错误码': {
             title: '常见错误码',
-            intro: '速查能在 RSI 官方支持资料中核对的常见错误。错误码通常有多种可能原因；先看报错长什么样，再按低风险步骤排查。',
+            intro: '速查 RSI 官方资料和玩家报告中的常见错误。错误码通常有多种可能原因；先看完整提示，再按低风险步骤排查。个别账号错误尚无专属官方定义，页面会标明不确定性。',
             slides: [
                 { type: 'warning', text: '截图标注“RSI 官方截图”时，图片来自对应 RSI 支持文章；标注“模拟示意 · 非实拍”时，窗口是本站重绘，仅帮助辨认报错类型。RSI 说明中的原因多为排查方向，不一定是唯一根因。' },
+                {
+                    type: 'error', code: '1031', product: 'RSI 账号登录', title: '账号未确认或账号暂时无法访问',
+                    dialogTitle: 'Your account is not confirmed',
+                    dialogMessage: 'Please check your email for a confirmation link. (1031)',
+                    cause: '社区报告中的 1031 常见提示是账号未确认；个别案例也出现账号因疑似盗号、风控或付款风险（包括黑金争议）进入临时保护/调查并暂时无法访问。此关联未获 RSI 公开确认，最终由 RSI 人工复核决定解封或永久封禁，不能由错误码直接判断。',
+                    actions: ['先检查注册邮箱的收件箱、垃圾邮件和 RSI 官方通知，确认账号是否需要完成邮箱验证。', '若网页和启动器都提示账号暂时关闭，停止反复尝试登录，向 RSI Support 提交账号访问工单，并附上错误截图、出现时间和相关通知。', '等待 RSI 人工核实；不要把密码或验证代码发给任何人，也不要仅凭 1031 自行认定账号已永久封禁。'],
+                    sourceLabel: 'RSI 登录与账号恢复指南（1031 无专属官方说明）',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/115013172127-I-can-t-login-what-should-I-do',
+                    additionalSources: [{ label: '玩家个案（非官方）', url: 'https://www.reddit.com/r/starcitizen/comments/1ictu79/cant_login_my_account/' }]
+                },
+                {
+                    type: 'error', code: '1032', product: 'RSI Launcher 登录', title: '登录凭证或账号激活提示',
+                    dialogTitle: 'Sign in failed',
+                    dialogMessage: 'You may have entered the wrong credentials, or the account does not exist, or has not been activated. (1032)',
+                    cause: 'RSI 表示该提示有时会在账号和密码正确时误报。原因可能与启动器登录会话或网站验证状态有关，不要因此直接判断账号不存在。',
+                    actions: ['清空启动器中的 Login ID 和密码，手动重新输入并注意账号是否拼错。', '若仍报错，完全退出启动器；在浏览器退出 RSI 账号后，用隐私/无痕窗口重新登录 RSI 网站，保持窗口打开，再重试启动器。', '持续失败时清理浏览器缓存与 Cookie、尝试账号恢复或联系 RSI Support；工单中不要提供密码。'],
+                    sourceLabel: 'RSI 错误码 1032 官方说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/41432483468951-Error-Code-1032'
+                },
+                {
+                    type: 'error', code: '1034', product: 'RSI 账号登录', title: '短时间内登录失败次数过多',
+                    dialogTitle: 'Error Code 1034 — Maximum number of failed login attempts exceeded',
+                    dialogMessage: '登录失败次数过多，账号访问会被临时限制。',
+                    cause: 'RSI 说明，该错误通常由短时间内连续登录失败触发，限制一般是临时的；收到提示后继续尝试可能再次触发限制。',
+                    actions: ['先停止登录尝试，等待约一小时后再试。', '重试前核对邮箱或 Login ID、密码及双重验证代码；若信息已保存，先清空再手动输入。', '如果忘记密码，使用 RSI Account Recovery；持续无法访问时联系 RSI Support。'],
+                    sourceLabel: 'RSI 错误码 1034 官方说明',
+                    sourceUrl: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360055136614-Error-Code-1034-Maximum-number-of-failed-login-attempts-exceeded'
+                },
                 {
                     type: 'error', code: '10002', product: '连接错误', title: '连接服务失败',
                     dialogTitle: '连接错误 — 10002', dialogMessage: '无法正常连接游戏服务。请先检查网络、代理、防火墙和服务状态。',
