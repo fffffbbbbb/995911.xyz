@@ -1,6 +1,6 @@
 import { treeData } from '../数据/教程数据.js';
 import { initTree } from './导航树.js';
-import { generateArticles } from './教程卡片.js';
+import { generateArticles } from './教程卡片.js?v=4b362bf-100';
 import { initScrollSpy } from './滚动联动.js';
 import { initSearch } from './搜索.js';
 import { initImageViewer } from './图片查看器.js';

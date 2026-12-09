@@ -54,7 +54,7 @@ function toOfficialImageUrl(value) {
 }
 
 function getFallbackSnapshot() {
-    return fetch('/脚本/数据/舰队目录.json', { headers: { Accept: 'application/json' } })
+    return fetch('/脚本/数据/舰队目录.json?v=4b362bf-100', { headers: { Accept: 'application/json' }, cache: 'no-store' })
         .then((response) => {
             if (!response.ok) throw new Error('无法读取本地舰队快照');
             return response.json();
@@ -71,8 +71,9 @@ async function getSnapshot() {
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 8000);
         try {
-            const response = await fetch('/api/fleets', {
+            const response = await fetch('/api/fleets?v=4b362bf-100', {
                 headers: { Accept: 'application/json' },
+                cache: 'no-store',
                 signal: controller.signal,
             });
             if (!response.ok) throw new Error(`舰队目录接口返回 ${response.status}`);

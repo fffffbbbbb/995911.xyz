@@ -9,7 +9,7 @@ import { launcherFlow } from '../模拟/认识启动器.js';
 import { mountProductCatalog } from '../模拟/商品介绍.js';
 import { mountGiftGuide } from '../模拟/礼物领取.js';
 import { mountGiftSendGuide } from '../模拟/礼物发送.js';
-import { mountFleetDirectory } from './舰队目录.js';
+import { mountFleetDirectory } from './舰队目录.js?v=4b362bf-100';
 
 const simulatorConfigs = { register: registerFlow, package: packageFlow, localization: localizationFlow, launcher: launcherFlow };
 
