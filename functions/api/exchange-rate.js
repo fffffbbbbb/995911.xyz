@@ -1,7 +1,7 @@
 // Cloudflare Pages Function — 中国银行外汇牌价 JSON 接口
 // 访问: /api/exchange-rate?currency=美元
 
-import { fetchWithTimeout, jsonError } from './_http.js';
+import { fetchWithTimeout, jsonError } from './_请求工具.js';
 
 const CURRENCIES = new Set(['美元', '欧元', '日元', '港币', '英镑', '澳大利亚元', '加拿大元', '韩国元', '新台币', '澳门元']);
 

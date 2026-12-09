@@ -9,6 +9,7 @@ import { launcherFlow } from '../模拟/认识启动器.js';
 import { mountProductCatalog } from '../模拟/商品介绍.js';
 import { mountGiftGuide } from '../模拟/礼物领取.js';
 import { mountGiftSendGuide } from '../模拟/礼物发送.js';
+import { mountFleetDirectory } from './舰队目录.js';
 
 const simulatorConfigs = { register: registerFlow, package: packageFlow, localization: localizationFlow, launcher: launcherFlow };
 
@@ -217,6 +218,7 @@ function createWebsiteGroup(slide) {
         const productCatalogQueue = [];   // 待初始化的商品类型卡片目录
         const giftGuideQueue = [];   // 待初始化的新旧礼物领取卡片
         const giftSendGuideQueue = [];   // 待初始化的新旧礼物发送卡片
+        const fleetDirectoryQueue = [];   // 待载入 RSI 每日组织快照的舰队目录
 
         // Collect all task IDs in order from treeData
         const taskOrder = [];
@@ -304,6 +306,13 @@ function createWebsiteGroup(slide) {
                         giftSendGuideQueue.push(giftSendHost);
                         return;
                     }
+                    if (slide.type === 'fleet-directory') {
+                        const fleetHost = document.createElement('div');
+                        fleetHost.className = 'sim-host';
+                        body.appendChild(fleetHost);
+                        fleetDirectoryQueue.push(fleetHost);
+                        return;
+                    }
                     if (slide.type === 'warning') {
                         const warningDiv = document.createElement('div');
                         warningDiv.className = 'article-text';
@@ -378,6 +387,7 @@ function createWebsiteGroup(slide) {
         productCatalogQueue.forEach(mountProductCatalog);
         giftGuideQueue.forEach(mountGiftGuide);
         giftSendGuideQueue.forEach(mountGiftSendGuide);
+        fleetDirectoryQueue.forEach(mountFleetDirectory);
 
         appendSiteFooter(mainContent);
     }

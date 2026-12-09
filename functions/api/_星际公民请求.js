@@ -12,7 +12,7 @@
 // 重要：Cache API 的键必须使用本站自己的域名（同 zone），否则 put/match 会静默失效。
 //       所以缓存键统一形如 https://<你的域名>/api/__rsi-cache/<name>。
 
-import { fetchWithTimeout } from './_http.js';
+import { fetchWithTimeout } from './_请求工具.js';
 
 export const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 

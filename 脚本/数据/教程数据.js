@@ -438,11 +438,9 @@ export const taskContent = {
         },
         '舰队': {
             title: '舰队',
-            intro: '寻找和加入适合自己的玩家舰队。',
+            intro: '查看 RSI 官方组织目录中的中文舰队，按官网返回顺序浏览并快速检索。讨口子神教单独置顶，方便玩家了解和加入。',
             slides: [
-                { image: '舰队.avif', text: '在登录状态下的官网<a href="https://robertsspaceindustries.com/en/community/orgs/listing?sort=size_desc&search=&language[]=zh&pagesize=12&page=1&" target="_blank">舰队</a>列表中选择中意的舰队加入' },
-                { text: '亦可以在社区平台寻找舰队相关的讨论和推荐（如贴吧/频道等）' },
-                { text: '同时可以在各视频网站搜索各个舰队宣传视频来了解不同舰队的特点和氛围，选择适合自己的舰队加入' }
+                { type: 'fleet-directory' }
             ]
         },
         '官网购买': {

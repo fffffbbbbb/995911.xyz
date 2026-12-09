@@ -2,11 +2,11 @@
 // GET /api/citizen?handle=Tkz02
 // 代理 RSI 公民页 HTML，由前端解析成角色卡
 //
-// 稳定性处理（见 _rsi.js）：最多 6 次尝试、单次 4 秒超时、总计最多 15 秒；
+// 稳定性处理（见 _星际公民请求.js）：最多 6 次尝试、单次 4 秒超时、总计最多 15 秒；
 // 成功结果按 handle 分别缓存 30 分钟，另有 7 天兜底（档案变化很慢）。
 // 注意：404（玩家不存在）不缓存、不兜底，原样返回给前端。
 
-import { BROWSER_UA, fetchWithRetry, jsonError, serveWithCache } from './_rsi.js';
+import { BROWSER_UA, fetchWithRetry, jsonError, serveWithCache } from './_星际公民请求.js';
 
 function isCitizenProfileHtml(html) {
   return /<html\b/i.test(html) && /class=["'][^"']*(?:profile|info)[^"']*["']/i.test(html);

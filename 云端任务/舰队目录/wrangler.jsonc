@@ -1,0 +1,21 @@
+{
+  "name": "995911-fleet-directory",
+  "main": "舰队目录.mjs",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "995911.xyz/api/fleets",
+      "zone_name": "995911.xyz"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 16 * * *"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "FLEET_DIRECTORY",
+      "id": "a9a35024ae2642b4ba2e95d6cd9a8204"
+    }
+  ]
+}

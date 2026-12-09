@@ -1,6 +1,6 @@
 import { openCitizenTool } from './公民查询.js';
 import { openExchangeRateTool } from './汇率查询.js';
-import { openWbccuTool } from './WBCCU查询.js';
+import { openWbccuTool } from './舰船升级查询.js';
 import { openToolModal } from './弹窗.js';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js';
 import { setToolMessage } from '../公共/接口请求.js';
