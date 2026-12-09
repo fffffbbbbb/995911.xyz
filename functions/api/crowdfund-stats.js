@@ -1,10 +1,10 @@
 // Cloudflare Pages Function — 募集资金 / 玩家数统计（官方 RSI API）
 //
-// 稳定性处理（见 _rsi.js）：RSI 主域会对来自 Cloudflare 机房出口 IP 的请求概率性返回 403，
+// 稳定性处理（见 _星际公民请求.js）：RSI 主域会对来自 Cloudflare 机房出口 IP 的请求概率性返回 403，
 // 这里用「最多 6 次尝试 + 总计 15 秒超时 + 30 分钟边缘缓存 + 7 天兜底」减少短暂故障影响。
 
-import { BROWSER_UA, fetchWithRetry, jsonError, serveWithCache } from './_rsi.js';
-import { matchesJsonSchema } from './_http.js';
+import { BROWSER_UA, fetchWithRetry, jsonError, serveWithCache } from './_星际公民请求.js';
+import { matchesJsonSchema } from './_请求工具.js';
 
 const RSI_URL = 'https://robertsspaceindustries.com/api/stats/getCrowdfundStats';
 const RSI_BODY = JSON.stringify({ chart: 'day', fans: true, funds: true, alpha_slots: true, fleet: true });

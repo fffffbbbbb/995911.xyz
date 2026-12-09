@@ -7,7 +7,7 @@ export function appendSiteFooter(container) {
         siteFooter.innerHTML =
             // ① 官方「Made by the Community」标识
             '<div class="sf-badge">' +
-                '<img src="mtbc-badge.png" alt="Made by the Community">' +
+                '<img src="/社区徽标.png" alt="Made by the Community">' +
                 '<div class="sf-badge-text">' +
                     '<b>MADE BY THE COMMUNITY</b>' +
                     '<span>由社区制作 · 本网站为非官方《星际公民》粉丝网站</span>' +

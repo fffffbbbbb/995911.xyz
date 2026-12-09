@@ -1,7 +1,7 @@
 // Cloudflare Pages Function — RSI 服务器状态代理
 // 访问: /api/server-status (GET)
 
-import { fetchWithTimeout, jsonError } from './_http.js';
+import { fetchWithTimeout, jsonError } from './_请求工具.js';
 
 export async function onRequest() {
   try {

@@ -1,7 +1,7 @@
 // Cloudflare Pages Function — 中国银行汇率 HTML 代理
 // 访问: /api/boc-rates (GET)
 
-import { fetchWithTimeout, jsonError } from './_http.js';
+import { fetchWithTimeout, jsonError } from './_请求工具.js';
 
 export async function onRequest() {
   try {

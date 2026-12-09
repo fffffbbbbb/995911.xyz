@@ -1,11 +1,11 @@
 // Cloudflare Pages Function — WBCCU 查询代理（两步：取令牌 → GraphQL 查船）
 //
-// 稳定性处理（见 _rsi.js）：RSI 主域会对来自 Cloudflare 机房出口 IP 的请求概率性返回 403，
+// 稳定性处理（见 _星际公民请求.js）：RSI 主域会对来自 Cloudflare 机房出口 IP 的请求概率性返回 403，
 // 两步调用共用 20 秒请求时限，成功结果缓存 15 分钟，另有 7 天兜底数据。
 // 注意：WBCCU 需要连续两次调用都成功，所以两步都必须带重试。
 
-import { BROWSER_UA, fetchWithRetry, jsonError, serveWithCache } from './_rsi.js';
-import { matchesJsonSchema } from './_http.js';
+import { BROWSER_UA, fetchWithRetry, jsonError, serveWithCache } from './_星际公民请求.js';
+import { matchesJsonSchema } from './_请求工具.js';
 
 const TOKEN_URL = 'https://robertsspaceindustries.com/api/account/v2/setAuthToken';
 const GRAPHQL_URL = 'https://robertsspaceindustries.com/pledge-store/api/upgrade/graphql';

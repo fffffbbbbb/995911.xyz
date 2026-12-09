@@ -1,7 +1,7 @@
 // Cloudflare Pages Function — 星际公民节日倒计时数据
 // 访问: /api/festivals (GET)
 
-import { fetchWithTimeout, jsonError } from './_http.js';
+import { fetchWithTimeout, jsonError } from './_请求工具.js';
 
 export async function onRequest() {
   try {

@@ -35,10 +35,10 @@ try {
 
         $node = Get-Command node.exe -ErrorAction SilentlyContinue
         if (-not $node) {
-            throw 'Node.js was not found. Install Node.js or start server.mjs manually.'
+            throw 'Node.js was not found. Install Node.js or start 本地预览服务器.mjs manually.'
         }
 
-        Start-Process -FilePath $node.Source -ArgumentList 'server.mjs' -WorkingDirectory $projectRoot -WindowStyle Hidden
+        Start-Process -FilePath $node.Source -ArgumentList '本地预览服务器.mjs' -WorkingDirectory $projectRoot -WindowStyle Hidden
 
         $ready = $false
         for ($attempt = 0; $attempt -lt 40 -and -not $ready; $attempt++) {
