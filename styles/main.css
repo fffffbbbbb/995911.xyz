@@ -220,6 +220,25 @@
         .article-text a { color: var(--accent-cyan); text-decoration: underline; }
         .article-text a:hover { color: #4dd0e1; }
 
+        /* ===== 村规：区分 RSI 官方规范与社区互助习惯 ===== */
+        .community-rule-section { margin: 16px 0 22px; }
+        .community-rule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 13px; }
+        .community-rule-card { min-width: 0; padding: 17px 18px; border: 1px solid rgba(91, 159, 191, .28); border-left: 3px solid rgba(76, 201, 223, .7); border-radius: 10px; background: linear-gradient(145deg, rgba(20, 45, 62, .82), rgba(8, 22, 34, .88)); }
+        .community-rule-category { display: inline-flex; margin-bottom: 9px; padding: 3px 8px; border: 1px solid rgba(101, 190, 224, .32); border-radius: 999px; color: #a8daf0; background: rgba(38, 104, 138, .2); font-size: 12px; font-weight: 700; line-height: 1.45; }
+        .community-rule-category.is-community { border-color: rgba(113, 205, 156, .3); color: #a9e2bf; background: rgba(43, 120, 79, .17); }
+        .community-rule-card h3 { margin: 0 0 8px; color: #f0f7fb; font-size: 18px; line-height: 1.45; }
+        .community-rule-card p { margin: 0 !important; color: #bdcdd6; font-size: 15px; line-height: 1.75; }
+        .community-rule-sources { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(124, 167, 188, .17); }
+        .community-rule-sources a, .community-rule-note a { color: #8bd4f1; font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+        .community-rule-sources a:hover, .community-rule-note a:hover { color: #d0f3ff; }
+        .community-rule-note { margin: 13px 2px 0 !important; padding: 11px 14px; border-left: 3px solid rgba(140, 168, 181, .45); border-radius: 5px; color: #9fb2bc; background: rgba(255, 255, 255, .025); font-size: 13px; line-height: 1.7; }
+        @media (max-width: 650px) {
+            .community-rule-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+            .community-rule-card { padding: 14px; }
+            .community-rule-card h3 { font-size: 17px; }
+            .community-rule-card p { font-size: 14px; }
+        }
+
         /* ===== 交易避雷表：社区反馈卡片与官方政策分开 ===== */
         .merchant-report-section { margin: 18px 0 24px; }
         .merchant-report-warning { margin: 0 0 16px !important; padding: 13px 16px; border: 1px solid rgba(255, 92, 92, .4); border-left: 5px solid #f04f59; border-radius: 7px; color: #ffb7b7; background: rgba(132, 27, 35, .2); font-size: 15px; font-weight: 650; line-height: 1.7; }

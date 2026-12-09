@@ -14,8 +14,7 @@ export const treeData = [
                                             name: '市场', id: '市场', children: [
                                                 { name: '商品介绍', id: '商品介绍' },
                                                 { name: '礼物发送', id: '礼物发送' },
-                                                { name: '礼物领取', id: '礼物领取' },
-                                                { name: '交易避雷表', id: '交易避雷表' }
+                                                { name: '礼物领取', id: '礼物领取' }
                                             ]
                                         },
                                         { name: '村规', id: '村规' },
@@ -394,11 +393,47 @@ export const taskContent = {
         },
         '村规': {
             title: '村规',
-            intro: '玩家社区约定俗成的规则。',
+            intro: '这里整理常见的游戏行为风险与社区互助习惯。RSI 会结合证据和具体情节逐案调查；舰队、聊天群等社区也可能有各自的规定。',
             slides: [
-                { text: '<span class="highlight-rainbow">禁止在游戏内刷屏，发布政治/种族歧视/外挂/现金交易等相关信息，禁止堵星门或他人机库，以上行为可能会被他人报送客服从而对账号实施封禁</span>' },
-                { text: '<span class="highlight-rainbow">禁止发布或买卖AUEC相关内容，可能会被他人报送客服从而对账号实施封禁</span>' },
-                { text: '<span class="highlight-rainbow">由于目前官方新手引导缺失，一般情况下，新手可以从他所填的邀请码所属人处寻求游戏游玩教程（类似于该网站，其他形式还有:图文/系列视频/手把手教等，但此项村规约束力较弱，并非强制）</span>' }
+                {
+                    type: 'community-rule-cards',
+                    rules: [
+                        {
+                            category: '游戏行为风险',
+                            title: '不要故意妨碍他人游玩',
+                            text: '恶意堵路、堵他人机库，持续跟踪或反复干扰他人正常游玩，可能引来 RSI 调查。遇到此类情况，可保存能看清前后经过的视频，并记下发生时间与玩家 Handle 后向 RSI 支持提交。证据有助官方核实；若认定构成违规，处罚可能从警告到账号暂停不等，是否封禁由官方逐案决定。',
+                            sources: [
+                                { label: 'RSI 举报玩家不当行为', url: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360008048994-Reporting-Player-Misconduct' },
+                                { label: 'RSI 服务条款：行为规范', url: 'https://robertsspaceindustries.com/en/tos' }
+                            ]
+                        },
+                        {
+                            category: 'RSI 官方行为规范',
+                            title: '尊重其他玩家',
+                            text: '避免威胁、持续骚扰、歧视性言论、刷屏、泄露他人个人信息或冒充他人。若行为发生在游戏或 RSI 官方服务中，可整理证据后向 RSI 支持举报；处罚由官方根据情节决定。',
+                            sources: [
+                                { label: 'RSI 服务条款：行为规范', url: 'https://robertsspaceindustries.com/en/tos' },
+                                { label: '举报玩家不当行为', url: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360008048994-Reporting-Player-Misconduct' }
+                            ]
+                        },
+                        {
+                            category: 'RSI 官方行为规范',
+                            title: '不要作弊或利用漏洞',
+                            text: '不要使用外挂、作弊程序或未经授权的修改工具，也不要利用游戏漏洞获取不正当优势。发现疑似违规时，保留相关信息并通过官方渠道反馈，不要自行下载来历不明的“修复工具”。',
+                            sources: [
+                                { label: 'RSI 服务条款：行为规范', url: 'https://robertsspaceindustries.com/en/tos' }
+                            ]
+                        },
+                        {
+                            category: '社区互助约定',
+                            title: '新人求助可以从邀请人开始',
+                            text: '可以向邀请码提供者或其他玩家询问入门问题，也可以查阅图文、视频教程。是否提供指导由对方自愿决定；邀请码本身不代表强制教学承诺。',
+                            sources: []
+                        }
+                    ],
+                    note: 'RSI 对第三方平台（例如 Discord）上的纠纷不一定直接处理；相关骚扰请同时向对应平台或群组管理员举报。舰队和群组的内部规定以其管理员公布的版本为准。',
+                    noteSource: { label: 'RSI 关于玩家举报与第三方平台的说明', url: 'https://support.robertsspaceindustries.com/hc/en-us/articles/360008048994-Reporting-Player-Misconduct' }
+                }
             ]
         },
         '舰队': {

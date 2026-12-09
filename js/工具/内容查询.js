@@ -184,6 +184,186 @@ function createWebsiteCard(entry) {
     return card;
 }
 
+function createMerchantReportCard(report, index) {
+    const card = document.createElement('article');
+    card.className = 'merchant-report-card';
+    card.id = 'merchant-report-tool-card-' + (index + 1);
+    card.tabIndex = -1;
+
+    const heading = document.createElement('div');
+    heading.className = 'merchant-report-card-heading';
+    const seller = document.createElement('h3');
+    seller.textContent = report.seller;
+    const badge = document.createElement('span');
+    badge.textContent = '社区反馈';
+    heading.append(seller, badge);
+
+    const copy = document.createElement('p');
+    copy.textContent = report.report;
+    card.append(heading, copy);
+
+    if (report.meta?.length) {
+        const meta = document.createElement('div');
+        meta.className = 'merchant-report-meta';
+        const metaLabel = document.createElement('span');
+        metaLabel.className = 'merchant-report-meta-label';
+        metaLabel.textContent = '社区玩家反馈';
+        meta.appendChild(metaLabel);
+        report.meta.forEach((value) => {
+            const field = document.createElement('span');
+            field.className = 'merchant-report-meta-field';
+            field.textContent = value;
+            meta.appendChild(field);
+        });
+        card.appendChild(meta);
+    }
+    return card;
+}
+
+function createMerchantReportLookup(container) {
+    const data = taskContent['交易避雷表'];
+    const slide = data.slides.find((item) => item.type === 'merchant-report-cards');
+    if (!slide) return;
+
+    const section = document.createElement('section');
+    section.className = 'merchant-report-section';
+    const warning = document.createElement('p');
+    warning.className = 'merchant-report-warning';
+    warning.textContent = slide.warning;
+
+    const search = document.createElement('div');
+    search.className = 'merchant-report-search';
+    const searchLabel = document.createElement('label');
+    searchLabel.className = 'merchant-report-search-label';
+    searchLabel.htmlFor = 'merchant-report-tool-search-input';
+    searchLabel.textContent = '快速检索交易反馈';
+    const searchRow = document.createElement('div');
+    searchRow.className = 'merchant-report-search-row';
+    const searchInput = document.createElement('input');
+    searchInput.id = searchLabel.htmlFor;
+    searchInput.className = 'merchant-report-search-input';
+    searchInput.type = 'search';
+    searchInput.placeholder = '输入商家名、账号字段或反馈关键词';
+    searchInput.autocomplete = 'off';
+    searchInput.setAttribute('aria-controls', 'merchant-report-tool-search-panel');
+    searchInput.setAttribute('aria-expanded', 'false');
+    const clearSearch = document.createElement('button');
+    clearSearch.className = 'merchant-report-search-clear';
+    clearSearch.type = 'button';
+    clearSearch.textContent = '清除';
+    clearSearch.setAttribute('aria-label', '清除交易避雷表搜索');
+    searchRow.append(searchInput, clearSearch);
+
+    const searchPanel = document.createElement('div');
+    searchPanel.id = 'merchant-report-tool-search-panel';
+    searchPanel.className = 'merchant-report-search-panel';
+    searchPanel.setAttribute('role', 'region');
+    searchPanel.setAttribute('aria-label', '交易反馈搜索结果');
+    searchPanel.hidden = true;
+    const searchStatus = document.createElement('p');
+    searchStatus.className = 'merchant-report-search-status';
+    searchStatus.setAttribute('aria-live', 'polite');
+    const searchResults = document.createElement('div');
+    searchResults.className = 'merchant-report-search-results';
+    searchPanel.append(searchStatus, searchResults);
+    search.append(searchLabel, searchRow, searchPanel);
+
+    const grid = document.createElement('div');
+    grid.className = 'merchant-report-grid';
+    const entries = slide.reports.map((report, index) => {
+        const card = createMerchantReportCard(report, index);
+        grid.appendChild(card);
+        return {
+            card,
+            seller: report.seller,
+            report: report.report,
+            searchText: [report.seller, report.report, ...(report.meta || [])].join(' ').toLocaleLowerCase()
+        };
+    });
+
+    function jumpToEntry(entry) {
+        searchPanel.hidden = true;
+        searchInput.setAttribute('aria-expanded', 'false');
+        searchStatus.textContent = '已定位：' + entry.seller;
+        entry.card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        entry.card.focus({ preventScroll: true });
+        entry.card.classList.remove('is-search-target');
+        void entry.card.offsetWidth;
+        entry.card.classList.add('is-search-target');
+        window.clearTimeout(entry.highlightTimer);
+        entry.highlightTimer = window.setTimeout(() => entry.card.classList.remove('is-search-target'), 2200);
+    }
+
+    let latestMatches = [];
+    function updateSearchResults() {
+        const query = searchInput.value.trim().toLocaleLowerCase();
+        searchResults.replaceChildren();
+        if (!query) {
+            searchPanel.hidden = true;
+            searchInput.setAttribute('aria-expanded', 'false');
+            searchStatus.textContent = '';
+            latestMatches = [];
+            return;
+        }
+
+        latestMatches = entries.filter((entry) => entry.searchText.includes(query));
+        searchPanel.hidden = false;
+        searchInput.setAttribute('aria-expanded', 'true');
+        searchStatus.textContent = latestMatches.length
+            ? '找到 ' + latestMatches.length + ' 条反馈，点击结果即可定位到卡片。'
+            : '没有找到匹配的商家或反馈。';
+        latestMatches.forEach((entry) => {
+            const result = document.createElement('button');
+            result.type = 'button';
+            result.className = 'merchant-report-search-result';
+            const resultTitle = document.createElement('strong');
+            resultTitle.textContent = entry.seller;
+            const resultSummary = document.createElement('span');
+            resultSummary.textContent = entry.report;
+            result.append(resultTitle, resultSummary);
+            result.addEventListener('click', () => jumpToEntry(entry));
+            searchResults.appendChild(result);
+        });
+    }
+
+    searchInput.addEventListener('input', updateSearchResults);
+    searchInput.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' && latestMatches.length) {
+            event.preventDefault();
+            jumpToEntry(latestMatches[0]);
+        } else if (event.key === 'Escape' && !searchPanel.hidden) {
+            searchPanel.hidden = true;
+            searchInput.setAttribute('aria-expanded', 'false');
+        }
+    });
+    clearSearch.addEventListener('click', () => {
+        searchInput.value = '';
+        updateSearchResults();
+        searchInput.focus();
+    });
+
+    section.append(warning, search, grid);
+    const note = document.createElement('p');
+    note.className = 'merchant-report-note';
+    note.textContent = slide.note;
+    section.appendChild(note);
+
+    const official = document.createElement('aside');
+    official.className = 'merchant-report-official';
+    const officialText = document.createElement('p');
+    officialText.textContent = slide.officialText;
+    const source = document.createElement('a');
+    source.href = slide.sourceUrl;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    source.textContent = 'RSI 官方说明：' + slide.sourceLabel + ' ↗';
+    official.append(officialText, source);
+    section.appendChild(official);
+
+    container.replaceChildren(section);
+    searchInput.focus({ preventScroll: true });
+}
+
 export function openErrorCodeLookup(container) {
     const data = taskContent['常见错误码'];
     const notice = data.slides.find((slide) => slide.type === 'warning')?.text;
@@ -212,4 +392,8 @@ export function openWebsiteLookup(container) {
         searchText: (entry) => [entry.category, entry.site.name, entry.site.url, entry.site.description, entry.site.note].join(' '),
         renderItem: createWebsiteCard
     });
+}
+
+export function openMerchantReportLookup(container) {
+    createMerchantReportLookup(container);
 }
