@@ -1,4 +1,5 @@
-import { treeData, taskContent } from '../数据/教程数据.js';
+import { treeData, taskContent } from '../数据/教程数据.js?v=4b362bf-105';
+import { navigateToTask } from './导航树.js?v=4b362bf-103';
 import { taskCarouselImages } from '../数据/图片数据.js';
 import { appendSiteFooter } from './页脚.js';
 import { createSimPlayer } from '../模拟/播放器.js';
@@ -9,6 +10,7 @@ import { launcherFlow } from '../模拟/认识启动器.js';
 import { mountProductCatalog } from '../模拟/商品介绍.js';
 import { mountGiftGuide } from '../模拟/礼物领取.js';
 import { mountGiftSendGuide } from '../模拟/礼物发送.js';
+import { mountOfficialStoreGuide } from '../模拟/官网购买.js?v=4b362bf-105';
 import { mountFleetDirectory } from './舰队目录.js?v=4b362bf-100';
 
 const simulatorConfigs = { register: registerFlow, package: packageFlow, localization: localizationFlow, launcher: launcherFlow };
@@ -210,6 +212,58 @@ function createWebsiteGroup(slide) {
     return group;
 }
 
+function createSectionOverviewCards(slide) {
+    const grid = document.createElement('div');
+    grid.className = 'section-overview-grid';
+
+    const icons = {
+        store: '<path d="M3 9h18l-2-6H5L3 9Z"/><path d="M4 9v11h16V9M9 20v-7h6v7M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/>',
+        support: '<circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01M12 3v2M21 12h-2M5 12H3"/>',
+        account: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0M19 4l2 2-2 2"/>',
+        market: '<path d="M20 13 11 22 2 13V3h10l8 10Z"/><circle cx="7.5" cy="8" r="1.5"/>',
+        rules: '<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/>',
+        fleet: '<circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="m7 7.5 3 3m4 0 3-3m-10 9 3-3m4 0 3 3"/>',
+        products: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="M3 8v9l9 5 9-5V8M12 13v9M7.5 5.5l9 5"/>',
+        'gift-send': '<path d="M20 12v10H4V12M2 7h20v5H2zM12 7v15M12 7H8.5a2.5 2.5 0 1 1 2.5-2.5V7Zm0 0h3.5A2.5 2.5 0 1 0 13 4.5V7Z"/><path d="m16 3 3-2m-3 2 3 2"/>',
+        'gift-receive': '<path d="M20 12v10H4V12M2 7h20v5H2zM12 7v15M12 7H8.5a2.5 2.5 0 1 1 2.5-2.5V7Zm0 0h3.5A2.5 2.5 0 1 0 13 4.5V7Z"/><path d="M19 2v4m-2-2h4"/>'
+    };
+
+    slide.items.forEach((item) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'section-overview-card';
+        card.setAttribute('aria-label', `${item.title}：${item.description}`);
+
+        const icon = document.createElement('span');
+        icon.className = 'section-overview-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.innerHTML = `<svg viewBox="0 0 24 24">${icons[item.icon] || icons.support}</svg>`;
+
+        const copy = document.createElement('span');
+        copy.className = 'section-overview-copy';
+        const title = document.createElement('span');
+        title.className = 'section-overview-title';
+        title.textContent = item.title;
+        const description = document.createElement('span');
+        description.className = 'section-overview-description';
+        description.textContent = item.description;
+        copy.append(title, description);
+
+        const arrow = document.createElement('span');
+        arrow.className = 'section-overview-arrow';
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = '›';
+
+        card.append(icon, copy, arrow);
+        card.addEventListener('click', () => {
+            navigateToTask(item.taskId);
+        });
+        grid.appendChild(card);
+    });
+
+    return grid;
+}
+
 // GENERATE ARTICLES
     // =====================================================================
     export function generateArticles(openFullscreenViewer) {
@@ -218,6 +272,7 @@ function createWebsiteGroup(slide) {
         const productCatalogQueue = [];   // 待初始化的商品类型卡片目录
         const giftGuideQueue = [];   // 待初始化的新旧礼物领取卡片
         const giftSendGuideQueue = [];   // 待初始化的新旧礼物发送卡片
+        const officialStoreGuideQueue = [];   // 待初始化的官网商品购买演示卡片
         const fleetDirectoryQueue = [];   // 待载入 RSI 每日组织快照的舰队目录
 
         // Collect all task IDs in order from treeData
@@ -258,6 +313,10 @@ function createWebsiteGroup(slide) {
             // 内容片段可为图片、文字、模拟器或独立警告
             if (data.slides && data.slides.length > 0) {
                 data.slides.forEach((slide, idx) => {
+                    if (slide.type === 'section-overview-cards') {
+                        body.appendChild(createSectionOverviewCards(slide));
+                        return;
+                    }
                     // 常用网站分类卡片：外链统一新标签打开，并注明官方或社区来源
                     if (slide.type === 'website-group') {
                         body.appendChild(createWebsiteGroup(slide));
@@ -290,6 +349,13 @@ function createWebsiteGroup(slide) {
                         catalogHost.className = 'sim-host';
                         body.appendChild(catalogHost);
                         productCatalogQueue.push(catalogHost);
+                        return;
+                    }
+                    if (slide.type === 'official-store-guide') {
+                        const storeGuideHost = document.createElement('div');
+                        storeGuideHost.className = 'sim-host';
+                        body.appendChild(storeGuideHost);
+                        officialStoreGuideQueue.push(storeGuideHost);
                         return;
                     }
                     if (slide.type === 'gift-guide') {
@@ -385,6 +451,7 @@ function createWebsiteGroup(slide) {
             createSimPlayer(item.host, cfg);
         });
         productCatalogQueue.forEach(mountProductCatalog);
+        officialStoreGuideQueue.forEach(mountOfficialStoreGuide);
         giftGuideQueue.forEach(mountGiftGuide);
         giftSendGuideQueue.forEach(mountGiftSendGuide);
         fleetDirectoryQueue.forEach(mountFleetDirectory);

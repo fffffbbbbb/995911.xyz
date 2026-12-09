@@ -144,3 +144,48 @@ export function initTree(onNodeSelect) {
         updateTreeConnectors(container);
     }
 }
+
+export function navigateToTask(taskId) {
+    const container = document.getElementById('tree-container');
+    if (!container) return false;
+
+    const target = Array.from(container.querySelectorAll('.tree-node-content'))
+        .find((node) => node.dataset.taskId === taskId);
+    if (!target) return false;
+
+    let nodeWrapper = target.closest('.tree-node');
+    while (nodeWrapper) {
+        const parentBranch = nodeWrapper.parentElement?.closest('.tree-children');
+        if (!parentBranch) break;
+
+        parentBranch.classList.add('open');
+        const parentNode = parentBranch.parentElement?.closest('.tree-node');
+        const parentContent = parentNode && Array.from(parentNode.children)
+            .find((child) => child.classList.contains('tree-node-content'));
+        const parentToggle = parentContent?.querySelector('.toggle');
+        if (parentToggle) {
+            parentToggle.classList.add('expanded');
+            parentToggle.textContent = '▾';
+        }
+        nodeWrapper = parentNode;
+    }
+
+    target.click();
+
+    const targetWrapper = target.closest('.tree-node');
+    const targetBranch = targetWrapper && Array.from(targetWrapper.children)
+        .find((child) => child.classList.contains('tree-children'));
+    const targetToggle = target.querySelector('.toggle');
+    if (targetBranch) {
+        targetBranch.classList.add('open');
+        targetToggle?.classList.add('expanded');
+        if (targetToggle) targetToggle.textContent = '▾';
+    }
+
+    updateTreeConnectors(container);
+    window.setTimeout(() => {
+        target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        updateTreeConnectors(container);
+    }, 360);
+    return true;
+}
