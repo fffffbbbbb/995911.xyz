@@ -10,6 +10,7 @@
     }
   ],
   "triggers": {
+    // Cloudflare Cron uses UTC; 00:00 Beijing time is 16:00 UTC.
     "crons": ["0 16 * * *"]
   },
   "kv_namespaces": [
