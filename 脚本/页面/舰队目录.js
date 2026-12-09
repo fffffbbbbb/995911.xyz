@@ -1,5 +1,5 @@
 const RSI_ORIGIN = 'https://robertsspaceindustries.com';
-const RSI_LISTING_URL = `${RSI_ORIGIN}/en/community/orgs/listing?sort=size_desc&search=&language%5B%5D=zh&pagesize=12&page=1`;
+const RSI_LISTING_URL = `${RSI_ORIGIN}/en/community/orgs/listing?sort=size_desc&search=&language%5B%5D=zh&pagesize=32&page=1`;
 const QQ_GROUP_URL = 'https://qm.qq.com/q/WAH28EGcEK';
 const QR_IMAGE_URL = encodeURI('/图片/舰队/讨口子神教群邀请.svg');
 const FEATURED_ORG_ID = '517';
@@ -25,7 +25,7 @@ function validateSnapshot(snapshot) {
         && snapshot.schemaVersion === 1
         && typeof snapshot.updatedAt === 'string'
         && Array.isArray(snapshot.orgs)
-        && snapshot.orgs.length <= 50
+        && snapshot.orgs.length <= 100
         && snapshot.orgs.every((org) => org
             && /^[A-Za-z0-9_-]+$/.test(org.id)
             && typeof org.name === 'string' && org.name.length <= 120
@@ -208,9 +208,9 @@ function renderDirectory(host, snapshot, fromCache) {
     let currentPage = 1;
     status.textContent = fromCache
         ? `本地快照 · ${formatUpdatedAt(snapshot.updatedAt)} 更新（在线目录暂不可用）`
-        : `RSI 每日目录快照 · ${formatUpdatedAt(snapshot.updatedAt)} 更新`;
+        : `RSI 中文舰队排名快照 · ${formatUpdatedAt(snapshot.updatedAt)} 更新`;
     status.classList.toggle('is-stale', fromCache);
-    sourceNote.textContent = `来源为 RSI 官方中文组织目录；保留官网按成员数降序返回的顺序。本区展示当前快照中的 ${organizations.length} 条记录，不代表 RSI 全部组织。`;
+    sourceNote.textContent = `来源为 RSI 官方中文组织目录，按成员数降序收录前 100 名；每天北京时间 00:00 更新。本区当前显示 ${organizations.length} 个组织，更多舰队可查看右上方 RSI 官网完整列表。`;
 
     const drawPage = () => {
         const query = search.value.trim().toLocaleLowerCase();
@@ -257,7 +257,7 @@ export function mountFleetDirectory(host) {
     shell.appendChild(createFeaturedCard());
 
     const listHeading = makeElement('div', 'fleet-list-heading');
-    listHeading.append(makeElement('h4', '', '更多中文舰队'), makeElement('span', 'fleet-directory-status', '正在载入 RSI 目录…'));
+    listHeading.append(makeElement('h4', '', '官方成员数排名前 100 的中文舰队'), makeElement('span', 'fleet-directory-status', '正在载入 RSI 目录…'));
     shell.appendChild(listHeading);
 
     const searchRow = makeElement('div', 'fleet-search-row');

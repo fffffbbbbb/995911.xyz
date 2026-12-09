@@ -1,9 +1,22 @@
 const RSI_ORIGIN = 'https://robertsspaceindustries.com';
-export const LISTING_URL = `${RSI_ORIGIN}/en/community/orgs/listing?sort=size_desc&search=&language%5B%5D=zh&pagesize=12&page=1`;
+const PAGE_SIZE = 32;
+const MAX_ORGS = 100;
+const MAX_PAGE_CARDS = 50;
+
+function listingPageUrl(page) {
+    const url = new URL(`${RSI_ORIGIN}/en/community/orgs/listing`);
+    url.searchParams.set('sort', 'size_desc');
+    url.searchParams.set('search', '');
+    url.searchParams.set('language[]', 'zh');
+    url.searchParams.set('pagesize', String(PAGE_SIZE));
+    url.searchParams.set('page', String(page));
+    return url.href;
+}
+
+export const LISTING_URL = listingPageUrl(1);
 export const SNAPSHOT_KEY = 'snapshot-v1';
 const ALLOWED_ORIGIN = 'https://995911.xyz';
 const MAX_HTML_BYTES = 1_000_000;
-const MAX_ORGS = 50;
 
 function decodeHtml(value) {
     return value.replace(/&(#x[\da-f]+|#\d+|amp|quot|apos|lt|gt|nbsp);/gi, (match, entity) => {
@@ -81,11 +94,11 @@ function parseOrgCard(markup) {
     };
 }
 
-/** Parse RSI's server-rendered first page, retaining its exact card order. */
-export function parseListingHtml(html, updatedAt = new Date().toISOString()) {
+/** Parse one RSI server-rendered page, retaining its exact card order. */
+export function parseListingPage(html) {
     if (typeof html !== 'string' || html.length > MAX_HTML_BYTES) throw new Error('RSI 返回内容为空或超出大小限制');
     const matches = [...html.matchAll(/<div\s+class=["'][^"']*\borg-cell\b[^"']*["'][^>]*>([\s\S]*?)(?=<div\s+class=["'][^"']*\borg-cell\b|<\/ul\s*>)/gi)];
-    if (matches.length < 5 || matches.length > MAX_ORGS) throw new Error(`RSI 组织卡片数量不符合预期（检测到 ${matches.length} 条）`);
+    if (matches.length > MAX_PAGE_CARDS) throw new Error(`RSI 单页组织卡片数量不符合预期（检测到 ${matches.length} 条）`);
     const seen = new Set();
     const orgs = [];
     for (const match of matches) {
@@ -94,32 +107,22 @@ export function parseListingHtml(html, updatedAt = new Date().toISOString()) {
         seen.add(org.id);
         orgs.push(org);
     }
-    if (orgs.length < Math.ceil(matches.length * 0.9)) throw new Error(`RSI 组织列表结构不符合预期（检测到 ${matches.length} 条卡片，只能解析 ${orgs.length} 条）`);
+    if (matches.length > 0 && orgs.length < Math.ceil(matches.length * 0.9)) throw new Error(`RSI 组织列表结构不符合预期（检测到 ${matches.length} 条卡片，只能解析 ${orgs.length} 条）`);
     for (let index = 1; index < orgs.length; index += 1) {
         if (orgs[index].members > orgs[index - 1].members) throw new Error('RSI 组织列表顺序与成员数降序不一致');
     }
-
-    return {
-        schemaVersion: 1,
-        updatedAt,
-        source: {
-            url: LISTING_URL,
-            language: 'Chinese',
-            sort: 'size_desc',
-            page: 1,
-            count: orgs.length,
-        },
-        orgs,
-    };
+    return orgs;
 }
 
 function isValidSnapshot(snapshot) {
     if (!snapshot || snapshot.schemaVersion !== 1 || typeof snapshot.updatedAt !== 'string' || !Array.isArray(snapshot.orgs)) return false;
     if (snapshot.orgs.length < 5 || snapshot.orgs.length > MAX_ORGS) return false;
+    if (snapshot.source?.language !== 'Chinese' || snapshot.source?.sort !== 'size_desc' || snapshot.source?.count !== snapshot.orgs.length) return false;
     return snapshot.orgs.every((org) => org
         && /^[A-Za-z0-9_-]+$/.test(org.id)
         && typeof org.name === 'string' && org.name.length > 0 && org.name.length <= 120
         && typeof org.symbol === 'string' && org.symbol.length > 0 && org.symbol.length <= 40
+        && org.language === 'Chinese'
         && Number.isSafeInteger(org.members) && org.members >= 0
         && ['archetype', 'commitment', 'recruiting', 'roleplay', 'language', 'imageUrl'].every((key) => typeof org[key] === 'string'));
 }
@@ -157,28 +160,66 @@ async function readLimitedText(response, maxBytes) {
 
 export async function refreshSnapshot(env, now = new Date()) {
     if (!env?.FLEET_DIRECTORY) throw new Error('缺少 FLEET_DIRECTORY KV 绑定');
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 10_000);
-    try {
-        const response = await fetch(LISTING_URL, {
-            headers: {
-                Accept: 'text/html,application/xhtml+xml',
-                'User-Agent': '995911.xyz fleet directory snapshot bot',
-            },
-            signal: controller.signal,
-        });
-        if (!response.ok) throw new Error(`RSI 返回 HTTP ${response.status}`);
-        if (new URL(response.url || LISTING_URL).origin !== RSI_ORIGIN) throw new Error('RSI 列表跳转到了非官方域名');
-        const contentType = response.headers.get('Content-Type') || '';
-        if (!/text\/html/i.test(contentType)) throw new Error('RSI 返回的不是 HTML 页面');
-        const html = await readLimitedText(response, MAX_HTML_BYTES);
-        const snapshot = parseListingHtml(html, now.toISOString());
-        if (!isValidSnapshot(snapshot)) throw new Error('RSI 组织快照未通过结构校验');
-        await env.FLEET_DIRECTORY.put(SNAPSHOT_KEY, JSON.stringify(snapshot));
-        return snapshot;
-    } finally {
-        clearTimeout(timeout);
+    const organizations = [];
+    const seen = new Set();
+    let pagesFetched = 0;
+    const maxPages = Math.ceil(MAX_ORGS / PAGE_SIZE) + 1;
+
+    for (let page = 1; page <= maxPages && organizations.length < MAX_ORGS; page += 1) {
+        const pageUrl = listingPageUrl(page);
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 10_000);
+        let pageOrgs;
+        try {
+            const response = await fetch(pageUrl, {
+                headers: {
+                    Accept: 'text/html,application/xhtml+xml',
+                    'User-Agent': '995911.xyz fleet directory snapshot bot',
+                },
+                signal: controller.signal,
+            });
+            if (!response.ok) throw new Error(`RSI 第 ${page} 页返回 HTTP ${response.status}`);
+            if (new URL(response.url || pageUrl).origin !== RSI_ORIGIN) throw new Error('RSI 列表跳转到了非官方域名');
+            const contentType = response.headers.get('Content-Type') || '';
+            if (!/text\/html/i.test(contentType)) throw new Error('RSI 返回的不是 HTML 页面');
+            pageOrgs = parseListingPage(await readLimitedText(response, MAX_HTML_BYTES));
+        } finally {
+            clearTimeout(timeout);
+        }
+
+        if (page === 1 && pageOrgs.length === 0) throw new Error('RSI 中文舰队第一页没有返回组织');
+        pagesFetched = page;
+        for (const org of pageOrgs) {
+            if (seen.has(org.id)) continue;
+            seen.add(org.id);
+            organizations.push(org);
+        }
+        if (pageOrgs.length < PAGE_SIZE) break;
     }
+
+    const orgs = organizations.slice(0, MAX_ORGS);
+    if (orgs.length < 5) throw new Error(`RSI 中文舰队数量不足（检测到 ${orgs.length} 条）`);
+    for (let index = 1; index < orgs.length; index += 1) {
+        if (orgs[index].members > orgs[index - 1].members) throw new Error('RSI 跨页组织顺序与成员数降序不一致');
+    }
+
+    const snapshot = {
+        schemaVersion: 1,
+        updatedAt: now.toISOString(),
+        source: {
+            url: LISTING_URL,
+            language: 'Chinese',
+            sort: 'size_desc',
+            pages: pagesFetched,
+            pageSize: PAGE_SIZE,
+            limit: MAX_ORGS,
+            count: orgs.length,
+        },
+        orgs,
+    };
+    if (!isValidSnapshot(snapshot)) throw new Error('RSI 组织快照未通过结构校验');
+    await env.FLEET_DIRECTORY.put(SNAPSHOT_KEY, JSON.stringify(snapshot));
+    return snapshot;
 }
 
 function jsonResponse(data, status, headers = {}) {
@@ -229,7 +270,7 @@ export default {
     async scheduled(_controller, env) {
         try {
             const snapshot = await refreshSnapshot(env);
-            console.log(`Updated Chinese fleet snapshot: ${snapshot.orgs.length} organizations`);
+            console.log(`已更新 RSI 中文舰队前 ${snapshot.orgs.length} 名快照`);
         } catch (error) {
             // Deliberately leave the last valid KV value untouched on any upstream or parse failure.
             console.error('Fleet snapshot refresh failed; keeping the previous snapshot.', error);
