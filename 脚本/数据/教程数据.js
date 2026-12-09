@@ -261,20 +261,30 @@ export const taskContent = {
         },
         '社区': {
             title: '社区',
-            intro: '星际公民社区以玩家之间的交流与协作为主，常见内容包括：',
+            intro: '星际公民社区主要包含玩家交易信息、行为规范与舰队交流。点击卡片查看对应内容。',
             slides: [
-                { text: '① 二级市场：玩家间会出现非官方交易信息。这不属于 RSI 官方商店；RSI 提醒玩家不要从二级或灰色市场购买虚拟物品。' },
-                { text: '② 玩家约定：玩家在长期交流中形成的习惯和约定；不同舰队、群组的要求可能不同，不等同于 RSI 官方规则。' },
-                { text: '③ 舰队与交流：玩家自发组建的舰队、聊天群、频道，以及活动和比赛，方便组队游玩、分享信息和协作。' }
+                {
+                    type: 'section-overview-cards',
+                    items: [
+                        { taskId: '市场', title: '市场与交易风险', description: '了解第三方交易信息和 RSI 对灰色市场的官方立场。', icon: 'market' },
+                        { taskId: '村规', title: '村规', description: '查看社区整理的常见游戏行为风险与玩家约定。', icon: 'rules' },
+                        { taskId: '舰队', title: '舰队', description: '浏览官方舰队目录，寻找中文舰队和玩家组织。', icon: 'fleet' }
+                    ]
+                }
             ]
         },
         '官网': {
             title: '官网',
-            intro: '介绍官网三大板块的功能。',
+            intro: 'RSI 官网常用功能分为商店与订单、官方资讯与支持、账号与机库三部分。点击卡片查看对应介绍。',
             slides: [
-                { text: '购买飞船等各类物品' },
-                { text: '获取游戏相关的资讯数据和社区内容，硬件测试以及发送问题工单客服支持等' },
-                { text: '管理个人资料数据以及个人机库所拥有的飞船和物品' }
+                {
+                    type: 'section-overview-cards',
+                    items: [
+                        { taskId: '官网购买', title: '商店与订单', description: '浏览资格包、飞船、升级包等商品，查看购物车、付款和订单入口。', icon: 'store' },
+                        { taskId: '官网功能', title: '官方资讯与支持', description: '查阅官方新闻、路线图和游戏资料，访问 Spectrum、问题反馈与客服支持。', icon: 'support' },
+                        { taskId: '官网个人', title: '账号与机库', description: '管理个人资料与账号安全，查看官网机库中的 pledge、飞船和物品。', icon: 'account' }
+                    ]
+                }
             ]
         },
         '星际公民': {
@@ -386,6 +396,14 @@ export const taskContent = {
             title: '市场',
             intro: 'RSI 将玩家间第三方交易称为 Grey Market（灰色市场，玩家也常称“黑市”）。官方不授权、不支持也不认可此类交易，并强烈建议玩家不要参与。',
             slides: [
+                {
+                    type: 'section-overview-cards',
+                    items: [
+                        { taskId: '商品介绍', title: '商品介绍', description: '辨认资格包、整船、升级包和涂装等商品类型。', icon: 'products' },
+                        { taskId: '礼物发送', title: '礼物发送', description: '查看旧规机库赠送与新规结账赠礼两种流程。', icon: 'gift-send' },
+                        { taskId: '礼物领取', title: '礼物领取', description: '按礼物购入日期了解机库领取或兑换码领取方式。', icon: 'gift-receive' }
+                    ]
+                },
                 { text: '<span class="highlight-red">⚠ 高风险提醒：RSI 不授权、不支持也不认可第三方灰色市场交易。通过第三方买卖虚拟物品可能违反 RSI 条款；若涉及欺诈或失窃，物品可能被追回，相关账号也存在被暂停或终止服务的风险。请勿通过第三方市场买卖虚拟物品或账号。</span>' },
                 { text: 'RSI 官方说明：第三方交易获得的虚拟物品可能来自欺诈或被盗账号；核实为失窃的 pledge 可能会被追回。若第三方交易失败或涉及未授权方式，RSI 不会代为处理。<a href="https://support.robertsspaceindustries.com/hc/en-us/articles/115013325608-Gifting-FAQs" target="_blank" rel="noopener noreferrer">查看 RSI 礼物 FAQ ↗</a>　<a href="https://robertsspaceindustries.com/en/tos/57" target="_blank" rel="noopener noreferrer">查看 RSI 国际版服务条款 ↗</a>' },
                 { text: '社区有买家通过工单求助后，买卖双方账号均被处理的个案反馈。RSI 官方没有公布“提交工单就自动双方封号”的统一规则；具体是否追回物品或处理账号，以官方调查结果为准。' }
@@ -445,14 +463,9 @@ export const taskContent = {
         },
         '官网购买': {
             title: '官网购买',
-            intro: '了解官网商店中可以购买的各种商品类型。',
+            intro: '选择下方商品卡片，播放 RSI 商店页面重绘与购买前检查讲解。图片用于识别原教程内容；商品名称、价格、库存和规则以 RSI 当前页面为准。',
             slides: [
-                { image: '官网购买1.avif', text: '<span class="highlight-red">CCU（舰船升级包）</span>: <span class="highlight-purple">用于升级官网购买/社区赠送/活动奖励等在官网机库入库的飞船</span>。CCU可在登录状态下的官网 <a href="https://robertsspaceindustries.com/en/pledge" target="_blank">商店</a> 中点击导航栏<span class="highlight-rainbow">OTHER（其他）——>Ship Upgrade（舰船升级）</span>购买。' },
-                { image: '官网购买2.avif', text: '<span class="highlight-red">WBCCU（省钱舰船升级包）</span>: <span class="highlight-purple">有明显折扣优惠的舰船升级包</span>。WBCCU通常在游戏官方节日时限时放出，可在商店中找到带有<span class="highlight-rainbow">Warbond Edition（战争债券版）</span>标志的进行购买。' },
-                { image: '官网购买3.avif', text: '<span class="highlight-red">整船</span>: <span class="highlight-purple">使用现金或信用点购买的舰船</span>。可在登录状态下的官网<a href="https://robertsspaceindustries.com/en/store/pledge/browse/extras/standalone-ships" target="_blank">整船商店</a>直接购买。' },
-                { image: '官网购买4.avif', text: '<span class="highlight-red">OC（原始概念船）</span>: <span class="highlight-purple">直接使用现金在舰船首次发售时购买的通常含有LTI(永久保险)的原始概念船</span>。原始概念通常相较正式售卖时附加物品更加丰富。' },
-                { image: '官网购买5.avif', text: '<span class="highlight-red">资格包</span>: <span class="highlight-purple">具有星际公民或42中队游戏资格的单船或多船组合包</span>。可在 <a href="https://robertsspaceindustries.com/en/store/pledge/browse/game-packages" target="_blank">游戏包</a> 直接购买。' },
-                { image: '官网购买6.avif', text: '<span class="highlight-red">组合包/时尚小垃圾/订阅</span>: <span class="highlight-purple">多艘舰船捆绑包、护甲武器皮肤等物品、订阅服务</span>。可在官网商店各分类中浏览购买。' }
+                { type: 'official-store-guide' }
             ]
         },
         '商品介绍': {

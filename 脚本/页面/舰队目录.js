@@ -231,15 +231,31 @@ function renderDirectory(host, snapshot, fromCache) {
         }
         count.textContent = filtered.length ? `找到 ${filtered.length} 个组织 · 第 ${currentPage}/${pageCount} 页` : '没有匹配结果';
         pagination.replaceChildren();
+        const first = makeElement('button', 'fleet-page-button fleet-page-button-edge', '<<');
+        first.type = 'button';
+        first.setAttribute('aria-label', '跳到第一页');
+        first.title = '跳到第一页';
+        first.disabled = currentPage <= 1;
+        first.addEventListener('click', () => { currentPage = 1; drawPage(); });
+
         const previous = makeElement('button', 'fleet-page-button', '上一页');
         previous.type = 'button';
         previous.disabled = currentPage <= 1;
         previous.addEventListener('click', () => { currentPage -= 1; drawPage(); });
+
         const next = makeElement('button', 'fleet-page-button', '下一页');
         next.type = 'button';
         next.disabled = currentPage >= pageCount;
         next.addEventListener('click', () => { currentPage += 1; drawPage(); });
-        pagination.append(previous, next);
+
+        const last = makeElement('button', 'fleet-page-button fleet-page-button-edge', '>>');
+        last.type = 'button';
+        last.setAttribute('aria-label', '跳到最后一页');
+        last.title = '跳到最后一页';
+        last.disabled = currentPage >= pageCount;
+        last.addEventListener('click', () => { currentPage = pageCount; drawPage(); });
+
+        pagination.append(first, previous, next, last);
     };
 
     search.addEventListener('input', () => { currentPage = 1; drawPage(); });

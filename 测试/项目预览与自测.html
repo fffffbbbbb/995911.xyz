@@ -236,7 +236,14 @@
       })());
 
       checks.push(check('页面模块入口已加载', () => {
-        const entry = doc.querySelector('script[type="module"][src="/脚本/页面/启动.js"]');
+        const entry = [...doc.querySelectorAll('script[type="module"][src]')].find(script => {
+          try {
+            const pathname = new URL(script.getAttribute('src'), doc.baseURI).pathname;
+            return decodeURIComponent(pathname) === '/脚本/页面/启动.js';
+          } catch (_) {
+            return false;
+          }
+        });
         assert(entry, '找不到页面模块入口');
         assert(doc.querySelectorAll('.tree-node-content').length > 0 && doc.querySelectorAll('.article-card').length > 0, '模块入口没有完成页面初始化');
         return '启动.js 已运行并生成导航与教程';
