@@ -1,4 +1,4 @@
-// 本地开发服务器（已添加到 .gitignore，不会推送到 GitHub）
+// 本地预览用服务器：提供项目静态文件和本地 API 数据。
 // 运行: node 本地预览服务器.mjs
 // 访问: http://localhost:3000
 
@@ -73,6 +73,10 @@ http.createServer((req, res) => {
   if (url.pathname === '/api/crowdfund-stats') {
     return proxyPost('robertsspaceindustries.com', '/api/stats/getCrowdfundStats',
       JSON.stringify({ chart: 'day', fans: true, funds: true, alpha_slots: true, fleet: true }), {}, res);
+  }
+
+  if (url.pathname === '/api/fleets') {
+    return serveFile(res, path.join(__dirname, '脚本', '数据', '舰队目录.json'));
   }
 
   if (url.pathname === '/api/wbccu') {
