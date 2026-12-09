@@ -71,7 +71,7 @@ async function getSnapshot() {
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 8000);
         try {
-            const response = await fetch('/api/fleets?v=4b362bf-100', {
+            const response = await fetch('/api/fleets', {
                 headers: { Accept: 'application/json' },
                 cache: 'no-store',
                 signal: controller.signal,
