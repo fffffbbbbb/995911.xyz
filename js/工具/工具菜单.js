@@ -2,12 +2,13 @@ import { openCitizenTool } from './公民查询.js';
 import { openExchangeRateTool } from './汇率查询.js';
 import { openWbccuTool } from './WBCCU查询.js';
 import { openToolModal } from './弹窗.js';
-import { openErrorCodeLookup, openWebsiteLookup } from './内容查询.js';
+import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js';
 import { setToolMessage } from '../公共/接口请求.js';
 
 const toolTitles = {
     errors: '常见错误码查询',
     websites: '常用网站查询',
+    'merchant-reports': '交易避雷表',
     wbccu: 'WBCCU 查询',
     exchange: '汇率查询',
     invoice: '发票下载器',
@@ -34,6 +35,10 @@ export function initToolMenu() {
             }
             if (tool === 'websites') {
                 openWebsiteLookup(body);
+                return;
+            }
+            if (tool === 'merchant-reports') {
+                openMerchantReportLookup(body);
                 return;
             }
             if (tool === 'invoice') {

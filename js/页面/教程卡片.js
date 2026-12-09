@@ -102,179 +102,58 @@ function createErrorGuide(slide) {
     return card;
 }
 
-function createMerchantReportCards(slide) {
+function createCommunityRuleCards(slide) {
     const section = document.createElement('section');
-    section.className = 'merchant-report-section';
-    section.id = 'merchant-report-section-' + (document.querySelectorAll('.merchant-report-section').length + 1);
-
-    const warning = document.createElement('p');
-    warning.className = 'merchant-report-warning';
-    warning.textContent = slide.warning;
-    section.appendChild(warning);
-
-    const search = document.createElement('div');
-    search.className = 'merchant-report-search';
-    const searchLabel = document.createElement('label');
-    searchLabel.className = 'merchant-report-search-label';
-    searchLabel.htmlFor = section.id + '-search-input';
-    searchLabel.textContent = '快速检索交易反馈';
-    const searchRow = document.createElement('div');
-    searchRow.className = 'merchant-report-search-row';
-    const searchInput = document.createElement('input');
-    searchInput.id = searchLabel.htmlFor;
-    searchInput.className = 'merchant-report-search-input';
-    searchInput.type = 'search';
-    searchInput.placeholder = '输入商家名、账号字段或反馈关键词';
-    searchInput.autocomplete = 'off';
-    searchInput.setAttribute('aria-controls', section.id + '-search-panel');
-    searchInput.setAttribute('aria-expanded', 'false');
-    const clearSearch = document.createElement('button');
-    clearSearch.className = 'merchant-report-search-clear';
-    clearSearch.type = 'button';
-    clearSearch.textContent = '清除';
-    clearSearch.setAttribute('aria-label', '清除交易避雷表搜索');
-    searchRow.append(searchInput, clearSearch);
-
-    const searchPanel = document.createElement('div');
-    searchPanel.id = section.id + '-search-panel';
-    searchPanel.className = 'merchant-report-search-panel';
-    searchPanel.setAttribute('role', 'region');
-    searchPanel.setAttribute('aria-label', '交易反馈搜索结果');
-    searchPanel.hidden = true;
-    const searchStatus = document.createElement('p');
-    searchStatus.className = 'merchant-report-search-status';
-    searchStatus.setAttribute('aria-live', 'polite');
-    const searchResults = document.createElement('div');
-    searchResults.className = 'merchant-report-search-results';
-    searchPanel.append(searchStatus, searchResults);
-    search.append(searchLabel, searchRow, searchPanel);
-
+    section.className = 'community-rule-section';
     const grid = document.createElement('div');
-    grid.className = 'merchant-report-grid';
-    const cardEntries = [];
-    slide.reports.forEach((report) => {
-        const card = document.createElement('article');
-        card.className = 'merchant-report-card';
-        card.id = section.id + '-card-' + (cardEntries.length + 1);
-        card.tabIndex = -1;
-        const heading = document.createElement('div');
-        heading.className = 'merchant-report-card-heading';
-        const seller = document.createElement('h3');
-        seller.textContent = report.seller;
-        const badge = document.createElement('span');
-        badge.textContent = '社区反馈';
-        heading.append(seller, badge);
-        const copy = document.createElement('p');
-        copy.textContent = report.report;
-        card.append(heading, copy);
-        if (report.meta && report.meta.length) {
-            const meta = document.createElement('div');
-            meta.className = 'merchant-report-meta';
-            const metaLabel = document.createElement('span');
-            metaLabel.className = 'merchant-report-meta-label';
-            metaLabel.textContent = '社区玩家反馈 · 账号资料示例';
-            meta.appendChild(metaLabel);
+    grid.className = 'community-rule-grid';
 
-            report.meta.forEach((value) => {
-                const field = document.createElement('span');
-                field.className = 'merchant-report-meta-field';
-                field.textContent = value;
-                meta.appendChild(field);
+    slide.rules.forEach((rule) => {
+        const card = document.createElement('article');
+        card.className = 'community-rule-card';
+        const category = document.createElement('span');
+        category.className = 'community-rule-category' + (rule.category === '社区互助约定' ? ' is-community' : ' is-official');
+        category.textContent = rule.category;
+        const title = document.createElement('h3');
+        title.textContent = rule.title;
+        const copy = document.createElement('p');
+        copy.textContent = rule.text;
+        card.append(category, title, copy);
+
+        if (rule.sources?.length) {
+            const sources = document.createElement('div');
+            sources.className = 'community-rule-sources';
+            rule.sources.forEach((sourceData) => {
+                const source = document.createElement('a');
+                source.href = sourceData.url;
+                source.target = '_blank';
+                source.rel = 'noopener noreferrer';
+                source.textContent = sourceData.label + ' ↗';
+                sources.appendChild(source);
             });
-            card.appendChild(meta);
+            card.appendChild(sources);
         }
         grid.appendChild(card);
-        cardEntries.push({
-            card,
-            seller: report.seller,
-            report: report.report,
-            searchText: [report.seller, report.report, ...(report.meta || [])].join(' ').toLocaleLowerCase()
-        });
     });
 
-    function jumpToEntry(entry) {
-        searchPanel.hidden = true;
-        searchInput.setAttribute('aria-expanded', 'false');
-        searchStatus.textContent = '已定位：' + entry.seller;
-        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        entry.card.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
-        entry.card.focus({ preventScroll: true });
-        entry.card.classList.remove('is-search-target');
-        void entry.card.offsetWidth;
-        entry.card.classList.add('is-search-target');
-        window.clearTimeout(entry.highlightTimer);
-        entry.highlightTimer = window.setTimeout(() => entry.card.classList.remove('is-search-target'), 2200);
-    }
-
-    let latestMatches = [];
-    function updateSearchResults() {
-        const query = searchInput.value.trim().toLocaleLowerCase();
-        searchResults.replaceChildren();
-        if (!query) {
-            searchPanel.hidden = true;
-            searchInput.setAttribute('aria-expanded', 'false');
-            searchStatus.textContent = '';
-            latestMatches = [];
-            return;
+    section.appendChild(grid);
+    if (slide.note) {
+        const note = document.createElement('p');
+        note.className = 'community-rule-note';
+        note.textContent = slide.note;
+        if (slide.noteSource?.url) {
+            const source = document.createElement('a');
+            source.href = slide.noteSource.url;
+            source.target = '_blank';
+            source.rel = 'noopener noreferrer';
+            source.textContent = slide.noteSource.label + ' ↗';
+            note.append(' ', source);
         }
-
-        latestMatches = cardEntries.filter((entry) => entry.searchText.includes(query));
-        searchPanel.hidden = false;
-        searchInput.setAttribute('aria-expanded', 'true');
-        searchStatus.textContent = latestMatches.length
-            ? '找到 ' + latestMatches.length + ' 条反馈，点击结果即可定位到卡片。'
-            : '没有找到匹配的商家或反馈。';
-
-        latestMatches.forEach((entry) => {
-            const result = document.createElement('button');
-            result.type = 'button';
-            result.className = 'merchant-report-search-result';
-            const resultTitle = document.createElement('strong');
-            resultTitle.textContent = entry.seller;
-            const resultSummary = document.createElement('span');
-            resultSummary.textContent = entry.report;
-            result.append(resultTitle, resultSummary);
-            result.addEventListener('click', () => jumpToEntry(entry));
-            searchResults.appendChild(result);
-        });
+        section.appendChild(note);
     }
-
-    searchInput.addEventListener('input', updateSearchResults);
-    searchInput.addEventListener('keydown', (event) => {
-        if (event.key === 'Enter' && latestMatches.length) {
-            event.preventDefault();
-            jumpToEntry(latestMatches[0]);
-        } else if (event.key === 'Escape' && !searchPanel.hidden) {
-            searchPanel.hidden = true;
-            searchInput.setAttribute('aria-expanded', 'false');
-        }
-    });
-    clearSearch.addEventListener('click', () => {
-        searchInput.value = '';
-        updateSearchResults();
-        searchInput.focus();
-    });
-
-    section.append(search, grid);
-
-    const note = document.createElement('p');
-    note.className = 'merchant-report-note';
-    note.textContent = slide.note;
-    section.appendChild(note);
-
-    const official = document.createElement('aside');
-    official.className = 'merchant-report-official';
-    const officialText = document.createElement('p');
-    officialText.textContent = slide.officialText;
-    const source = document.createElement('a');
-    source.href = slide.sourceUrl;
-    source.target = '_blank';
-    source.rel = 'noopener noreferrer';
-    source.textContent = 'RSI 官方说明：' + slide.sourceLabel + ' ↗';
-    official.append(officialText, source);
-    section.appendChild(official);
     return section;
 }
+
 function createWebsiteGroup(slide) {
     const group = document.createElement('section');
     group.className = 'website-group';
@@ -382,6 +261,10 @@ function createWebsiteGroup(slide) {
                         body.appendChild(createWebsiteGroup(slide));
                         return;
                     }
+                    if (slide.type === 'community-rule-cards') {
+                        body.appendChild(createCommunityRuleCards(slide));
+                        return;
+                    }
                     // 官方错误截图与明确标注的模拟弹窗共用一套说明卡片
                     if (slide.type === 'error') {
                         if (!errorGrid) {
@@ -419,10 +302,6 @@ function createWebsiteGroup(slide) {
                         giftSendHost.className = 'sim-host';
                         body.appendChild(giftSendHost);
                         giftSendGuideQueue.push(giftSendHost);
-                        return;
-                    }
-                    if (slide.type === 'merchant-report-cards') {
-                        body.appendChild(createMerchantReportCards(slide));
                         return;
                     }
                     if (slide.type === 'warning') {
