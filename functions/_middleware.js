@@ -59,7 +59,7 @@ function withApiHeaders(response, request, methods) {
   headers.set('Access-Control-Allow-Methods', [...methods, 'OPTIONS'].join(', '));
   headers.set('Access-Control-Allow-Headers', 'Content-Type');
   headers.set('Access-Control-Max-Age', '600');
-  headers.set('Access-Control-Expose-Headers', 'X-Rsi-Cache, X-Data-Stale');
+  headers.set('Access-Control-Expose-Headers', 'X-Rsi-Cache, X-Data-Stale, X-Task-Cache, X-Api-Cache');
 
   if (request.headers.get('Origin') === ALLOWED_ORIGIN) {
     headers.set('Access-Control-Allow-Origin', ALLOWED_ORIGIN);

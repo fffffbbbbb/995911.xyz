@@ -18,6 +18,7 @@ export const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit
 
 const CACHE_PATH = '/api/__rsi-cache/';
 const JSON_TYPE = 'application/json; charset=utf-8';
+const inFlightLoads = new Map();
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -114,6 +115,7 @@ export function jsonError(message, status = 502) {
  * @param {object}   options
  * @param {string}   options.origin      本站 origin（缓存键必须同 zone）
  * @param {string}   options.name        缓存键名（公民查询请带上 handle）
+ * @param {string}   options.freshName   可选的短缓存键；长期备份仍使用 name，便于升级短缓存策略时保留旧数据兜底
  * @param {number}   options.freshTtl    短缓存秒数
  * @param {number}   options.staleTtl    长期备份秒数
  * @param {Function} options.loader      返回 Response 的异步函数
@@ -123,6 +125,7 @@ export async function serveWithCache(options) {
   const {
     origin,
     name,
+    freshName = name,
     freshTtl = 900,
     staleTtl = 604800,
     loader,
@@ -130,7 +133,7 @@ export async function serveWithCache(options) {
     failMessage = 'RSI 服务器暂时拒绝访问（已自动重试），请稍后再试',
   } = options;
 
-  const fresh = await cacheRead(origin, name);
+  const fresh = await cacheRead(origin, freshName);
   if (fresh && await cacheIsValid(fresh.clone(), validateCache)) {
     const body = await fresh.arrayBuffer();
     return new Response(body, {
@@ -143,51 +146,63 @@ export async function serveWithCache(options) {
     });
   }
 
-  let response = null;
-  let thrown = null;
-  try {
-    response = await loader();
-  } catch (error) {
-    thrown = error;
-  }
+  const requestKey = `${origin}|${freshName}`;
+  if (inFlightLoads.has(requestKey)) return (await inFlightLoads.get(requestKey)).clone();
 
-  if (response && response.ok) {
-    const contentType = response.headers.get('Content-Type') || JSON_TYPE;
-    const body = await response.arrayBuffer();
-    await cacheWrite(origin, name, body, freshTtl, contentType);
-    await cacheWrite(origin, name + '|backup', body, staleTtl, contentType);
-    return new Response(body, {
-      status: 200,
-      headers: {
-        'Content-Type': contentType,
-        'Cache-Control': 'public, max-age=' + freshTtl,
-        'X-Rsi-Cache': 'miss',
-      },
-    });
-  }
+  const refresh = (async () => {
+    let response = null;
+    let thrown = null;
+    try {
+      response = await loader();
+    } catch (error) {
+      thrown = error;
+    }
 
-  const status = response ? response.status : 0;
-  const shouldFallback = thrown !== null || isRetryableStatus(status);
-
-  if (shouldFallback) {
-    const backup = await cacheRead(origin, name + '|backup');
-    if (backup && await cacheIsValid(backup.clone(), validateCache)) {
-      const contentType = backup.headers.get('Content-Type') || JSON_TYPE;
-      const body = await backup.arrayBuffer();
+    if (response && response.ok) {
+      const contentType = response.headers.get('Content-Type') || JSON_TYPE;
+      const body = await response.arrayBuffer();
+      await cacheWrite(origin, freshName, body, freshTtl, contentType);
+      await cacheWrite(origin, name + '|backup', body, staleTtl, contentType);
       return new Response(body, {
         status: 200,
         headers: {
           'Content-Type': contentType,
-          'Cache-Control': 'no-store',
-          'X-Rsi-Cache': 'stale',
-          'X-Data-Stale': '1',
+          'Cache-Control': 'public, max-age=' + freshTtl,
+          'X-Rsi-Cache': 'miss',
         },
       });
     }
-    return jsonError(failMessage, 502);
-  }
 
-  return response;
+    const status = response ? response.status : 0;
+    const shouldFallback = thrown !== null || isRetryableStatus(status);
+
+    if (shouldFallback) {
+      const backup = await cacheRead(origin, name + '|backup');
+      if (backup && await cacheIsValid(backup.clone(), validateCache)) {
+        const contentType = backup.headers.get('Content-Type') || JSON_TYPE;
+        const body = await backup.arrayBuffer();
+        return new Response(body, {
+          status: 200,
+          headers: {
+            'Content-Type': contentType,
+            'Cache-Control': 'public, max-age=60',
+            'X-Rsi-Cache': 'stale',
+            'X-Data-Stale': '1',
+          },
+        });
+      }
+      return jsonError(failMessage, 502);
+    }
+
+    return response;
+  })();
+
+  inFlightLoads.set(requestKey, refresh);
+  try {
+    return (await refresh).clone();
+  } finally {
+    if (inFlightLoads.get(requestKey) === refresh) inFlightLoads.delete(requestKey);
+  }
 }
 
 // 本文件只是共享工具，不应被当成接口访问

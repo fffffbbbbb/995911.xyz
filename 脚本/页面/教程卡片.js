@@ -11,7 +11,7 @@ import { mountProductCatalog } from '../模拟/商品介绍.js';
 import { mountGiftGuide } from '../模拟/礼物领取.js';
 import { mountGiftSendGuide } from '../模拟/礼物发送.js';
 import { mountOfficialStoreGuide } from '../模拟/官网购买.js?v=4b362bf-105';
-import { mountFleetDirectory } from './舰队目录.js?v=4b362bf-101';
+import { mountFleetDirectory } from './舰队目录.js?v=4b362bf-102';
 
 const simulatorConfigs = { register: registerFlow, package: packageFlow, localization: localizationFlow, launcher: launcherFlow };
 

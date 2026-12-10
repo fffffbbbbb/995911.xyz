@@ -17,7 +17,13 @@ export const LISTING_URL = listingPageUrl(1);
 // Store the complete top-100 directory as one value so each API read uses one KV key.
 export const SNAPSHOT_KEY = 'snapshot-v1';
 const ALLOWED_ORIGIN = 'https://995911.xyz';
+const EDGE_CACHE_PATH = '/api/__fleet-cache/snapshot-v1';
+const EDGE_STALE_CACHE_PATH = '/api/__fleet-cache/snapshot-v1/stale';
+const EDGE_CACHE_TTL = 1800;
+const EDGE_STALE_TTL = 86400;
 const MAX_HTML_BYTES = 1_000_000;
+let kvSnapshotRead;
+let kvSnapshotMemory;
 
 function decodeHtml(value) {
     return value.replace(/&(#x[\da-f]+|#\d+|amp|quot|apos|lt|gt|nbsp);/gi, (match, entity) => {
@@ -238,7 +244,77 @@ function jsonResponse(data, status, headers = {}) {
     });
 }
 
-export async function handleRequest(request, env) {
+function fleetCacheKey(origin, path) {
+    return new Request(new URL(path, origin).href, { method: 'GET' });
+}
+
+async function readFleetCache(key) {
+    try {
+        if (!globalThis.caches?.default) return null;
+        const response = await caches.default.match(key);
+        if (!response) return null;
+        const snapshot = await response.clone().json();
+        return isValidSnapshot(snapshot) ? snapshot : null;
+    } catch {
+        return null;
+    }
+}
+
+function readSnapshotFromKv(env) {
+    if (!env?.FLEET_DIRECTORY) return Promise.resolve(null);
+    if (kvSnapshotMemory && kvSnapshotMemory.expiresAt > Date.now()) {
+        return Promise.resolve({ snapshot: kvSnapshotMemory.snapshot, source: 'MEMORY' });
+    }
+    if (!kvSnapshotRead) {
+        const pending = (async () => {
+            try {
+                const value = await env.FLEET_DIRECTORY.get(SNAPSHOT_KEY);
+                if (!value) return null;
+                const snapshot = JSON.parse(value);
+                if (!isValidSnapshot(snapshot)) return null;
+                kvSnapshotMemory = { snapshot, expiresAt: Date.now() + EDGE_CACHE_TTL * 1000 };
+                return { snapshot, source: 'KV' };
+            } catch {
+                return null;
+            }
+        })();
+        kvSnapshotRead = pending;
+        pending.finally(() => {
+            if (kvSnapshotRead === pending) kvSnapshotRead = null;
+        }).catch(() => {});
+    }
+    return kvSnapshotRead;
+}
+
+function scheduleFleetCache(context, key, snapshot, ttl) {
+    try {
+        if (!globalThis.caches?.default) return;
+        const response = jsonResponse(snapshot, 200, {
+            'Cache-Control': `public, max-age=${ttl}`,
+            'Access-Control-Allow-Origin': ALLOWED_ORIGIN,
+        });
+        const write = caches.default.put(key, response).catch(() => {});
+        if (typeof context?.waitUntil === 'function') context.waitUntil(write);
+        else void write;
+    } catch {
+        // The response and KV snapshot remain usable if edge caching is unavailable.
+    }
+}
+
+function snapshotResponse(snapshot, cacheState, stale = false) {
+    return jsonResponse(snapshot, 200, {
+        'Vary': 'Origin',
+        'Access-Control-Allow-Origin': ALLOWED_ORIGIN,
+        'Access-Control-Expose-Headers': 'X-Fleet-Cache, X-Data-Stale',
+        'X-Fleet-Cache': cacheState,
+        ...(stale ? {
+            'Cache-Control': 'public, max-age=60',
+            'X-Data-Stale': '1',
+        } : {}),
+    });
+}
+
+export async function handleRequest(request, env, context) {
     const url = new URL(request.url);
     if (url.pathname.replace(/\/+$/, '') !== '/api/fleets') return jsonResponse({ error: 'Not found' }, 404);
 
@@ -276,15 +352,29 @@ export async function handleRequest(request, env) {
     }
     if (request.method !== 'GET') return jsonResponse({ error: 'Method not allowed' }, 405, { Allow: 'GET, OPTIONS' });
     if (url.search) return jsonResponse({ error: 'Query parameters are not supported' }, 400);
-    if (!env?.FLEET_DIRECTORY) return jsonResponse({ error: 'Fleet snapshot is not configured' }, 503, { 'Cache-Control': 'no-store' });
 
-    const value = await env.FLEET_DIRECTORY.get(SNAPSHOT_KEY);
-    if (!value) return jsonResponse({ error: 'Fleet snapshot is not initialized' }, 503, { 'Cache-Control': 'no-store' });
-    let snapshot;
-    try { snapshot = JSON.parse(value); }
-    catch { return jsonResponse({ error: 'Fleet snapshot is invalid' }, 503, { 'Cache-Control': 'no-store' }); }
-    if (!isValidSnapshot(snapshot)) return jsonResponse({ error: 'Fleet snapshot failed validation' }, 503, { 'Cache-Control': 'no-store' });
-    return jsonResponse(snapshot, 200, { 'Vary': 'Origin', 'Access-Control-Allow-Origin': ALLOWED_ORIGIN });
+    const freshKey = fleetCacheKey(url.origin, EDGE_CACHE_PATH);
+    const staleKey = fleetCacheKey(url.origin, EDGE_STALE_CACHE_PATH);
+    const freshSnapshot = await readFleetCache(freshKey);
+    if (freshSnapshot) return snapshotResponse(freshSnapshot, 'HIT');
+
+    const cachedSnapshot = await readSnapshotFromKv(env);
+
+    if (cachedSnapshot) {
+        if (cachedSnapshot.source === 'KV') {
+            scheduleFleetCache(context, freshKey, cachedSnapshot.snapshot, EDGE_CACHE_TTL);
+            scheduleFleetCache(context, staleKey, cachedSnapshot.snapshot, EDGE_STALE_TTL);
+        }
+        return snapshotResponse(cachedSnapshot.snapshot, cachedSnapshot.source);
+    }
+
+    const staleSnapshot = await readFleetCache(staleKey);
+    if (staleSnapshot) return snapshotResponse(staleSnapshot, 'STALE', true);
+
+    const message = env?.FLEET_DIRECTORY
+        ? 'Fleet snapshot is unavailable or invalid'
+        : 'Fleet snapshot is not configured';
+    return jsonResponse({ error: message }, 503, { 'Cache-Control': 'no-store' });
 }
 
 export default {
@@ -292,6 +382,7 @@ export default {
     async scheduled(_controller, env) {
         try {
             const snapshot = await refreshSnapshot(env);
+            kvSnapshotMemory = { snapshot, expiresAt: Date.now() + EDGE_CACHE_TTL * 1000 };
             console.log(`已更新 RSI 中文舰队前 ${snapshot.orgs.length} 名快照`);
         } catch (error) {
             // Deliberately leave the last valid KV value untouched on any upstream or parse failure.

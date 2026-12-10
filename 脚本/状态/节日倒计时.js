@@ -6,7 +6,14 @@
         if (!el) return;
         try {
             let data = null;
-            try { const r = await fetch('/api/festivals'); if (r.ok) data = await r.json(); } catch(e) {}
+            let dataIsStale = false;
+            try {
+                const r = await fetch('/api/festivals');
+                if (r.ok) {
+                    dataIsStale = r.headers.get('X-Data-Stale') === '1';
+                    data = await r.json();
+                }
+            } catch(e) {}
             if (!data?.data?.length) { el.innerHTML = '🎉 暂无数据'; return; }
             const now = new Date();
             const festivalMap = {
@@ -35,6 +42,7 @@
             el.innerHTML = '🎉 ' + t.n + ': ' + (t.d <= 0 ? '今日' : t.d + '天');
             let tip = '';
             for (const item of all) { const s = item.d <= 0 ? '今日' : item.d + '天'; tip += item.n + (item.p ? '*' : '') + ': ' + s + '\n'; }
+            if (dataIsStale) tip = '数据源暂不可用，以下为缓存数据。\n' + tip;
             el.setAttribute('data-tip', tip.trim());
         } catch(e) { console.error(e); }
     }
