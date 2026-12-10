@@ -1,0 +1,46 @@
+name: 每日同步任务融合目录
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 0 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  update-mission-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出项目
+        uses: actions/checkout@v4
+      - name: 准备 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 恢复 INI 与 API 上次成功数据
+        uses: actions/cache@v4
+        with:
+          path: |
+            _本地化源/global.ini
+            _本地化源/来源状态.json
+            _本地化源/任务API缓存.json
+          key: sc-mission-source-${{ github.run_id }}
+          restore-keys: sc-mission-source-
+      - name: 下载并融合 INI 与任务 API
+        run: node '脚本/数据/同步INI任务目录.mjs'
+      - name: 发布融合目录到 R2
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          MISSION_CATALOG_BUCKET: ${{ secrets.MISSION_CATALOG_BUCKET }}
+        run: |
+          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$MISSION_CATALOG_BUCKET" ]; then
+            echo '缺少 Cloudflare R2 配置。请设置 CLOUDFLARE_ACCOUNT_ID、CLOUDFLARE_API_TOKEN、MISSION_CATALOG_BUCKET。' >&2
+            exit 1
+          fi
+          npx --yes wrangler@4 r2 object put "$MISSION_CATALOG_BUCKET/mission-catalog/v3.json" \
+            --file='脚本/数据/任务目录.json' \
+            --content-type='application/json; charset=utf-8' \
+            --cache-control='public, max-age=54000, s-maxage=21600' \
+            --remote

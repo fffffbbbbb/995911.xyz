@@ -52,7 +52,7 @@
       }
     }
     </script>
-    <link rel="stylesheet" href="/样式/全站样式.css?v=4b362bf-105">
+    <link rel="stylesheet" href="/样式/全站样式.css?v=mission-hide-incomplete-1">
 </head>
 <body>
     <h1 class="sr-only">星际公民中文教学站</h1>
@@ -145,6 +145,16 @@
                 </div>
                 <div class="tool-arrow">&#8250;</div>
             </div>
+            <div class="tool-item" data-tool="missions">
+                <div class="tool-icon">
+                    <svg viewBox="0 0 24 24"><path d="M8 5h12M8 12h12M8 19h12"/><path d="m3 5 1.2 1.2L6.5 4M3 12l1.2 1.2L6.5 11M3 19l1.2 1.2L6.5 18"/></svg>
+                </div>
+                <div>
+                    <div class="tool-name">任务查询</div>
+                    <div class="tool-desc">查询任务信息</div>
+                </div>
+                <div class="tool-arrow">&#8250;</div>
+            </div>
             <div class="tool-item" data-tool="errors">
                 <div class="tool-icon">
                     <svg viewBox="0 0 24 24"><path d="M12 3 2.8 19a1.2 1.2 0 0 0 1 1.8h16.4a1.2 1.2 0 0 0 1-1.8L12 3z"/><path d="M12 9v5M12 17h.01"/></svg>
@@ -222,6 +232,11 @@
                         <div class="mt-info"><div class="mt-name">玩家查询</div><div class="mt-desc">输入 Handle 查询 RSI 公民档案信息</div></div>
                         <div class="mt-arrow">&#8250;</div>
                     </div>
+                    <div class="modal-tool-item" data-tool="missions">
+                        <div class="mt-icon"><svg viewBox="0 0 24 24"><path d="M8 5h12M8 12h12M8 19h12"/><path d="m3 5 1.2 1.2L6.5 4M3 12l1.2 1.2L6.5 11M3 19l1.2 1.2L6.5 18"/></svg></div>
+                        <div class="mt-info"><div class="mt-name">任务查询</div><div class="mt-desc">按中文名称、任务说明和类型查找</div></div>
+                        <div class="mt-arrow">&#8250;</div>
+                    </div>
                     <div class="modal-tool-item" data-tool="errors">
                         <div class="mt-icon"><svg viewBox="0 0 24 24"><path d="M12 3 2.8 19a1.2 1.2 0 0 0 1 1.8h16.4a1.2 1.2 0 0 0 1-1.8L12 3z"/><path d="M12 9v5M12 17h.01"/></svg></div>
                         <div class="mt-info"><div class="mt-name">常见错误码</div><div class="mt-desc">查看报错示意与排查步骤</div></div>
@@ -272,6 +287,6 @@
     <div id="floating-tip"></div>
 
     <!-- 页面模块入口；其他功能由启动模块按依赖关系导入。 -->
-    <script type="module" src="/脚本/页面/启动.js?v=4b362bf-106"></script>
+    <script type="module" src="/脚本/页面/启动.js?v=mission-hide-incomplete-1"></script>
 </body>
 </html>

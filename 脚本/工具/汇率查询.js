@@ -4,7 +4,7 @@ const exchangeCurrencies = ['美元','欧元','日元','港币','英镑','澳大
 
     // ===== 公民查询解析 & 渲染 =====
 
-function showExchangeRates(rates, resultEl) {
+function showExchangeRates(rates, resultEl, isStale = false) {
         const ccyList = Object.keys(rates);
         if (!ccyList.length) {
             resultEl.innerHTML = '<span class="error-msg">未获取到汇率数据</span>';
@@ -28,12 +28,11 @@ function showExchangeRates(rates, resultEl) {
         }
         html += '</select>';
         html += '<span id="er-result">= ' + (rates[firstCcy].buy/100).toFixed(4) + ' 人民币</span>';
-        html += '</div><div class="er-note">按现汇买入价计算，仅供参考</div>';
+        html += '</div><div class="er-note">按现汇买入价计算，仅供参考' + (isStale ? '；上游暂时不可用，当前显示缓存数据' : '') + '</div>';
         html += '<div class="er-source">数据来源: 中国银行</div></div>';
-        html += '<div style="text-align:center;margin-top:12px;"><button class="tool-refresh-btn" id="exchange-rate-refresh">🔄 刷新</button></div></div>';
+        html += '</div>';
         resultEl.innerHTML = html;
         resultEl.className = '';
-        resultEl.querySelector('#exchange-rate-refresh')?.addEventListener('click', () => refreshExchangeRates(resultEl));
 
         const amt = document.getElementById('er-amount');
         const sel = document.getElementById('er-currency');
@@ -72,6 +71,7 @@ async function refreshExchangeRates(container) {
         if (location.protocol === 'file:') throw new Error('请部署后使用');
         const response = await fetchWithTimeout('/api/boc-rates', {}, 20000);
         if (!response.ok) throw new Error('无法获取汇率数据');
+        const isStale = response.headers.get('X-Data-Stale') === '1';
         const rawHtml = await response.text();
         const rates = {};
         for (const currency of exchangeCurrencies) {
@@ -81,7 +81,7 @@ async function refreshExchangeRates(container) {
             const buy = rawHtml.match(buyRegex);
             if (sell && buy) rates[currency] = { buy: parseFloat(buy[1]), sell: parseFloat(sell[2]) };
         }
-        showExchangeRates(rates, container);
+        showExchangeRates(rates, container, isStale);
     } catch (error) {
         setToolMessage(container, 'tool-error', '[错误] ' + error.message);
     }

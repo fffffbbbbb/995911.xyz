@@ -80,7 +80,7 @@ async function getSnapshot() {
             if (!response.ok) throw new Error(`舰队目录接口返回 ${response.status}`);
             const snapshot = await response.json();
             if (!validateSnapshot(snapshot)) throw new Error('舰队目录接口数据格式不正确');
-            return { snapshot, fromCache: false };
+            return { snapshot, fromCache: response.headers.get('X-Data-Stale') === '1' };
         } finally {
             clearTimeout(timeout);
         }

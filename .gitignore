@@ -1,1 +1,7 @@
 .wrangler/
+_本地化源/global.ini
+_本地化源/游戏汉化词库索引.json
+_本地化源/任务API缓存.json
+_本地化源/来源状态.json
+_本地化源/翻译缓存.json
+_本地化源/翻译用量.json

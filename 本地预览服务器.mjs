@@ -26,14 +26,30 @@ function serveFile(res, filePath) {
 }
 
 function proxyGet(url, res, contentType) {
-  https.get(url, (proxyRes) => {
-    let data = '';
-    proxyRes.on('data', chunk => data += chunk);
-    proxyRes.on('end', () => {
-      res.writeHead(proxyRes.statusCode, { 'Content-Type': contentType || 'application/json', 'Access-Control-Allow-Origin': '*' });
-      res.end(data);
+  const request = https.get(url, (proxyRes) => {
+    const chunks = [];
+    let totalBytes = 0;
+    proxyRes.on('data', chunk => {
+      totalBytes += chunk.byteLength;
+      if (totalBytes > 1_500_000) {
+        request.destroy(new Error('Upstream response too large'));
+        return;
+      }
+      chunks.push(chunk);
     });
-  }).on('error', e => { res.writeHead(500); res.end(JSON.stringify({ error: e.message })); });
+    proxyRes.on('end', () => {
+      clearTimeout(timeout);
+      res.writeHead(proxyRes.statusCode, { 'Content-Type': contentType || 'application/json', 'Access-Control-Allow-Origin': '*' });
+      res.end(Buffer.concat(chunks));
+    });
+  });
+  const timeout = setTimeout(() => request.destroy(new Error('Upstream request timed out')), 8000);
+  request.on('error', error => {
+    clearTimeout(timeout);
+    if (res.headersSent) { res.destroy(); return; }
+    res.writeHead(502, { 'Content-Type': 'application/json; charset=utf-8' });
+    res.end(JSON.stringify({ error: error.message }));
+  });
 }
 
 function proxyPost(host, pathname, body, headers, res) {
@@ -58,6 +74,12 @@ http.createServer((req, res) => {
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
   if (req.method === 'OPTIONS') { res.writeHead(204); res.end(); return; }
 
+  if (url.pathname === '/__preview-health') {
+    res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+    res.end(JSON.stringify({ version: 3, missionCatalog: true }));
+    return;
+  }
+
   if (url.pathname === '/api/server-status') {
     return proxyGet('https://status.robertsspaceindustries.com/index.json', res);
   }
@@ -77,6 +99,10 @@ http.createServer((req, res) => {
 
   if (url.pathname === '/api/fleets') {
     return serveFile(res, path.join(__dirname, '脚本', '数据', '舰队目录.json'));
+  }
+
+  if (url.pathname === '/api/missions/catalog') {
+    return serveFile(res, path.join(__dirname, '脚本', '数据', '任务目录.json'));
   }
 
   if (url.pathname === '/api/wbccu') {

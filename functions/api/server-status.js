@@ -1,31 +1,28 @@
-// Cloudflare Pages Function — RSI 服务器状态代理
-// 访问: /api/server-status (GET)
+// RSI 服务器状态：2 分钟边缘缓存；短暂故障时最多回退 1 小时。
+import { fetchWithTimeout } from './_请求工具.js';
+import { serveCachedUpstream } from './_边缘缓存.js';
 
-import { fetchWithTimeout, jsonError } from './_请求工具.js';
-
-export async function onRequest() {
+async function isValidStatus(response) {
   try {
-    const response = await fetchWithTimeout('https://status.robertsspaceindustries.com/index.json', {
-      headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json' },
-    }, { timeoutMs: 8000, maxBytes: 500_000 });
-    if (!response.ok) return jsonError('RSI 服务器状态暂时不可用', 502);
-
-    let payload;
-    try { payload = await response.json(); } catch (error) {
-      return jsonError('RSI 服务器状态响应格式异常', 502);
-    }
-    const hasValidSystem = Array.isArray(payload?.systems) && payload.systems.some((system) =>
+    const payload = await response.json();
+    return Array.isArray(payload?.systems) && payload.systems.some((system) =>
       system && typeof system.name === 'string' && typeof system.status === 'string'
     );
-    if (!hasValidSystem) return jsonError('RSI 服务器状态响应格式异常', 502);
-
-    return new Response(JSON.stringify(payload), {
-      headers: {
-        'Content-Type': 'application/json; charset=utf-8',
-        'Cache-Control': 'public, max-age=120',
-      },
-    });
   } catch (error) {
-    return jsonError('RSI 服务器状态请求超时或暂时不可用', 502);
+    return false;
   }
+}
+
+export function onRequest(context) {
+  return serveCachedUpstream(context, {
+    name: 'rsi-server-status-v1',
+    freshTtl: 120,
+    staleTtl: 3600,
+    clientTtl: 60,
+    failMessage: 'RSI 服务器状态暂时不可用',
+    validate: isValidStatus,
+    loader: () => fetchWithTimeout('https://status.robertsspaceindustries.com/index.json', {
+      headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json' },
+    }, { timeoutMs: 8000, maxBytes: 500_000 }),
+  });
 }

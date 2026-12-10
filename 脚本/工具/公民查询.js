@@ -49,7 +49,7 @@ export function openCitizenTool(container) {
                 throw new Error(error.error || ('请求失败: ' + response.status));
             }
             const html = await response.text();
-            renderCitizenCard(parseCitizenHtml(html, handle), result);
+            renderCitizenCard(parseCitizenHtml(html, handle), result, response.headers.get('X-Data-Stale') === '1');
         } catch (error) {
             setToolMessage(result, 'tool-error', '[错误] ' + error.message);
         }
@@ -175,7 +175,7 @@ export function openCitizenTool(container) {
         return data;
     }
 
-    function renderCitizenCard(data, container) {
+    function renderCitizenCard(data, container, isStale = false) {
         const rankColors = {
             'Grand Admiral':'#FFD700', 'Admiral':'#FF6B35', 'Vice Admiral':'#FF6B35',
             'Rear Admiral':'#FF6B35', 'Commodore':'#0088CC',
@@ -214,7 +214,8 @@ export function openCitizenTool(container) {
 
         container.className = '';
         var cardId = 'holo-card-' + Date.now();
-        container.innerHTML = '<div id="' + cardId + '" class="holo-card card-3d" style="perspective:800px;background:linear-gradient(145deg,rgba(10,14,26,0.85),rgba(15,21,40,0.9));border:1px solid rgba(0,212,255,0.15);border-radius:18px;padding:0;margin-top:12px;box-shadow:0 0 30px rgba(0,212,255,0.04),inset 0 0 30px rgba(0,212,255,0.02);">'
+        container.innerHTML = (isStale ? '<div role="status" style="margin:10px 0;padding:10px 14px;border-left:3px solid #f0ad4e;background:rgba(240,173,78,0.08);color:#ffd58a;">RSI 接口暂时不可用，当前显示缓存档案。</div>' : '')
+            + '<div id="' + cardId + '" class="holo-card card-3d" style="perspective:800px;background:linear-gradient(145deg,rgba(10,14,26,0.85),rgba(15,21,40,0.9));border:1px solid rgba(0,212,255,0.15);border-radius:18px;padding:0;margin-top:12px;box-shadow:0 0 30px rgba(0,212,255,0.04),inset 0 0 30px rgba(0,212,255,0.02);">'
             // 四角装饰
             + '<div class="holo-corner" style="top:6px;left:6px;border-top:2px solid rgba(0,212,255,0.2);border-left:2px solid rgba(0,212,255,0.2);border-radius:4px 0 0 0;"></div>'
             + '<div class="holo-corner" style="top:6px;right:6px;border-top:2px solid rgba(0,212,255,0.2);border-right:2px solid rgba(0,212,255,0.2);border-radius:0 4px 0 0;"></div>'

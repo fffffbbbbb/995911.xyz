@@ -16,6 +16,7 @@ function getStatusLabel(status) {
             if (location.protocol === 'file:') throw new Error('请部署后使用');
             const response = await fetchWithTimeout('/api/server-status', {}, 8000);
             if (!response.ok) throw new Error('获取失败');
+            const dataIsStale = response.headers.get('X-Data-Stale') === '1';
             const data = await response.json();
             const systems = data.systems || [];
 
@@ -48,7 +49,7 @@ function getStatusLabel(status) {
                 // Restore tooltip: set data-tooltip on the indicator's parent status item
                 const label = getStatusLabel(sys.status);
                 const statusItem = el.closest('.ss-status-item') || el.parentElement;
-                statusItem.setAttribute('data-tooltip', sys.name + ': ' + label);
+                statusItem.setAttribute('data-tooltip', sys.name + ': ' + label + (dataIsStale ? '（缓存数据）' : ''));
             });
         } catch (error) {
             console.error('Server status error:', error);
