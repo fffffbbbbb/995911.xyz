@@ -4,6 +4,7 @@ const QQ_GROUP_URL = 'https://qm.qq.com/q/WAH28EGcEK';
 const QR_IMAGE_URL = encodeURI('/图片/舰队/讨口子神教群邀请.svg');
 const FEATURED_ORG_ID = '517';
 const PAGE_SIZE = 8;
+let snapshotRequest;
 
 function makeElement(tag, className, text) {
     const node = document.createElement(tag);
@@ -73,7 +74,7 @@ async function getSnapshot() {
         try {
             const response = await fetch('/api/fleets', {
                 headers: { Accept: 'application/json' },
-                cache: 'no-store',
+                cache: 'default',
                 signal: controller.signal,
             });
             if (!response.ok) throw new Error(`舰队目录接口返回 ${response.status}`);
@@ -92,6 +93,11 @@ async function getSnapshot() {
     } catch (error) {
         throw new Error(`${apiError?.message || '在线目录暂不可用'}；${error.message}`);
     }
+}
+
+function getSnapshotOnce() {
+    if (!snapshotRequest) snapshotRequest = getSnapshot();
+    return snapshotRequest;
 }
 
 function createFeaturedCard() {
@@ -295,13 +301,22 @@ export function mountFleetDirectory(host) {
     shell.appendChild(makeElement('p', 'fleet-source-note', ''));
     host.replaceChildren(shell);
 
-    getSnapshot()
-        .then(({ snapshot, fromCache }) => renderDirectory(host, snapshot, fromCache))
-        .catch((error) => {
-            const status = shell.querySelector('.fleet-directory-status');
-            status.textContent = '舰队目录暂时无法载入';
-            status.classList.add('is-stale');
-            const message = makeElement('p', 'fleet-empty-state', `请稍后刷新，或直接打开 RSI 官方组织列表。(${error.message})`);
-            grid.replaceChildren(message);
-        });
+    const loadDirectory = () => {
+        getSnapshotOnce()
+            .then(({ snapshot, fromCache }) => renderDirectory(host, snapshot, fromCache))
+            .catch((error) => {
+                const status = shell.querySelector('.fleet-directory-status');
+                status.textContent = '舰队目录暂时无法载入';
+                status.classList.add('is-stale');
+                const message = makeElement('p', 'fleet-empty-state', `请稍后刷新，或直接打开 RSI 官方组织列表。(${error.message})`);
+                grid.replaceChildren(message);
+            });
+    };
+
+    const loadOnFleetSelection = (event) => {
+        if (event.detail?.taskId !== '舰队') return;
+        window.removeEventListener('tutorial-task-selected', loadOnFleetSelection);
+        loadDirectory();
+    };
+    window.addEventListener('tutorial-task-selected', loadOnFleetSelection);
 }
