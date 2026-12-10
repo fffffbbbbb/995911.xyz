@@ -3,7 +3,8 @@ name: 每日同步任务融合目录
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 0 * * *'
+    # GitHub Actions 使用 UTC；北京时间 04:00 对应前一日 UTC 20:00。
+    - cron: '0 20 * * *'
 
 permissions:
   contents: read
