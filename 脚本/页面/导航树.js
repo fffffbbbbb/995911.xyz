@@ -102,6 +102,7 @@ function updateTreeConnectors(container) {
                 document.querySelectorAll('.article-card').forEach(card => {
                     card.style.display = card.dataset.task === node.id ? '' : 'none';
                 });
+                window.dispatchEvent(new CustomEvent('tutorial-task-selected', { detail: { taskId: node.id } }));
                 // Scroll to this section
                 const section = document.getElementById('section-' + node.id);
                 if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });

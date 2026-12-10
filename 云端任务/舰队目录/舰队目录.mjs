@@ -14,6 +14,7 @@ function listingPageUrl(page) {
 }
 
 export const LISTING_URL = listingPageUrl(1);
+// Store the complete top-100 directory as one value so each API read uses one KV key.
 export const SNAPSHOT_KEY = 'snapshot-v1';
 const ALLOWED_ORIGIN = 'https://995911.xyz';
 const MAX_HTML_BYTES = 1_000_000;
@@ -229,7 +230,9 @@ function jsonResponse(data, status, headers = {}) {
             'Content-Type': 'application/json; charset=utf-8',
             'X-Content-Type-Options': 'nosniff',
             'Vary': 'Origin',
-            'Cache-Control': 'public, max-age=300, s-maxage=1800, stale-while-revalidate=86400',
+            'Cache-Control': status >= 400
+                ? 'no-store'
+                : 'public, max-age=300, s-maxage=1800, stale-while-revalidate=86400',
             ...headers,
         },
     });
@@ -238,6 +241,23 @@ function jsonResponse(data, status, headers = {}) {
 export async function handleRequest(request, env) {
     const url = new URL(request.url);
     if (url.pathname.replace(/\/+$/, '') !== '/api/fleets') return jsonResponse({ error: 'Not found' }, 404);
+
+    if (!env?.FLEET_API_LIMITER) {
+        return jsonResponse({ error: 'Fleet rate limiter is not configured' }, 503, { 'Cache-Control': 'no-store' });
+    }
+    const clientIp = request.headers.get('CF-Connecting-IP') || 'unknown';
+    const { success } = await env.FLEET_API_LIMITER.limit({ key: clientIp });
+    if (!success) {
+        const rateLimitHeaders = {
+            'Cache-Control': 'no-store',
+            'Retry-After': '60',
+        };
+        if (request.headers.get('Origin') === ALLOWED_ORIGIN) {
+            rateLimitHeaders['Access-Control-Allow-Origin'] = ALLOWED_ORIGIN;
+        }
+        return jsonResponse({ error: '请求过于频繁，请一分钟后再试' }, 429, rateLimitHeaders);
+    }
+
     const origin = request.headers.get('Origin');
     if (origin && origin !== ALLOWED_ORIGIN) return jsonResponse({ error: 'Origin not allowed' }, 403);
     if (request.method === 'OPTIONS') {
@@ -250,10 +270,12 @@ export async function handleRequest(request, env) {
                 'Access-Control-Max-Age': '600',
                 'Vary': 'Origin',
                 'X-Content-Type-Options': 'nosniff',
+                'Cache-Control': 'public, max-age=600, s-maxage=600',
             },
         });
     }
     if (request.method !== 'GET') return jsonResponse({ error: 'Method not allowed' }, 405, { Allow: 'GET, OPTIONS' });
+    if (url.search) return jsonResponse({ error: 'Query parameters are not supported' }, 400);
     if (!env?.FLEET_DIRECTORY) return jsonResponse({ error: 'Fleet snapshot is not configured' }, 503, { 'Cache-Control': 'no-store' });
 
     const value = await env.FLEET_DIRECTORY.get(SNAPSHOT_KEY);

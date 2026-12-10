@@ -2,6 +2,19 @@
   "name": "995911-fleet-directory",
   "main": "舰队目录.mjs",
   "compatibility_date": "2026-12-09",
+  "cache": {
+    "enabled": true
+  },
+  "ratelimits": [
+    {
+      "name": "FLEET_API_LIMITER",
+      "namespace_id": "9959111001",
+      "simple": {
+        "limit": 60,
+        "period": 60
+      }
+    }
+  ],
   "workers_dev": false,
   "routes": [
     {
