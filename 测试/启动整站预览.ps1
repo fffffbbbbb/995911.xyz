@@ -10,7 +10,7 @@ function Test-ProjectPreview {
         $response = Invoke-WebRequest -Uri $previewUrl -UseBasicParsing -TimeoutSec 2
         if ($response.StatusCode -ne 200 -or -not $response.Content.Contains('id="project-preview"')) { return $false }
         $health = Invoke-RestMethod -Uri $healthUrl -TimeoutSec 2
-        return ($health.version -eq 5)
+        return ($health.version -eq 7)
     }
     catch {
         return $false
