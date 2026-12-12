@@ -1,5 +1,4 @@
 const PAGE_SIZE = 30;
-const UPSTREAM_PAGE_SIZE = 30;
 const SUPPORTED_SNAPSHOT_PAGE_SIZES = new Set([30, 200]);
 const NO_DATA = '无';
 const SNAPSHOT_MANIFEST_TTL = 5 * 60 * 1000;
@@ -7,8 +6,8 @@ const SEARCH_PAGE_CONCURRENCY = 4;
 const LOCAL_PREVIEW = ['localhost', '127.0.0.1'].includes(location.hostname);
 const SNAPSHOT_BASE_URL = LOCAL_PREVIEW
   ? `${location.origin}/api/preview/missions/v1`
-  : 'https://data.995911.xyz/missions/v1';
-const SNAPSHOT_SOURCE_LABEL = LOCAL_PREVIEW ? '本地预览服务' : 'Cloudflare R2/CDN';
+  : `${location.origin}/missions/v1`;
+const SNAPSHOT_SOURCE_LABEL = LOCAL_PREVIEW ? '本地预览服务' : 'Cloudflare KV/边缘缓存';
 const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json';
 const RUN_STYLE_ID = 'mission-tool-styles';
 let glossaryPromise;
@@ -966,7 +965,7 @@ export async function openMissionTool(container) {
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
-      <p class="mission-credit">任务数据与英文描述来自非官方社区项目 <a href="https://api.star-citizen.wiki/developers" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API</a>，由服务器每日更新至 Cloudflare R2；浏览器直接读取 CDN 快照，不会逐次请求任务 API。页面不连接游戏账号，也不会接取任务。</p>
+      <p class="mission-credit">任务数据与英文描述来自非官方社区项目 <a href="https://api.star-citizen.wiki/developers" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API</a>，由服务器每日更新至 Cloudflare KV；网页通过边缘缓存读取快照，不会逐次请求任务 API。页面不连接游戏账号，也不会接取任务。</p>
     </section>`;
 
   const form = container.querySelector('.mission-search');

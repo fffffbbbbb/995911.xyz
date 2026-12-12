@@ -1,14 +1,13 @@
 const UPSTREAM = 'https://api.star-citizen.wiki/api/missions';
-const UPSTREAM_PAGE_SIZE = 30;
-const MAX_MISSIONS = 3600;
+const UPSTREAM_PAGE_SIZE = 200;
+const MAX_MISSIONS = 5000;
 const MAX_PAGE_COUNT = Math.ceil(MAX_MISSIONS / UPSTREAM_PAGE_SIZE);
-const PAGES_PER_RUN = 40;
-const MAX_BATCHES = 3;
+const PAGES_PER_RUN = 10;
 const MAX_PAGE_BYTES = 3_000_000;
 const SNAPSHOT_PREFIX = 'missions/v1/snapshots';
 const LATEST_KEY = 'missions/v1/latest.json';
 const STAGING_KEY = 'missions/v1/staging/latest.json';
-const KEEP_SNAPSHOTS = 2;
+const SNAPSHOT_TTL_SECONDS = 30 * 24 * 60 * 60;
 
 function upstreamUrl(page) {
   const url = new URL(UPSTREAM);
@@ -27,23 +26,23 @@ function snapshotIdFrom(date) {
   return snapshotDateFrom(date).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
 }
 
-function readPageMetadata(payload, expectedPage = 1) {
-  if (!payload || !Array.isArray(payload.data) || !payload.meta
-      || !Number.isInteger(payload.meta.total) || payload.meta.total < 1
-      || !Number.isInteger(payload.meta.last_page) || payload.meta.last_page < 1
-      || payload.meta.current_page !== expectedPage
-      || payload.meta.per_page !== UPSTREAM_PAGE_SIZE
+function validatePage(payload, expectedPage, expectedMetadata = null) {
+  const meta = payload?.meta;
+  if (!payload || !Array.isArray(payload.data) || !meta
+      || !Number.isInteger(meta.total) || meta.total < 1 || meta.total > MAX_MISSIONS
+      || !Number.isInteger(meta.last_page) || meta.last_page < 1 || meta.last_page > MAX_PAGE_COUNT
+      || meta.current_page !== expectedPage || meta.per_page !== UPSTREAM_PAGE_SIZE
+      || meta.last_page !== Math.ceil(meta.total / UPSTREAM_PAGE_SIZE)
       || payload.data.length > UPSTREAM_PAGE_SIZE
       || !payload.data.every((mission) => mission && typeof mission.uuid === 'string'
         && typeof mission.title === 'string' && mission.title.length <= 300)) {
-    throw new Error('任务 API 首页结构不符合预期');
+    throw new Error(`任务 API 第 ${expectedPage} 页结构不符合预期`);
   }
-  if (payload.meta.total > MAX_MISSIONS
-      || payload.meta.last_page > MAX_PAGE_COUNT
-      || payload.meta.last_page !== Math.ceil(payload.meta.total / UPSTREAM_PAGE_SIZE)) {
-    throw new Error('任务 API 分页总数不符合预期');
+  if (expectedMetadata && (meta.total !== expectedMetadata.total
+      || meta.last_page !== expectedMetadata.pageCount)) {
+    throw new Error(`任务 API 第 ${expectedPage} 页分页信息发生变化`);
   }
-  return { total: payload.meta.total, pageCount: payload.meta.last_page };
+  return { total: meta.total, pageCount: meta.last_page };
 }
 
 async function fetchUpstreamPage(page) {
@@ -66,117 +65,34 @@ async function fetchUpstreamPage(page) {
   if (Number.isFinite(contentLength) && contentLength > MAX_PAGE_BYTES) {
     throw new Error(`任务 API 第 ${page} 页超过大小上限`);
   }
-  return response;
+  const raw = await response.text();
+  if (new TextEncoder().encode(raw).byteLength > MAX_PAGE_BYTES) {
+    throw new Error(`任务 API 第 ${page} 页超过大小上限`);
+  }
+  let payload;
+  try { payload = JSON.parse(raw); } catch { throw new Error(`任务 API 第 ${page} 页不是有效 JSON`); }
+  return { raw, payload };
 }
 
-async function inspectPageStart(response, page) {
-  if (!response.body) throw new Error(`任务 API 第 ${page} 页没有响应内容`);
-  const reader = response.clone().body.getReader();
-  const chunks = [];
-  let total = 0;
-  try {
-    while (total < 4096) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      chunks.push(value);
-      total += value.byteLength;
-    }
-  } finally {
-    try { await reader.cancel(); } catch {}
-    try { reader.releaseLock(); } catch {}
-  }
-  const prefixBytes = new Uint8Array(total);
-  let offset = 0;
-  for (const chunk of chunks) {
-    const length = Math.min(chunk.byteLength, total - offset);
-    prefixBytes.set(chunk.subarray(0, length), offset);
-    offset += length;
-  }
-  const prefix = new TextDecoder().decode(prefixBytes).trimStart();
-  if (!prefix.startsWith('{') || !/"data"\s*:\s*\[/.test(prefix)
-      || !/"uuid"\s*:\s*"/.test(prefix) || !/"title"\s*:\s*"/.test(prefix)) {
-    throw new Error(`任务 API 第 ${page} 页 JSON 内容不符合预期`);
-  }
-}
-
-function limitStream(source, maxBytes, page) {
-  const reader = source.getReader();
-  let total = 0;
-  return new ReadableStream({
-    async pull(controller) {
-      try {
-        const { done, value } = await reader.read();
-        if (done) {
-          controller.close();
-          reader.releaseLock();
-          return;
-        }
-        total += value.byteLength;
-        if (total > maxBytes) {
-          await reader.cancel();
-          controller.error(new Error(`任务 API 第 ${page} 页超过大小上限`));
-          return;
-        }
-        controller.enqueue(value);
-      } catch (error) {
-        controller.error(error);
-      }
-    },
-    async cancel(reason) {
-      try { await reader.cancel(reason); } catch {}
-    },
-  });
-}
-
-async function storePage(bucket, snapshotId, page, pageCount, total, response) {
+async function storePage(kv, snapshotId, page, pageCount, total, raw) {
   const key = `${SNAPSHOT_PREFIX}/${snapshotId}/page-${page}.json`;
-  await bucket.put(key, limitStream(response.body, MAX_PAGE_BYTES, page), {
-    httpMetadata: {
-      contentType: 'application/json; charset=utf-8',
-      cacheControl: 'public, max-age=31536000, immutable',
-    },
-    customMetadata: {
-      snapshotId,
-      page: String(page),
-      pageCount: String(pageCount),
-      total: String(total),
-    },
+  await kv.put(key, raw, {
+    expirationTtl: SNAPSHOT_TTL_SECONDS,
+    metadata: { snapshotId, page, pageCount, total },
   });
-  return key;
 }
 
-async function cleanOldSnapshots(bucket, latestSnapshotId) {
-  const prefix = `${SNAPSHOT_PREFIX}/`;
-  const snapshots = new Map();
-  let cursor;
-  do {
-    const listing = await bucket.list({ prefix, limit: 1000, cursor });
-    for (const object of listing.objects) {
-      const match = object.key.match(/^missions\/v1\/snapshots\/([0-9]{8}T[0-9]{6}Z)\/page-[0-9]+\.json$/);
-      if (!match) continue;
-      const id = match[1];
-      if (!snapshots.has(id)) snapshots.set(id, { keys: [], pageCount: Number(object.customMetadata?.pageCount) });
-      snapshots.get(id).keys.push(object.key);
-    }
-    cursor = listing.truncated ? listing.cursor : undefined;
-  } while (cursor);
-
-  const complete = [...snapshots.entries()]
-    .filter(([, item]) => Number.isInteger(item.pageCount) && item.keys.length === item.pageCount)
-    .map(([id]) => id)
-    .sort()
-    .reverse();
-  const keep = new Set(complete.slice(0, KEEP_SNAPSHOTS));
-  keep.add(latestSnapshotId);
-  const removeKeys = [...snapshots.entries()]
-    .filter(([id]) => !keep.has(id))
-    .flatMap(([, item]) => item.keys);
-  for (let offset = 0; offset < removeKeys.length; offset += 1000) {
-    await bucket.delete(removeKeys.slice(offset, offset + 1000));
-  }
+function validManifest(manifest) {
+  return manifest && manifest.schemaVersion === 1
+    && typeof manifest.snapshotId === 'string' && /^\d{8}T\d{6}Z$/.test(manifest.snapshotId)
+    && Number.isFinite(Date.parse(manifest.updatedAt))
+    && manifest.pageSize === UPSTREAM_PAGE_SIZE
+    && Number.isInteger(manifest.pageCount) && manifest.pageCount > 0 && manifest.pageCount <= MAX_PAGE_COUNT
+    && Number.isInteger(manifest.total) && manifest.total > 0 && manifest.total <= MAX_MISSIONS
+    && manifest.pageCount === Math.ceil(manifest.total / UPSTREAM_PAGE_SIZE);
 }
 
-async function publishSnapshot(bucket, snapshotId, updatedAt, metadata) {
+async function publishSnapshot(kv, snapshotId, updatedAt, metadata) {
   const manifest = {
     schemaVersion: 1,
     snapshotId,
@@ -186,73 +102,76 @@ async function publishSnapshot(bucket, snapshotId, updatedAt, metadata) {
     total: metadata.total,
     source: UPSTREAM,
   };
-  await bucket.put(LATEST_KEY, JSON.stringify(manifest), {
-    httpMetadata: {
-      contentType: 'application/json; charset=utf-8',
-      cacheControl: 'public, max-age=300, s-maxage=300, stale-while-revalidate=3600',
-    },
+  await kv.put(LATEST_KEY, JSON.stringify(manifest), {
+    metadata: { snapshotId, pageCount: metadata.pageCount, total: metadata.total },
   });
-  try { await bucket.delete(STAGING_KEY); } catch (error) {
-    console.error('任务快照暂存索引清理失败；最新快照已发布。', error);
-  }
-  try {
-    await cleanOldSnapshots(bucket, snapshotId);
-  } catch (error) {
-    console.error('任务快照旧版本清理失败；最新快照已发布。', error);
-  }
+  await kv.delete(STAGING_KEY);
   return manifest;
 }
 
-async function refreshBatch(bucket, snapshotId, updatedAt, batchIndex) {
-  let firstPage = batchIndex * PAGES_PER_RUN + 1;
-  let metadata;
-  let batchUpdatedAt = updatedAt;
+async function refreshBatch(kv, snapshotId, updatedAt) {
+  const latest = await kv.get(LATEST_KEY, { type: 'json', cacheTtl: 60 });
+  if (validManifest(latest) && latest.snapshotId === snapshotId) {
+    return { ...latest, alreadyPublished: true };
+  }
 
-  if (batchIndex === 0) {
-    const firstResponse = await fetchUpstreamPage(1);
-    metadata = readPageMetadata(await firstResponse.clone().json(), 1);
-    await storePage(bucket, snapshotId, 1, metadata.pageCount, metadata.total, firstResponse);
-  } else {
-    const object = await bucket.get(STAGING_KEY);
-    if (!object) {
-      const latest = await bucket.get(LATEST_KEY);
-      if (latest) {
-        try {
-          const published = await latest.json();
-          if (published?.snapshotId === snapshotId) return { ...published, alreadyPublished: true };
-        } catch {}
-      }
-      return refreshBatch(bucket, snapshotId, updatedAt, 0);
-    }
-    let staging;
-    try { staging = await object.json(); } catch { throw new Error('任务快照暂存索引无法解析'); }
-    if (staging?.schemaVersion !== 1 || staging.snapshotId !== snapshotId
-        || staging.pageSize !== UPSTREAM_PAGE_SIZE
-        || !Number.isInteger(staging.completedThrough) || staging.completedThrough < PAGES_PER_RUN
-        || staging.completedThrough >= staging.pageCount || staging.completedThrough % PAGES_PER_RUN !== 0
-        || !Number.isInteger(staging.pageCount) || staging.pageCount <= PAGES_PER_RUN
-        || staging.pageCount > MAX_PAGE_COUNT || !Number.isInteger(staging.total)
-        || !Number.isFinite(Date.parse(staging.updatedAt))
-        || staging.pageCount !== Math.ceil(staging.total / UPSTREAM_PAGE_SIZE)) {
-      return refreshBatch(bucket, snapshotId, updatedAt, 0);
-    }
+  let metadata;
+  let firstPage = 1;
+  const staging = await kv.get(STAGING_KEY, { type: 'json', cacheTtl: 60 });
+  if (staging?.schemaVersion === 1 && staging.snapshotId === snapshotId
+      && staging.pageSize === UPSTREAM_PAGE_SIZE
+      && Number.isInteger(staging.completedThrough) && staging.completedThrough > 0
+      && Number.isInteger(staging.pageCount) && staging.pageCount > 0 && staging.pageCount <= MAX_PAGE_COUNT
+      && Number.isInteger(staging.total) && staging.total > 0 && staging.total <= MAX_MISSIONS
+      && staging.pageCount === Math.ceil(staging.total / UPSTREAM_PAGE_SIZE)
+      && staging.completedThrough < staging.pageCount) {
     metadata = { pageCount: staging.pageCount, total: staging.total };
-    batchUpdatedAt = new Date(staging.updatedAt);
     firstPage = staging.completedThrough + 1;
   }
 
-  const lastPage = Math.min(metadata.pageCount, firstPage + PAGES_PER_RUN - 1);
-  for (let page = firstPage + (batchIndex === 0 ? 1 : 0); page <= lastPage; page += 1) {
-    const response = await fetchUpstreamPage(page);
-    await inspectPageStart(response, page);
-    await storePage(bucket, snapshotId, page, metadata.pageCount, metadata.total, response);
+  let batchUpdatedAt = updatedAt;
+  const lastPage = metadata
+    ? Math.min(metadata.pageCount, firstPage + PAGES_PER_RUN - 1)
+    : null;
+
+  if (!metadata) {
+    const first = await fetchUpstreamPage(1);
+    metadata = validatePage(first.payload, 1);
+    const initialLastPage = Math.min(metadata.pageCount, PAGES_PER_RUN);
+    await storePage(kv, snapshotId, 1, metadata.pageCount, metadata.total, first.raw);
+    for (let page = 2; page <= initialLastPage; page += 1) {
+      const result = await fetchUpstreamPage(page);
+      validatePage(result.payload, page, metadata);
+      await storePage(kv, snapshotId, page, metadata.pageCount, metadata.total, result.raw);
+    }
+    if (metadata.pageCount <= initialLastPage) {
+      return publishSnapshot(kv, snapshotId, batchUpdatedAt, metadata);
+    }
+    await kv.put(STAGING_KEY, JSON.stringify({
+      schemaVersion: 1,
+      snapshotId,
+      updatedAt: batchUpdatedAt.toISOString(),
+      pageSize: UPSTREAM_PAGE_SIZE,
+      pageCount: metadata.pageCount,
+      total: metadata.total,
+      completedThrough: initialLastPage,
+    }), { expirationTtl: 3 * 24 * 60 * 60 });
+    return { ...metadata, snapshotId, staged: true, nextPage: initialLastPage + 1 };
+  }
+
+  if (!Number.isFinite(Date.parse(staging.updatedAt))) throw new Error('任务快照暂存时间无效');
+  batchUpdatedAt = new Date(staging.updatedAt);
+  for (let page = firstPage; page <= lastPage; page += 1) {
+    const result = await fetchUpstreamPage(page);
+    validatePage(result.payload, page, metadata);
+    await storePage(kv, snapshotId, page, metadata.pageCount, metadata.total, result.raw);
   }
 
   if (metadata.pageCount <= lastPage) {
-    return publishSnapshot(bucket, snapshotId, batchUpdatedAt, metadata);
+    return publishSnapshot(kv, snapshotId, batchUpdatedAt, metadata);
   }
 
-  await bucket.put(STAGING_KEY, JSON.stringify({
+  await kv.put(STAGING_KEY, JSON.stringify({
     schemaVersion: 1,
     snapshotId,
     updatedAt: batchUpdatedAt.toISOString(),
@@ -260,41 +179,132 @@ async function refreshBatch(bucket, snapshotId, updatedAt, batchIndex) {
     pageCount: metadata.pageCount,
     total: metadata.total,
     completedThrough: lastPage,
-  }), {
-    httpMetadata: { contentType: 'application/json; charset=utf-8', cacheControl: 'no-store' },
-  });
-  return { ...metadata, snapshotId, staged: true, nextBatch: batchIndex + 1 };
+  }), { expirationTtl: 3 * 24 * 60 * 60 });
+  return { ...metadata, snapshotId, staged: true, nextPage: lastPage + 1 };
 }
 
-export async function refreshMissionSnapshot(env, scheduledTime = Date.now(), batch) {
-  const bucket = env?.MISSIONS_SNAPSHOT;
-  if (!bucket) throw new Error('缺少 MISSIONS_SNAPSHOT R2 绑定');
+export async function refreshMissionSnapshot(env, scheduledTime = Date.now()) {
+  const kv = env?.MISSIONS_SNAPSHOT;
+  if (!kv) throw new Error('缺少 MISSIONS_SNAPSHOT KV 绑定');
 
   const triggerTime = new Date(scheduledTime);
   const updatedAt = snapshotDateFrom(triggerTime);
   const snapshotId = snapshotIdFrom(triggerTime);
-  const selectedBatch = batch === undefined
-    ? (triggerTime.getUTCHours() === 16 && triggerTime.getUTCMinutes() % 5 === 0
-      ? triggerTime.getUTCMinutes() / 5 : 0)
-    : Number(batch);
-  if (!Number.isInteger(selectedBatch) || selectedBatch < 0 || selectedBatch >= MAX_BATCHES) {
-    throw new Error('任务快照刷新批次超出配置范围');
+  return refreshBatch(kv, snapshotId, updatedAt);
+}
+
+function jsonResponse(payload, cacheSeconds, extraHeaders = {}) {
+  return new Response(JSON.stringify(payload), {
+    status: 200,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Access-Control-Allow-Origin': '*',
+      'Cache-Control': `public, max-age=${cacheSeconds}, s-maxage=${cacheSeconds}`,
+      ...extraHeaders,
+    },
+  });
+}
+
+function validStoredPage(payload, page) {
+  const meta = payload?.meta;
+  return payload && Array.isArray(payload.data) && payload.data.length <= UPSTREAM_PAGE_SIZE
+    && meta?.current_page === page && meta.per_page === UPSTREAM_PAGE_SIZE
+    && Number.isInteger(meta.last_page) && meta.last_page > 0 && meta.last_page <= MAX_PAGE_COUNT
+    && Number.isInteger(meta.total) && meta.total > 0 && meta.total <= MAX_MISSIONS
+    && meta.last_page === Math.ceil(meta.total / UPSTREAM_PAGE_SIZE)
+    && payload.data.every((mission) => mission && typeof mission.uuid === 'string'
+      && typeof mission.title === 'string');
+}
+
+function cacheKey(request) {
+  const url = new URL(request.url);
+  url.search = '';
+  return new Request(url.toString(), { method: 'GET' });
+}
+
+async function serveCached(context, key, loader) {
+  const cache = globalThis.caches?.default;
+  if (cache) {
+    try {
+      const hit = await cache.match(key);
+      if (hit) return hit;
+    } catch {}
   }
-  return refreshBatch(bucket, snapshotId, updatedAt, selectedBatch);
+  const response = await loader();
+  if (cache && response.ok) {
+    const write = cache.put(key, response.clone());
+    if (typeof context?.waitUntil === 'function') context.waitUntil(write.catch(() => {}));
+    else void write.catch(() => {});
+  }
+  return response;
+}
+
+async function serveSnapshot(request, env, context) {
+  const kv = env?.MISSIONS_SNAPSHOT;
+  if (!kv) return new Response('任务快照 KV 尚未绑定。', { status: 503 });
+
+  const clientIp = request.headers.get('CF-Connecting-IP') || 'unknown';
+  if (env.MISSION_API_LIMITER) {
+    const { success } = await env.MISSION_API_LIMITER.limit({ key: clientIp });
+    if (!success) {
+      return new Response(JSON.stringify({ error: '请求过于频繁，请稍后再试。' }), {
+        status: 429,
+        headers: { 'Content-Type': 'application/json; charset=utf-8', 'Retry-After': '60', 'Cache-Control': 'no-store' },
+      });
+    }
+  }
+
+  const url = new URL(request.url);
+  if (url.search) return new Response('不支持查询参数。', { status: 400 });
+  const key = cacheKey(request);
+  if (url.pathname === '/missions/v1/latest.json') {
+    return serveCached(context, key, async () => {
+      const manifest = await kv.get(LATEST_KEY, { type: 'json', cacheTtl: 60 });
+      if (!validManifest(manifest)) {
+        return new Response(JSON.stringify({ error: '任务快照索引暂时不可用。' }), {
+          status: 503,
+          headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
+        });
+      }
+      return jsonResponse(manifest, 300);
+    });
+  }
+
+  const match = url.pathname.match(/^\/missions\/v1\/snapshots\/([0-9]{8}T[0-9]{6}Z)\/page-(\d+)\.json$/);
+  const snapshotId = match?.[1];
+  const page = Number(match?.[2]);
+  if (!match || !Number.isInteger(page) || page < 1 || page > MAX_PAGE_COUNT) {
+    return new Response('未找到该任务快照页面。', { status: 404, headers: { 'Cache-Control': 'no-store' } });
+  }
+
+  const storageKey = `${SNAPSHOT_PREFIX}/${snapshotId}/page-${page}.json`;
+  return serveCached(context, key, async () => {
+    const payload = await kv.get(storageKey, { type: 'json', cacheTtl: 3600 });
+    if (!validStoredPage(payload, page)) {
+      return new Response(JSON.stringify({ error: '任务数据页不存在或格式不正确。' }), {
+        status: 404,
+        headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
+      });
+    }
+    return jsonResponse(payload, SNAPSHOT_TTL_SECONDS, {
+      'Cache-Control': `public, max-age=${SNAPSHOT_TTL_SECONDS}, s-maxage=${SNAPSHOT_TTL_SECONDS}, immutable`,
+    });
+  });
 }
 
 export default {
-  async fetch() {
-    return new Response('Method Not Allowed', {
-      status: 405,
-      headers: { Allow: 'GET', 'Cache-Control': 'no-store' },
-    });
+  async fetch(request, env, context) {
+    if (request.method !== 'GET' && request.method !== 'HEAD') {
+      return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
+    }
+    if (request.method === 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET' } });
+    return serveSnapshot(request, env, context);
   },
   async scheduled(controller, env) {
     try {
       const manifest = await refreshMissionSnapshot(env, controller.scheduledTime);
       if (manifest.staged) {
-        console.log(`任务快照第 ${manifest.nextBatch} 批已暂存：${manifest.total} 条，${manifest.pageCount} 页，等待下一批。`);
+        console.log(`任务快照已暂存：${manifest.total} 条，${manifest.pageCount} 页，下一批从第 ${manifest.nextPage} 页开始。`);
       } else if (manifest.alreadyPublished) {
         console.log(`任务快照本日已发布：${manifest.total} 条，${manifest.pageCount} 页。`);
       } else {
