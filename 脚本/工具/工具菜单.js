@@ -1,7 +1,7 @@
 import { openCitizenTool } from './公民查询.js?v=4b362bf-108';
+import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-4';
 import { openExchangeRateTool } from './汇率查询.js?v=4b362bf-111';
 import { openWbccuTool } from './舰船升级查询.js?v=4b362bf-112';
-import { openMissionTool } from './任务查询.js?v=mission-hide-incomplete-1';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js';
 import { setToolMessage } from '../公共/接口请求.js';
@@ -11,10 +11,10 @@ const toolTitles = {
     websites: '常用网站查询',
     'merchant-reports': '交易避雷表',
     wbccu: 'WBCCU 查询',
-    missions: '任务查询',
     exchange: '汇率查询',
     invoice: '发票下载器',
     citizen: '玩家查询',
+    missions: '任务查询',
 };
 
 const invoiceContent = '<div style="text-align:center;padding:30px 16px;">'
@@ -28,6 +28,8 @@ export function initToolMenu() {
     document.querySelectorAll('#right-sidebar .tool-item, .modal-tool-list .modal-tool-item').forEach((item) => {
         item.addEventListener('click', () => {
             const tool = item.dataset.tool;
+            cancelMissionTool();
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('mission-modal');
             const body = openToolModal(toolTitles[tool] || '工具箱', '');
             if (!body) return;
 

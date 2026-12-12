@@ -1,0 +1,15 @@
+{
+  "name": "995911-mission-snapshot",
+  "main": "任务快照.mjs",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": false,
+  "r2_buckets": [
+    {
+      "binding": "MISSIONS_SNAPSHOT",
+      "bucket_name": "995911-mission-snapshots"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 16 * * *"]
+  }
+}

@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09131c">
+  <title>任务卡片 · 独立版式示例</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #09131c;
+      --panel: #122638;
+      --panel-soft: #0d1d2b;
+      --line: rgba(105, 178, 206, .2);
+      --line-bright: rgba(74, 209, 235, .46);
+      --text: #e8f1f5;
+      --muted: #9db5c1;
+      --dim: #78919d;
+      --cyan: #4bd8ef;
+      --green: #8cddb2;
+      --amber: #ffc675;
+      --red: #ff858b;
+      font-family: "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-width: 320px;
+      margin: 0;
+      padding: 34px 20px 60px;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 15% 0%, rgba(35, 106, 139, .2), transparent 38rem),
+        radial-gradient(ellipse at 90% 65%, rgba(24, 67, 98, .17), transparent 40rem),
+        var(--page);
+    }
+    .page { width: min(100%, 1020px); margin: 0 auto; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--cyan);
+      font: 700 12px/1.4 ui-monospace, Consolas, monospace;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); content: ""; box-shadow: 0 0 12px var(--cyan); }
+    h1 { margin: 10px 0 8px; font-size: clamp(25px, 4vw, 36px); letter-spacing: .01em; }
+    .intro { max-width: 780px; margin: 0 0 22px; color: var(--muted); font-size: 15px; line-height: 1.75; }
+    .task-card {
+      overflow: hidden;
+      border: 1px solid var(--line-bright);
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(20, 43, 61, .98), rgba(11, 25, 38, .98));
+      box-shadow: 0 22px 70px rgba(0, 0, 0, .32), inset 0 1px rgba(255, 255, 255, .035);
+    }
+    .card-head {
+      position: relative;
+      display: grid;
+      grid-template-columns: 64px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 17px;
+      padding: 25px 27px 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    .mark {
+      display: grid;
+      width: 62px;
+      height: 62px;
+      place-items: center;
+      border: 1px solid rgba(75, 216, 239, .32);
+      border-radius: 16px;
+      color: var(--cyan);
+      background: rgba(27, 114, 140, .15);
+    }
+    .mark svg { width: 35px; height: 35px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .title-kicker { margin-bottom: 5px; color: var(--dim); font-size: 12px; letter-spacing: .04em; }
+    .card-head h2 { margin: 0; color: #f5fbfd; font-size: clamp(21px, 3vw, 28px); line-height: 1.3; }
+    .translated-title { margin-top: 5px; color: #b9d0da; font-size: 15px; }
+    .version { align-self: start; padding: 6px 9px; border: 1px solid var(--line); border-radius: 999px; color: #a8c2ce; background: rgba(3, 12, 20, .25); font: 11px/1.3 ui-monospace, Consolas, monospace; white-space: nowrap; }
+    .card-body { padding: 22px 27px 25px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .tag { display: inline-flex; align-items: center; min-height: 29px; padding: 4px 10px; border: 1px solid rgba(86, 169, 195, .27); border-radius: 999px; color: #b9d6e1; background: rgba(25, 91, 113, .13); font-size: 13px; }
+    .tag.good { border-color: rgba(97, 198, 144, .28); color: var(--green); background: rgba(55, 153, 103, .1); }
+    .tag.warn { border-color: rgba(255, 178, 93, .3); color: var(--amber); background: rgba(193, 119, 34, .1); }
+    .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 21px; }
+    .summary {
+      min-width: 0;
+      padding: 13px 14px;
+      border: 1px solid rgba(126, 168, 186, .1);
+      border-radius: 11px;
+      background: rgba(4, 15, 24, .35);
+    }
+    .summary-label { display: block; margin-bottom: 5px; color: var(--dim); font-size: 12px; }
+    .summary-value { display: block; color: #eff8fb; font-size: 16px; font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; }
+    .section-title { display: flex; align-items: center; gap: 9px; margin: 19px 0 9px; color: #f2f8fa; font-size: 19px; }
+    .section-title::before { width: 3px; height: 18px; border-radius: 4px; background: var(--cyan); content: ""; box-shadow: 0 0 10px rgba(75, 216, 239, .35); }
+    .description {
+      padding: 17px 18px;
+      border: 1px solid rgba(103, 166, 189, .16);
+      border-radius: 12px;
+      color: #d2e0e5;
+      background: rgba(4, 15, 24, .34);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+    .description p { margin: 0 0 12px; }
+    .description p:last-child { margin-bottom: 0; }
+    .description strong { color: #f2f8fa; }
+    .placeholder { display: inline-block; padding: 0 5px; border: 1px dashed rgba(255, 198, 117, .42); border-radius: 5px; color: var(--amber); background: rgba(191, 130, 48, .08); }
+    .always-open { margin-top: 17px; }
+    .always-open .section-title { margin-top: 0; margin-bottom: 8px; }
+    .fact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .fact {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 15px;
+      min-width: 0;
+      padding: 9px 12px;
+      border: 1px solid rgba(126, 168, 186, .11);
+      border-radius: 9px;
+      background: rgba(4, 15, 24, .24);
+    }
+    .fact span { color: #aec2cb; font-size: 14px; }
+    .fact strong { color: #e7f0f3; font-size: 15px; text-align: right; overflow-wrap: anywhere; }
+    .rep-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .rep {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 11px;
+      border: 1px solid rgba(126, 168, 186, .11);
+      border-radius: 9px;
+      background: rgba(4, 15, 24, .24);
+      font-size: 14px;
+    }
+    .rep span { color: #aec2cb; }
+    .rep strong { color: #eaf4f7; font-size: 15px; white-space: nowrap; }
+    .standing-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+    .standing { min-width: 0; padding: 9px 11px; border: 1px solid rgba(126, 168, 186, .11); border-radius: 9px; background: rgba(4, 15, 24, .24); }
+    .standing-name { display: block; margin-bottom: 4px; color: #aec2cb; font-size: 13px; line-height: 1.4; }
+    .standing-rep { display: block; color: #eaf4f7; font-size: 15px; font-weight: 700; }
+    details {
+      margin-top: 11px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: rgba(4, 15, 24, .24);
+    }
+    summary { padding: 13px 15px; color: #91dceb; font-size: 14px; font-weight: 650; cursor: pointer; }
+    details[open] summary { border-bottom: 1px solid var(--line); }
+    .details-content { padding: 13px 15px 15px; }
+    .details-content p { margin: 0 0 9px; color: var(--muted); font-size: 13px; line-height: 1.65; overflow-wrap: anywhere; }
+    .details-content p:last-child { margin-bottom: 0; }
+    code { color: #d6e8ee; font: 12px/1.5 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+    .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 15px 27px; border-top: 1px solid var(--line); color: var(--dim); font-size: 12px; }
+    .card-foot a { color: var(--cyan); text-decoration: none; }
+    .card-foot a:hover { text-decoration: underline; }
+    @media (max-width: 720px) {
+      body { padding: 22px 12px 40px; }
+      .card-head { grid-template-columns: 48px minmax(0, 1fr); gap: 12px; padding: 19px 17px; }
+      .mark { width: 48px; height: 48px; border-radius: 12px; }
+      .mark svg { width: 28px; height: 28px; }
+      .version { grid-column: 2; justify-self: start; margin-top: -4px; }
+      .card-body { padding: 18px 17px 20px; }
+      .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .card-foot { align-items: flex-start; flex-direction: column; padding: 14px 17px; }
+    }
+    @media (max-width: 480px) {
+      .fact-grid, .rep-list { grid-template-columns: minmax(0, 1fr); }
+      .standing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .description { padding: 14px; font-size: 14px; }
+      .fact { align-items: flex-start; flex-direction: column; gap: 4px; }
+      .fact strong { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="eyebrow">Mission card · layout preview</div>
+    <h1>任务卡片展示示例</h1>
+    <p class="intro">使用刚才那条 API 详情拼成一张卡片：常用信息优先展示；任务限制和阵营声望保持常开，并用紧凑网格排版。</p>
+
+    <article class="task-card" aria-labelledby="mission-title">
+      <header class="card-head">
+        <div class="mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <circle cx="16" cy="16" r="11"></circle>
+            <circle cx="16" cy="16" r="5"></circle>
+            <path d="M16 1.5v5M16 25.5v5M1.5 16h5M25.5 16h5M22 10l4-4M6 26l4-4"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="title-kicker">赏金猎人 · API 任务资料</div>
+          <h2 id="mission-title">Active Bounty Evaluation</h2>
+          <div class="translated-title">赏金猎人资格评估</div>
+        </div>
+        <span class="version">4.10.3 LIVE</span>
+      </header>
+
+      <div class="card-body">
+        <div class="tag-row" aria-label="任务标签">
+          <span class="tag">赏金猎人</span>
+          <span class="tag warn">非法任务标记</span>
+          <span class="tag">Stanton</span>
+          <span class="tag good">已发布</span>
+          <span class="tag">一次性</span>
+        </div>
+
+        <section class="summary-grid" aria-label="任务摘要">
+          <div class="summary">
+            <span class="summary-label">UEC 奖励</span>
+            <strong class="summary-value">9,000 UEC</strong>
+          </div>
+          <div class="summary">
+            <span class="summary-label">最高人数</span>
+            <strong class="summary-value">1 人</strong>
+          </div>
+          <div class="summary">
+            <span class="summary-label">任务发布者</span>
+            <strong class="summary-value">MT Protection Services</strong>
+          </div>
+          <div class="summary">
+            <span class="summary-label">任务可用地点</span>
+            <strong class="summary-value">microTech</strong>
+          </div>
+        </section>
+
+        <h3 class="section-title">任务说明</h3>
+        <div class="description">
+          <p><strong>工作内容</strong><br>microTech Protection Services 正在扩充合格的赏金猎人队伍。请协助逮捕 <span class="placeholder">[TargetName]</span>，目标地点为 <span class="placeholder">[Location|Address]</span>。</p>
+          <p>现场可能还有其他罪犯，但首要目标是完成这项赏金任务。</p>
+          <p><strong>职责</strong><br>自行前往任务地点；必要时使用武力制服目标。</p>
+          <p><strong>最低要求</strong><br>加入赏金猎人公会并具备相应认证；准备好战斗装备和交通工具；能够立即出发。API 还列出“能应对高压情况”为优先条件。</p>
+        </div>
+        <h3 class="section-title">接取条件与地点</h3>
+        <div class="fact-grid">
+          <div class="fact"><span>关联阵营</span><strong>microTech</strong></div>
+          <div class="fact"><span>阵营总部</span><strong>New Babbage · microTech</strong></div>
+          <div class="fact"><span>最低声望</span><strong>Applicant · 0</strong></div>
+          <div class="fact"><span>犯罪等级范围</span><strong>0–2</strong></div>
+          <div class="fact"><span>任务可用地点</span><strong>microTech · Stanton System</strong></div>
+          <div class="fact"><span>可分享</span><strong>否</strong></div>
+        </div>
+        <h3 class="section-title">声望变化</h3>
+        <div class="rep-list">
+          <div class="rep"><span>BountyHunter 声望</span><strong>+500</strong></div>
+          <div class="rep"><span>Affinity 声望</span><strong>+250</strong></div>
+          <div class="rep"><span>BountyHunter 声望字段</span><strong>−50</strong></div>
+          <div class="rep"><span>Affinity 声望字段</span><strong>−100</strong></div>
+        </div>
+        <section class="always-open" aria-labelledby="limits-heading">
+          <h3 class="section-title" id="limits-heading">任务限制与周期数据</h3>
+          <div class="fact-grid">
+            <div class="fact"><span>失败后可否重新接取</span><strong>否</strong></div>
+            <div class="fact"><span>放弃后可否重新接取</span><strong>否</strong></div>
+            <div class="fact"><span>监狱中可接取</span><strong>否</strong></div>
+            <div class="fact"><span>变为罪犯后任务失败</span><strong>是</strong></div>
+            <div class="fact"><span>最低通缉等级</span><strong>0</strong></div>
+            <div class="fact"><span>最高通缉等级</span><strong>2</strong></div>
+            <div class="fact"><span>个人冷却</span><strong>5 秒</strong></div>
+            <div class="fact"><span>最多任务实例</span><strong>1</strong></div>
+          </div>
+        </section>
+
+        <section class="always-open" aria-labelledby="standing-heading">
+          <h3 class="section-title" id="standing-heading">阵营声望等级</h3>
+          <div class="standing-grid">
+            <div class="standing"><span class="standing-name">Neutral</span><strong class="standing-rep">0</strong></div>
+            <div class="standing"><span class="standing-name">Jr. Contractor</span><strong class="standing-rep">800</strong></div>
+            <div class="standing"><span class="standing-name">Contractor</span><strong class="standing-rep">2,200</strong></div>
+            <div class="standing"><span class="standing-name">Sr. Contractor</span><strong class="standing-rep">5,800</strong></div>
+            <div class="standing"><span class="standing-name">Veteran Contractor</span><strong class="standing-rep">15,000</strong></div>
+            <div class="standing"><span class="standing-name">Head Contractor</span><strong class="standing-rep">38,000</strong></div>
+            <div class="standing"><span class="standing-name">Elite Contractor</span><strong class="standing-rep">95,250</strong></div>
+            <div class="standing"><span class="standing-name">Hostile</span><strong class="standing-rep">−1</strong></div>
+          </div>
+        </section>
+
+      </div>
+
+      <footer class="card-foot">
+        <a href="https://api.star-citizen.wiki/missions" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API ↗</a>
+      </footer>
+    </article>
+
+  </main>
+</body>
+</html>
