@@ -216,30 +216,7 @@ function validStoredPage(payload, page) {
       && typeof mission.title === 'string');
 }
 
-function cacheKey(request) {
-  const url = new URL(request.url);
-  url.search = '';
-  return new Request(url.toString(), { method: 'GET' });
-}
-
-async function serveCached(context, key, loader) {
-  const cache = globalThis.caches?.default;
-  if (cache) {
-    try {
-      const hit = await cache.match(key);
-      if (hit) return hit;
-    } catch {}
-  }
-  const response = await loader();
-  if (cache && response.ok) {
-    const write = cache.put(key, response.clone());
-    if (typeof context?.waitUntil === 'function') context.waitUntil(write.catch(() => {}));
-    else void write.catch(() => {});
-  }
-  return response;
-}
-
-async function serveSnapshot(request, env, context) {
+async function serveSnapshot(request, env) {
   const kv = env?.MISSIONS_SNAPSHOT;
   if (!kv) return new Response('任务快照 KV 尚未绑定。', { status: 503 });
 
@@ -256,18 +233,15 @@ async function serveSnapshot(request, env, context) {
 
   const url = new URL(request.url);
   if (url.search) return new Response('不支持查询参数。', { status: 400 });
-  const key = cacheKey(request);
   if (url.pathname === '/missions/v1/latest.json') {
-    return serveCached(context, key, async () => {
-      const manifest = await kv.get(LATEST_KEY, { type: 'json', cacheTtl: 60 });
-      if (!validManifest(manifest)) {
-        return new Response(JSON.stringify({ error: '任务快照索引暂时不可用。' }), {
-          status: 503,
-          headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
-        });
-      }
-      return jsonResponse(manifest, 300);
-    });
+    const manifest = await kv.get(LATEST_KEY, { type: 'json', cacheTtl: 60 });
+    if (!validManifest(manifest)) {
+      return new Response(JSON.stringify({ error: '任务快照索引暂时不可用。' }), {
+        status: 503,
+        headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
+      });
+    }
+    return jsonResponse(manifest, 300);
   }
 
   const match = url.pathname.match(/^\/missions\/v1\/snapshots\/([0-9]{8}T[0-9]{6}Z)\/page-(\d+)\.json$/);
@@ -278,27 +252,25 @@ async function serveSnapshot(request, env, context) {
   }
 
   const storageKey = `${SNAPSHOT_PREFIX}/${snapshotId}/page-${page}.json`;
-  return serveCached(context, key, async () => {
-    const payload = await kv.get(storageKey, { type: 'json', cacheTtl: 3600 });
-    if (!validStoredPage(payload, page)) {
-      return new Response(JSON.stringify({ error: '任务数据页不存在或格式不正确。' }), {
-        status: 404,
-        headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
-      });
-    }
-    return jsonResponse(payload, SNAPSHOT_TTL_SECONDS, {
-      'Cache-Control': `public, max-age=${SNAPSHOT_TTL_SECONDS}, s-maxage=${SNAPSHOT_TTL_SECONDS}, immutable`,
+  const payload = await kv.get(storageKey, { type: 'json', cacheTtl: 3600 });
+  if (!validStoredPage(payload, page)) {
+    return new Response(JSON.stringify({ error: '任务数据页不存在或格式不正确。' }), {
+      status: 404,
+      headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
     });
+  }
+  return jsonResponse(payload, SNAPSHOT_TTL_SECONDS, {
+    'Cache-Control': `public, max-age=${SNAPSHOT_TTL_SECONDS}, s-maxage=${SNAPSHOT_TTL_SECONDS}, immutable`,
   });
 }
 
 export default {
-  async fetch(request, env, context) {
+  async fetch(request, env) {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
     }
     if (request.method === 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET' } });
-    return serveSnapshot(request, env, context);
+    return serveSnapshot(request, env);
   },
   async scheduled(controller, env) {
     try {
