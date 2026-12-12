@@ -1,5 +1,9 @@
 const PAGE_SIZE = 30;
-const UPSTREAM_PAGE_SIZE = 200;
+const UPSTREAM_PAGE_SIZE = 30;
+const SUPPORTED_SNAPSHOT_PAGE_SIZES = new Set([30, 200]);
+const NO_DATA = '无';
+const SNAPSHOT_MANIFEST_TTL = 5 * 60 * 1000;
+const SEARCH_PAGE_CONCURRENCY = 4;
 const LOCAL_PREVIEW = ['localhost', '127.0.0.1'].includes(location.hostname);
 const SNAPSHOT_BASE_URL = LOCAL_PREVIEW
   ? `${location.origin}/api/preview/missions/v1`
@@ -123,7 +127,7 @@ function asText(value, fallback = '') {
 function booleanText(value) {
   if (value === true) return '是';
   if (value === false) return '否';
-  return '未提供';
+  return NO_DATA;
 }
 
 function formatNumber(value) {
@@ -133,13 +137,29 @@ function formatNumber(value) {
 function rewardText(mission) {
   const low = Number(mission.reward_min);
   const high = Number(mission.reward_max);
-  const currency = asText(mission.reward_currency, 'UEC');
+  const rawCurrency = asText(mission.reward_currency, NO_DATA);
+  const currency = /^auec$/i.test(rawCurrency) ? 'aUEC' : /^uec$/i.test(rawCurrency) ? 'UEC' : rawCurrency;
   const hasLow = Number.isFinite(low) && low > 0;
   const hasHigh = Number.isFinite(high) && high > 0;
-  if (hasLow && hasHigh && low !== high) return `${formatNumber(low)}–${formatNumber(high)} ${currency}`;
-  if (hasLow) return `${formatNumber(low)} ${currency}`;
-  if (hasHigh) return `${formatNumber(high)} ${currency}`;
-  return '未提供固定金额';
+  const amount = hasLow && hasHigh && low !== high
+    ? `${formatNumber(low)}–${formatNumber(high)}`
+    : hasLow ? formatNumber(low) : hasHigh ? formatNumber(high) : '';
+  const value = node('strong', 'mission-value mission-no-translate');
+  value.setAttribute('translate', 'no');
+  value.lang = 'en';
+  if (!amount) {
+    value.textContent = NO_DATA;
+    value.removeAttribute('translate');
+    value.removeAttribute('lang');
+    value.classList.remove('mission-no-translate');
+    return value;
+  }
+  value.append(document.createTextNode(`${amount} `));
+  const currencyLabel = node('span', 'mission-currency', currency);
+  currencyLabel.setAttribute('translate', 'no');
+  currencyLabel.lang = 'en';
+  value.append(currencyLabel);
+  return value;
 }
 
 function getDescription(mission) {
@@ -163,10 +183,10 @@ function getDescription(mission) {
       }
     };
     walk(parsed.body);
-    return pieces.join('').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+    return pieces.join('').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim() || NO_DATA;
   }
   if (typeof mission.description === 'string' && mission.description.trim()) return mission.description.trim();
-  return 'API 未提供任务说明。';
+  return NO_DATA;
 }
 
 function getNames(values) {
@@ -387,9 +407,9 @@ function exactGlossaryTerm(value, trie) {
 }
 
 function appendFact(grid, label, value) {
-  if (value === null || value === undefined || value === '') return;
   const item = node('div', 'mission-fact');
-  item.append(node('span', 'mission-label', label), node('strong', 'mission-value', value));
+  const displayValue = value === null || value === undefined || value === '' ? NO_DATA : value;
+  item.append(node('span', 'mission-label', label), node('strong', 'mission-value', displayValue));
   grid.append(item);
 }
 
@@ -408,22 +428,19 @@ function factGrid(entries) {
 }
 
 function formatStanding(value) {
-  if (!value || typeof value !== 'object') return '';
-  const name = asText(value.name, '');
-  const points = Number.isFinite(value.min_reputation) ? `（${formatNumber(value.min_reputation)}）` : '';
-  return `${name || '未命名等级'}${points}`;
+  if (!value || typeof value !== 'object') return NO_DATA;
+  const name = asText(value.name, NO_DATA);
+  const points = Number.isFinite(value.min_reputation) ? formatNumber(value.min_reputation) : NO_DATA;
+  return `${name}（${points}）`;
 }
 
 function cooldownFacts(cooldown) {
-  if (!cooldown || typeof cooldown !== 'object') return [];
-  const result = [];
-  const label = asText(cooldown.label);
-  if (label) result.push(['冷却说明', label]);
-  const personal = cooldown.personal_seconds;
-  const abandoned = cooldown.abandoned_seconds;
-  if (Number.isFinite(personal)) result.push(['正常接取后个人冷却', `${personal} 秒`]);
-  if (Number.isFinite(abandoned)) result.push(['放弃任务后冷却', `${abandoned} 秒`]);
-  return result;
+  const value = cooldown && typeof cooldown === 'object' ? cooldown : {};
+  return [
+    ['冷却说明', asText(value.label, NO_DATA)],
+    ['正常接取后个人冷却', Number.isFinite(value.personal_seconds) ? `${value.personal_seconds} 秒` : NO_DATA],
+    ['放弃任务后冷却', Number.isFinite(value.abandoned_seconds) ? `${value.abandoned_seconds} 秒` : NO_DATA],
+  ];
 }
 
 function getLocations(mission) {
@@ -448,7 +465,8 @@ function addTag(parent, label, kind = '') {
 
 function addValue(parent, label, value) {
   const item = node('div', 'mission-summary-item');
-  item.append(node('span', 'mission-label', label), node('strong', 'mission-value', value || '未提供'));
+  const valueElement = value instanceof Node ? value : node('strong', 'mission-value', value === null || value === undefined || value === '' ? NO_DATA : value);
+  item.append(node('span', 'mission-label', label), valueElement);
   parent.append(item);
 }
 
@@ -480,15 +498,16 @@ function addLinks(footer, mission) {
 
 function addListSection(parent, title, values, glossaryTrie) {
   const names = getNames(values);
-  if (!names.length) return;
   const list = node('div', 'mission-facts');
-  names.forEach((name, index) => appendFact(list, `项目 ${index + 1}`, exactGlossaryTerm(name, glossaryTrie)));
+  if (!names.length) appendFact(list, '数据', NO_DATA);
+  else names.forEach((name, index) => appendFact(list, `项目 ${index + 1}`, exactGlossaryTerm(name, glossaryTrie)));
   parent.append(section(title, list));
 }
 
 async function translateCardMetadata(card, state, translator, indexes, detailsOnly = false) {
   const candidates = card.querySelectorAll('.mission-kicker, .mission-value, .mission-standing-name, .mission-rep-label > span, .mission-tag, .mission-tag-value');
   for (const element of candidates) {
+    if (element.matches('[translate="no"], .mission-no-translate') || element.closest('[translate="no"], .mission-no-translate')) continue;
     if (Boolean(element.closest('.mission-details')) !== detailsOnly) continue;
     const source = element.textContent.trim();
     if (!source || !/[A-Za-z]{2,}/.test(source) || /[\u3400-\u9fff]/.test(source)) continue;
@@ -522,8 +541,8 @@ function ensureCardMetadataTranslated(card, state, translator, indexes, detailsO
 function createTaskCard(mission, glossary) {
   const card = node('article', 'mission-card');
   const state = {
-    sourceTitle: asText(mission.title, '未命名任务'),
-    translatedTitle: exactGlossaryTerm(asText(mission.title, '未命名任务'), glossary.english),
+    sourceTitle: asText(mission.title, NO_DATA),
+    translatedTitle: exactGlossaryTerm(asText(mission.title, NO_DATA), glossary.english),
     sourceDescription: getDescription(mission),
     translatedDescription: '',
     mode: 'translated',
@@ -539,38 +558,37 @@ function createTaskCard(mission, glossary) {
   head.append(node('div', 'mission-mark', '✦'));
   const titleBox = node('div');
   const kickerText = [asText(mission.reward_scope), asText(mission.mission_giver)].filter(Boolean).join(' · ')
-    || '任务资料';
+    || NO_DATA;
   const title = node('h3', 'mission-title', state.translatedTitle || state.sourceTitle);
   const titleSource = node('div', 'mission-title-source', `API 原文：${state.sourceTitle}`);
   titleBox.append(node('div', 'mission-kicker', kickerText), title, titleSource);
   head.append(titleBox);
   const version = asText(mission.version || mission.game_version);
-  head.append(node('span', 'mission-version', version || '版本未提供'));
+  head.append(node('span', 'mission-version', version || NO_DATA));
   card.append(head);
 
   const body = node('div', 'mission-card-body');
   const tags = node('div', 'mission-tags');
   const typeTag = exactGlossaryTerm(asText(mission.reward_scope), glossary.english);
-  addTag(tags, typeTag || '任务');
-  if (mission.legality_label) {
-    const illegal = /illegal/i.test(asText(mission.legality_label));
-    const tag = node('span', `mission-tag${illegal ? ' warn' : ' good'}`);
-    tag.append(node('span', '', 'API 标记：'),
-      node('span', 'mission-tag-value', exactGlossaryTerm(asText(mission.legality_label), glossary.english)));
-    tags.append(tag);
-  }
+  addTag(tags, typeTag || NO_DATA);
+  const legalityLabel = asText(mission.legality_label, NO_DATA);
+  const legalityTag = node('span', `mission-tag${/illegal/i.test(legalityLabel) ? ' warn' : ''}`);
+  legalityTag.append(node('span', '', 'API 标记：'),
+    node('span', 'mission-tag-value', exactGlossaryTerm(legalityLabel, glossary.english)));
+  tags.append(legalityTag);
   if (mission.released === true) addTag(tags, '已发布', 'good');
   else if (mission.released === false) addTag(tags, '未发布', 'warn');
+  else addTag(tags, `发布状态：${NO_DATA}`);
   if (mission.once_only === true) addTag(tags, '一次性');
   if (mission.shareable === true) addTag(tags, '可分享');
   if (mission.has_combat === true) addTag(tags, '含战斗', 'warn');
   body.append(tags);
 
   const summary = node('div', 'mission-summary');
-  addValue(summary, 'UEC 奖励', rewardText(mission));
-  addValue(summary, '任务发布者', exactGlossaryTerm(mission.mission_giver, glossary.english) || '未提供');
-  addValue(summary, '星系 / 地点', getLocations(mission).map((name) => exactGlossaryTerm(name, glossary.english)).join('、') || 'API 未提供');
-  addValue(summary, '最高玩家数', Number.isFinite(mission.max_players_per_instance) ? `${mission.max_players_per_instance} 人` : '未提供');
+  addValue(summary, '奖励金额', rewardText(mission));
+  addValue(summary, '任务发布者', exactGlossaryTerm(mission.mission_giver, glossary.english) || NO_DATA);
+  addValue(summary, '星系 / 地点', getLocations(mission).map((name) => exactGlossaryTerm(name, glossary.english)).join('、') || NO_DATA);
+  addValue(summary, '最高玩家数', Number.isFinite(mission.max_players_per_instance) ? `${mission.max_players_per_instance} 人` : NO_DATA);
   body.append(summary);
 
   const details = node('details', 'mission-details');
@@ -601,8 +619,9 @@ function createTaskCard(mission, glossary) {
     ['最高声望', formatStanding(mission.max_standing)],
     ['声望前置条件', asText(mission.reputation_prerequisite)],
     ['前置任务', typeof mission.has_prerequisites === 'boolean' ? booleanText(mission.has_prerequisites) : null],
+    ['一次性任务', typeof mission.once_only === 'boolean' ? booleanText(mission.once_only) : null],
     ['犯罪等级要求', Number.isFinite(mission.min_crime_stat) || Number.isFinite(mission.max_crime_stat)
-      ? `${Number.isFinite(mission.min_crime_stat) ? mission.min_crime_stat : '未设下限'} – ${Number.isFinite(mission.max_crime_stat) ? mission.max_crime_stat : '未设上限'}` : '未提供'],
+      ? `${Number.isFinite(mission.min_crime_stat) ? mission.min_crime_stat : NO_DATA} – ${Number.isFinite(mission.max_crime_stat) ? mission.max_crime_stat : NO_DATA}` : NO_DATA],
     ['分享任务', typeof mission.shareable === 'boolean' ? booleanText(mission.shareable) : null],
   ];
   detailsContent.append(section('接取条件与地点', factGrid(conditions)));
@@ -611,31 +630,38 @@ function createTaskCard(mission, glossary) {
   const lost = Array.isArray(mission.reputation_lost) ? mission.reputation_lost : [];
   const reputationEntries = [...gain.map((entry) => ({ ...entry, direction: '获得' })),
     ...lost.map((entry) => ({ ...entry, direction: '损失' }))];
-  if (reputationEntries.length) {
-    const repList = node('div', 'mission-reps');
+  {
+    const repList = reputationEntries.length ? node('div', 'mission-reps') : node('div', 'mission-facts');
+    if (!reputationEntries.length) appendFact(repList, '数据', NO_DATA);
     for (const entry of reputationEntries) {
       const row = node('div', 'mission-rep');
       const label = node('span', 'mission-rep-label');
       label.append(document.createTextNode(`${entry.direction} · `),
-        node('span', '', exactGlossaryTerm(entry.faction, glossary.english) || '阵营'),
+        node('span', '', exactGlossaryTerm(entry.faction, glossary.english) || NO_DATA),
         document.createTextNode(' · '),
-        node('span', '', exactGlossaryTerm(entry.scope, glossary.english) || asText(entry.scope, '声望')));
+        node('span', '', exactGlossaryTerm(entry.scope, glossary.english) || asText(entry.scope, NO_DATA)));
       row.append(label);
       const amount = Number(entry.amount);
-      row.append(node('strong', '', Number.isFinite(amount) ? `${amount > 0 && entry.direction === '获得' ? '+' : ''}${formatNumber(amount)}` : '未提供'));
+      row.append(node('strong', '', entry.amount !== null && entry.amount !== undefined && entry.amount !== '' && Number.isFinite(amount)
+        ? `${amount > 0 && entry.direction === '获得' ? '+' : ''}${formatNumber(amount)}` : NO_DATA));
       repList.append(row);
     }
     detailsContent.append(section('声望变化', repList));
   }
 
   const standings = mission.faction?.reputation_ladder?.standings;
-  if (Array.isArray(standings) && standings.length) {
+  {
     const standingGrid = node('div', 'mission-standings');
-    for (const standing of standings) {
+    for (const standing of Array.isArray(standings) ? standings : []) {
       const item = node('div', 'mission-standing');
-      item.append(node('span', 'mission-standing-name', exactGlossaryTerm(standing.display_name || standing.name, glossary.english)));
-      item.append(node('strong', 'mission-standing-value', Number.isFinite(standing.min_reputation) ? formatNumber(standing.min_reputation) : '未提供'));
+      item.append(node('span', 'mission-standing-name', exactGlossaryTerm(standing.display_name || standing.name, glossary.english) || NO_DATA));
+      item.append(node('strong', 'mission-standing-value', Number.isFinite(standing.min_reputation) ? formatNumber(standing.min_reputation) : NO_DATA));
       standingGrid.append(item);
+    }
+    if (!standingGrid.childElementCount) {
+      const missing = node('div', 'mission-standing');
+      missing.append(node('span', 'mission-standing-name', NO_DATA), node('strong', 'mission-standing-value', NO_DATA));
+      standingGrid.append(missing);
     }
     body.append(section('阵营声望等级', standingGrid));
   }
@@ -657,9 +683,6 @@ function createTaskCard(mission, glossary) {
   const limitationSection = section('任务限制与周期数据', limitationGrid);
   if (hasLegalityConflict(mission)) {
     limitationSection.append(node('p', 'mission-data-note', '注意：API 的 legality_label 与 illegal 字段不一致；本卡分别照录，不据此推导其他结论。'));
-  }
-  if (Number(mission.reward_min) > 0 && Number(mission.reward_max) === 0) {
-    limitationSection.append(node('p', 'mission-data-note', '奖励字段的 reward_max 为 0；卡片只显示 API 提供的 reward_min，不拼成奖励区间。'));
   }
   if (limitationGrid.childElementCount || limitationSection.querySelector('.mission-data-note')) {
     body.insertBefore(limitationSection, summary.nextSibling);
@@ -732,8 +755,8 @@ function validSnapshotManifest(manifest) {
   return manifest && manifest.schemaVersion === 1
     && typeof manifest.snapshotId === 'string' && /^\d{8}T\d{6}Z$/.test(manifest.snapshotId)
     && typeof manifest.updatedAt === 'string' && Number.isFinite(Date.parse(manifest.updatedAt))
-    && Number.isInteger(manifest.pageCount) && manifest.pageCount > 0 && manifest.pageCount <= 25
-    && manifest.pageSize === UPSTREAM_PAGE_SIZE
+    && Number.isInteger(manifest.pageCount) && manifest.pageCount > 0 && manifest.pageCount <= 5000
+    && SUPPORTED_SNAPSHOT_PAGE_SIZES.has(manifest.pageSize)
     && Number.isInteger(manifest.total) && manifest.total > 0 && manifest.total <= 5000
     && manifest.pageCount === Math.ceil(manifest.total / manifest.pageSize);
 }
@@ -762,32 +785,30 @@ async function fetchSnapshotJson(url, signal, label) {
   }
 }
 
-async function loadMissionSnapshot(signal, onProgress) {
+async function loadMissionSnapshot(signal) {
+  if (missionSnapshotCache && Date.now() - missionSnapshotCache.manifestFetchedAt < SNAPSHOT_MANIFEST_TTL) {
+    return missionSnapshotCache;
+  }
   try {
     const manifestUrl = new URL('latest.json', `${SNAPSHOT_BASE_URL}/`);
     const manifest = await fetchSnapshotJson(manifestUrl, signal, '任务快照索引');
     if (!validSnapshotManifest(manifest)) throw new Error('任务快照索引格式不正确。');
-    if (missionSnapshotCache?.snapshotId === manifest.snapshotId) return missionSnapshotCache;
-
-    const pages = await Promise.all(Array.from({ length: manifest.pageCount }, async (_, index) => {
-      const page = index + 1;
-      const pageUrl = new URL(`snapshots/${manifest.snapshotId}/page-${page}.json`, `${SNAPSHOT_BASE_URL}/`);
-      const payload = await fetchSnapshotJson(pageUrl, signal, `任务数据第 ${page} 页`);
-      if (!validSnapshotPage(payload, page, manifest)) throw new Error(`任务数据第 ${page} 页格式或版本不匹配。`);
-      onProgress?.(page, manifest.pageCount);
-      return payload.data;
-    }));
-
-    const missions = pages.flat();
-    const ids = new Set(missions.map((mission) => mission.uuid));
-    if (missions.length !== manifest.total || ids.size !== manifest.total) {
-      throw new Error('任务快照数量与索引不一致，请等待下一次自动更新。');
+    if (missionSnapshotCache?.snapshotId === manifest.snapshotId
+        && missionSnapshotCache.pageSize === manifest.pageSize
+        && missionSnapshotCache.pageCount === manifest.pageCount
+        && missionSnapshotCache.total === manifest.total) {
+      missionSnapshotCache = { ...missionSnapshotCache, updatedAt: manifest.updatedAt, manifestFetchedAt: Date.now(), stale: false };
+      return missionSnapshotCache;
     }
     missionSnapshotCache = {
       snapshotId: manifest.snapshotId,
       updatedAt: manifest.updatedAt,
       total: manifest.total,
-      missions,
+      pageCount: manifest.pageCount,
+      pageSize: manifest.pageSize,
+      pages: new Map(),
+      pendingPages: new Map(),
+      manifestFetchedAt: Date.now(),
       stale: false,
     };
     return missionSnapshotCache;
@@ -797,6 +818,48 @@ async function loadMissionSnapshot(signal, onProgress) {
     }
     throw error;
   }
+}
+
+async function loadSnapshotPage(snapshot, page, signal) {
+  if (!Number.isInteger(page) || page < 1 || page > snapshot.pageCount) {
+    throw new Error(`任务数据页码超出范围（1–${snapshot.pageCount}）。`);
+  }
+  if (snapshot.pages.has(page)) return snapshot.pages.get(page);
+  const pending = snapshot.pendingPages.get(page);
+  if (pending && !pending.signal?.aborted) return pending.promise;
+  if (pending) snapshot.pendingPages.delete(page);
+
+  const task = (async () => {
+    const pageUrl = new URL(`snapshots/${snapshot.snapshotId}/page-${page}.json`, `${SNAPSHOT_BASE_URL}/`);
+    const payload = await fetchSnapshotJson(pageUrl, signal, `任务数据第 ${page} 页`);
+    if (!validSnapshotPage(payload, page, snapshot)) throw new Error(`任务数据第 ${page} 页格式或版本不匹配。`);
+    snapshot.pages.set(page, payload);
+    return payload;
+  })();
+  const pendingPage = { promise: task, signal };
+  snapshot.pendingPages.set(page, pendingPage);
+  try {
+    return await task;
+  } finally {
+    if (snapshot.pendingPages.get(page) === pendingPage) snapshot.pendingPages.delete(page);
+  }
+}
+
+async function loadAllSnapshotPages(snapshot, signal, onProgress) {
+  const pages = new Array(snapshot.pageCount);
+  let nextPage = 1;
+  let completed = 0;
+  const workers = Array.from({ length: Math.min(SEARCH_PAGE_CONCURRENCY, snapshot.pageCount) }, async () => {
+    while (nextPage <= snapshot.pageCount) {
+      if (signal?.aborted) throw new DOMException('The operation was aborted.', 'AbortError');
+      const page = nextPage++;
+      pages[page - 1] = await loadSnapshotPage(snapshot, page, signal);
+      completed += 1;
+      onProgress?.(completed, snapshot.pageCount);
+    }
+  });
+  await Promise.all(workers);
+  return pages.flatMap((payload) => payload.data);
 }
 
 function setStatus(element, message, state = '') {
@@ -817,11 +880,33 @@ function saveCachedPayload(cache, page, query, payload) {
 }
 
 async function requestPage(page, query, requestSignal, onProgress) {
-  const snapshot = await loadMissionSnapshot(requestSignal, onProgress);
+  const snapshot = await loadMissionSnapshot(requestSignal);
   const normalizedQuery = String(query || '').trim().toLocaleLowerCase('en-US');
-  const matches = normalizedQuery
-    ? snapshot.missions.filter((mission) => mission.title.toLocaleLowerCase('en-US').includes(normalizedQuery))
-    : snapshot.missions;
+  if (!normalizedQuery) {
+    const displayPageCount = Math.max(1, Math.ceil(snapshot.total / PAGE_SIZE));
+    const currentPage = Math.min(Math.max(1, page), displayPageCount);
+    const firstRecord = (currentPage - 1) * PAGE_SIZE;
+    const lastRecord = Math.min(firstRecord + PAGE_SIZE, snapshot.total);
+    const firstSourcePage = Math.floor(firstRecord / snapshot.pageSize) + 1;
+    const lastSourcePage = Math.floor((lastRecord - 1) / snapshot.pageSize) + 1;
+    const data = [];
+    for (let sourcePage = firstSourcePage; sourcePage <= lastSourcePage; sourcePage += 1) {
+      const payload = await loadSnapshotPage(snapshot, sourcePage, requestSignal);
+      const sourceStart = (sourcePage - 1) * snapshot.pageSize;
+      const from = Math.max(firstRecord, sourceStart) - sourceStart;
+      const to = Math.min(lastRecord, sourceStart + payload.data.length) - sourceStart;
+      data.push(...payload.data.slice(from, to));
+    }
+    return {
+      data,
+      meta: { current_page: currentPage, last_page: displayPageCount, total: snapshot.total },
+      _updatedAt: snapshot.updatedAt,
+      _dataStale: snapshot.stale,
+    };
+  }
+
+  const missions = await loadAllSnapshotPages(snapshot, requestSignal, onProgress);
+  const matches = missions.filter((mission) => mission.title.toLocaleLowerCase('en-US').includes(normalizedQuery));
   const lastPage = Math.max(1, Math.ceil(matches.length / PAGE_SIZE));
   const currentPage = Math.min(Math.max(1, page), lastPage);
   const start = (currentPage - 1) * PAGE_SIZE;
@@ -871,17 +956,17 @@ export async function openMissionTool(container) {
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
-      <p class="mission-intro">浏览每日更新的任务数据快照。全库搜索与分页在浏览器本地完成；标题和展开后的任务说明使用浏览器本机翻译，游戏专有词先由本地术语表保护。</p>
+      <p class="mission-intro">浏览每日更新的任务数据快照。首次只显示当前 30 条，翻页时再读取对应快照页；提交搜索后才按需扫描全库。标题和展开后的任务说明使用浏览器本机翻译，游戏专有词先由本地术语表保护。</p>
       <form class="mission-search" role="search">
         <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="输入中文或英文任务名" aria-label="任务名称">
         <button class="mission-action" type="submit">搜索任务</button>
         <button class="mission-action secondary" type="button" data-action="clear">清除条件</button>
       </form>
-      <p class="mission-hint">中文检索词会在浏览器本机转换为英文再查全库；翻译模型首次使用可能需要浏览器下载。未提供本机翻译能力时，页面保留 API 原文。</p>
+      <p class="mission-hint">中文检索词会在浏览器本机转换为英文再搜索每日快照；翻译模型首次使用可能需要浏览器下载。未提供本机翻译能力时，页面保留 API 原文。</p>
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
-      <p class="mission-credit">任务数据与英文描述来自非官方社区项目 <a href="https://api.star-citizen.wiki/developers" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API</a>，由服务器每日 00:00（北京时间）更新至 Cloudflare R2；浏览器直接读取 CDN 快照，搜索和分页不再逐次请求任务 API。页面不连接游戏账号，也不会接取任务。</p>
+      <p class="mission-credit">任务数据与英文描述来自非官方社区项目 <a href="https://api.star-citizen.wiki/developers" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API</a>，由服务器每日更新至 Cloudflare R2；浏览器直接读取 CDN 快照，不会逐次请求任务 API。页面不连接游戏账号，也不会接取任务。</p>
     </section>`;
 
   const form = container.querySelector('.mission-search');
@@ -1007,16 +1092,18 @@ export async function openMissionTool(container) {
       return;
     }
 
-    results.replaceChildren(node('div', 'mission-empty', `正在载入第 ${page} 页任务…`));
+    results.replaceChildren(node('div', 'mission-empty', query ? '正在按需读取每日快照并搜索…' : `正在载入第 ${page} 页任务…`));
     pages.replaceChildren();
-    setStatus(status, `正在从${SNAPSHOT_SOURCE_LABEL}读取任务快照…`);
+    setStatus(status, query
+      ? `正在从${SNAPSHOT_SOURCE_LABEL}按需扫描快照，以搜索“${query}”…`
+      : `正在从${SNAPSHOT_SOURCE_LABEL}读取结果第 ${page} 页（每页展示 ${PAGE_SIZE} 条）…`);
     const controller = new AbortController();
     activeRequestController = controller;
     const abortOnClose = () => controller.abort();
     lifecycleSignal.addEventListener('abort', abortOnClose, { once: true });
     try {
       const payload = await requestPage(page, cleanQuery, controller.signal, (loaded, total) => {
-        if (isCurrentRun() && serial === requestSerial) setStatus(status, `正在从${LOCAL_PREVIEW ? '本地预览服务' : 'CDN'}读取每日快照 ${loaded}/${total} 页…`);
+        if (isCurrentRun() && serial === requestSerial) setStatus(status, `全库搜索：读取每日快照 ${loaded}/${total} 页…`);
       });
       if (!isCurrentRun() || serial !== requestSerial) return;
       saveCachedPayload(cache, page, cleanQuery, payload);
