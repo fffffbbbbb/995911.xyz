@@ -1724,7 +1724,7 @@ export async function openMissionTool(container) {
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
-      <p class="mission-intro">浏览每日更新的任务数据快照。首次只显示当前 30 条，翻页时再读取对应快照页；启用搜索或筛选后才按需扫描全库。访问过的快照页保存在此浏览器 24 小时，命中本地缓存时不会再次调用边缘接口。标题和展开后的任务说明使用浏览器本机翻译，游戏专有词先由本地术语表保护。</p>
+      <p class="mission-intro">首次加载全部内容可能较慢，请耐心等待。</p>
       <form id="mission-search-form" class="mission-search" role="search">
         <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明等" aria-label="任务搜索">
         <button class="mission-action" type="submit">搜索任务</button>
