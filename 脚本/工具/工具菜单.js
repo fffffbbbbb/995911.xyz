@@ -1,10 +1,10 @@
-import { openCitizenTool } from './公民查询.js?v=4b362bf-108';
-import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-6';
-import { openExchangeRateTool } from './汇率查询.js?v=4b362bf-111';
-import { openWbccuTool } from './舰船升级查询.js?v=4b362bf-112';
+import { openCitizenTool } from './公民查询.js?v=loading-animation-6';
+import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-12';
+import { openExchangeRateTool } from './汇率查询.js?v=loading-animation-6';
+import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js';
-import { setToolMessage } from '../公共/接口请求.js';
+import { setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
 
 const toolTitles = {
     errors: '常见错误码查询',
@@ -54,7 +54,6 @@ export function initToolMenu() {
                 return;
             }
 
-            setToolMessage(body, 'tool-loading', '查询中…');
             if (tool === 'wbccu') openWbccuTool(body);
             else if (tool === 'exchange') openExchangeRateTool(body);
             else if (tool === 'citizen') openCitizenTool(body);
