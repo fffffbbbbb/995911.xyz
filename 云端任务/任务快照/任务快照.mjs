@@ -7,7 +7,7 @@ const MAX_PAGE_BYTES = 3_000_000;
 const SNAPSHOT_PREFIX = 'missions/v1/snapshots';
 const LATEST_KEY = 'missions/v1/latest.json';
 const STAGING_KEY = 'missions/v1/staging/latest.json';
-const SNAPSHOT_TTL_SECONDS = 30 * 24 * 60 * 60;
+const SNAPSHOT_TTL_SECONDS = 7 * 24 * 60 * 60;
 
 function upstreamUrl(page) {
   const url = new URL(UPSTREAM);
