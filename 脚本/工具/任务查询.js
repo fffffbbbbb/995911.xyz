@@ -1,7 +1,10 @@
 const PAGE_SIZE = 30;
 const SUPPORTED_SNAPSHOT_PAGE_SIZES = new Set([30, 200]);
 const NO_DATA = '未知';
-const SNAPSHOT_MANIFEST_TTL = 5 * 60 * 1000;
+const SNAPSHOT_LOCAL_CACHE_TTL = 24 * 60 * 60 * 1000;
+const SNAPSHOT_MANIFEST_TTL = SNAPSHOT_LOCAL_CACHE_TTL;
+const SNAPSHOT_LOCAL_DB_NAME = 'sc-mission-snapshot-cache-v1';
+const SNAPSHOT_LOCAL_STORE = 'entries';
 const SEARCH_PAGE_CONCURRENCY = 4;
 const LOCAL_PREVIEW = ['localhost', '127.0.0.1'].includes(location.hostname);
 const SNAPSHOT_BASE_URL = LOCAL_PREVIEW
@@ -12,6 +15,10 @@ const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json';
 const RUN_STYLE_ID = 'mission-tool-styles';
 let glossaryPromise;
 let missionSnapshotCache = null;
+let missionSnapshotTask = null;
+let missionSnapshotPendingRequest = null;
+const missionSnapshotNetworkListeners = new Set();
+let localMissionDbPromise = null;
 let runSequence = 0;
 let activeLifecycle;
 const activeTranslators = new Set();
@@ -973,6 +980,133 @@ function createTaskCard(mission, glossary) {
   return { card, state, title, titleSource, originalButton };
 }
 
+function openLocalMissionCache() {
+  if (localMissionDbPromise) return localMissionDbPromise;
+  if (!globalThis.indexedDB) {
+    localMissionDbPromise = Promise.resolve(null);
+    return localMissionDbPromise;
+  }
+  localMissionDbPromise = new Promise((resolve) => {
+    try {
+      const request = indexedDB.open(SNAPSHOT_LOCAL_DB_NAME, 1);
+      request.onupgradeneeded = () => {
+        const database = request.result;
+        if (!database.objectStoreNames.contains(SNAPSHOT_LOCAL_STORE)) {
+          database.createObjectStore(SNAPSHOT_LOCAL_STORE, { keyPath: 'key' });
+        }
+      };
+      request.onsuccess = () => {
+        const database = request.result;
+        database.onversionchange = () => database.close();
+        resolve(database);
+      };
+      request.onerror = () => resolve(null);
+      request.onblocked = () => resolve(null);
+    } catch (error) {
+      resolve(null);
+    }
+  });
+  return localMissionDbPromise;
+}
+
+async function readLocalMissionCache(key) {
+  const database = await openLocalMissionCache();
+  if (!database) return null;
+  const record = await new Promise((resolve) => {
+    try {
+      const request = database.transaction(SNAPSHOT_LOCAL_STORE, 'readonly')
+        .objectStore(SNAPSHOT_LOCAL_STORE).get(key);
+      request.onsuccess = () => resolve(request.result || null);
+      request.onerror = () => resolve(null);
+    } catch (error) {
+      resolve(null);
+    }
+  });
+  if (!record || !Number.isFinite(record.cachedAt)) return null;
+  const age = Date.now() - record.cachedAt;
+  if (age < 0 || age >= SNAPSHOT_LOCAL_CACHE_TTL) {
+    void deleteLocalMissionCache(key);
+    return null;
+  }
+  return record;
+}
+
+async function writeLocalMissionCache(key, value) {
+  const database = await openLocalMissionCache();
+  if (!database) return false;
+  return new Promise((resolve) => {
+    try {
+      const transaction = database.transaction(SNAPSHOT_LOCAL_STORE, 'readwrite');
+      transaction.objectStore(SNAPSHOT_LOCAL_STORE).put({ key, cachedAt: Date.now(), value });
+      transaction.oncomplete = () => resolve(true);
+      transaction.onerror = () => resolve(false);
+      transaction.onabort = () => resolve(false);
+    } catch (error) {
+      resolve(false);
+    }
+  });
+}
+
+async function deleteLocalMissionCache(key) {
+  const database = await openLocalMissionCache();
+  if (!database) return;
+  await new Promise((resolve) => {
+    try {
+      const transaction = database.transaction(SNAPSHOT_LOCAL_STORE, 'readwrite');
+      transaction.objectStore(SNAPSHOT_LOCAL_STORE).delete(key);
+      transaction.oncomplete = transaction.onerror = transaction.onabort = () => resolve();
+    } catch (error) {
+      resolve();
+    }
+  });
+}
+
+async function pruneLocalMissionCache(snapshotId) {
+  const database = await openLocalMissionCache();
+  if (!database) return;
+  const pagePrefix = `page:${snapshotId}:`;
+  const expiredBefore = Date.now() - SNAPSHOT_LOCAL_CACHE_TTL;
+  await new Promise((resolve) => {
+    try {
+      const transaction = database.transaction(SNAPSHOT_LOCAL_STORE, 'readwrite');
+      const request = transaction.objectStore(SNAPSHOT_LOCAL_STORE).openCursor();
+      request.onsuccess = () => {
+        const cursor = request.result;
+        if (!cursor) return;
+        const record = cursor.value;
+        const oldPage = String(record.key).startsWith('page:') && !String(record.key).startsWith(pagePrefix);
+        if (!Number.isFinite(record.cachedAt) || record.cachedAt > Date.now() || record.cachedAt <= expiredBefore || oldPage) cursor.delete();
+        cursor.continue();
+      };
+      transaction.oncomplete = transaction.onerror = transaction.onabort = () => resolve();
+    } catch (error) {
+      resolve();
+    }
+  });
+}
+
+function snapshotStateFromManifest(manifest, cachedAt = Date.now()) {
+  return {
+    snapshotId: manifest.snapshotId,
+    updatedAt: manifest.updatedAt,
+    total: manifest.total,
+    pageCount: manifest.pageCount,
+    pageSize: manifest.pageSize,
+    pages: new Map(),
+    pageFetchedAt: new Map(),
+    pendingPages: new Map(),
+    manifestFetchedAt: cachedAt,
+    stale: false,
+  };
+}
+
+function sameSnapshotShape(snapshot, manifest) {
+  return snapshot?.snapshotId === manifest.snapshotId
+    && snapshot.pageSize === manifest.pageSize
+    && snapshot.pageCount === manifest.pageCount
+    && snapshot.total === manifest.total;
+}
+
 function validSnapshotManifest(manifest) {
   return manifest && manifest.schemaVersion === 1
     && typeof manifest.snapshotId === 'string' && /^\d{8}T\d{6}Z$/.test(manifest.snapshotId)
@@ -995,7 +1129,7 @@ async function fetchSnapshotJson(url, signal, label) {
   const response = await fetch(url, {
     headers: { Accept: 'application/json' },
     signal,
-    cache: 'default',
+    cache: 'no-store',
   });
   if (!response.ok) throw new Error(`${label}读取失败（HTTP ${response.status}）。`);
   const contentType = response.headers.get('Content-Type') || '';
@@ -1007,62 +1141,109 @@ async function fetchSnapshotJson(url, signal, label) {
   }
 }
 
-async function loadMissionSnapshot(signal) {
+async function loadMissionSnapshot(onNetwork) {
   if (missionSnapshotCache && Date.now() - missionSnapshotCache.manifestFetchedAt < SNAPSHOT_MANIFEST_TTL) {
     return missionSnapshotCache;
   }
-  try {
-    const manifestUrl = new URL('latest.json', `${SNAPSHOT_BASE_URL}/`);
-    const manifest = await fetchSnapshotJson(manifestUrl, signal, '任务快照索引');
-    if (!validSnapshotManifest(manifest)) throw new Error('任务快照索引格式不正确。');
-    if (missionSnapshotCache?.snapshotId === manifest.snapshotId
-        && missionSnapshotCache.pageSize === manifest.pageSize
-        && missionSnapshotCache.pageCount === manifest.pageCount
-        && missionSnapshotCache.total === manifest.total) {
-      missionSnapshotCache = { ...missionSnapshotCache, updatedAt: manifest.updatedAt, manifestFetchedAt: Date.now(), stale: false };
-      return missionSnapshotCache;
+  const cachedManifest = await readLocalMissionCache('manifest');
+  if (cachedManifest && validSnapshotManifest(cachedManifest.value)) {
+    if (sameSnapshotShape(missionSnapshotCache, cachedManifest.value)) {
+      missionSnapshotCache = {
+        ...missionSnapshotCache,
+        updatedAt: cachedManifest.value.updatedAt,
+        manifestFetchedAt: cachedManifest.cachedAt,
+        stale: false,
+      };
+    } else {
+      missionSnapshotCache = snapshotStateFromManifest(cachedManifest.value, cachedManifest.cachedAt);
     }
-    missionSnapshotCache = {
-      snapshotId: manifest.snapshotId,
-      updatedAt: manifest.updatedAt,
-      total: manifest.total,
-      pageCount: manifest.pageCount,
-      pageSize: manifest.pageSize,
-      pages: new Map(),
-      pendingPages: new Map(),
-      manifestFetchedAt: Date.now(),
-      stale: false,
-    };
+    void pruneLocalMissionCache(cachedManifest.value.snapshotId);
     return missionSnapshotCache;
-  } catch (error) {
-    if (error?.name !== 'AbortError' && missionSnapshotCache) {
-      return { ...missionSnapshotCache, stale: true };
+  }
+  const listener = typeof onNetwork === 'function' ? onNetwork : null;
+  if (listener) missionSnapshotNetworkListeners.add(listener);
+  if (missionSnapshotTask) {
+    if (listener && missionSnapshotPendingRequest) {
+      try { listener(missionSnapshotPendingRequest); } catch (error) {}
     }
-    throw error;
+    try { return await missionSnapshotTask; }
+    finally { if (listener) missionSnapshotNetworkListeners.delete(listener); }
+  }
+
+  const task = (async () => {
+    try {
+      const manifestUrl = new URL('latest.json', `${SNAPSHOT_BASE_URL}/`);
+      missionSnapshotPendingRequest = { kind: 'manifest' };
+      for (const notify of missionSnapshotNetworkListeners) {
+        try { notify(missionSnapshotPendingRequest); } catch (error) {}
+      }
+      const manifest = await fetchSnapshotJson(manifestUrl, null, '任务快照索引');
+      if (!validSnapshotManifest(manifest)) throw new Error('任务快照索引格式不正确。');
+      if (sameSnapshotShape(missionSnapshotCache, manifest)) {
+        missionSnapshotCache = { ...missionSnapshotCache, updatedAt: manifest.updatedAt, manifestFetchedAt: Date.now(), stale: false };
+      } else {
+        missionSnapshotCache = snapshotStateFromManifest(manifest);
+      }
+      await writeLocalMissionCache('manifest', manifest);
+      void pruneLocalMissionCache(manifest.snapshotId);
+      return missionSnapshotCache;
+    } catch (error) {
+      if (error?.name !== 'AbortError' && missionSnapshotCache) {
+        return { ...missionSnapshotCache, stale: true };
+      }
+      throw error;
+    }
+  })();
+  missionSnapshotTask = task;
+  try { return await task; }
+  finally {
+    if (missionSnapshotTask === task) {
+      missionSnapshotTask = null;
+      missionSnapshotPendingRequest = null;
+      missionSnapshotNetworkListeners.clear();
+    } else if (listener) {
+      missionSnapshotNetworkListeners.delete(listener);
+    }
   }
 }
 
-async function loadSnapshotPage(snapshot, page, signal) {
+async function loadSnapshotPage(snapshot, page, signal, onNetwork) {
   if (!Number.isInteger(page) || page < 1 || page > snapshot.pageCount) {
     throw new Error(`任务数据页码超出范围（1–${snapshot.pageCount}）。`);
   }
-  if (snapshot.pages.has(page)) return snapshot.pages.get(page);
+  if (snapshot.pages.has(page)) {
+    const cachedAt = snapshot.pageFetchedAt?.get(page) || snapshot.manifestFetchedAt;
+    if (Date.now() - cachedAt < SNAPSHOT_LOCAL_CACHE_TTL) return snapshot.pages.get(page);
+    snapshot.pages.delete(page);
+    snapshot.pageFetchedAt?.delete(page);
+  }
   const pending = snapshot.pendingPages.get(page);
   if (pending && !pending.signal?.aborted) {
     try {
       return await pending.promise;
     } catch (error) {
-      if (error?.name === 'AbortError' && !signal?.aborted) return loadSnapshotPage(snapshot, page, signal);
+      if (error?.name === 'AbortError' && !signal?.aborted) return loadSnapshotPage(snapshot, page, signal, onNetwork);
       throw error;
     }
   }
   if (pending) snapshot.pendingPages.delete(page);
 
   const task = (async () => {
+    const cacheKey = `page:${snapshot.snapshotId}:${page}`;
+    const cachedPage = await readLocalMissionCache(cacheKey);
+    if (cachedPage && validSnapshotPage(cachedPage.value, page, snapshot)) {
+      snapshot.pages.set(page, cachedPage.value);
+      snapshot.pageFetchedAt.set(page, cachedPage.cachedAt);
+      return cachedPage.value;
+    }
+    if (cachedPage) await deleteLocalMissionCache(cacheKey);
+    onNetwork?.({ kind: 'page', page });
     const pageUrl = new URL(`snapshots/${snapshot.snapshotId}/page-${page}.json`, `${SNAPSHOT_BASE_URL}/`);
     const payload = await fetchSnapshotJson(pageUrl, signal, `任务数据第 ${page} 页`);
     if (!validSnapshotPage(payload, page, snapshot)) throw new Error(`任务数据第 ${page} 页格式或版本不匹配。`);
     snapshot.pages.set(page, payload);
+    snapshot.pageFetchedAt.set(page, Date.now());
+    await writeLocalMissionCache(cacheKey, payload);
     return payload;
   })();
   const pendingPage = { promise: task, signal };
@@ -1074,7 +1255,7 @@ async function loadSnapshotPage(snapshot, page, signal) {
   }
 }
 
-async function loadAllSnapshotPages(snapshot, signal, onProgress) {
+async function loadAllSnapshotPages(snapshot, signal, onProgress, onNetwork) {
   const pages = new Array(snapshot.pageCount);
   let nextPage = 1;
   let completed = 0;
@@ -1082,7 +1263,7 @@ async function loadAllSnapshotPages(snapshot, signal, onProgress) {
     while (nextPage <= snapshot.pageCount) {
       if (signal?.aborted) throw new DOMException('The operation was aborted.', 'AbortError');
       const page = nextPage++;
-      pages[page - 1] = await loadSnapshotPage(snapshot, page, signal);
+      pages[page - 1] = await loadSnapshotPage(snapshot, page, signal, onNetwork);
       completed += 1;
       onProgress?.(completed, snapshot.pageCount);
     }
@@ -1308,19 +1489,51 @@ function editDistanceWithin(left, right, limit) {
   return previous[right.length] <= limit;
 }
 
+function fuzzyWordMatch(word, candidates) {
+  return candidates.some((candidate) => {
+    if (candidate.includes(word)) return true;
+    if (word.length < 5) return false;
+    const limit = word.length >= 9 ? 2 : 1;
+    return editDistanceWithin(word, candidate, limit);
+  });
+}
+
+function cjkBigramMatch(query, text) {
+  const queryRuns = query.match(/[\u3400-\u9fff]+/g) || [];
+  if (!queryRuns.length) return true;
+  const textRuns = text.match(/[\u3400-\u9fff]+/g) || [];
+  if (!textRuns.length) return false;
+  return queryRuns.every((run) => {
+    if (textRuns.some((candidate) => candidate.includes(run))) return true;
+    if (run.length < 4) return false;
+    const queryCharacters = Array.from(run);
+    const queryBigrams = Array.from({ length: run.length - 1 }, (_, index) => run.slice(index, index + 2));
+    return textRuns.some((candidate) => {
+      const availableCharacters = Array.from(candidate);
+      const allCharactersPresent = queryCharacters.every((character) => {
+        const index = availableCharacters.indexOf(character);
+        if (index < 0) return false;
+        availableCharacters.splice(index, 1);
+        return true;
+      });
+      if (!allCharactersPresent) return false;
+      const candidateBigrams = new Set(Array.from({ length: Math.max(0, candidate.length - 1) }, (_, index) => candidate.slice(index, index + 2)));
+      const overlap = new Set(queryBigrams.filter((bigram) => candidateBigrams.has(bigram)));
+      return overlap.size >= Math.ceil(queryBigrams.length * .6);
+    });
+  });
+}
+
 function fuzzyTextMatch(query, text) {
   const needle = normalizedSearchText(query);
   const haystack = normalizedSearchText(text);
   if (!needle || !haystack) return false;
   if (haystack.includes(needle)) return true;
-  const wanted = needle.split(/\s+/).filter(Boolean);
+  const hasCjk = isChineseQuery(needle);
+  if (hasCjk && !cjkBigramMatch(needle, haystack)) return false;
+  const wanted = needle.replace(/[\u3400-\u9fff]+/g, ' ').split(/\s+/).filter(Boolean);
   const candidates = haystack.split(/\s+/).filter(Boolean);
-  return wanted.every((word) => candidates.some((candidate) => {
-    if (candidate.includes(word) || (word.length >= 4 && word.startsWith(candidate))) return true;
-    if (word.length < 5) return false;
-    const limit = word.length >= 9 ? 2 : 1;
-    return editDistanceWithin(word, candidate, limit);
-  }));
+  return wanted.every((word) => fuzzyWordMatch(word, candidates));
 }
 
 function collectSearchText(value, depth = 0) {
@@ -1331,6 +1544,15 @@ function collectSearchText(value, depth = 0) {
   return Object.entries(value)
     .filter(([key]) => !/uuid|^id$|link|url|image|icon|thumbnail/i.test(key))
     .flatMap(([, item]) => collectSearchText(item, depth + 1));
+}
+
+function localizedSearchText(values, englishTrie) {
+  const localized = values.flatMap((value) => collectSearchText(value)).flatMap((source) => {
+    const prepared = protectText(source, englishTrie, true);
+    const translated = prepared.restore(prepared.text);
+    return translated && translated !== source ? [translated] : [];
+  });
+  return localized.join(' ');
 }
 
 function missionCategory(mission) {
@@ -1348,25 +1570,40 @@ function missionHasReward(mission) {
   return amount || items;
 }
 
+function searchableField(values, englishTrie) {
+  const raw = values.flatMap((value) => collectSearchText(value)).filter(Boolean);
+  const localized = localizedSearchText(raw, englishTrie);
+  return normalizedSearchText([...raw, localized].join(' '));
+}
+
 function getMissionSearchIndex(mission, glossary) {
   const cached = missionFilterCache.get(mission);
-  if (cached) return cached.search;
+  if (cached) return cached;
   const locations = getLocationEntries(mission);
   const description = asText(mission.description)
     || String(mission.description_html || '').replace(/<[^>]*>/g, ' ').replace(/&(?:nbsp|amp|lt|gt|quot|#39);/gi, ' ');
-  const raw = [mission.title, mission.debug_name, description,
-    mission.mission_giver, mission.reward_scope, mission.legality_label, mission.reward_currency,
-    mission.faction, mission.star_systems, mission.starmap_locations, mission.merged_locations,
-    mission.blueprints, mission.reward_items, mission.hauling_orders, mission.hauling_summary,
-    mission.reward_min, mission.reward_max].flatMap((value) => collectSearchText(value)).join(' ');
   const translatedTitle = exactGlossaryTerm(mission.title, glossary?.english);
-  const translatedLocation = locations.map((entry) => exactLocationTerm(entry.name, glossary, entry.isSystem)).join(' ');
-  const index = `${raw} ${translatedTitle} ${translatedLocation}`;
-  const reward = [...collectSearchText(mission.reward_items), asText(mission.reward_currency),
+  const translatedLocations = locations.map((entry) => exactLocationTerm(entry.name, glossary, entry.isSystem));
+  const blueprintTerms = collectSearchText(mission.blueprints);
+  const rewardTerms = [...collectSearchText(mission.reward_items), asText(mission.reward_currency),
     Number.isFinite(Number(mission.reward_min)) ? String(mission.reward_min) : '',
-    Number.isFinite(Number(mission.reward_max)) ? String(mission.reward_max) : ''].join(' ');
-  missionFilterCache.set(mission, { search: index, blueprints: collectSearchText(mission.blueprints).join(' '), reward });
-  return index;
+    Number.isFinite(Number(mission.reward_max)) ? String(mission.reward_max) : ''];
+  const searchData = {
+    queryFields: [
+      searchableField([mission.title, mission.debug_name, translatedTitle], glossary?.english),
+      searchableField([mission.mission_giver, mission.faction], glossary?.english),
+      searchableField([mission.star_systems, mission.starmap_locations, mission.merged_locations,
+        locations.map((entry) => entry.name), translatedLocations], glossary?.english),
+      searchableField([description], glossary?.english),
+      searchableField([mission.blueprints], glossary?.english),
+      searchableField(rewardTerms, glossary?.english),
+      searchableField([mission.reward_scope, mission.legality_label, mission.hauling_orders, mission.hauling_summary], glossary?.english),
+    ].filter(Boolean),
+    blueprints: searchableField(blueprintTerms, glossary?.english),
+    reward: searchableField(rewardTerms, glossary?.english),
+  };
+  missionFilterCache.set(mission, searchData);
+  return searchData;
 }
 
 function matchesMissionFilters(mission, filters, glossary) {
@@ -1374,28 +1611,38 @@ function matchesMissionFilters(mission, filters, glossary) {
   if (filters.category && category.toLocaleLowerCase('en-US') !== filters.category.toLocaleLowerCase('en-US')) return false;
   if (filters.onlyBlueprint && !missionHasBlueprint(mission)) return false;
   if (filters.onlyReward && !missionHasReward(mission)) return false;
-  const searchIndex = getMissionSearchIndex(mission, glossary);
-  const searchData = missionFilterCache.get(mission);
-  if (filters.query && !fuzzyTextMatch(filters.query, searchIndex)) return false;
-  if (filters.blueprint && !fuzzyTextMatch(filters.blueprint, searchData.blueprints)) return false;
-  if (filters.reward && !fuzzyTextMatch(filters.reward, searchData.reward)) return false;
+  const searchData = getMissionSearchIndex(mission, glossary);
+  const queryTerms = [filters.query, filters.queryOriginal].filter(Boolean);
+  const blueprintTerms = [filters.blueprint, filters.blueprintOriginal].filter(Boolean);
+  const rewardTerms = [filters.reward, filters.rewardOriginal].filter(Boolean);
+  if (queryTerms.length && !queryTerms.some((term) => searchData.queryFields.some((field) => fuzzyTextMatch(term, field)))) return false;
+  if (blueprintTerms.length && !blueprintTerms.some((term) => fuzzyTextMatch(term, searchData.blueprints))) return false;
+  if (rewardTerms.length && !rewardTerms.some((term) => fuzzyTextMatch(term, searchData.reward))) return false;
   return true;
 }
 
 function hasMissionFilters(filters) {
-  return Boolean(filters.query || filters.blueprint || filters.reward || filters.category || filters.onlyBlueprint || filters.onlyReward);
+  return Boolean(filters.query || filters.queryOriginal || filters.blueprint || filters.blueprintOriginal
+    || filters.reward || filters.rewardOriginal || filters.category || filters.onlyBlueprint || filters.onlyReward);
 }
 
 function loadCachedPayload(cache, page, filters) {
-  return cache.get(`${page}\n${JSON.stringify(filters)}`);
+  const key = `${page}\n${JSON.stringify(filters)}`;
+  const cached = cache.get(key);
+  if (!cached) return null;
+  if (Date.now() - cached.cachedAt >= SNAPSHOT_LOCAL_CACHE_TTL) {
+    cache.delete(key);
+    return null;
+  }
+  return cached.payload;
 }
 
 function saveCachedPayload(cache, page, filters, payload) {
-  cache.set(`${page}\n${JSON.stringify(filters)}`, payload);
+  cache.set(`${page}\n${JSON.stringify(filters)}`, { cachedAt: Date.now(), payload });
 }
 
-async function requestPage(page, filters, requestSignal, onProgress, glossary, getAllRecords) {
-  const snapshot = await loadMissionSnapshot(requestSignal);
+async function requestPage(page, filters, requestSignal, onProgress, glossary, getAllRecords, onNetwork) {
+  const snapshot = await loadMissionSnapshot(onNetwork);
   if (!hasMissionFilters(filters)) {
     onProgress?.(0, 1);
     const displayPageCount = Math.max(1, Math.ceil(snapshot.total / PAGE_SIZE));
@@ -1406,7 +1653,7 @@ async function requestPage(page, filters, requestSignal, onProgress, glossary, g
     const lastSourcePage = Math.floor((lastRecord - 1) / snapshot.pageSize) + 1;
     const data = [];
     for (let sourcePage = firstSourcePage; sourcePage <= lastSourcePage; sourcePage += 1) {
-      const payload = await loadSnapshotPage(snapshot, sourcePage, requestSignal);
+      const payload = await loadSnapshotPage(snapshot, sourcePage, requestSignal, onNetwork);
       const sourceStart = (sourcePage - 1) * snapshot.pageSize;
       const from = Math.max(firstRecord, sourceStart) - sourceStart;
       const to = Math.min(lastRecord, sourceStart + payload.data.length) - sourceStart;
@@ -1423,9 +1670,9 @@ async function requestPage(page, filters, requestSignal, onProgress, glossary, g
 
   let missions;
   if (getAllRecords) {
-    missions = await getAllRecords(onProgress);
+    missions = await getAllRecords(onProgress, onNetwork);
   } else {
-    missions = await loadAllSnapshotPages(snapshot, requestSignal, onProgress);
+    missions = await loadAllSnapshotPages(snapshot, requestSignal, onProgress, onNetwork);
   }
   const matches = missions.filter((mission) => matchesMissionFilters(mission, filters, glossary));
   const lastPage = Math.max(1, Math.ceil(matches.length / PAGE_SIZE));
@@ -1477,7 +1724,7 @@ export async function openMissionTool(container) {
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
-      <p class="mission-intro">浏览每日更新的任务数据快照。首次只显示当前 30 条，翻页时再读取对应快照页；启用搜索或筛选后才按需扫描全库。标题和展开后的任务说明使用浏览器本机翻译，游戏专有词先由本地术语表保护。</p>
+      <p class="mission-intro">浏览每日更新的任务数据快照。首次只显示当前 30 条，翻页时再读取对应快照页；启用搜索或筛选后才按需扫描全库。访问过的快照页保存在此浏览器 24 小时，命中本地缓存时不会再次调用边缘接口。标题和展开后的任务说明使用浏览器本机翻译，游戏专有词先由本地术语表保护。</p>
       <form id="mission-search-form" class="mission-search" role="search">
         <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明等" aria-label="任务搜索">
         <button class="mission-action" type="submit">搜索任务</button>
@@ -1507,7 +1754,7 @@ export async function openMissionTool(container) {
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
-      <p class="mission-credit">任务数据与英文描述来自非官方社区项目 <a href="https://api.star-citizen.wiki/developers" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API</a>，由服务器每日更新至 Cloudflare KV；网页通过边缘缓存读取快照，不会逐次请求任务 API。页面不连接游戏账号，也不会接取任务。</p>
+      <p class="mission-credit">任务数据与英文描述来自非官方社区项目 <a href="https://api.star-citizen.wiki/developers" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API</a>，由服务器每日更新至 Cloudflare KV；网页优先使用此浏览器 24 小时本地缓存，缺少的快照页才从边缘缓存读取，不会逐次请求任务 API。页面不连接游戏账号，也不会接取任务。</p>
     </section>`;
 
   const form = container.querySelector('.mission-search');
@@ -1534,8 +1781,12 @@ export async function openMissionTool(container) {
   let glossaryIndexes = null;
   let chineseTranslatorTask = null;
   let allMissionRecords = null;
+  let allMissionRecordsSnapshotId = '';
+  let allMissionRecordsCachedAt = 0;
   let allMissionRecordsTask = null;
+  let allMissionRecordsTaskSnapshotId = '';
   const allMissionProgressListeners = new Set();
+  const allMissionNetworkListeners = new Set();
 
   const glossaryTask = loadTermIndexes().then((indexes) => {
     glossaryIndexes = indexes;
@@ -1589,40 +1840,72 @@ export async function openMissionTool(container) {
     };
   }
 
-  async function getAllMissionRecords(onProgress) {
+  async function getAllMissionRecords(onProgress, onNetwork) {
     const listener = (loaded, total) => onProgress?.(loaded, total);
+    const networkListener = (request) => onNetwork?.(request);
     allMissionProgressListeners.add(listener);
-    if (allMissionRecords) {
-      allMissionProgressListeners.delete(listener);
-      return allMissionRecords;
-    }
-    if (!allMissionRecordsTask) {
-      allMissionRecordsTask = (async () => {
-        const snapshot = await loadMissionSnapshot(lifecycleSignal);
-        return loadAllSnapshotPages(snapshot, lifecycleSignal, (loaded, total) => {
+    allMissionNetworkListeners.add(networkListener);
+    try {
+      const snapshot = await loadMissionSnapshot((request) => {
+        for (const listener of allMissionNetworkListeners) listener(request);
+      });
+      const recordsCacheFresh = Date.now() - allMissionRecordsCachedAt < SNAPSHOT_LOCAL_CACHE_TTL;
+      if (allMissionRecords && allMissionRecordsSnapshotId === snapshot.snapshotId && recordsCacheFresh) return allMissionRecords;
+      if (allMissionRecordsSnapshotId !== snapshot.snapshotId || !recordsCacheFresh) allMissionRecords = null;
+      if (allMissionRecordsTask && allMissionRecordsTaskSnapshotId !== snapshot.snapshotId) {
+        allMissionRecordsTask = null;
+        allMissionRecordsTaskSnapshotId = '';
+      }
+      if (!allMissionRecordsTask) {
+        const task = loadAllSnapshotPages(snapshot, lifecycleSignal, (loaded, total) => {
           for (const listener of allMissionProgressListeners) listener(loaded, total);
+        }, (request) => {
+          for (const listener of allMissionNetworkListeners) listener(request);
+        }).then((records) => {
+          if (allMissionRecordsTask === task) {
+            allMissionRecords = records;
+            allMissionRecordsSnapshotId = snapshot.snapshotId;
+            allMissionRecordsCachedAt = Math.min(...snapshot.pageFetchedAt.values());
+          }
+          return records;
+        }).finally(() => {
+          if (allMissionRecordsTask === task) {
+            allMissionRecordsTask = null;
+            allMissionRecordsTaskSnapshotId = '';
+          }
         });
-      })().then((records) => {
-        allMissionRecords = records;
-        return records;
-      }).finally(() => { allMissionRecordsTask = null; });
+        allMissionRecordsTask = task;
+        allMissionRecordsTaskSnapshotId = snapshot.snapshotId;
+      }
+      return await allMissionRecordsTask;
+    } finally {
+      allMissionProgressListeners.delete(listener);
+      allMissionNetworkListeners.delete(networkListener);
     }
-    try { return await allMissionRecordsTask; }
-    finally { allMissionProgressListeners.delete(listener); }
   }
 
   async function loadCategoryOptions() {
     if (!categorySelect.disabled) return;
-    const loader = createMissionLoader('正在整理任务分类', '从每日快照读取分类字段…', true);
-    filterLoading.replaceChildren(loader.element);
+    let loader = null;
+    filterLoading.replaceChildren(node('div', 'mission-data-note', '正在检查浏览器本地的 24 小时任务缓存…'));
     const progressListener = (loaded, total) => {
-      loader.update('正在整理任务分类', `读取任务快照 ${loaded}/${total} 页…`);
+      if (loader) loader.update('正在整理任务分类', `读取任务快照 ${loaded}/${total} 页…`);
+      else filterLoading.replaceChildren(node('div', 'mission-data-note', `正在读取浏览器本地缓存 ${loaded}/${total} 页…`));
     };
-    allMissionProgressListeners.add(progressListener);
-    try {
-      const [missions, indexes] = await Promise.all([getAllMissionRecords(), glossaryTask]);
+    const networkListener = (request) => {
       if (!isCurrentRun()) return;
-      await loader.finish(lifecycleSignal);
+      if (!loader) {
+        loader = createMissionLoader('正在整理任务分类', '本地缓存缺少任务页，正在读取每日快照…', true);
+        filterLoading.replaceChildren(loader.element);
+      }
+      loader.update('正在整理任务分类', request.kind === 'page'
+        ? `浏览器缓存缺少第 ${request.page} 页，正在从${SNAPSHOT_SOURCE_LABEL}读取…`
+        : `浏览器缓存缺少快照索引，正在从${SNAPSHOT_SOURCE_LABEL}读取…`);
+    };
+    try {
+      const [missions, indexes] = await Promise.all([getAllMissionRecords(progressListener, networkListener), glossaryTask]);
+      if (!isCurrentRun()) return;
+      if (loader) await loader.finish(lifecycleSignal);
       if (!isCurrentRun()) return;
       const categories = [...new Set(missions.map(missionCategory).filter(Boolean))]
         .sort((left, right) => left.localeCompare(right, 'en'));
@@ -1640,8 +1923,7 @@ export async function openMissionTool(container) {
       categorySelect.disabled = true;
       filterLoading.replaceChildren(node('div', 'mission-data-note', '分类数据暂时无法读取；其他搜索筛选仍可使用。'));
     } finally {
-      allMissionProgressListeners.delete(progressListener);
-      loader.cancel();
+      loader?.cancel();
     }
   }
 
@@ -1651,14 +1933,14 @@ export async function openMissionTool(container) {
 
   function updatePagination(meta) {
     pages.replaceChildren();
+    if (meta.total === 0) return;
     const lastPage = Math.max(1, meta.last_page);
-    const noResults = meta.total === 0;
     const controls = [
-      ['« 首页', 1, noResults || meta.current_page <= 1],
-      ['‹ 上一页', meta.current_page - 1, noResults || meta.current_page <= 1],
+      ['« 首页', 1, meta.current_page <= 1],
+      ['‹ 上一页', meta.current_page - 1, meta.current_page <= 1],
       [`第 ${meta.current_page} / ${lastPage} 页`, null, true],
-      ['下一页 ›', meta.current_page + 1, noResults || meta.current_page >= lastPage],
-      ['末页 »', lastPage, noResults || meta.current_page >= lastPage],
+      ['下一页 ›', meta.current_page + 1, meta.current_page >= lastPage],
+      ['末页 »', lastPage, meta.current_page >= lastPage],
     ];
     for (const [label, target, disabled] of controls) {
       if (target === null) {
@@ -1733,28 +2015,43 @@ export async function openMissionTool(container) {
     activeRequestController = null;
     const cleanFilters = {
       query: String(filters.query || '').trim().slice(0, 80),
+      queryOriginal: String(filters.queryOriginal || '').trim().slice(0, 80),
       blueprint: String(filters.blueprint || '').trim().slice(0, 80),
+      blueprintOriginal: String(filters.blueprintOriginal || '').trim().slice(0, 80),
       reward: String(filters.reward || '').trim().slice(0, 80),
+      rewardOriginal: String(filters.rewardOriginal || '').trim().slice(0, 80),
       category: String(filters.category || '').trim(),
       onlyBlueprint: Boolean(filters.onlyBlueprint),
       onlyReward: Boolean(filters.onlyReward),
     };
     const saved = loadCachedPayload(cache, page, cleanFilters);
     if (saved) {
-      setStatus(status, '使用本次打开期间已读取的任务数据…');
+      setStatus(status, '使用本机已读取的任务数据…');
       await renderPayload(saved, page, cleanFilters, filterSummary, serial);
       return;
     }
 
     const filtered = hasMissionFilters(cleanFilters);
-    const loading = createMissionLoader(filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`, filtered
-      ? '逐页查找符合关键词、分类、蓝图与奖励条件的任务…'
-      : `读取每日快照第 ${page} 页，整理 ${PAGE_SIZE} 条任务记录…`);
-    results.replaceChildren(loading.element);
+    let loading = null;
+    const loadingTitle = filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`;
+    const showNetworkLoader = (request) => {
+      if (!isCurrentRun() || serial !== requestSerial) return;
+      const detail = request.kind === 'page'
+        ? `浏览器缓存缺少第 ${request.page} 页，正在从${SNAPSHOT_SOURCE_LABEL}读取…`
+        : `浏览器缓存缺少快照索引，正在从${SNAPSHOT_SOURCE_LABEL}读取…`;
+      if (!loading) {
+        loading = createMissionLoader(loadingTitle, detail);
+        results.replaceChildren(loading.element);
+      } else {
+        loading.update(loadingTitle, detail);
+      }
+      setStatus(status, detail);
+    };
+    results.replaceChildren();
     pages.replaceChildren();
     setStatus(status, filtered
-      ? `正在从${SNAPSHOT_SOURCE_LABEL}按需扫描快照${filterSummary ? `（${filterSummary}）` : ''}…`
-      : `正在从${SNAPSHOT_SOURCE_LABEL}读取结果第 ${page} 页（每页展示 ${PAGE_SIZE} 条）…`);
+      ? `正在检查本机 24 小时缓存并准备筛选${filterSummary ? `（${filterSummary}）` : ''}…`
+      : `正在检查本机 24 小时缓存中的第 ${page} 页…`);
     const controller = new AbortController();
     activeRequestController = controller;
     const abortOnClose = () => controller.abort();
@@ -1763,15 +2060,20 @@ export async function openMissionTool(container) {
       const indexes = glossaryIndexes || await glossaryTask;
       const payload = await requestPage(page, cleanFilters, controller.signal, (loaded, total) => {
         if (isCurrentRun() && serial === requestSerial) {
-          loading.update(filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`, filtered
-            ? `读取每日快照 ${loaded}/${total} 页；筛选完成后仍按每页 ${PAGE_SIZE} 条展示…`
-            : `正在读取第 ${page} 页任务数据…`);
-          setStatus(status, filtered ? `全库搜索：读取每日快照 ${loaded}/${total} 页…` : `任务快照读取 ${loaded}/${total}…`);
+          const detail = filtered
+            ? `读取任务快照 ${loaded}/${total} 页；筛选完成后仍按每页 ${PAGE_SIZE} 条展示…`
+            : `读取任务快照 ${loaded}/${total}…`;
+          if (loading) loading.update(loadingTitle, detail);
+          setStatus(status, loading ? detail : `正在读取本机缓存 ${loaded}/${total} 页…`);
         }
-      }, indexes, getAllMissionRecords);
+      }, indexes, getAllMissionRecords, showNetworkLoader);
       if (!isCurrentRun() || serial !== requestSerial) return;
-      loading.update('任务数据已就绪 · 正在整理结果', `正在完成读取并展开 ${payload.data.length} 条任务记录…`);
-      await loading.finish(controller.signal);
+      if (loading) {
+        loading.update('任务数据已就绪 · 正在整理结果', `正在完成读取并展开 ${payload.data.length} 条任务记录…`);
+        await loading.finish(controller.signal);
+      } else {
+        setStatus(status, '本机缓存读取完成，正在整理结果…');
+      }
       if (!isCurrentRun() || serial !== requestSerial) return;
       saveCachedPayload(cache, page, cleanFilters, payload);
       await renderPayload(payload, page, cleanFilters, filterSummary, serial);
@@ -1781,7 +2083,7 @@ export async function openMissionTool(container) {
       pages.replaceChildren();
       setStatus(status, '任务列表暂时无法载入。', 'error');
     } finally {
-      loading.cancel();
+      loading?.cancel();
       lifecycleSignal.removeEventListener('abort', abortOnClose);
       if (activeRequestController === controller) activeRequestController = null;
     }
@@ -1811,37 +2113,32 @@ export async function openMissionTool(container) {
     let translator = null;
     let indexes = glossaryIndexes;
     if (hasChinese) {
-      const loading = createMissionLoader('正在校准检索词', '将中文关键词转换为任务数据语言，再匹配快照…', true);
-      results.replaceChildren(loading.element);
-      pages.replaceChildren();
       setStatus(status, '正在准备中文检索词…');
-      try {
-        indexes ||= await glossaryTask;
-        if (!chineseTranslatorTask) {
-          chineseTranslatorTask = createLocalTranslator('zh', 'en', (message) => {
-            if (isCurrentRun()) {
-              loading.update('正在准备本机翻译', message);
-              setStatus(status, message);
-            }
-          }).then((value) => {
-            if (value && !isCurrentRun()) {
-              value.destroy?.();
-              return null;
-            }
-            if (value) activeTranslators.add(value);
-            return value;
-          });
-        }
-        translator = await chineseTranslatorTask;
-      } finally {
-        loading.cancel();
+      if (!chineseTranslatorTask) {
+        chineseTranslatorTask = createLocalTranslator('zh', 'en', (message) => {
+          if (isCurrentRun()) setStatus(status, message);
+        }).then((value) => {
+          if (value && !isCurrentRun()) {
+            value.destroy?.();
+            return null;
+          }
+          if (value) activeTranslators.add(value);
+          return value;
+        });
       }
+      [indexes, translator] = await Promise.all([
+        indexes ? Promise.resolve(indexes) : glossaryTask,
+        chineseTranslatorTask,
+      ]);
     }
     if (!isCurrentRun()) return;
     const filters = {
       query: await translateFilterValue(rawFilters.query, translator, indexes),
+      queryOriginal: isChineseQuery(rawFilters.query) ? rawFilters.query : '',
       blueprint: await translateFilterValue(rawFilters.blueprint, translator, indexes),
+      blueprintOriginal: isChineseQuery(rawFilters.blueprint) ? rawFilters.blueprint : '',
       reward: await translateFilterValue(rawFilters.reward, translator, indexes),
+      rewardOriginal: isChineseQuery(rawFilters.reward) ? rawFilters.reward : '',
       category: rawFilters.category,
       onlyBlueprint: rawFilters.onlyBlueprint,
       onlyReward: rawFilters.onlyReward,
