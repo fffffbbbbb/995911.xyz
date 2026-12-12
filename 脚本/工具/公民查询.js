@@ -1,4 +1,4 @@
-import { fetchWithTimeout, setToolMessage } from '../公共/接口请求.js';
+import { fetchWithTimeout, finishToolLoading, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
 
 export function openCitizenTool(container) {
     container.innerHTML = `
@@ -40,7 +40,7 @@ export function openCitizenTool(container) {
         window._citizenRateLimit.push(now);
         input.style.borderColor = 'rgba(0,212,255,0.3)';
         result.style.display = 'block';
-        setToolMessage(result, 'tool-loading', '🔍 正在查询 ' + handle + '…');
+        const loading = setToolMessage(result, 'tool-loading', '🔍 正在查询 ' + handle + '…');
         try {
             if (location.protocol === 'file:') throw new Error('请部署后使用');
             const response = await fetchWithTimeout('/api/citizen?handle=' + encodeURIComponent(handle), {}, 15000);
@@ -49,9 +49,11 @@ export function openCitizenTool(container) {
                 throw new Error(error.error || ('请求失败: ' + response.status));
             }
             const html = await response.text();
-            renderCitizenCard(parseCitizenHtml(html, handle), result, response.headers.get('X-Data-Stale') === '1');
+            const citizenData = parseCitizenHtml(html, handle);
+            const isStale = response.headers.get('X-Data-Stale') === '1';
+            await finishToolLoading(result, loading, () => renderCitizenCard(citizenData, result, isStale));
         } catch (error) {
-            setToolMessage(result, 'tool-error', '[错误] ' + error.message);
+            setToolMessage(result, 'tool-error', '[错误] ' + error.message, loading);
         }
     });
 }function parseCitizenHtml(html, fallbackHandle) {

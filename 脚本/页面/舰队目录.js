@@ -1,3 +1,5 @@
+import { setInlineLoading } from '../公共/接口请求.js?v=loading-animation-6';
+
 const RSI_ORIGIN = 'https://robertsspaceindustries.com';
 const RSI_LISTING_URL = `${RSI_ORIGIN}/en/community/orgs/listing?sort=size_desc&search=&language%5B%5D=zh&pagesize=32&page=1`;
 const QQ_GROUP_URL = 'https://qm.qq.com/q/WAH28EGcEK';
@@ -280,7 +282,7 @@ export function mountFleetDirectory(host) {
     shell.appendChild(createFeaturedCard());
 
     const listHeading = makeElement('div', 'fleet-list-heading');
-    listHeading.append(makeElement('h4', '', '官方成员数排名前 100 的中文舰队'), makeElement('span', 'fleet-directory-status', '正在载入 RSI 目录…'));
+    listHeading.append(makeElement('h4', '', '官方成员数排名前 100 的中文舰队'), makeElement('span', 'fleet-directory-status', '等待载入舰队目录'));
     shell.appendChild(listHeading);
 
     const searchRow = makeElement('div', 'fleet-search-row');
@@ -302,10 +304,19 @@ export function mountFleetDirectory(host) {
     host.replaceChildren(shell);
 
     const loadDirectory = () => {
+        const status = shell.querySelector('.fleet-directory-status');
+        const loading = setInlineLoading(status, '正在载入 RSI 舰队目录');
         getSnapshotOnce()
-            .then(({ snapshot, fromCache }) => renderDirectory(host, snapshot, fromCache))
-            .catch((error) => {
-                const status = shell.querySelector('.fleet-directory-status');
+            .then(async ({ snapshot, fromCache }) => {
+                if (loading && !loading.element.isConnected) return;
+                await loading?.finish();
+                if (loading && !loading.element.isConnected) return;
+                renderDirectory(host, snapshot, fromCache);
+            })
+            .catch(async (error) => {
+                if (loading && !loading.element.isConnected) return;
+                await loading?.finish();
+                if (loading && !loading.element.isConnected) return;
                 status.textContent = '舰队目录暂时无法载入';
                 status.classList.add('is-stale');
                 const message = makeElement('p', 'fleet-empty-state', `请稍后刷新，或直接打开 RSI 官方组织列表。(${error.message})`);

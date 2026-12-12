@@ -1,5 +1,5 @@
 import { shipIdToNameMap } from '../数据/舰船数据.js';
-import { fetchWithTimeout, readApiError, setToolMessage } from '../公共/接口请求.js';
+import { fetchWithTimeout, finishToolLoading, readApiError, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
 
 const requestTimes = [];
 const REQUEST_LIMIT = 10;
@@ -31,7 +31,7 @@ async function refreshWbccu(container) {
         return;
     }
 
-    setToolMessage(container, 'tool-loading', '查询中…');
+    const loading = setToolMessage(container, 'tool-loading', '查询中…');
     try {
         const response = await fetchWithTimeout('/api/wbccu', { method: 'POST' }, 25000);
         if (!response.ok) throw new Error(await readApiError(response, 'RSI 服务器暂时不可用'));
@@ -53,8 +53,8 @@ async function refreshWbccu(container) {
         else rows.forEach((row) => output.push(row.name + '  >  $' + row.to + ' -> $' + row.from + '  省 $' + (row.to - row.from)));
         output.push('', '共 ' + rows.length + ' 条 WBCCU 方案', '数据来源: RSI API');
 
-        renderWbccu(container, output);
+        await finishToolLoading(container, loading, () => renderWbccu(container, output));
     } catch (error) {
-        setToolMessage(container, 'tool-error', '[错误] ' + error.message);
+        setToolMessage(container, 'tool-error', '[错误] ' + error.message, loading);
     }
 }

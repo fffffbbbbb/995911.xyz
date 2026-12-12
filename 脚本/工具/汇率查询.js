@@ -1,4 +1,4 @@
-import { fetchWithTimeout, setToolMessage } from '../公共/接口请求.js';
+import { fetchWithTimeout, finishToolLoading, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
 const exchangeCurrencies = ['美元','欧元','日元','港币','英镑','澳大利亚元','加拿大元','韩国元','新台币','澳门元'];
     const exchangeLabels = { '美元':'USD','欧元':'EUR','日元':'JPY','港币':'HKD','英镑':'GBP','澳大利亚元':'AUD','加拿大元':'CAD','韩国元':'KRW','新台币':'TWD','澳门元':'MOP' };
 
@@ -66,7 +66,7 @@ async function refreshExchangeRates(container) {
         return;
     }
     window._exchangeRateLimit.push(now);
-    setToolMessage(container, 'tool-loading', '查询中…');
+    const loading = setToolMessage(container, 'tool-loading', '查询中…');
     try {
         if (location.protocol === 'file:') throw new Error('请部署后使用');
         const response = await fetchWithTimeout('/api/boc-rates', {}, 20000);
@@ -81,8 +81,8 @@ async function refreshExchangeRates(container) {
             const buy = rawHtml.match(buyRegex);
             if (sell && buy) rates[currency] = { buy: parseFloat(buy[1]), sell: parseFloat(sell[2]) };
         }
-        showExchangeRates(rates, container, isStale);
+        await finishToolLoading(container, loading, () => showExchangeRates(rates, container, isStale));
     } catch (error) {
-        setToolMessage(container, 'tool-error', '[错误] ' + error.message);
+        setToolMessage(container, 'tool-error', '[错误] ' + error.message, loading);
     }
 }

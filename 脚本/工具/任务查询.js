@@ -49,11 +49,12 @@ const MISSION_STYLES = `
   .mission-status.warn { color: #ffd08d; }
   .mission-results { display: grid; gap: 14px; }
   .mission-empty { padding: 34px 16px; border: 1px dashed rgba(115, 184, 205, .24); border-radius: 12px; color: #9bb5bf; text-align: center; }
-  .mission-loader { --mission-progress: 0%; position: relative; min-height: 270px; overflow: hidden; padding: 0; border: 1px solid rgba(116, 201, 221, .24); border-radius: 14px; isolation: isolate; background: radial-gradient(ellipse at 70% 50%, rgba(29, 75, 103, .36), transparent 40%), linear-gradient(105deg, #050d17 0%, #081624 46%, #100e1d 100%); box-shadow: inset 0 1px rgba(230, 250, 255, .045), 0 15px 36px rgba(0, 0, 0, .2); }
+  .mission-loader { position: relative; min-height: 270px; overflow: hidden; padding: 0; border: 1px solid rgba(116, 201, 221, .24); border-radius: 14px; isolation: isolate; background: radial-gradient(ellipse at 70% 50%, rgba(29, 75, 103, .36), transparent 40%), linear-gradient(105deg, #050d17 0%, #081624 46%, #100e1d 100%); box-shadow: inset 0 1px rgba(230, 250, 255, .045), 0 15px 36px rgba(0, 0, 0, .2); }
   .mission-loader::before, .mission-loader::after { position: absolute; z-index: 2; inset: 0; pointer-events: none; content: ''; }
   .mission-loader::before { background: linear-gradient(90deg, rgba(3, 9, 17, .25), transparent 49%, rgba(4, 8, 18, .12)), linear-gradient(0deg, rgba(3, 8, 15, .82), transparent 50%), radial-gradient(ellipse at 50% 46%, transparent 35%, rgba(1, 5, 11, .35) 100%); }
   .mission-loader::after { opacity: .3; background: linear-gradient(105deg, transparent 35%, rgba(147, 227, 243, .1) 49%, transparent 60%); transform: translateX(-100%); animation: mission-loader-scan 8s ease-in-out infinite; }
   .mission-loader-scene { position: absolute; inset: 0; overflow: hidden; }
+  .mission-loader-scene-art { position: absolute; inset: 0; overflow: visible; }
   .mission-loader-nebula { position: absolute; width: 58%; height: 120%; top: -20%; left: 32%; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, rgba(52, 136, 171, .2), rgba(54, 93, 139, .12) 34%, rgba(89, 48, 106, .08) 57%, transparent 74%); filter: blur(25px); animation: mission-nebula-breathe 10s ease-in-out infinite alternate; }
   .mission-loader-starfield { position: absolute; inset: -20%; opacity: .75; background-image: radial-gradient(1px 1px at 8% 22%, #effcff 98%, transparent), radial-gradient(1.5px 1.5px at 24% 75%, #93e7ff 98%, transparent), radial-gradient(1px 1px at 36% 17%, #d7e9ff 98%, transparent), radial-gradient(2px 2px at 49% 62%, #fff0ce 98%, transparent), radial-gradient(1px 1px at 67% 28%, #dffaff 98%, transparent), radial-gradient(1.5px 1.5px at 81% 81%, #9acfff 98%, transparent), radial-gradient(1px 1px at 92% 46%, #effcff 98%, transparent), radial-gradient(1px 1px at 15% 89%, #b5d9ff 98%, transparent); background-size: 310px 190px; animation: mission-star-drift 38s linear infinite; }
   .mission-loader-planet { position: absolute; top: 1%; left: 44%; width: clamp(190px, 24vw, 320px); aspect-ratio: 1; overflow: hidden; border: 1px solid rgba(165, 226, 242, .18); border-radius: 50%; background: radial-gradient(circle at 31% 30%, rgba(128, 194, 210, .45), rgba(42, 96, 123, .75) 24%, rgba(17, 44, 69, .96) 61%, #07101d 80%); box-shadow: inset -36px -18px 64px rgba(0, 0, 0, .8), inset 13px 8px 28px rgba(181, 240, 255, .15), 0 0 60px rgba(66, 167, 205, .14); animation: mission-planet-breathe 12s ease-in-out infinite alternate; }
@@ -68,10 +69,10 @@ const MISSION_STYLES = `
   .mission-loader-javelin svg { display: block; width: 100%; height: 100%; overflow: visible; }
   .mission-loader-kingship { position: absolute; z-index: 1; top: -4%; right: -6%; width: min(42%, 520px); height: 96%; color: #bf9dbd; filter: drop-shadow(0 5px 16px rgba(156, 61, 98, .24)); transform-origin: 74% 52%; }
   .mission-loader-kingship svg { display: block; width: 100%; height: 100%; overflow: visible; }
-  .mission-loader-kingship-hull { transform-origin: 68% 52%; }
-  .mission-loader-torpedo { position: absolute; z-index: 4; top: calc(52% - 11px); left: 23%; width: 44px; height: 22px; opacity: .96; transform: translateX(-50%); transition: left .42s cubic-bezier(.22,.68,.35,1); filter: drop-shadow(0 0 9px rgba(255, 210, 152, .72)); }
+  .mission-loader-kingship-hull { display: block; width: 100%; height: 100%; transform-origin: 68% 52%; }
+  .mission-loader-torpedo { position: absolute; z-index: 4; top: calc(52% - 16px); left: 23%; width: 64px; height: 32px; opacity: 1; transform: translateX(-50%); filter: drop-shadow(0 0 13px rgba(255, 190, 112, .95)) brightness(1.3); animation: mission-torpedo-glow 1.15s ease-in-out infinite alternate; }
   .mission-loader-torpedo svg { display: block; width: 100%; height: 100%; overflow: visible; }
-  .mission-loader-torpedo-trail { position: absolute; z-index: 3; top: 52%; left: 40.5%; width: 2.5%; height: 2px; opacity: .9; border-radius: 99px; background: linear-gradient(90deg, rgba(255, 172, 112, .08), rgba(255, 211, 150, .95)); box-shadow: 0 0 9px rgba(255, 174, 113, .65); transform: translateY(-50%); transition: width .42s cubic-bezier(.22,.68,.35,1); }
+  .mission-loader-torpedo-trail { position: absolute; z-index: 3; top: 52%; left: 38%; width: 5%; height: 4px; opacity: 1; border-radius: 99px; background: linear-gradient(90deg, transparent, #ff864e 35%, #ffe3a7 100%); box-shadow: 0 0 13px 3px rgba(255, 145, 71, .9); transform: translateY(-50%); }
   .mission-loader-engine { position: absolute; top: 52%; left: 18%; z-index: 3; width: 7%; height: 3px; border-radius: 50%; background: linear-gradient(90deg, transparent, #ffcb8d); filter: blur(2px); opacity: .75; }
   .mission-loader-impact-flash { position: absolute; z-index: 5; top: 52%; right: 17%; width: 20px; height: 20px; opacity: 0; border: 2px solid rgba(255, 239, 205, .95); border-radius: 50%; background: radial-gradient(circle, #fff 0 4%, #ffd6a2 10%, rgba(255, 117, 106, .7) 28%, transparent 71%); box-shadow: 0 0 35px 20px rgba(255, 116, 101, .43), 0 0 95px 35px rgba(255, 188, 128, .2); transform: translate(50%,-50%) scale(.1); }
   .mission-loader-debris { position: absolute; z-index: 4; top: 52%; right: 17%; width: 5px; height: 5px; opacity: 0; border-radius: 1px; background: #ffc28f; box-shadow: 0 0 9px rgba(255, 151, 115, .9); }
@@ -89,24 +90,35 @@ const MISSION_STYLES = `
   .mission-loader-eyebrow::before { width: 6px; height: 6px; border-radius: 50%; content: ''; background: #78edc1; box-shadow: 0 0 11px rgba(120, 237, 193, .8); }
   .mission-loader-message { margin: 0 0 4px; color: #f0f8fc; font-size: 20px; font-weight: 700; letter-spacing: .015em; line-height: 1.35; text-shadow: 0 2px 18px rgba(0, 0, 0, .8); }
   .mission-loader-detail { color: #a7bfcc; font-size: 13px; line-height: 1.55; text-shadow: 0 1px 12px #06111c; }
-  .mission-loader-percent { float: right; color: rgba(167, 205, 218, .78); font: 600 10px/1 ui-monospace, Consolas, monospace; letter-spacing: .08em; }
-  .mission-loader-track { position: relative; height: 2px; margin-top: 12px; overflow: hidden; border-radius: 99px; background: rgba(127, 184, 203, .2); box-shadow: 0 0 8px rgba(84, 205, 231, .12); }
-  .mission-loader-track span { display: block; width: var(--mission-progress); height: 100%; border-radius: inherit; background: linear-gradient(90deg, #3c9db5, #a9f4ff 65%, #fff); box-shadow: 0 0 10px 2px rgba(93, 220, 244, .62); transition: width .38s ease; }
-  .mission-loader.compact { display: grid; grid-template-columns: 52px minmax(0,1fr); align-items: center; gap: 10px; min-height: 66px; padding: 8px 10px; border-radius: 9px; }
-  .mission-loader.compact .mission-loader-scene { position: relative; inset: auto; width: 48px; height: 48px; }
+  .mission-loader-percent { display: block; margin-top: 7px; color: rgba(167, 205, 218, .9); font: 600 12px/1 ui-monospace, Consolas, monospace; letter-spacing: .08em; }
+  .mission-loader.compact { display: grid; grid-template-columns: minmax(0,1fr); align-items: end; min-height: clamp(120px,15vw,170px); padding: 10px 16px; border-radius: 9px; }
+  .mission-loader.compact .mission-loader-scene { position: absolute; inset: 0; width: auto; height: auto; }
+  .mission-loader.compact .mission-loader-scene-art { inset: auto; top: 0; left: 0; width: 1000px; height: 270px; transform-origin: top left; }
+  .mission-loader.compact .mission-loader-planet { top: 1%; left: 44%; width: 26%; }
+  .mission-loader.compact .mission-loader-javelin { left: 1.5%; top: 14%; width: 43%; height: 56%; }
+  .mission-loader.compact .mission-loader-kingship { top: 0; right: 1%; width: 40%; height: 96%; }
   .mission-loader-ship { position: absolute; top: 8px; left: 2px; width: 43px; height: 32px; color: #74dff1; }
   .mission-loader-ship svg { display: block; width: 100%; height: 100%; }
-  .mission-loader.compact .mission-loader-nebula, .mission-loader.compact .mission-loader-starfield, .mission-loader.compact .mission-loader-planet, .mission-loader.compact .mission-loader-moon, .mission-loader.compact .mission-loader-route, .mission-loader.compact .mission-loader-glint, .mission-loader.compact .mission-loader-readout, .mission-loader.compact .mission-loader-engine, .mission-loader.compact .mission-loader-javelin, .mission-loader.compact .mission-loader-kingship, .mission-loader.compact .mission-loader-torpedo, .mission-loader.compact .mission-loader-torpedo-trail, .mission-loader.compact .mission-loader-impact-flash, .mission-loader.compact .mission-loader-debris { display: none; }
-  .mission-loader.compact .mission-loader-orbit { top: 4px; right: 2px; width: 42px; height: 36px; }
-  .mission-loader.compact .mission-loader-ship { top: 13px; left: 10px; width: 29px; height: 25px; animation: mission-loader-float 3s ease-in-out infinite; }
-  .mission-loader.compact .mission-loader-copy { position: relative; left: auto; bottom: auto; width: auto; min-width: 0; }
+  .mission-loader.compact .mission-loader-ship { display: none; }
+  .mission-loader.compact .mission-loader-copy { position: relative; left: auto; bottom: auto; justify-self: center; width: min(100%,900px); min-width: 0; padding: 8px 12px; border-radius: 8px; background: linear-gradient(0deg, rgba(4,12,22,.88), rgba(4,12,22,.68) 72%, rgba(4,12,22,.38)); text-align: center; }
   .mission-loader.compact .mission-loader-eyebrow { display: none; }
-  .mission-loader.compact .mission-loader-message { margin: 0; font-size: 12px; }
+  .mission-loader.compact .mission-loader-message { margin: 0; font-size: 14px; }
   .mission-loader.compact .mission-loader-detail { font-size: 11px; }
-  .mission-loader.compact .mission-loader-track { height: 2px; margin-top: 6px; }
+  .mission-loader.compact .mission-loader-percent { margin-top: 5px; font-size: 11px; }
+  .mission-loader.compact.inline { display: inline-grid; grid-template-columns: 52px; width: 52px; min-height: 32px; gap: 0; padding: 0; border: 0; border-radius: 0; vertical-align: middle; background: transparent; box-shadow: none; }
+  .mission-loader.compact.inline .mission-loader-scene { width: 52px; height: 32px; }
+  .mission-loader.compact.inline .mission-loader-copy { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  .mission-loader.compact.inline::before, .mission-loader.compact.inline::after { display: none; }
+  .tool-loading.has-mission-loader { padding: 8px 0; }
+  @media (max-width: 480px) {
+    .mission-loader.compact { min-height: 120px; padding: 8px; }
+    .mission-loader.compact .mission-loader-copy { width: 100%; padding: 6px 8px; }
+    .mission-loader.compact .mission-loader-message { font-size: 12px; }
+    .mission-loader.compact .mission-loader-detail { font-size: 10px; }
+  }
   @keyframes mission-javelin-drift { from { transform: translate3d(0,0,0); } to { transform: translate3d(-3px,-2px,0); } }
   @keyframes mission-loader-float { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-4px) rotate(1deg); } }
-  @keyframes mission-loader-progress { 0% { transform: translateX(-115%); } 100% { transform: translateX(390%); } }
+  @keyframes mission-torpedo-glow { from { filter: drop-shadow(0 0 9px rgba(255, 176, 96, .75)) brightness(1.1); } to { filter: drop-shadow(0 0 18px rgba(255, 207, 131, 1)) brightness(1.65); } }
   @keyframes mission-loader-scan { 0%,30% { transform: translateX(-100%); } 72%,100% { transform: translateX(100%); } }
   @keyframes mission-star-drift { to { transform: translate3d(4%,2%,0); } }
   @keyframes mission-planet-breathe { from { transform: translate3d(0,0,0) scale(1); } to { transform: translate3d(-7px,5px,0) scale(1.035); } }
@@ -117,7 +129,7 @@ const MISSION_STYLES = `
   @keyframes mission-impact-flare { 0% { opacity: 0; transform: translate(50%,-50%) scale(.1); } 12% { opacity: 1; } 52% { opacity: .88; transform: translate(50%,-50%) scale(4.8); } 100% { opacity: 0; transform: translate(50%,-50%) scale(8); } }
   @keyframes mission-kingship-break { 0%,12% { opacity: 1; filter: brightness(1); transform: translate(0,0) rotate(0); } 21% { filter: brightness(3.4) saturate(.2); } 45% { opacity: .96; filter: brightness(1.8) sepia(.2); transform: translate(5px,-1px) rotate(.5deg); } 100% { opacity: .18; filter: brightness(.45) blur(2px); transform: translate(12px,5px) rotate(1.4deg); } }
   @keyframes mission-debris-burst { 0%,14% { opacity: 0; transform: translate(0,0) scale(.5) rotate(0); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) scale(.2) rotate(150deg); } }
-  @media (prefers-reduced-motion: reduce) { .mission-loader::after, .mission-loader-nebula, .mission-loader-starfield, .mission-loader-planet, .mission-loader-orbit, .mission-loader-javelin, .mission-loader-kingship, .mission-loader-torpedo, .mission-loader-engine, .mission-loader-glint, .mission-loader-track span, .mission-impact-active .mission-loader-impact-flash, .mission-impact-active .mission-loader-kingship-hull, .mission-impact-active .mission-loader-debris { animation: none !important; transition: none !important; } }
+  @media (prefers-reduced-motion: reduce) { .mission-loader::after, .mission-loader-nebula, .mission-loader-starfield, .mission-loader-planet, .mission-loader-orbit, .mission-loader-javelin, .mission-loader-kingship, .mission-loader-torpedo, .mission-loader-engine, .mission-loader-glint, .mission-impact-active .mission-loader-impact-flash, .mission-impact-active .mission-loader-kingship-hull, .mission-impact-active .mission-loader-debris { animation: none !important; transition: none !important; } }
   .mission-card { overflow: hidden; border: 1px solid rgba(105, 183, 208, .22); border-radius: 14px; background: linear-gradient(150deg, rgba(23, 46, 65, .96), rgba(9, 23, 37, .96)); box-shadow: 0 8px 24px rgba(0, 0, 0, .16); }
   .mission-card-head { display: grid; grid-template-columns: 42px minmax(0,1fr) auto; align-items: center; gap: 12px; padding: 16px 19px; border-bottom: 1px solid rgba(119, 190, 211, .15); background: rgba(3, 17, 29, .28); }
   .mission-mark { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(73, 212, 233, .34); border-radius: 12px; color: #57d7ec; background: rgba(30, 151, 174, .11); font-size: 21px; }
@@ -146,6 +158,8 @@ const MISSION_STYLES = `
   .mission-description { min-height: 36px; padding: 12px 13px; border: 1px solid rgba(109, 171, 193, .14); border-radius: 9px; color: #d5e3e8; background: rgba(3, 13, 21, .35); font-size: 14px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
   .mission-original-button { flex: 0 0 auto; padding: 6px 10px; font-size: 12px; }
   .mission-original-button:disabled { opacity: .5; cursor: default; }
+  .mission-translation-retry { margin-left: 8px; padding: 3px 8px; border: 1px solid rgba(83, 201, 224, .4); border-radius: 6px; color: #93e7f3; background: rgba(31, 119, 145, .16); font: inherit; cursor: pointer; }
+  .mission-translation-retry:disabled { opacity: .55; cursor: wait; }
   .mission-location-list { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0; }
   .mission-location-term { display: inline; }
   .mission-facts, .mission-reps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; }
@@ -194,7 +208,7 @@ const MISSION_STYLES = `
     .mission-loader-route { top: 47%; left: 28%; width: 68%; }
     .mission-loader-javelin { left: -8%; top: 13%; width: 59%; height: 43%; }
     .mission-loader-kingship { top: 2%; right: -14%; width: 56%; height: 76%; }
-    .mission-loader-torpedo { top: calc(47% - 9px); width: 36px; height: 18px; }
+    .mission-loader-torpedo { top: calc(47% - 12px); width: 48px; height: 24px; }
     .mission-loader-torpedo-trail { top: 47%; }
     .mission-loader-impact-flash, .mission-loader-debris { top: 47%; right: 14%; }
     .mission-loader-copy { left: 15px; bottom: 15px; width: calc(100% - 30px); min-width: 0; }
@@ -485,8 +499,13 @@ function protectText(text, trie, asciiBoundary) {
   };
 }
 
-function createLocalTranslator(sourceLanguage, targetLanguage, onProgress = () => {}) {
-  if (!('Translator' in window) || typeof window.Translator.create !== 'function') return Promise.resolve(null);
+function createLocalTranslator(sourceLanguage, targetLanguage, onProgress = () => {}, onFailure = () => {}) {
+  if (!('Translator' in window) || typeof window.Translator.create !== 'function') {
+    const error = new Error('此浏览器没有提供本机翻译接口。');
+    error.name = 'NotSupportedError';
+    onFailure(error);
+    return Promise.resolve(null);
+  }
   try {
     onProgress('正在准备浏览器本机翻译模型…');
     return Promise.resolve(window.Translator.create({
@@ -498,8 +517,12 @@ function createLocalTranslator(sourceLanguage, targetLanguage, onProgress = () =
           onProgress(`正在准备浏览器本机翻译模型 ${percent}%…`);
         });
       },
-    })).catch(() => null);
+    })).catch((error) => {
+      onFailure(error);
+      return null;
+    });
   } catch (error) {
+    onFailure(error);
     return Promise.resolve(null);
   }
 }
@@ -764,7 +787,13 @@ function createTaskCard(mission, glossary) {
   originalButton.disabled = true;
   const description = node('div', 'mission-description', state.sourceDescription);
   description.setAttribute('lang', 'en');
-  const translationNote = node('p', 'mission-data-note');
+  const translationNote = node('div', 'mission-data-note');
+  translationNote.setAttribute('aria-live', 'polite');
+  const translationMessage = node('span');
+  const retryTranslationButton = node('button', 'mission-translation-retry', '重试本机翻译');
+  retryTranslationButton.type = 'button';
+  retryTranslationButton.hidden = true;
+  translationNote.append(translationMessage, retryTranslationButton);
   translationNote.hidden = true;
   descriptionHeading.append(originalButton);
   descriptionSection.append(descriptionHeading, description, translationNote);
@@ -879,34 +908,66 @@ function createTaskCard(mission, glossary) {
     protectKnownTerms(card, state.glossary);
   });
 
-  details.addEventListener('toggle', () => {
-    if (!details.open || state.descriptionPromise) return;
-    state.descriptionPromise = Promise.resolve().then(async () => {
-      const [translator, indexes] = await Promise.all([state.getTranslator(), state.getGlossary()]);
-      if (!translator || !indexes) {
+  const canRetryLocalTranslation = () => typeof window.Translator?.create === 'function';
+  const showTranslationFailure = (message, error = null) => {
+    translationNote.hidden = false;
+    translationMessage.textContent = message;
+    retryTranslationButton.hidden = !canRetryLocalTranslation() || error?.name === 'NotSupportedError';
+    retryTranslationButton.disabled = false;
+  };
+  const translateDescription = async (retry = false) => {
+    translationNote.hidden = false;
+    translationMessage.textContent = retry ? '正在重新准备本机翻译模型…' : '正在准备本机翻译并翻译任务说明…';
+    retryTranslationButton.hidden = true;
+    retryTranslationButton.disabled = retry;
+    const translatorTask = retry
+      ? state.retryTranslator?.((message) => { translationMessage.textContent = message; })
+      : state.getTranslator();
+    try {
+      const [translator, indexes] = await Promise.all([translatorTask, state.getGlossary()]);
+      if (!translator) {
         description.textContent = state.sourceDescription;
         description.lang = 'en';
         protectKnownTerms(description, indexes || state.glossary);
-        translationNote.hidden = false;
-        translationNote.textContent = '本机翻译当前不可用，任务说明保留 API 英文原文。';
+        const error = state.getTranslationError?.();
+        const message = error?.name === 'NotSupportedError'
+          ? '此浏览器未提供可用的本机翻译接口；任务说明保留 API 英文原文。'
+          : error?.name === 'NotAllowedError'
+            ? '浏览器拦截了本机翻译模型启动；请点击重试，并允许模型下载。'
+            : '本机翻译模型未能启动；任务说明保留 API 英文原文。';
+        showTranslationFailure(message, error);
+        state.descriptionPromise = null;
         return;
       }
-      const translated = await translateProtected(state.sourceDescription, translator, indexes.english, true);
+      const glossary = indexes || state.glossary || { english: Object.create(null) };
+      const translated = await translateProtected(state.sourceDescription, translator, glossary.english, true);
       state.translatedDescription = translated;
       description.textContent = state.mode === 'original' ? state.sourceDescription : translated;
       description.lang = state.mode === 'original' ? 'en' : 'zh';
-      protectKnownTerms(description, indexes);
-      void ensureCardMetadataTranslated(card, state, translator, indexes, true);
+      protectKnownTerms(description, glossary);
+      void ensureCardMetadataTranslated(card, state, translator, glossary, true);
       translationNote.hidden = true;
       originalButton.disabled = false;
       if (state.mode === 'original') originalButton.textContent = '查看中文译文';
-    }).catch(() => {
+    } catch (error) {
       description.textContent = state.sourceDescription;
       description.lang = 'en';
       protectKnownTerms(description, state.glossary);
-      translationNote.hidden = false;
-      translationNote.textContent = '本机翻译失败，任务说明保留 API 英文原文。';
-    });
+      showTranslationFailure('本机翻译失败，任务说明保留 API 英文原文。可重试本机翻译。', error);
+      state.descriptionPromise = null;
+    }
+  };
+
+  retryTranslationButton.addEventListener('click', (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    if (retryTranslationButton.disabled) return;
+    retryTranslationButton.disabled = true;
+    state.descriptionPromise = translateDescription(true);
+  });
+  details.addEventListener('toggle', () => {
+    if (!details.open || state.descriptionPromise || state.translatedDescription) return;
+    state.descriptionPromise = translateDescription(false);
   });
 
   return { card, state, title, titleSource, originalButton };
@@ -1035,113 +1096,176 @@ function setStatus(element, message, state = '') {
   element.textContent = message;
 }
 
-function createMissionLoader(message, detail, compact = false) {
-  const loader = node('div', `mission-loader${compact ? ' compact' : ''}`);
+export function createMissionLoader(message, detail, compact = false, options = {}) {
+  ensureStyles();
+  const tag = options.inline ? 'span' : 'div';
+  const create = (className, text = '') => node(tag, className, text);
+  const loader = create(`mission-loader${compact ? ' compact' : ''}${options.inline ? ' inline' : ''}`);
   loader.setAttribute('role', 'status');
   loader.setAttribute('aria-live', 'polite');
   loader.setAttribute('aria-busy', 'true');
-  const scene = node('div', 'mission-loader-scene');
+  loader.setAttribute('aria-label', message);
+  const scene = create('mission-loader-scene');
   scene.setAttribute('aria-hidden', 'true');
-  scene.append(node('div', 'mission-loader-nebula'), node('div', 'mission-loader-starfield'),
-    node('div', 'mission-loader-planet'), node('div', 'mission-loader-moon'),
-    node('div', 'mission-loader-orbit'), node('div', 'mission-loader-route'),
+  const sceneArt = create('mission-loader-scene-art');
+  scene.append(sceneArt);
+  sceneArt.append(create('mission-loader-nebula'), create('mission-loader-starfield'),
+    create('mission-loader-planet'), create('mission-loader-moon'),
+    create('mission-loader-orbit'), create('mission-loader-route'),
     node('span', 'mission-loader-glint one', '✦'), node('span', 'mission-loader-glint two', '✧'));
-  const readout = node('div', 'mission-loader-readout');
+  const readout = create('mission-loader-readout');
   const readoutState = node('span', '', 'SCAN IN PROGRESS  /  UEE SECTOR 07-32');
   readout.append(document.createTextNode('UEE NAVY · LONG RANGE SCAN'), readoutState);
-  scene.append(readout);
+  sceneArt.append(readout);
 
-  const javelin = node('div', 'mission-loader-javelin');
+  const javelin = create('mission-loader-javelin');
   javelin.setAttribute('role', 'img');
   javelin.setAttribute('aria-label', 'Aegis Javelin 驱逐舰');
   javelin.innerHTML = '<svg viewBox="0 0 1000 290" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round"><path d="M23 145 86 124 142 119 194 98 242 89 288 67 333 58 369 38 406 46 434 72 510 71 608 82 712 101 822 119 959 143 831 165 716 181 612 198 512 211 434 214 398 238 356 229 323 207 279 191 234 181 187 171 129 165 82 157Z" fill="#142c3d" stroke="#9bdcec" stroke-opacity=".82" stroke-width="2.2"/><path d="m117 123 120-25 45-20 76-20 47 17 91 9 105 4 107 17 134 24-137 11-110 15-118 12-86-5-59-19-91-5-85-8Z" fill="#24475a" stroke="#76bed0" stroke-opacity=".7" stroke-width="1.4"/><path d="m282 77 28-36 44 9 18 22m-12-17 39-30 44 21 18 27m-99-5 13 54m-82-37-20 74m215-79 84 2 32-21 35 24m-21-1 6 67m-45-67 43-22 35 26 12 66" fill="#1c3a4d" stroke="#a1d7e3" stroke-opacity=".65" stroke-width="1.5"/><path d="m383 46 15-27 18 4 17 34-15 17m-95 13 24-20 25 5-4 14-29 7m256-2 18-19 23 5 5 18-27 11m156 1 18-15 28 5 4 17-29 10m-328 78 18 21 44 5 26-27m81-9 18 26 51 4 25-38m40-7 20 28 55-4 17-34" fill="#102538" stroke="#81c4d4" stroke-opacity=".62" stroke-width="1.3"/><path d="M475 80 574 80m-99 8 150 2m-152 8 197 2m-194 8 240 3M476 181l100-7m-98-2 146-11m-145 19 196-19m-193 29 226-25" fill="none" stroke="#79c3d4" stroke-opacity=".38" stroke-width="1"/><path d="m185 110 35 3m-40 8 26 2m-17 21 36 3m-42 8 31 2m272-81 25 1m-27 8 34 1m-20 105 27-2m-17 9 23-2m89-113 34 4m-31 6 23 3m29 91 28-4m-25 10 22-3" fill="none" stroke="#d0faff" stroke-opacity=".72" stroke-width="2"/><path d="m23 145 51-12 22 12-22 12-51-12Zm34-20-13-21 39 8 24 13m-50 40-13 21 39-8 24-13" fill="#102b3d" stroke="#a8e8f2" stroke-width="1.7"/><path d="m86 133-24-27 5-18 39 21m-20 58-24 27 5 18 39-21" fill="#1a3648" stroke="#7dc5d6" stroke-opacity=".78" stroke-width="1.4"/><path d="m432 74 20-27 42-5 18 27-29 9m-63 128 19 25 42 4 22-25" fill="#244354" stroke="#b1e4ec" stroke-opacity=".72" stroke-width="1.5"/><g fill="#74e9f8" stroke="#d7fbff" stroke-width="1"><circle cx="68" cy="145" r="8"/><circle cx="92" cy="139" r="4"/><circle cx="92" cy="151" r="4"/><circle cx="944" cy="143" r="3"/><circle cx="756" cy="111" r="2.5"/><circle cx="762" cy="178" r="2.5"/><circle cx="463" cy="79" r="2"/><circle cx="464" cy="204" r="2"/></g><g fill="#091521" stroke="#8ecfe0" stroke-width="1.3"><path d="m242 88 13-19 18 4 4 15Z"/><path d="m338 65 14-21 17 3 5 22Z"/><path d="m560 79 11-17 17 4 3 15Z"/><path d="m687 96 13-16 18 5 2 15Z"/><path d="m350 192 12 22 18 3 8-20Z"/><path d="m561 190 12 20 18-2 6-22Z"/></g><path d="M92 137h337m-337 16h337" stroke="#baf4ff" stroke-opacity=".23" stroke-width="1" fill="none"/></g></svg>';
-  scene.append(javelin);
+  sceneArt.append(javelin);
 
-  const kingship = node('div', 'mission-loader-kingship');
+  const kingship = create('mission-loader-kingship');
   kingship.setAttribute('role', 'img');
   kingship.setAttribute('aria-label', 'Vanduul Kingship 战舰');
-  const hull = node('div', 'mission-loader-kingship-hull');
+  const hull = create('mission-loader-kingship-hull');
   hull.innerHTML = '<svg viewBox="0 0 700 360" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round"><path d="m684 177-112-32-55-30-44-62-39 45-53-77-38 82-50-54-18 70-96-36 42 67-197 28 193 28-42 65 94-31 25 81 48-54 44 80 48-70 47 42 36-62 59-30Z" fill="#171521" stroke="#a98aa9" stroke-width="2.2"/><path d="m665 177-155-27-60-24-48-37-37 43-47-56-27 59-40-26-13 47-114 19 119 15 17 45 38-24 34 46 35-54 48 36 30-46 60-19Z" fill="#332333" stroke="#8e718c" stroke-opacity=".9" stroke-width="1.8"/><path d="m82 176 111-10 49-29 57 11 44-26 42 19 45-7 44 24-46 23-49-7-41 21-44-19-53 13-43-25-54 8Z" fill="#201a28" stroke="#c2a1bc" stroke-opacity=".78" stroke-width="1.4"/><path d="m155 163 31-73 24 47m22 0 21-99 28 80m45-39 19-47 25 63m42-9 15-44 25 58m-251 92 29 54 20-44m50 6 20 66 24-57m48 0 22 53 20-64m42-2 23 38 21-55" fill="#251d2c" stroke="#8b708d" stroke-opacity=".75" stroke-width="1.4"/><path d="m234 152 33-20 34 5 28-17 36 12 30-5 35 23-37 21-34-6-31 18-34-16-35 11Z" fill="#493044" stroke="#c49cb3" stroke-opacity=".74" stroke-width="1.4"/><path d="m117 176 92-7m-80 15 87 7m61-51 19 24m32-45 13 28m50-20 13 24m40 7 23-16m-50 38 20-20m-112 32 18-25m-90 15 17-23m155-42 23-15m-48 69 31 9" fill="none" stroke="#c5a0b9" stroke-opacity=".48" stroke-width="1.2"/><g fill="#ff766f" stroke="#ffc0a5" stroke-width=".8"><path d="m187 159 9-3 4 4-8 4Z"/><path d="m278 126 8-3 4 4-8 3Z"/><path d="m358 118 9-2 3 4-8 3Z"/><path d="m441 161 9-2 3 4-8 3Z"/><path d="m321 214 8-2 3 4-8 3Z"/><path d="m512 174 7-2 2 4-7 3Z"/></g><path d="m54 177 48-7-27 8 26 7Z" fill="#f3a285" fill-opacity=".72" stroke="#ffd5b7" stroke-width="1"/></g></svg>';
   kingship.append(hull);
-  scene.append(kingship);
+  sceneArt.append(kingship);
 
-  const engine = node('div', 'mission-loader-engine');
-  const trail = node('div', 'mission-loader-torpedo-trail');
-  const torpedo = node('div', 'mission-loader-torpedo');
-  torpedo.setAttribute('role', 'img');
-  torpedo.setAttribute('aria-label', '鱼雷飞行进度');
-  torpedo.innerHTML = '<svg viewBox="0 0 120 48" aria-hidden="true"><path d="M4 24 23 12h46l25 7 18 5-18 5-25 7H23L4 24Z" fill="#27343e" stroke="#f1d0a0" stroke-width="1.4" stroke-linejoin="round"/><path d="m26 14 13 10-13 10m20-20 13 10-13 10m20-19 12 9-12 9" fill="none" stroke="#d5e6df" stroke-opacity=".72" stroke-width="1.1"/><path d="M90 19 108 24 90 29" fill="#ffe4b6" stroke="#fff4d9" stroke-width="1"/><path d="M7 24h-6" stroke="#ffb978" stroke-width="2" stroke-linecap="round"/></svg>';
-  scene.append(engine, trail, torpedo);
-  const impact = node('div', 'mission-loader-impact-flash');
-  scene.append(impact);
-  for (let index = 1; index <= 6; index += 1) scene.append(node('span', `mission-loader-debris d${index}`));
+  const engine = create('mission-loader-engine');
+  const trail = create('mission-loader-torpedo-trail');
+  const torpedo = create('mission-loader-torpedo');
+  torpedo.setAttribute('aria-hidden', 'true');
+  torpedo.innerHTML = '<svg viewBox="0 0 120 48" aria-hidden="true"><path d="M8 18 0 24l8 6 7-6Z" fill="#ff7045" stroke="#ffd797" stroke-width="1.4"/><path d="m9 21-7 3 7 3" fill="#fff4bd"/><path d="M4 24 23 12h46l25 7 18 5-18 5-25 7H23L4 24Z" fill="#a85b28" stroke="#ffe0a1" stroke-width="2" stroke-linejoin="round"/><path d="m26 14 13 10-13 10m20-20 13 10-13 10m20-19 12 9-12 9" fill="none" stroke="#fff0cf" stroke-opacity=".94" stroke-width="1.5"/><path d="M90 19 108 24 90 29" fill="#fff0c4" stroke="#fff" stroke-width="1.4"/><path d="M7 24h-6" stroke="#fff0b0" stroke-width="3" stroke-linecap="round"/></svg>';
+  sceneArt.append(engine, trail, torpedo);
+  const impact = create('mission-loader-impact-flash');
+  sceneArt.append(impact);
+  for (let index = 1; index <= 6; index += 1) sceneArt.append(create(`mission-loader-debris d${index}`));
 
-  const compactShip = node('div', 'mission-loader-ship');
+  const compactShip = create('mission-loader-ship');
   compactShip.innerHTML = '<svg viewBox="0 0 120 80" aria-hidden="true"><path d="M7 47 40 28 91 9l22-5-11 22-36 29-31 18-7-17L7 47Z" fill="rgba(122,220,239,.16)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m40 28 5 28m20-2-8-22m-39 19 21-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
-  scene.append(compactShip);
-  const copy = node('div', 'mission-loader-copy');
-  copy.append(node('div', 'mission-loader-eyebrow', 'MISSION CONTROL · UEE DATABASE'),
-    node('div', 'mission-loader-message', message), node('div', 'mission-loader-detail', detail));
-  const track = node('div', 'mission-loader-track');
-  track.append(node('span'));
-  const percent = node('span', 'mission-loader-percent', '0%');
-  copy.append(percent, track);
+  sceneArt.append(compactShip);
+  const copy = create('mission-loader-copy');
+  copy.append(create('mission-loader-eyebrow', 'MISSION CONTROL · UEE DATABASE'),
+    create('mission-loader-message', message), create('mission-loader-detail', detail));
+  const percent = create('mission-loader-percent', '0%');
+  copy.append(percent);
   loader.append(scene, copy);
-  const setProgress = (value) => {
+  let resizeObserver = null;
+  if (compact) {
+    const fitSceneArt = () => {
+      const { width, height } = scene.getBoundingClientRect();
+      if (!width || !height) return;
+      const scale = Math.min(width / 1000, height / 270);
+      const left = Math.max(0, (width - 1000 * scale) / 2);
+      const top = Math.max(0, (height - 270 * scale) / 2);
+      sceneArt.style.transform = `translate(${left}px, ${top}px) scale(${scale})`;
+    };
+    if (typeof ResizeObserver !== 'undefined') {
+      resizeObserver = new ResizeObserver(fitSceneArt);
+      resizeObserver.observe(scene);
+    }
+    requestAnimationFrame(fitSceneArt);
+  }
+  let animationStopped = false;
+  let fastCompletion = false;
+  let animationFrame = 0;
+  let finishPromise = null;
+  const cancelController = new AbortController();
+  const animationStartedAt = performance.now();
+  const createRandomSpeedCurve = () => {
+    const knotCount = 6;
+    const sampleCount = 300;
+    const speeds = Array.from({ length: knotCount + 1 }, () => .2 + Math.random() * 2.8);
+    const slowIndex = Math.floor(Math.random() * (knotCount + 1));
+    const fastIndex = (slowIndex + 1 + Math.floor(Math.random() * knotCount)) % (knotCount + 1);
+    speeds[slowIndex] = .025 + Math.random() * .075;
+    speeds[fastIndex] = 4 + Math.random() * 2;
+    const totals = new Float64Array(sampleCount + 1);
+    for (let index = 1; index <= sampleCount; index += 1) {
+      const position = ((index - .5) / sampleCount) * knotCount;
+      const segment = Math.min(knotCount - 1, Math.floor(position));
+      const fraction = position - segment;
+      const speed = speeds[segment] + (speeds[segment + 1] - speeds[segment]) * fraction;
+      totals[index] = totals[index - 1] + speed;
+    }
+    const total = totals[sampleCount];
+    return (ratio) => {
+      const position = Math.max(0, Math.min(1, ratio)) * sampleCount;
+      const lower = Math.min(sampleCount - 1, Math.floor(position));
+      const fraction = position - lower;
+      const value = totals[lower] + (totals[lower + 1] - totals[lower]) * fraction;
+      return position >= sampleCount ? 1 : value / total;
+    };
+  };
+  const initialSpeedCurve = createRandomSpeedCurve();
+  const completionSpeedCurve = createRandomSpeedCurve();
+  const renderProgress = (value) => {
     const progress = Math.max(0, Math.min(100, Number(value) || 0));
     const projectileLeft = 43 + progress * .41;
-    loader.style.setProperty('--mission-progress', `${progress}%`);
     torpedo.style.left = `${projectileLeft}%`;
-    trail.style.width = `${Math.max(0, projectileLeft - 40.5)}%`;
+    trail.style.width = `${Math.max(0, projectileLeft - 38)}%`;
     percent.textContent = `${Math.round(progress)}%`;
   };
-  setProgress(0);
+  const progressFrame = (timestamp) => {
+    if (animationStopped) return;
+    const elapsed = Math.max(0, timestamp - animationStartedAt);
+    let progress;
+    if (elapsed < 3000) progress = initialSpeedCurve(elapsed / 3000) * 75;
+    else if (elapsed < 4000) progress = 75 + completionSpeedCurve((elapsed - 3000) / 1000) * (fastCompletion ? 25 : 24);
+    else progress = fastCompletion ? 100 : 99;
+    renderProgress(progress);
+    if (elapsed < 4000) animationFrame = requestAnimationFrame(progressFrame);
+  };
+  const cancel = () => {
+    animationStopped = true;
+    if (animationFrame) cancelAnimationFrame(animationFrame);
+    if (!cancelController.signal.aborted) cancelController.abort();
+    resizeObserver?.disconnect();
+    loader.setAttribute('aria-busy', 'false');
+  };
+  const wait = (duration, signal) => new Promise((resolve) => {
+    const signals = [signal, cancelController.signal].filter(Boolean);
+    if (duration <= 0 || signals.some((item) => item.aborted)) { resolve(); return; }
+    let settled = false;
+    const complete = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      signals.forEach((item) => item.removeEventListener('abort', complete));
+      resolve();
+    };
+    const timer = setTimeout(complete, duration);
+    signals.forEach((item) => item.addEventListener('abort', complete, { once: true }));
+    if (signals.some((item) => item.aborted)) complete();
+  });
+  renderProgress(0);
+  animationFrame = requestAnimationFrame(progressFrame);
   return {
     element: loader,
     update(nextMessage, nextDetail) {
       copy.querySelector('.mission-loader-message').textContent = nextMessage;
       copy.querySelector('.mission-loader-detail').textContent = nextDetail;
+      loader.setAttribute('aria-label', nextMessage);
     },
-    setProgress,
-    async finish(signal) {
-      setProgress(100);
-      if (compact) {
+    cancel,
+    finish(signal) {
+      if (finishPromise) return finishPromise;
+      fastCompletion = performance.now() - animationStartedAt < 3000;
+      finishPromise = (async () => {
+        if (fastCompletion) await wait(Math.max(0, 4000 - (performance.now() - animationStartedAt)), signal);
+        if (signal?.aborted || cancelController.signal.aborted) { cancel(); return; }
+        animationStopped = true;
+        if (animationFrame) cancelAnimationFrame(animationFrame);
+        renderProgress(100);
+        readoutState.textContent = 'SCAN COMPLETE  /  RESULTS READY';
+        loader.classList.add('mission-impact-active');
+        await wait(fastCompletion ? 1000 : 500, signal);
+        if (signal?.aborted || cancelController.signal.aborted) { cancel(); return; }
         loader.setAttribute('aria-busy', 'false');
-        return;
-      }
-      readoutState.textContent = 'TARGET LOCKED  /  LAUNCH AUTHORIZED';
-      await new Promise((resolve) => {
-        let settled = false;
-        const complete = () => {
-          if (settled) return;
-          settled = true;
-          clearTimeout(timer);
-          signal?.removeEventListener('abort', complete);
-          resolve();
-        };
-        const timer = setTimeout(complete, 470);
-        signal?.addEventListener('abort', complete, { once: true });
-        if (signal?.aborted) complete();
-      });
-      if (signal?.aborted) return;
-      loader.classList.add('mission-impact-active');
-      await new Promise((resolve) => {
-        let settled = false;
-        const complete = () => {
-          if (settled) return;
-          settled = true;
-          clearTimeout(timer);
-          impact.removeEventListener('animationend', complete);
-          signal?.removeEventListener('abort', complete);
-          resolve();
-        };
-        const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-        const timer = setTimeout(complete, reducedMotion ? 80 : 1220);
-        impact.addEventListener('animationend', complete, { once: true });
-        signal?.addEventListener('abort', complete, { once: true });
-        if (signal?.aborted) complete();
-      });
-      loader.setAttribute('aria-busy', 'false');
+        resizeObserver?.disconnect();
+      })();
+      return finishPromise;
     },
   };
 }
@@ -1417,21 +1541,52 @@ export async function openMissionTool(container) {
     glossaryIndexes = indexes;
     return indexes;
   }).catch(() => null);
-  const translatorTask = createLocalTranslator('en', 'zh', (message) => {
-    if (runId === runSequence && container.contains(status)) setStatus(status, message);
-  }).then((translator) => {
-    if (translator && runId !== runSequence) {
-      translator.destroy?.();
+  let translatorTask = null;
+  let translatorInstance = null;
+  let translatorError = null;
+  let translatorAttemptInProgress = false;
+  const startTranslatorAttempt = (onProgress = null) => {
+    translatorAttemptInProgress = true;
+    translatorError = null;
+    const progress = (message) => {
+      onProgress?.(message);
+      if (runId === runSequence && container.contains(status)) setStatus(status, message);
+    };
+    const task = createLocalTranslator('en', 'zh', progress, (error) => { translatorError = error; });
+    translatorTask = Promise.resolve(task).catch((error) => {
+      translatorError = error;
       return null;
-    }
-    if (translator) activeTranslators.add(translator);
-    return translator;
-  });
+    }).then((translator) => {
+      translatorAttemptInProgress = false;
+      if (translator && runId !== runSequence) {
+        translator.destroy?.();
+        return null;
+      }
+      if (translator) {
+        translatorInstance = translator;
+        activeTranslators.add(translator);
+      }
+      return translator;
+    });
+    return translatorTask;
+  };
+  const getTaskTranslator = (retry = false, onProgress = null) => {
+    if (translatorInstance) return Promise.resolve(translatorInstance);
+    if (translatorAttemptInProgress && translatorTask) return translatorTask;
+    if (!retry && translatorTask) return translatorTask;
+    return startTranslatorAttempt(onProgress);
+  };
+  translatorTask = startTranslatorAttempt();
 
   const isCurrentRun = () => runId === runSequence && container.contains(status);
 
   function getTaskStateTranslators() {
-    return { getTranslator: () => translatorTask, getGlossary: () => glossaryTask };
+    return {
+      getTranslator: () => getTaskTranslator(),
+      retryTranslator: (onProgress) => getTaskTranslator(true, onProgress),
+      getTranslationError: () => translatorError,
+      getGlossary: () => glossaryTask,
+    };
   }
 
   async function getAllMissionRecords(onProgress) {
@@ -1460,9 +1615,7 @@ export async function openMissionTool(container) {
     if (!categorySelect.disabled) return;
     const loader = createMissionLoader('正在整理任务分类', '从每日快照读取分类字段…', true);
     filterLoading.replaceChildren(loader.element);
-    loader.setProgress(5);
     const progressListener = (loaded, total) => {
-      loader.setProgress(8 + (loaded / Math.max(1, total)) * 84);
       loader.update('正在整理任务分类', `读取任务快照 ${loaded}/${total} 页…`);
     };
     allMissionProgressListeners.add(progressListener);
@@ -1488,6 +1641,7 @@ export async function openMissionTool(container) {
       filterLoading.replaceChildren(node('div', 'mission-data-note', '分类数据暂时无法读取；其他搜索筛选仍可使用。'));
     } finally {
       allMissionProgressListeners.delete(progressListener);
+      loader.cancel();
     }
   }
 
@@ -1548,7 +1702,7 @@ export async function openMissionTool(container) {
     setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 每页 ${PAGE_SIZE} 条 · 数据更新于 ${updatedTime}${staleText}`);
     updatePagination(payload.meta);
 
-    const translator = await translatorTask;
+    const translator = await getTaskTranslator();
     if (!isCurrentRun() || serial !== requestSerial) return;
     for (const entry of activeEntries) {
       entry.originalButton.title = translator && indexes
@@ -1556,7 +1710,14 @@ export async function openMissionTool(container) {
         : '当前浏览器未提供本机翻译，正文保留 API 原文。';
     }
     if (!translator || !indexes) {
-      setStatus(status, indexes ? '当前浏览器没有可用的本机英译中模型；描述保留 API 原文，识别到的术语仍按词库显示。可使用浏览器自身的整页翻译。' : '术语表暂时无法载入；任务原文仍可浏览。', 'warn');
+      const message = !translator
+        ? translatorError?.name === 'NotSupportedError'
+          ? '当前浏览器未提供可用的本机翻译接口；任务说明保留 API 英文原文。'
+          : translatorError?.name === 'NotAllowedError'
+            ? '浏览器拦截了本机翻译模型启动；展开任务说明后可点击“重试本机翻译”。'
+            : '本机翻译模型未能启动；展开任务说明后可点击“重试本机翻译”。'
+        : '术语表暂时无法载入；任务标题保留原文，展开任务说明仍可尝试翻译。';
+      setStatus(status, message, 'warn');
       return;
     }
     await translateTitles(activeEntries, translator, indexes, () => isCurrentRun() && serial === requestSerial,
@@ -1589,7 +1750,6 @@ export async function openMissionTool(container) {
     const loading = createMissionLoader(filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`, filtered
       ? '逐页查找符合关键词、分类、蓝图与奖励条件的任务…'
       : `读取每日快照第 ${page} 页，整理 ${PAGE_SIZE} 条任务记录…`);
-    loading.setProgress(4);
     results.replaceChildren(loading.element);
     pages.replaceChildren();
     setStatus(status, filtered
@@ -1603,7 +1763,6 @@ export async function openMissionTool(container) {
       const indexes = glossaryIndexes || await glossaryTask;
       const payload = await requestPage(page, cleanFilters, controller.signal, (loaded, total) => {
         if (isCurrentRun() && serial === requestSerial) {
-          loading.setProgress(8 + (loaded / Math.max(1, total)) * 84);
           loading.update(filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`, filtered
             ? `读取每日快照 ${loaded}/${total} 页；筛选完成后仍按每页 ${PAGE_SIZE} 条展示…`
             : `正在读取第 ${page} 页任务数据…`);
@@ -1611,8 +1770,7 @@ export async function openMissionTool(container) {
         }
       }, indexes, getAllMissionRecords);
       if (!isCurrentRun() || serial !== requestSerial) return;
-      loading.update('目标已锁定 · 鱼雷发射', `任务快照已就绪，正在完成读取并展开 ${payload.data.length} 条任务记录…`);
-      loading.setProgress(94);
+      loading.update('任务数据已就绪 · 正在整理结果', `正在完成读取并展开 ${payload.data.length} 条任务记录…`);
       await loading.finish(controller.signal);
       if (!isCurrentRun() || serial !== requestSerial) return;
       saveCachedPayload(cache, page, cleanFilters, payload);
@@ -1623,6 +1781,7 @@ export async function openMissionTool(container) {
       pages.replaceChildren();
       setStatus(status, '任务列表暂时无法载入。', 'error');
     } finally {
+      loading.cancel();
       lifecycleSignal.removeEventListener('abort', abortOnClose);
       if (activeRequestController === controller) activeRequestController = null;
     }
@@ -1656,25 +1815,27 @@ export async function openMissionTool(container) {
       results.replaceChildren(loading.element);
       pages.replaceChildren();
       setStatus(status, '正在准备中文检索词…');
-      indexes ||= await glossaryTask;
-      if (!chineseTranslatorTask) {
-        chineseTranslatorTask = createLocalTranslator('zh', 'en', (message) => {
-          if (isCurrentRun()) {
-            const percent = Number(message.match(/(\d{1,3})%/)?.[1]);
-            if (Number.isFinite(percent)) loading.setProgress(percent);
-            loading.update('正在准备本机翻译', message);
-            setStatus(status, message);
-          }
-        }).then((value) => {
-          if (value && !isCurrentRun()) {
-            value.destroy?.();
-            return null;
-          }
-          if (value) activeTranslators.add(value);
-          return value;
-        });
+      try {
+        indexes ||= await glossaryTask;
+        if (!chineseTranslatorTask) {
+          chineseTranslatorTask = createLocalTranslator('zh', 'en', (message) => {
+            if (isCurrentRun()) {
+              loading.update('正在准备本机翻译', message);
+              setStatus(status, message);
+            }
+          }).then((value) => {
+            if (value && !isCurrentRun()) {
+              value.destroy?.();
+              return null;
+            }
+            if (value) activeTranslators.add(value);
+            return value;
+          });
+        }
+        translator = await chineseTranslatorTask;
+      } finally {
+        loading.cancel();
       }
-      translator = await chineseTranslatorTask;
     }
     if (!isCurrentRun()) return;
     const filters = {
