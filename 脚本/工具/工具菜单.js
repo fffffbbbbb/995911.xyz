@@ -1,5 +1,5 @@
 import { openCitizenTool } from './公民查询.js?v=4b362bf-108';
-import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-5';
+import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-6';
 import { openExchangeRateTool } from './汇率查询.js?v=4b362bf-111';
 import { openWbccuTool } from './舰船升级查询.js?v=4b362bf-112';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
