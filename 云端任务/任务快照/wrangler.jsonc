@@ -2,11 +2,30 @@
   "name": "995911-mission-snapshot",
   "main": "任务快照.mjs",
   "compatibility_date": "2026-12-11",
+  "cache": {
+    "enabled": true
+  },
+  "ratelimits": [
+    {
+      "name": "MISSION_API_LIMITER",
+      "namespace_id": "9959111002",
+      "simple": {
+        "limit": 60,
+        "period": 60
+      }
+    }
+  ],
   "workers_dev": false,
-  "r2_buckets": [
+  "routes": [
+    {
+      "pattern": "995911.xyz/missions/v1/*",
+      "zone_name": "995911.xyz"
+    }
+  ],
+  "kv_namespaces": [
     {
       "binding": "MISSIONS_SNAPSHOT",
-      "bucket_name": "995911-mission-snapshots"
+      "id": "c1df4b105c6445e8ad43a93a080b9bb6"
     }
   ],
   "triggers": {
