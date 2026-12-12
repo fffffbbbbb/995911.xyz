@@ -68,7 +68,8 @@ function proxyPost(host, pathname, body, headers, res) {
 }
 
 const MISSION_UPSTREAM = 'https://api.star-citizen.wiki/api/missions';
-const MISSION_PAGE_SIZE = 200;
+const MISSION_PAGE_SIZE = 30;
+const MISSION_MAX_PAGE_COUNT = Math.ceil(5000 / MISSION_PAGE_SIZE);
 const MISSION_PREVIEW_TTL = 24 * 60 * 60 * 1000;
 const MISSION_MAX_PAGE_BYTES = 3_000_000;
 let missionPreviewSnapshot = null;
@@ -104,9 +105,10 @@ function readMissionApiPage(page) {
           const valid = Array.isArray(payload?.data) && payload.data.length <= MISSION_PAGE_SIZE
             && payload.data.every((mission) => mission && typeof mission.uuid === 'string' && typeof mission.title === 'string')
             && Number.isInteger(meta?.current_page) && meta.current_page === page
-            && Number.isInteger(meta?.last_page) && meta.last_page > 0 && meta.last_page <= 25
+            && Number.isInteger(meta?.last_page) && meta.last_page > 0 && meta.last_page <= MISSION_MAX_PAGE_COUNT
             && Number.isInteger(meta?.total) && meta.total > 0 && meta.total <= 5000
-            && meta.per_page === MISSION_PAGE_SIZE;
+            && meta.per_page === MISSION_PAGE_SIZE
+            && meta.last_page === Math.ceil(meta.total / MISSION_PAGE_SIZE);
           if (!valid) throw new Error('任务 API 数据格式不正确');
           resolve(payload);
         } catch (error) {
@@ -121,16 +123,6 @@ function readMissionApiPage(page) {
 
 async function buildMissionPreviewSnapshot() {
   const first = await readMissionApiPage(1);
-  const pageCount = first.meta.last_page;
-  const pages = [first];
-  for (let page = 2; page <= pageCount; page += 1) {
-    const payload = await readMissionApiPage(page);
-    if (payload.meta.last_page !== pageCount || payload.meta.total !== first.meta.total) {
-      throw new Error('任务 API 分页信息在读取期间发生变化');
-    }
-    pages.push(payload);
-  }
-
   const now = new Date();
   const snapshotId = now.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   return {
@@ -139,11 +131,12 @@ async function buildMissionPreviewSnapshot() {
       snapshotId,
       updatedAt: now.toISOString(),
       pageSize: MISSION_PAGE_SIZE,
-      pageCount,
+      pageCount: first.meta.last_page,
       total: first.meta.total,
       source: MISSION_UPSTREAM,
     },
-    pages,
+    pages: new Map([[1, first]]),
+    pendingPages: new Map(),
     expiresAt: Date.now() + MISSION_PREVIEW_TTL,
   };
 }
@@ -163,6 +156,24 @@ async function getMissionPreviewSnapshot() {
   }
 }
 
+async function getMissionPreviewPage(snapshot, page) {
+  if (snapshot.pages.has(page)) return snapshot.pages.get(page);
+  if (snapshot.pendingPages.has(page)) return snapshot.pendingPages.get(page);
+  const pending = readMissionApiPage(page).then((payload) => {
+    if (payload.meta.last_page !== snapshot.manifest.pageCount || payload.meta.total !== snapshot.manifest.total) {
+      throw new Error('任务 API 分页信息在读取期间发生变化');
+    }
+    snapshot.pages.set(page, payload);
+    return payload;
+  });
+  snapshot.pendingPages.set(page, pending);
+  try {
+    return await pending;
+  } finally {
+    if (snapshot.pendingPages.get(page) === pending) snapshot.pendingPages.delete(page);
+  }
+}
+
 async function serveMissionPreviewSnapshot(url, res) {
   try {
     const snapshot = await getMissionPreviewSnapshot();
@@ -179,7 +190,7 @@ async function serveMissionPreviewSnapshot(url, res) {
         res.end(JSON.stringify({ error: '本地任务快照页面不存在。' }));
         return;
       }
-      payload = snapshot.pages[page - 1];
+      payload = await getMissionPreviewPage(snapshot, page);
     }
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
     res.end(JSON.stringify(payload));
@@ -198,7 +209,7 @@ http.createServer((req, res) => {
 
   if (url.pathname === '/__preview-health') {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
-    res.end(JSON.stringify({ version: 5 }));
+    res.end(JSON.stringify({ version: 7 }));
     return;
   }
 
