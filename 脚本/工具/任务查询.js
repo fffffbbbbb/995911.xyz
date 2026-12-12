@@ -1,6 +1,6 @@
 const PAGE_SIZE = 30;
 const SUPPORTED_SNAPSHOT_PAGE_SIZES = new Set([30, 200]);
-const NO_DATA = '无';
+const NO_DATA = '未知';
 const SNAPSHOT_MANIFEST_TTL = 5 * 60 * 1000;
 const SEARCH_PAGE_CONCURRENCY = 4;
 const LOCAL_PREVIEW = ['localhost', '127.0.0.1'].includes(location.hostname);
