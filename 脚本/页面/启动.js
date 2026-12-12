@@ -6,7 +6,7 @@ import { initSearch } from './搜索.js';
 import { initImageViewer } from './图片查看器.js';
 import { initTooltips } from './提示框.js';
 import { initToolModal } from '../工具/弹窗.js?v=4b362bf-110';
-import { initToolMenu } from '../工具/工具菜单.js?v=mission-hide-incomplete-1';
+import { initToolMenu } from '../工具/工具菜单.js?v=mission-query-4';
 import { initServerStatus } from '../状态/服务器状态.js?v=4b362bf-108';
 import { initFunding } from '../状态/众筹数据.js?v=4b362bf-108';
 import { initFestivalCountdown } from '../状态/节日倒计时.js?v=4b362bf-108';

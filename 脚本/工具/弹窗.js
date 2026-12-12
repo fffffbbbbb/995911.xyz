@@ -14,7 +14,6 @@ export function initToolModal() {
 
 export function openToolModal(title, content = '') {
     if (!overlay || !bodyElement) return null;
-    overlay.querySelector('.modal-content')?.classList.remove('mission-modal-wide');
     if (titleElement) titleElement.textContent = title;
     bodyElement.innerHTML = content;
     overlay.classList.add('show');

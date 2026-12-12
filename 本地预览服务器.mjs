@@ -67,6 +67,128 @@ function proxyPost(host, pathname, body, headers, res) {
   req.end();
 }
 
+const MISSION_UPSTREAM = 'https://api.star-citizen.wiki/api/missions';
+const MISSION_PAGE_SIZE = 200;
+const MISSION_PREVIEW_TTL = 24 * 60 * 60 * 1000;
+const MISSION_MAX_PAGE_BYTES = 3_000_000;
+let missionPreviewSnapshot = null;
+let missionPreviewPending = null;
+
+function readMissionApiPage(page) {
+  const upstream = new URL(MISSION_UPSTREAM);
+  upstream.searchParams.set('page[number]', String(page));
+  upstream.searchParams.set('page[size]', String(MISSION_PAGE_SIZE));
+
+  return new Promise((resolve, reject) => {
+    const request = https.get(upstream, {
+      headers: { Accept: 'application/json', 'User-Agent': '995911.xyz local mission preview' },
+    }, (proxyRes) => {
+      const chunks = [];
+      let totalBytes = 0;
+      proxyRes.on('data', (chunk) => {
+        totalBytes += chunk.byteLength;
+        if (totalBytes > MISSION_MAX_PAGE_BYTES) {
+          request.destroy(new Error('任务预览数据超过大小限制'));
+          return;
+        }
+        chunks.push(chunk);
+      });
+      proxyRes.on('end', () => {
+        if (proxyRes.statusCode < 200 || proxyRes.statusCode >= 300) {
+          reject(new Error(`任务 API 第 ${page} 页返回 HTTP ${proxyRes.statusCode}`));
+          return;
+        }
+        try {
+          const payload = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+          const meta = payload?.meta;
+          const valid = Array.isArray(payload?.data) && payload.data.length <= MISSION_PAGE_SIZE
+            && payload.data.every((mission) => mission && typeof mission.uuid === 'string' && typeof mission.title === 'string')
+            && Number.isInteger(meta?.current_page) && meta.current_page === page
+            && Number.isInteger(meta?.last_page) && meta.last_page > 0 && meta.last_page <= 25
+            && Number.isInteger(meta?.total) && meta.total > 0 && meta.total <= 5000
+            && meta.per_page === MISSION_PAGE_SIZE;
+          if (!valid) throw new Error('任务 API 数据格式不正确');
+          resolve(payload);
+        } catch (error) {
+          reject(error);
+        }
+      });
+    });
+    request.setTimeout(15000, () => request.destroy(new Error('任务 API 请求超时')));
+    request.on('error', reject);
+  });
+}
+
+async function buildMissionPreviewSnapshot() {
+  const first = await readMissionApiPage(1);
+  const pageCount = first.meta.last_page;
+  const pages = [first];
+  for (let page = 2; page <= pageCount; page += 1) {
+    const payload = await readMissionApiPage(page);
+    if (payload.meta.last_page !== pageCount || payload.meta.total !== first.meta.total) {
+      throw new Error('任务 API 分页信息在读取期间发生变化');
+    }
+    pages.push(payload);
+  }
+
+  const now = new Date();
+  const snapshotId = now.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+  return {
+    manifest: {
+      schemaVersion: 1,
+      snapshotId,
+      updatedAt: now.toISOString(),
+      pageSize: MISSION_PAGE_SIZE,
+      pageCount,
+      total: first.meta.total,
+      source: MISSION_UPSTREAM,
+    },
+    pages,
+    expiresAt: Date.now() + MISSION_PREVIEW_TTL,
+  };
+}
+
+async function getMissionPreviewSnapshot() {
+  if (missionPreviewSnapshot && missionPreviewSnapshot.expiresAt > Date.now()) return missionPreviewSnapshot;
+  if (!missionPreviewPending) {
+    missionPreviewPending = buildMissionPreviewSnapshot()
+      .then((snapshot) => { missionPreviewSnapshot = snapshot; return snapshot; })
+      .finally(() => { missionPreviewPending = null; });
+  }
+  try {
+    return await missionPreviewPending;
+  } catch (error) {
+    if (missionPreviewSnapshot) return missionPreviewSnapshot;
+    throw error;
+  }
+}
+
+async function serveMissionPreviewSnapshot(url, res) {
+  try {
+    const snapshot = await getMissionPreviewSnapshot();
+    const pathname = url.pathname;
+    let payload;
+    if (pathname === '/api/preview/missions/v1/latest.json') {
+      payload = snapshot.manifest;
+    } else {
+      const match = pathname.match(/^\/api\/preview\/missions\/v1\/snapshots\/([0-9]{8}T[0-9]{6}Z)\/page-(\d+)\.json$/);
+      const page = Number(match?.[2]);
+      if (!match || match[1] !== snapshot.manifest.snapshotId || !Number.isInteger(page)
+          || page < 1 || page > snapshot.manifest.pageCount) {
+        res.writeHead(404, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+        res.end(JSON.stringify({ error: '本地任务快照页面不存在。' }));
+        return;
+      }
+      payload = snapshot.pages[page - 1];
+    }
+    res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+    res.end(JSON.stringify(payload));
+  } catch (error) {
+    res.writeHead(502, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+    res.end(JSON.stringify({ error: error.message || '无法读取任务预览数据。' }));
+  }
+}
+
 http.createServer((req, res) => {
   const url = new URL(req.url, `http://localhost:${PORT}`);
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -76,8 +198,12 @@ http.createServer((req, res) => {
 
   if (url.pathname === '/__preview-health') {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
-    res.end(JSON.stringify({ version: 3, missionCatalog: true }));
+    res.end(JSON.stringify({ version: 5 }));
     return;
+  }
+
+  if (url.pathname.startsWith('/api/preview/missions/v1/')) {
+    return serveMissionPreviewSnapshot(url, res);
   }
 
   if (url.pathname === '/api/server-status') {
@@ -99,10 +225,6 @@ http.createServer((req, res) => {
 
   if (url.pathname === '/api/fleets') {
     return serveFile(res, path.join(__dirname, '脚本', '数据', '舰队目录.json'));
-  }
-
-  if (url.pathname === '/api/missions/catalog') {
-    return serveFile(res, path.join(__dirname, '脚本', '数据', '任务目录.json'));
   }
 
   if (url.pathname === '/api/wbccu') {
