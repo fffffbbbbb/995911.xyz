@@ -16,6 +16,7 @@ let runSequence = 0;
 let activeLifecycle;
 const activeTranslators = new Set();
 const translationCache = new Map();
+const missionFilterCache = new WeakMap();
 
 const MISSION_STYLES = `
   .mission-modal { width: min(96vw, 1280px) !important; max-width: 1280px !important; max-height: 91vh !important; padding: 22px !important; }
@@ -24,6 +25,20 @@ const MISSION_STYLES = `
   .mission-search { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 9px; margin: 14px 0 10px; }
   .mission-search input { box-sizing: border-box; width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid rgba(113, 194, 221, .32); border-radius: 9px; outline: 0; color: #eef8fb; background: rgba(5, 19, 31, .78); font: inherit; font-size: 16px; }
   .mission-search input:focus { border-color: #55c7e3; box-shadow: 0 0 0 3px rgba(85, 199, 227, .12); }
+  .mission-filter-panel { margin: 0 0 12px; border: 1px solid rgba(105, 183, 208, .18); border-radius: 10px; background: rgba(4, 15, 24, .22); }
+  .mission-filter-panel > summary { padding: 10px 13px; color: #a8dce7; font-size: 14px; font-weight: 700; cursor: pointer; }
+  .mission-filter-panel[open] > summary { border-bottom: 1px solid rgba(105, 183, 208, .15); }
+  .mission-filter-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; padding: 12px; }
+  .mission-filter-field { display: grid; gap: 5px; min-width: 0; color: #9bb7c1; font-size: 12px; }
+  .mission-filter-field input, .mission-filter-field select { box-sizing: border-box; width: 100%; min-height: 40px; padding: 8px 10px; border: 1px solid rgba(113, 194, 221, .25); border-radius: 8px; outline: 0; color: #e8f4f7; background: rgba(5, 19, 31, .78); font: inherit; font-size: 14px; }
+  .mission-filter-field input:focus, .mission-filter-field select:focus { border-color: #55c7e3; box-shadow: 0 0 0 3px rgba(85, 199, 227, .1); }
+  .mission-filter-field option { color: #e8f4f7; background: #102638; }
+  .mission-filter-toggles { display: flex; flex-wrap: wrap; gap: 10px 18px; padding: 0 12px 12px; }
+  .mission-filter-toggle { display: inline-flex; align-items: center; gap: 7px; color: #c1d6dd; font-size: 13px; cursor: pointer; }
+  .mission-filter-toggle input { accent-color: #52c9e5; }
+  .mission-filter-loading { padding: 0 12px 12px; }
+  .mission-filter-loading:empty { display: none; }
+  .mission-filter-note { margin: 0 12px 12px; color: #7795a1; font-size: 11px; line-height: 1.5; }
   .mission-action, .mission-page-button, .mission-original-button { border: 1px solid rgba(96, 190, 218, .35); border-radius: 8px; color: #bdeaf4; background: rgba(30, 91, 116, .34); font: inherit; font-weight: 650; cursor: pointer; }
   .mission-action { min-height: 44px; padding: 0 16px; font-size: 14px; }
   .mission-action:hover, .mission-page-button:hover:not(:disabled), .mission-original-button:hover:not(:disabled) { border-color: #55c7e3; background: rgba(42, 132, 160, .38); }
@@ -34,6 +49,75 @@ const MISSION_STYLES = `
   .mission-status.warn { color: #ffd08d; }
   .mission-results { display: grid; gap: 14px; }
   .mission-empty { padding: 34px 16px; border: 1px dashed rgba(115, 184, 205, .24); border-radius: 12px; color: #9bb5bf; text-align: center; }
+  .mission-loader { --mission-progress: 0%; position: relative; min-height: 270px; overflow: hidden; padding: 0; border: 1px solid rgba(116, 201, 221, .24); border-radius: 14px; isolation: isolate; background: radial-gradient(ellipse at 70% 50%, rgba(29, 75, 103, .36), transparent 40%), linear-gradient(105deg, #050d17 0%, #081624 46%, #100e1d 100%); box-shadow: inset 0 1px rgba(230, 250, 255, .045), 0 15px 36px rgba(0, 0, 0, .2); }
+  .mission-loader::before, .mission-loader::after { position: absolute; z-index: 2; inset: 0; pointer-events: none; content: ''; }
+  .mission-loader::before { background: linear-gradient(90deg, rgba(3, 9, 17, .25), transparent 49%, rgba(4, 8, 18, .12)), linear-gradient(0deg, rgba(3, 8, 15, .82), transparent 50%), radial-gradient(ellipse at 50% 46%, transparent 35%, rgba(1, 5, 11, .35) 100%); }
+  .mission-loader::after { opacity: .3; background: linear-gradient(105deg, transparent 35%, rgba(147, 227, 243, .1) 49%, transparent 60%); transform: translateX(-100%); animation: mission-loader-scan 8s ease-in-out infinite; }
+  .mission-loader-scene { position: absolute; inset: 0; overflow: hidden; }
+  .mission-loader-nebula { position: absolute; width: 58%; height: 120%; top: -20%; left: 32%; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, rgba(52, 136, 171, .2), rgba(54, 93, 139, .12) 34%, rgba(89, 48, 106, .08) 57%, transparent 74%); filter: blur(25px); animation: mission-nebula-breathe 10s ease-in-out infinite alternate; }
+  .mission-loader-starfield { position: absolute; inset: -20%; opacity: .75; background-image: radial-gradient(1px 1px at 8% 22%, #effcff 98%, transparent), radial-gradient(1.5px 1.5px at 24% 75%, #93e7ff 98%, transparent), radial-gradient(1px 1px at 36% 17%, #d7e9ff 98%, transparent), radial-gradient(2px 2px at 49% 62%, #fff0ce 98%, transparent), radial-gradient(1px 1px at 67% 28%, #dffaff 98%, transparent), radial-gradient(1.5px 1.5px at 81% 81%, #9acfff 98%, transparent), radial-gradient(1px 1px at 92% 46%, #effcff 98%, transparent), radial-gradient(1px 1px at 15% 89%, #b5d9ff 98%, transparent); background-size: 310px 190px; animation: mission-star-drift 38s linear infinite; }
+  .mission-loader-planet { position: absolute; top: 1%; left: 44%; width: clamp(190px, 24vw, 320px); aspect-ratio: 1; overflow: hidden; border: 1px solid rgba(165, 226, 242, .18); border-radius: 50%; background: radial-gradient(circle at 31% 30%, rgba(128, 194, 210, .45), rgba(42, 96, 123, .75) 24%, rgba(17, 44, 69, .96) 61%, #07101d 80%); box-shadow: inset -36px -18px 64px rgba(0, 0, 0, .8), inset 13px 8px 28px rgba(181, 240, 255, .15), 0 0 60px rgba(66, 167, 205, .14); animation: mission-planet-breathe 12s ease-in-out infinite alternate; }
+  .mission-loader-planet::before { position: absolute; inset: 7% -20%; content: ''; opacity: .24; background: repeating-linear-gradient(168deg, transparent 0 17px, rgba(173, 225, 237, .22) 19px, transparent 22px 39px); transform: rotate(-19deg); }
+  .mission-loader-moon { position: absolute; top: 18%; left: 59%; width: 11px; height: 11px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #eaf9ff, #83abc2 48%, #304c66 76%); box-shadow: 0 0 20px rgba(187, 227, 255, .38); }
+  .mission-loader-orbit { position: absolute; top: -22%; left: 34%; width: 42%; height: 94%; border: 1px solid rgba(144, 218, 238, .17); border-left-color: transparent; border-bottom-color: rgba(144, 218, 238, .07); border-radius: 50%; transform: rotate(-15deg); animation: mission-orbit-turn 42s linear infinite; }
+  .mission-loader-orbit::before { position: absolute; top: 13%; left: 15%; width: 5px; height: 5px; border-radius: 50%; content: ''; background: #d8faff; box-shadow: 0 0 13px 3px rgba(111, 225, 255, .65); }
+  .mission-loader-route { position: absolute; top: 52%; left: 22%; width: 64%; height: 1px; opacity: .72; background: linear-gradient(90deg, rgba(107, 208, 232, .06), rgba(111, 223, 246, .48), rgba(236, 163, 131, .3), transparent); }
+  .mission-loader-route::before, .mission-loader-route::after { position: absolute; top: -3px; width: 7px; height: 7px; border: 1px solid #84e7fb; border-radius: 50%; content: ''; box-shadow: 0 0 12px rgba(94, 226, 250, .6); }
+  .mission-loader-route::before { left: 14%; }.mission-loader-route::after { right: 2%; width: 4px; height: 4px; top: -2px; border-color: #ffbf97; box-shadow: 0 0 12px rgba(255, 134, 118, .55); }
+  .mission-loader-javelin { position: absolute; z-index: 1; left: 1.5%; top: 14%; width: min(43%, 515px); height: 56%; color: #9addeb; filter: drop-shadow(0 7px 13px rgba(44, 156, 188, .24)); animation: mission-javelin-drift 7s ease-in-out infinite alternate; }
+  .mission-loader-javelin svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .mission-loader-kingship { position: absolute; z-index: 1; top: -4%; right: -6%; width: min(42%, 520px); height: 96%; color: #bf9dbd; filter: drop-shadow(0 5px 16px rgba(156, 61, 98, .24)); transform-origin: 74% 52%; }
+  .mission-loader-kingship svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .mission-loader-kingship-hull { transform-origin: 68% 52%; }
+  .mission-loader-torpedo { position: absolute; z-index: 4; top: calc(52% - 11px); left: 23%; width: 44px; height: 22px; opacity: .96; transform: translateX(-50%); transition: left .42s cubic-bezier(.22,.68,.35,1); filter: drop-shadow(0 0 9px rgba(255, 210, 152, .72)); }
+  .mission-loader-torpedo svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .mission-loader-torpedo-trail { position: absolute; z-index: 3; top: 52%; left: 40.5%; width: 2.5%; height: 2px; opacity: .9; border-radius: 99px; background: linear-gradient(90deg, rgba(255, 172, 112, .08), rgba(255, 211, 150, .95)); box-shadow: 0 0 9px rgba(255, 174, 113, .65); transform: translateY(-50%); transition: width .42s cubic-bezier(.22,.68,.35,1); }
+  .mission-loader-engine { position: absolute; top: 52%; left: 18%; z-index: 3; width: 7%; height: 3px; border-radius: 50%; background: linear-gradient(90deg, transparent, #ffcb8d); filter: blur(2px); opacity: .75; }
+  .mission-loader-impact-flash { position: absolute; z-index: 5; top: 52%; right: 17%; width: 20px; height: 20px; opacity: 0; border: 2px solid rgba(255, 239, 205, .95); border-radius: 50%; background: radial-gradient(circle, #fff 0 4%, #ffd6a2 10%, rgba(255, 117, 106, .7) 28%, transparent 71%); box-shadow: 0 0 35px 20px rgba(255, 116, 101, .43), 0 0 95px 35px rgba(255, 188, 128, .2); transform: translate(50%,-50%) scale(.1); }
+  .mission-loader-debris { position: absolute; z-index: 4; top: 52%; right: 17%; width: 5px; height: 5px; opacity: 0; border-radius: 1px; background: #ffc28f; box-shadow: 0 0 9px rgba(255, 151, 115, .9); }
+  .mission-loader-debris.d1 { --dx: -76px; --dy: -53px; }.mission-loader-debris.d2 { --dx: 42px; --dy: -63px; width: 3px; height: 3px; }.mission-loader-debris.d3 { --dx: -42px; --dy: 58px; width: 4px; height: 3px; }.mission-loader-debris.d4 { --dx: 74px; --dy: 39px; }.mission-loader-debris.d5 { --dx: -102px; --dy: 7px; width: 3px; height: 3px; }.mission-loader-debris.d6 { --dx: 17px; --dy: -91px; width: 3px; height: 3px; }
+  .mission-impact-active .mission-loader-impact-flash { animation: mission-impact-flare 1.12s cubic-bezier(.1,.66,.24,1) both; }
+  .mission-impact-active .mission-loader-kingship-hull { animation: mission-kingship-break 1.08s ease-in both; }
+  .mission-impact-active .mission-loader-debris { animation: mission-debris-burst .96s cubic-bezier(.15,.6,.25,1) both; }
+  .mission-impact-active .mission-loader-torpedo, .mission-impact-active .mission-loader-engine { opacity: 0; transition: opacity .08s; }
+  .mission-loader-glint { position: absolute; z-index: 2; color: #e9fbff; font-size: 16px; text-shadow: 0 0 14px #70dfff; animation: mission-glint 3s ease-in-out infinite; }
+  .mission-loader-glint.one { top: 16%; left: 52%; }.mission-loader-glint.two { top: 69%; left: 45%; color: #ffdca3; font-size: 11px; animation-delay: 1.3s; }
+  .mission-loader-readout { position: absolute; top: 13px; left: 15px; z-index: 3; color: rgba(174, 218, 231, .66); font: 600 8px/1.4 ui-monospace, Consolas, monospace; letter-spacing: .16em; text-shadow: 0 0 12px rgba(108, 202, 227, .2); }
+  .mission-loader-readout span { display: block; margin-top: 3px; color: rgba(116, 211, 234, .78); font-size: 8px; }
+  .mission-loader-copy { position: absolute; z-index: 6; left: 23px; bottom: 17px; width: min(48%, 520px); min-width: 260px; }
+  .mission-loader-eyebrow { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; color: #88dff0; font-size: 10px; font-weight: 750; letter-spacing: .18em; text-transform: uppercase; }
+  .mission-loader-eyebrow::before { width: 6px; height: 6px; border-radius: 50%; content: ''; background: #78edc1; box-shadow: 0 0 11px rgba(120, 237, 193, .8); }
+  .mission-loader-message { margin: 0 0 4px; color: #f0f8fc; font-size: 20px; font-weight: 700; letter-spacing: .015em; line-height: 1.35; text-shadow: 0 2px 18px rgba(0, 0, 0, .8); }
+  .mission-loader-detail { color: #a7bfcc; font-size: 13px; line-height: 1.55; text-shadow: 0 1px 12px #06111c; }
+  .mission-loader-percent { float: right; color: rgba(167, 205, 218, .78); font: 600 10px/1 ui-monospace, Consolas, monospace; letter-spacing: .08em; }
+  .mission-loader-track { position: relative; height: 2px; margin-top: 12px; overflow: hidden; border-radius: 99px; background: rgba(127, 184, 203, .2); box-shadow: 0 0 8px rgba(84, 205, 231, .12); }
+  .mission-loader-track span { display: block; width: var(--mission-progress); height: 100%; border-radius: inherit; background: linear-gradient(90deg, #3c9db5, #a9f4ff 65%, #fff); box-shadow: 0 0 10px 2px rgba(93, 220, 244, .62); transition: width .38s ease; }
+  .mission-loader.compact { display: grid; grid-template-columns: 52px minmax(0,1fr); align-items: center; gap: 10px; min-height: 66px; padding: 8px 10px; border-radius: 9px; }
+  .mission-loader.compact .mission-loader-scene { position: relative; inset: auto; width: 48px; height: 48px; }
+  .mission-loader-ship { position: absolute; top: 8px; left: 2px; width: 43px; height: 32px; color: #74dff1; }
+  .mission-loader-ship svg { display: block; width: 100%; height: 100%; }
+  .mission-loader.compact .mission-loader-nebula, .mission-loader.compact .mission-loader-starfield, .mission-loader.compact .mission-loader-planet, .mission-loader.compact .mission-loader-moon, .mission-loader.compact .mission-loader-route, .mission-loader.compact .mission-loader-glint, .mission-loader.compact .mission-loader-readout, .mission-loader.compact .mission-loader-engine, .mission-loader.compact .mission-loader-javelin, .mission-loader.compact .mission-loader-kingship, .mission-loader.compact .mission-loader-torpedo, .mission-loader.compact .mission-loader-torpedo-trail, .mission-loader.compact .mission-loader-impact-flash, .mission-loader.compact .mission-loader-debris { display: none; }
+  .mission-loader.compact .mission-loader-orbit { top: 4px; right: 2px; width: 42px; height: 36px; }
+  .mission-loader.compact .mission-loader-ship { top: 13px; left: 10px; width: 29px; height: 25px; animation: mission-loader-float 3s ease-in-out infinite; }
+  .mission-loader.compact .mission-loader-copy { position: relative; left: auto; bottom: auto; width: auto; min-width: 0; }
+  .mission-loader.compact .mission-loader-eyebrow { display: none; }
+  .mission-loader.compact .mission-loader-message { margin: 0; font-size: 12px; }
+  .mission-loader.compact .mission-loader-detail { font-size: 11px; }
+  .mission-loader.compact .mission-loader-track { height: 2px; margin-top: 6px; }
+  @keyframes mission-javelin-drift { from { transform: translate3d(0,0,0); } to { transform: translate3d(-3px,-2px,0); } }
+  @keyframes mission-loader-float { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-4px) rotate(1deg); } }
+  @keyframes mission-loader-progress { 0% { transform: translateX(-115%); } 100% { transform: translateX(390%); } }
+  @keyframes mission-loader-scan { 0%,30% { transform: translateX(-100%); } 72%,100% { transform: translateX(100%); } }
+  @keyframes mission-star-drift { to { transform: translate3d(4%,2%,0); } }
+  @keyframes mission-planet-breathe { from { transform: translate3d(0,0,0) scale(1); } to { transform: translate3d(-7px,5px,0) scale(1.035); } }
+  @keyframes mission-nebula-breathe { from { opacity: .55; transform: scale(.94) rotate(-7deg); } to { opacity: 1; transform: scale(1.06) rotate(4deg); } }
+  @keyframes mission-orbit-turn { to { transform: rotate(343deg); } }
+  @keyframes mission-engine-pulse { to { opacity: .35; transform: rotate(-12deg) scaleX(.65); } }
+  @keyframes mission-glint { 0%,100% { opacity: .25; transform: scale(.72); } 45% { opacity: .95; transform: scale(1.08); } }
+  @keyframes mission-impact-flare { 0% { opacity: 0; transform: translate(50%,-50%) scale(.1); } 12% { opacity: 1; } 52% { opacity: .88; transform: translate(50%,-50%) scale(4.8); } 100% { opacity: 0; transform: translate(50%,-50%) scale(8); } }
+  @keyframes mission-kingship-break { 0%,12% { opacity: 1; filter: brightness(1); transform: translate(0,0) rotate(0); } 21% { filter: brightness(3.4) saturate(.2); } 45% { opacity: .96; filter: brightness(1.8) sepia(.2); transform: translate(5px,-1px) rotate(.5deg); } 100% { opacity: .18; filter: brightness(.45) blur(2px); transform: translate(12px,5px) rotate(1.4deg); } }
+  @keyframes mission-debris-burst { 0%,14% { opacity: 0; transform: translate(0,0) scale(.5) rotate(0); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) scale(.2) rotate(150deg); } }
+  @media (prefers-reduced-motion: reduce) { .mission-loader::after, .mission-loader-nebula, .mission-loader-starfield, .mission-loader-planet, .mission-loader-orbit, .mission-loader-javelin, .mission-loader-kingship, .mission-loader-torpedo, .mission-loader-engine, .mission-loader-glint, .mission-loader-track span, .mission-impact-active .mission-loader-impact-flash, .mission-impact-active .mission-loader-kingship-hull, .mission-impact-active .mission-loader-debris { animation: none !important; transition: none !important; } }
   .mission-card { overflow: hidden; border: 1px solid rgba(105, 183, 208, .22); border-radius: 14px; background: linear-gradient(150deg, rgba(23, 46, 65, .96), rgba(9, 23, 37, .96)); box-shadow: 0 8px 24px rgba(0, 0, 0, .16); }
   .mission-card-head { display: grid; grid-template-columns: 42px minmax(0,1fr) auto; align-items: center; gap: 12px; padding: 16px 19px; border-bottom: 1px solid rgba(119, 190, 211, .15); background: rgba(3, 17, 29, .28); }
   .mission-mark { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(73, 212, 233, .34); border-radius: 12px; color: #57d7ec; background: rgba(30, 151, 174, .11); font-size: 21px; }
@@ -62,6 +146,8 @@ const MISSION_STYLES = `
   .mission-description { min-height: 36px; padding: 12px 13px; border: 1px solid rgba(109, 171, 193, .14); border-radius: 9px; color: #d5e3e8; background: rgba(3, 13, 21, .35); font-size: 14px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
   .mission-original-button { flex: 0 0 auto; padding: 6px 10px; font-size: 12px; }
   .mission-original-button:disabled { opacity: .5; cursor: default; }
+  .mission-location-list { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0; }
+  .mission-location-term { display: inline; }
   .mission-facts, .mission-reps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; }
   .mission-fact { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
   .mission-fact .mission-label { flex: 0 0 auto; margin: 0; font-size: 12px; }
@@ -84,6 +170,13 @@ const MISSION_STYLES = `
     .mission-modal { width: 96vw !important; max-height: 94vh !important; padding: 14px !important; }
     .mission-search { grid-template-columns: minmax(0,1fr) auto; }
     .mission-search .mission-action.secondary { grid-column: 1 / -1; }
+    .mission-filter-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .mission-loader { min-height: 236px; }
+    .mission-loader-planet { top: -29%; left: 44%; width: 250px; }
+    .mission-loader-javelin { left: -4%; top: 11%; width: 51%; height: 48%; }
+    .mission-loader-kingship { top: 0; right: -10%; width: 49%; height: 82%; }
+    .mission-loader-copy { left: 20px; bottom: 18px; width: 63%; min-width: 220px; }
+    .mission-loader-readout { top: 15px; right: 16px; left: auto; text-align: right; }
     .mission-summary { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .mission-standings { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .mission-card-head { grid-template-columns: 36px minmax(0,1fr); gap: 10px; padding: 13px; }
@@ -94,6 +187,20 @@ const MISSION_STYLES = `
   }
   @media (max-width: 480px) {
     .mission-facts, .mission-reps { grid-template-columns: minmax(0,1fr); }
+    .mission-filter-grid { grid-template-columns: minmax(0,1fr); }
+    .mission-loader { min-height: 218px; }
+    .mission-loader-planet { top: -42%; left: 46%; width: 190px; }
+    .mission-loader-orbit { top: 5%; right: -15%; width: 78%; height: 70%; }
+    .mission-loader-route { top: 47%; left: 28%; width: 68%; }
+    .mission-loader-javelin { left: -8%; top: 13%; width: 59%; height: 43%; }
+    .mission-loader-kingship { top: 2%; right: -14%; width: 56%; height: 76%; }
+    .mission-loader-torpedo { top: calc(47% - 9px); width: 36px; height: 18px; }
+    .mission-loader-torpedo-trail { top: 47%; }
+    .mission-loader-impact-flash, .mission-loader-debris { top: 47%; right: 14%; }
+    .mission-loader-copy { left: 15px; bottom: 15px; width: calc(100% - 30px); min-width: 0; }
+    .mission-loader-message { font-size: 17px; }
+    .mission-loader-detail { max-width: 82%; font-size: 12px; }
+    .mission-loader-readout { top: 12px; right: 12px; left: auto; font-size: 8px; text-align: right; }
     .mission-fact { align-items: flex-start; flex-direction: column; gap: 4px; }
     .mission-fact .mission-value { text-align: left; }
     .mission-section-heading { align-items: flex-start; flex-wrap: wrap; }
@@ -196,6 +303,7 @@ function getNames(values) {
 function collectTermPairs(rows, version = '') {
   const englishTargets = new Map();
   const chineseTargets = new Map();
+  const englishCandidates = new Map();
   const protectedChineseTerms = new Set();
   const add = (map, source, target) => {
     const text = String(source || '').trim();
@@ -205,16 +313,26 @@ function collectTermPairs(rows, version = '') {
     if (!map.has(key)) map.set(key, { source: text, targets: new Set() });
     map.get(key).targets.add(translation);
   };
+  const addCandidate = (source, target) => {
+    const text = String(source || '').trim();
+    const translation = String(target || '').trim();
+    if (!text || !translation || text === translation) return;
+    const key = text.toLocaleLowerCase('en-US');
+    if (!englishCandidates.has(key)) englishCandidates.set(key, new Set());
+    englishCandidates.get(key).add(translation);
+  };
 
   for (const row of rows) {
     if (!Array.isArray(row) || row.length < 2) continue;
     const [english, chinese, aliases] = row;
     add(englishTargets, english, chinese);
+    addCandidate(english, chinese);
     add(chineseTargets, chinese, english);
     if (typeof chinese === 'string' && /[\u3400-\u9fff]/.test(chinese)) protectedChineseTerms.add(chinese.trim());
     if (Array.isArray(aliases)) {
       for (const alias of aliases) {
         add(englishTargets, alias, chinese);
+        addCandidate(alias, chinese);
         add(chineseTargets, alias, english);
       }
     }
@@ -225,6 +343,7 @@ function collectTermPairs(rows, version = '') {
     .map((entry) => [entry.source, [...entry.targets][0]]);
   return {
     english: makeTrie(unique(englishTargets)),
+    englishCandidates,
     chinese: makeTrie(unique(chineseTargets)),
     protectedChinese: makeTrie([...protectedChineseTerms].map((term) => [term, term])),
     version,
@@ -405,10 +524,28 @@ function exactGlossaryTerm(value, trie) {
   return match && match.end === text.length ? match.target : text;
 }
 
+function exactLocationTerm(value, glossary, isSystem = false) {
+  const source = asText(value);
+  if (!source || !glossary) return source;
+  const unique = exactGlossaryTerm(source, glossary.english);
+  if (unique !== source) return isSystem && /[\u3400-\u9fff]/.test(unique) && !/星系$/.test(unique)
+    ? `${unique}星系` : unique;
+  const candidates = glossary.englishCandidates?.get(source.toLocaleLowerCase('en-US'));
+  if (candidates?.size) {
+    const choices = [...candidates];
+    const preferred = isSystem
+      ? choices.find((candidate) => /星系$/.test(candidate)) || choices.find((candidate) => /星系/.test(candidate))
+      : choices.find((candidate) => !/星系$/.test(candidate));
+    if (preferred) return preferred;
+  }
+  return source;
+}
+
 function appendFact(grid, label, value) {
   const item = node('div', 'mission-fact');
   const displayValue = value === null || value === undefined || value === '' ? NO_DATA : value;
-  item.append(node('span', 'mission-label', label), node('strong', 'mission-value', displayValue));
+  const valueElement = displayValue instanceof Node ? displayValue : node('strong', 'mission-value', displayValue);
+  item.append(node('span', 'mission-label', label), valueElement);
   grid.append(item);
 }
 
@@ -443,12 +580,36 @@ function cooldownFacts(cooldown) {
 }
 
 function getLocations(mission) {
-  const names = [
-    ...getNames(mission.star_systems),
-    ...getNames(mission.starmap_locations),
-    ...getNames(mission.merged_locations),
-  ];
-  return [...new Set(names)];
+  return getLocationEntries(mission).map((entry) => entry.name);
+}
+
+function getLocationEntries(mission) {
+  const byName = new Map();
+  const add = (values, isSystem) => {
+    for (const name of getNames(values)) {
+      const key = name.toLocaleLowerCase('en-US');
+      const current = byName.get(key);
+      if (!current || (isSystem && !current.isSystem)) byName.set(key, { name, isSystem });
+    }
+  };
+  add(mission.star_systems, true);
+  add(mission.starmap_locations, false);
+  add(mission.merged_locations, false);
+  return [...byName.values()];
+}
+
+function createLocationValue(mission, glossary, state) {
+  const entries = getLocationEntries(mission);
+  if (!entries.length) return node('strong', 'mission-value mission-location-list', NO_DATA);
+  const wrapper = node('strong', 'mission-value mission-location-list');
+  for (const [index, entry] of entries.entries()) {
+    if (index) wrapper.append(document.createTextNode('、'));
+    const translated = exactLocationTerm(entry.name, glossary, entry.isSystem);
+    const term = node('span', 'mission-location-term', translated);
+    wrapper.append(term);
+    if (translated !== entry.name) state.translatedMetadata.set(term, { source: entry.name, translated });
+  }
+  return wrapper;
 }
 
 function hasLegalityConflict(mission) {
@@ -504,8 +665,9 @@ function addListSection(parent, title, values, glossaryTrie) {
 }
 
 async function translateCardMetadata(card, state, translator, indexes, detailsOnly = false) {
-  const candidates = card.querySelectorAll('.mission-kicker, .mission-value, .mission-standing-name, .mission-rep-label > span, .mission-tag, .mission-tag-value');
+  const candidates = card.querySelectorAll('.mission-kicker, .mission-value, .mission-location-term, .mission-standing-name, .mission-rep-label > span, .mission-tag, .mission-tag-value');
   for (const element of candidates) {
+    if (element.matches('.mission-value') && element.querySelector('.mission-location-term')) continue;
     if (element.matches('[translate="no"], .mission-no-translate') || element.closest('[translate="no"], .mission-no-translate')) continue;
     if (Boolean(element.closest('.mission-details')) !== detailsOnly) continue;
     const source = element.textContent.trim();
@@ -586,7 +748,7 @@ function createTaskCard(mission, glossary) {
   const summary = node('div', 'mission-summary');
   addValue(summary, '奖励金额', rewardText(mission));
   addValue(summary, '任务发布者', exactGlossaryTerm(mission.mission_giver, glossary.english) || NO_DATA);
-  addValue(summary, '星系 / 地点', getLocations(mission).map((name) => exactGlossaryTerm(name, glossary.english)).join('、') || NO_DATA);
+  addValue(summary, '星系 / 地点', createLocationValue(mission, glossary, state));
   addValue(summary, '最高玩家数', Number.isFinite(mission.max_players_per_instance) ? `${mission.max_players_per_instance} 人` : NO_DATA);
   body.append(summary);
 
@@ -613,7 +775,7 @@ function createTaskCard(mission, glossary) {
     ['关联阵营', exactGlossaryTerm(mission.faction?.name, glossary.english)],
     ['阵营总部', exactGlossaryTerm(mission.faction?.headquarters, glossary.english)],
     ['关联区域', exactGlossaryTerm(mission.faction?.area, glossary.english)],
-    ['任务地点', getLocations(mission).map((name) => exactGlossaryTerm(name, glossary.english)).join('、')],
+    ['任务地点', createLocationValue(mission, glossary, state)],
     ['最低声望', formatStanding(mission.min_standing)],
     ['最高声望', formatStanding(mission.max_standing)],
     ['声望前置条件', asText(mission.reputation_prerequisite)],
@@ -825,7 +987,14 @@ async function loadSnapshotPage(snapshot, page, signal) {
   }
   if (snapshot.pages.has(page)) return snapshot.pages.get(page);
   const pending = snapshot.pendingPages.get(page);
-  if (pending && !pending.signal?.aborted) return pending.promise;
+  if (pending && !pending.signal?.aborted) {
+    try {
+      return await pending.promise;
+    } catch (error) {
+      if (error?.name === 'AbortError' && !signal?.aborted) return loadSnapshotPage(snapshot, page, signal);
+      throw error;
+    }
+  }
   if (pending) snapshot.pendingPages.delete(page);
 
   const task = (async () => {
@@ -866,22 +1035,245 @@ function setStatus(element, message, state = '') {
   element.textContent = message;
 }
 
+function createMissionLoader(message, detail, compact = false) {
+  const loader = node('div', `mission-loader${compact ? ' compact' : ''}`);
+  loader.setAttribute('role', 'status');
+  loader.setAttribute('aria-live', 'polite');
+  loader.setAttribute('aria-busy', 'true');
+  const scene = node('div', 'mission-loader-scene');
+  scene.setAttribute('aria-hidden', 'true');
+  scene.append(node('div', 'mission-loader-nebula'), node('div', 'mission-loader-starfield'),
+    node('div', 'mission-loader-planet'), node('div', 'mission-loader-moon'),
+    node('div', 'mission-loader-orbit'), node('div', 'mission-loader-route'),
+    node('span', 'mission-loader-glint one', '✦'), node('span', 'mission-loader-glint two', '✧'));
+  const readout = node('div', 'mission-loader-readout');
+  const readoutState = node('span', '', 'SCAN IN PROGRESS  /  UEE SECTOR 07-32');
+  readout.append(document.createTextNode('UEE NAVY · LONG RANGE SCAN'), readoutState);
+  scene.append(readout);
+
+  const javelin = node('div', 'mission-loader-javelin');
+  javelin.setAttribute('role', 'img');
+  javelin.setAttribute('aria-label', 'Aegis Javelin 驱逐舰');
+  javelin.innerHTML = '<svg viewBox="0 0 1000 290" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round"><path d="M23 145 86 124 142 119 194 98 242 89 288 67 333 58 369 38 406 46 434 72 510 71 608 82 712 101 822 119 959 143 831 165 716 181 612 198 512 211 434 214 398 238 356 229 323 207 279 191 234 181 187 171 129 165 82 157Z" fill="#142c3d" stroke="#9bdcec" stroke-opacity=".82" stroke-width="2.2"/><path d="m117 123 120-25 45-20 76-20 47 17 91 9 105 4 107 17 134 24-137 11-110 15-118 12-86-5-59-19-91-5-85-8Z" fill="#24475a" stroke="#76bed0" stroke-opacity=".7" stroke-width="1.4"/><path d="m282 77 28-36 44 9 18 22m-12-17 39-30 44 21 18 27m-99-5 13 54m-82-37-20 74m215-79 84 2 32-21 35 24m-21-1 6 67m-45-67 43-22 35 26 12 66" fill="#1c3a4d" stroke="#a1d7e3" stroke-opacity=".65" stroke-width="1.5"/><path d="m383 46 15-27 18 4 17 34-15 17m-95 13 24-20 25 5-4 14-29 7m256-2 18-19 23 5 5 18-27 11m156 1 18-15 28 5 4 17-29 10m-328 78 18 21 44 5 26-27m81-9 18 26 51 4 25-38m40-7 20 28 55-4 17-34" fill="#102538" stroke="#81c4d4" stroke-opacity=".62" stroke-width="1.3"/><path d="M475 80 574 80m-99 8 150 2m-152 8 197 2m-194 8 240 3M476 181l100-7m-98-2 146-11m-145 19 196-19m-193 29 226-25" fill="none" stroke="#79c3d4" stroke-opacity=".38" stroke-width="1"/><path d="m185 110 35 3m-40 8 26 2m-17 21 36 3m-42 8 31 2m272-81 25 1m-27 8 34 1m-20 105 27-2m-17 9 23-2m89-113 34 4m-31 6 23 3m29 91 28-4m-25 10 22-3" fill="none" stroke="#d0faff" stroke-opacity=".72" stroke-width="2"/><path d="m23 145 51-12 22 12-22 12-51-12Zm34-20-13-21 39 8 24 13m-50 40-13 21 39-8 24-13" fill="#102b3d" stroke="#a8e8f2" stroke-width="1.7"/><path d="m86 133-24-27 5-18 39 21m-20 58-24 27 5 18 39-21" fill="#1a3648" stroke="#7dc5d6" stroke-opacity=".78" stroke-width="1.4"/><path d="m432 74 20-27 42-5 18 27-29 9m-63 128 19 25 42 4 22-25" fill="#244354" stroke="#b1e4ec" stroke-opacity=".72" stroke-width="1.5"/><g fill="#74e9f8" stroke="#d7fbff" stroke-width="1"><circle cx="68" cy="145" r="8"/><circle cx="92" cy="139" r="4"/><circle cx="92" cy="151" r="4"/><circle cx="944" cy="143" r="3"/><circle cx="756" cy="111" r="2.5"/><circle cx="762" cy="178" r="2.5"/><circle cx="463" cy="79" r="2"/><circle cx="464" cy="204" r="2"/></g><g fill="#091521" stroke="#8ecfe0" stroke-width="1.3"><path d="m242 88 13-19 18 4 4 15Z"/><path d="m338 65 14-21 17 3 5 22Z"/><path d="m560 79 11-17 17 4 3 15Z"/><path d="m687 96 13-16 18 5 2 15Z"/><path d="m350 192 12 22 18 3 8-20Z"/><path d="m561 190 12 20 18-2 6-22Z"/></g><path d="M92 137h337m-337 16h337" stroke="#baf4ff" stroke-opacity=".23" stroke-width="1" fill="none"/></g></svg>';
+  scene.append(javelin);
+
+  const kingship = node('div', 'mission-loader-kingship');
+  kingship.setAttribute('role', 'img');
+  kingship.setAttribute('aria-label', 'Vanduul Kingship 战舰');
+  const hull = node('div', 'mission-loader-kingship-hull');
+  hull.innerHTML = '<svg viewBox="0 0 700 360" aria-hidden="true"><g stroke-linejoin="round" stroke-linecap="round"><path d="m684 177-112-32-55-30-44-62-39 45-53-77-38 82-50-54-18 70-96-36 42 67-197 28 193 28-42 65 94-31 25 81 48-54 44 80 48-70 47 42 36-62 59-30Z" fill="#171521" stroke="#a98aa9" stroke-width="2.2"/><path d="m665 177-155-27-60-24-48-37-37 43-47-56-27 59-40-26-13 47-114 19 119 15 17 45 38-24 34 46 35-54 48 36 30-46 60-19Z" fill="#332333" stroke="#8e718c" stroke-opacity=".9" stroke-width="1.8"/><path d="m82 176 111-10 49-29 57 11 44-26 42 19 45-7 44 24-46 23-49-7-41 21-44-19-53 13-43-25-54 8Z" fill="#201a28" stroke="#c2a1bc" stroke-opacity=".78" stroke-width="1.4"/><path d="m155 163 31-73 24 47m22 0 21-99 28 80m45-39 19-47 25 63m42-9 15-44 25 58m-251 92 29 54 20-44m50 6 20 66 24-57m48 0 22 53 20-64m42-2 23 38 21-55" fill="#251d2c" stroke="#8b708d" stroke-opacity=".75" stroke-width="1.4"/><path d="m234 152 33-20 34 5 28-17 36 12 30-5 35 23-37 21-34-6-31 18-34-16-35 11Z" fill="#493044" stroke="#c49cb3" stroke-opacity=".74" stroke-width="1.4"/><path d="m117 176 92-7m-80 15 87 7m61-51 19 24m32-45 13 28m50-20 13 24m40 7 23-16m-50 38 20-20m-112 32 18-25m-90 15 17-23m155-42 23-15m-48 69 31 9" fill="none" stroke="#c5a0b9" stroke-opacity=".48" stroke-width="1.2"/><g fill="#ff766f" stroke="#ffc0a5" stroke-width=".8"><path d="m187 159 9-3 4 4-8 4Z"/><path d="m278 126 8-3 4 4-8 3Z"/><path d="m358 118 9-2 3 4-8 3Z"/><path d="m441 161 9-2 3 4-8 3Z"/><path d="m321 214 8-2 3 4-8 3Z"/><path d="m512 174 7-2 2 4-7 3Z"/></g><path d="m54 177 48-7-27 8 26 7Z" fill="#f3a285" fill-opacity=".72" stroke="#ffd5b7" stroke-width="1"/></g></svg>';
+  kingship.append(hull);
+  scene.append(kingship);
+
+  const engine = node('div', 'mission-loader-engine');
+  const trail = node('div', 'mission-loader-torpedo-trail');
+  const torpedo = node('div', 'mission-loader-torpedo');
+  torpedo.setAttribute('role', 'img');
+  torpedo.setAttribute('aria-label', '鱼雷飞行进度');
+  torpedo.innerHTML = '<svg viewBox="0 0 120 48" aria-hidden="true"><path d="M4 24 23 12h46l25 7 18 5-18 5-25 7H23L4 24Z" fill="#27343e" stroke="#f1d0a0" stroke-width="1.4" stroke-linejoin="round"/><path d="m26 14 13 10-13 10m20-20 13 10-13 10m20-19 12 9-12 9" fill="none" stroke="#d5e6df" stroke-opacity=".72" stroke-width="1.1"/><path d="M90 19 108 24 90 29" fill="#ffe4b6" stroke="#fff4d9" stroke-width="1"/><path d="M7 24h-6" stroke="#ffb978" stroke-width="2" stroke-linecap="round"/></svg>';
+  scene.append(engine, trail, torpedo);
+  const impact = node('div', 'mission-loader-impact-flash');
+  scene.append(impact);
+  for (let index = 1; index <= 6; index += 1) scene.append(node('span', `mission-loader-debris d${index}`));
+
+  const compactShip = node('div', 'mission-loader-ship');
+  compactShip.innerHTML = '<svg viewBox="0 0 120 80" aria-hidden="true"><path d="M7 47 40 28 91 9l22-5-11 22-36 29-31 18-7-17L7 47Z" fill="rgba(122,220,239,.16)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m40 28 5 28m20-2-8-22m-39 19 21-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
+  scene.append(compactShip);
+  const copy = node('div', 'mission-loader-copy');
+  copy.append(node('div', 'mission-loader-eyebrow', 'MISSION CONTROL · UEE DATABASE'),
+    node('div', 'mission-loader-message', message), node('div', 'mission-loader-detail', detail));
+  const track = node('div', 'mission-loader-track');
+  track.append(node('span'));
+  const percent = node('span', 'mission-loader-percent', '0%');
+  copy.append(percent, track);
+  loader.append(scene, copy);
+  const setProgress = (value) => {
+    const progress = Math.max(0, Math.min(100, Number(value) || 0));
+    const projectileLeft = 43 + progress * .41;
+    loader.style.setProperty('--mission-progress', `${progress}%`);
+    torpedo.style.left = `${projectileLeft}%`;
+    trail.style.width = `${Math.max(0, projectileLeft - 40.5)}%`;
+    percent.textContent = `${Math.round(progress)}%`;
+  };
+  setProgress(0);
+  return {
+    element: loader,
+    update(nextMessage, nextDetail) {
+      copy.querySelector('.mission-loader-message').textContent = nextMessage;
+      copy.querySelector('.mission-loader-detail').textContent = nextDetail;
+    },
+    setProgress,
+    async finish(signal) {
+      setProgress(100);
+      if (compact) {
+        loader.setAttribute('aria-busy', 'false');
+        return;
+      }
+      readoutState.textContent = 'TARGET LOCKED  /  LAUNCH AUTHORIZED';
+      await new Promise((resolve) => {
+        let settled = false;
+        const complete = () => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          signal?.removeEventListener('abort', complete);
+          resolve();
+        };
+        const timer = setTimeout(complete, 470);
+        signal?.addEventListener('abort', complete, { once: true });
+        if (signal?.aborted) complete();
+      });
+      if (signal?.aborted) return;
+      loader.classList.add('mission-impact-active');
+      await new Promise((resolve) => {
+        let settled = false;
+        const complete = () => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          impact.removeEventListener('animationend', complete);
+          signal?.removeEventListener('abort', complete);
+          resolve();
+        };
+        const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+        const timer = setTimeout(complete, reducedMotion ? 80 : 1220);
+        impact.addEventListener('animationend', complete, { once: true });
+        signal?.addEventListener('abort', complete, { once: true });
+        if (signal?.aborted) complete();
+      });
+      loader.setAttribute('aria-busy', 'false');
+    },
+  };
+}
+
+async function translateFilterValue(value, translator, indexes) {
+  const text = String(value || '').trim();
+  if (!text || !isChineseQuery(text)) return text;
+  if (translator && indexes) {
+    try { return (await translateProtected(text, translator, indexes.chinese, false)).slice(0, 80); }
+    catch (error) {}
+  }
+  if (!indexes) return text;
+  const prepared = protectText(text, indexes.chinese, false);
+  return prepared.restore(prepared.text).slice(0, 80);
+}
+
 function isChineseQuery(text) {
   return /[\u3400-\u9fff]/.test(text);
 }
 
-function loadCachedPayload(cache, page, query) {
-  return cache.get(`${page}\n${query.toLocaleLowerCase('en-US')}`);
+function normalizedSearchText(value) {
+  return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('en-US').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
-function saveCachedPayload(cache, page, query, payload) {
-  cache.set(`${page}\n${query.toLocaleLowerCase('en-US')}`, payload);
+function editDistanceWithin(left, right, limit) {
+  if (Math.abs(left.length - right.length) > limit) return false;
+  let previous = Array.from({ length: right.length + 1 }, (_, index) => index);
+  for (let row = 1; row <= left.length; row += 1) {
+    const current = [row];
+    let minimum = row;
+    for (let column = 1; column <= right.length; column += 1) {
+      current[column] = Math.min(current[column - 1] + 1, previous[column] + 1,
+        previous[column - 1] + (left[row - 1] === right[column - 1] ? 0 : 1));
+      minimum = Math.min(minimum, current[column]);
+    }
+    if (minimum > limit) return false;
+    previous = current;
+  }
+  return previous[right.length] <= limit;
 }
 
-async function requestPage(page, query, requestSignal, onProgress) {
+function fuzzyTextMatch(query, text) {
+  const needle = normalizedSearchText(query);
+  const haystack = normalizedSearchText(text);
+  if (!needle || !haystack) return false;
+  if (haystack.includes(needle)) return true;
+  const wanted = needle.split(/\s+/).filter(Boolean);
+  const candidates = haystack.split(/\s+/).filter(Boolean);
+  return wanted.every((word) => candidates.some((candidate) => {
+    if (candidate.includes(word) || (word.length >= 4 && word.startsWith(candidate))) return true;
+    if (word.length < 5) return false;
+    const limit = word.length >= 9 ? 2 : 1;
+    return editDistanceWithin(word, candidate, limit);
+  }));
+}
+
+function collectSearchText(value, depth = 0) {
+  if (value === null || value === undefined || depth > 4) return [];
+  if (typeof value === 'string' || typeof value === 'number') return [String(value)];
+  if (Array.isArray(value)) return value.flatMap((item) => collectSearchText(item, depth + 1));
+  if (typeof value !== 'object') return [];
+  return Object.entries(value)
+    .filter(([key]) => !/uuid|^id$|link|url|image|icon|thumbnail/i.test(key))
+    .flatMap(([, item]) => collectSearchText(item, depth + 1));
+}
+
+function missionCategory(mission) {
+  return asText(mission.reward_scope || mission.category || mission.category_name
+    || mission.mission_type || mission.type).trim();
+}
+
+function missionHasBlueprint(mission) {
+  return collectSearchText(mission.blueprints).length > 0;
+}
+
+function missionHasReward(mission) {
+  const amount = Number(mission.reward_min) > 0 || Number(mission.reward_max) > 0;
+  const items = Array.isArray(mission.reward_items) ? mission.reward_items.length > 0 : Boolean(mission.reward_items);
+  return amount || items;
+}
+
+function getMissionSearchIndex(mission, glossary) {
+  const cached = missionFilterCache.get(mission);
+  if (cached) return cached.search;
+  const locations = getLocationEntries(mission);
+  const description = asText(mission.description)
+    || String(mission.description_html || '').replace(/<[^>]*>/g, ' ').replace(/&(?:nbsp|amp|lt|gt|quot|#39);/gi, ' ');
+  const raw = [mission.title, mission.debug_name, description,
+    mission.mission_giver, mission.reward_scope, mission.legality_label, mission.reward_currency,
+    mission.faction, mission.star_systems, mission.starmap_locations, mission.merged_locations,
+    mission.blueprints, mission.reward_items, mission.hauling_orders, mission.hauling_summary,
+    mission.reward_min, mission.reward_max].flatMap((value) => collectSearchText(value)).join(' ');
+  const translatedTitle = exactGlossaryTerm(mission.title, glossary?.english);
+  const translatedLocation = locations.map((entry) => exactLocationTerm(entry.name, glossary, entry.isSystem)).join(' ');
+  const index = `${raw} ${translatedTitle} ${translatedLocation}`;
+  const reward = [...collectSearchText(mission.reward_items), asText(mission.reward_currency),
+    Number.isFinite(Number(mission.reward_min)) ? String(mission.reward_min) : '',
+    Number.isFinite(Number(mission.reward_max)) ? String(mission.reward_max) : ''].join(' ');
+  missionFilterCache.set(mission, { search: index, blueprints: collectSearchText(mission.blueprints).join(' '), reward });
+  return index;
+}
+
+function matchesMissionFilters(mission, filters, glossary) {
+  const category = missionCategory(mission);
+  if (filters.category && category.toLocaleLowerCase('en-US') !== filters.category.toLocaleLowerCase('en-US')) return false;
+  if (filters.onlyBlueprint && !missionHasBlueprint(mission)) return false;
+  if (filters.onlyReward && !missionHasReward(mission)) return false;
+  const searchIndex = getMissionSearchIndex(mission, glossary);
+  const searchData = missionFilterCache.get(mission);
+  if (filters.query && !fuzzyTextMatch(filters.query, searchIndex)) return false;
+  if (filters.blueprint && !fuzzyTextMatch(filters.blueprint, searchData.blueprints)) return false;
+  if (filters.reward && !fuzzyTextMatch(filters.reward, searchData.reward)) return false;
+  return true;
+}
+
+function hasMissionFilters(filters) {
+  return Boolean(filters.query || filters.blueprint || filters.reward || filters.category || filters.onlyBlueprint || filters.onlyReward);
+}
+
+function loadCachedPayload(cache, page, filters) {
+  return cache.get(`${page}\n${JSON.stringify(filters)}`);
+}
+
+function saveCachedPayload(cache, page, filters, payload) {
+  cache.set(`${page}\n${JSON.stringify(filters)}`, payload);
+}
+
+async function requestPage(page, filters, requestSignal, onProgress, glossary, getAllRecords) {
   const snapshot = await loadMissionSnapshot(requestSignal);
-  const normalizedQuery = String(query || '').trim().toLocaleLowerCase('en-US');
-  if (!normalizedQuery) {
+  if (!hasMissionFilters(filters)) {
+    onProgress?.(0, 1);
     const displayPageCount = Math.max(1, Math.ceil(snapshot.total / PAGE_SIZE));
     const currentPage = Math.min(Math.max(1, page), displayPageCount);
     const firstRecord = (currentPage - 1) * PAGE_SIZE;
@@ -896,6 +1288,7 @@ async function requestPage(page, query, requestSignal, onProgress) {
       const to = Math.min(lastRecord, sourceStart + payload.data.length) - sourceStart;
       data.push(...payload.data.slice(from, to));
     }
+    onProgress?.(1, 1);
     return {
       data,
       meta: { current_page: currentPage, last_page: displayPageCount, total: snapshot.total },
@@ -904,8 +1297,13 @@ async function requestPage(page, query, requestSignal, onProgress) {
     };
   }
 
-  const missions = await loadAllSnapshotPages(snapshot, requestSignal, onProgress);
-  const matches = missions.filter((mission) => mission.title.toLocaleLowerCase('en-US').includes(normalizedQuery));
+  let missions;
+  if (getAllRecords) {
+    missions = await getAllRecords(onProgress);
+  } else {
+    missions = await loadAllSnapshotPages(snapshot, requestSignal, onProgress);
+  }
+  const matches = missions.filter((mission) => matchesMissionFilters(mission, filters, glossary));
   const lastPage = Math.max(1, Math.ceil(matches.length / PAGE_SIZE));
   const currentPage = Math.min(Math.max(1, page), lastPage);
   const start = (currentPage - 1) * PAGE_SIZE;
@@ -955,13 +1353,33 @@ export async function openMissionTool(container) {
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
-      <p class="mission-intro">浏览每日更新的任务数据快照。首次只显示当前 30 条，翻页时再读取对应快照页；提交搜索后才按需扫描全库。标题和展开后的任务说明使用浏览器本机翻译，游戏专有词先由本地术语表保护。</p>
-      <form class="mission-search" role="search">
-        <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="输入中文或英文任务名" aria-label="任务名称">
+      <p class="mission-intro">浏览每日更新的任务数据快照。首次只显示当前 30 条，翻页时再读取对应快照页；启用搜索或筛选后才按需扫描全库。标题和展开后的任务说明使用浏览器本机翻译，游戏专有词先由本地术语表保护。</p>
+      <form id="mission-search-form" class="mission-search" role="search">
+        <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明等" aria-label="任务搜索">
         <button class="mission-action" type="submit">搜索任务</button>
         <button class="mission-action secondary" type="button" data-action="clear">清除条件</button>
       </form>
-      <p class="mission-hint">中文检索词会在浏览器本机转换为英文再搜索每日快照；翻译模型首次使用可能需要浏览器下载。未提供本机翻译能力时，页面保留 API 原文。</p>
+      <details class="mission-filter-panel">
+        <summary>高级筛选 · 分类、蓝图与奖励</summary>
+        <div class="mission-filter-grid">
+          <label class="mission-filter-field">任务分类
+            <select name="category" form="mission-search-form" disabled><option value="">打开后读取分类…</option></select>
+          </label>
+          <label class="mission-filter-field">蓝图名称搜索
+            <input type="search" name="blueprint" form="mission-search-form" maxlength="80" autocomplete="off" placeholder="输入蓝图名称">
+          </label>
+          <label class="mission-filter-field">奖励搜索
+            <input type="search" name="reward" form="mission-search-form" maxlength="80" autocomplete="off" placeholder="物品、aUEC 或奖励内容">
+          </label>
+          <div class="mission-filter-field"><span>筛选范围</span>
+            <label class="mission-filter-toggle"><input type="checkbox" name="onlyBlueprint" form="mission-search-form"> 仅含蓝图任务</label>
+            <label class="mission-filter-toggle"><input type="checkbox" name="onlyReward" form="mission-search-form"> 仅含奖励数据</label>
+          </div>
+        </div>
+        <div class="mission-filter-loading" aria-live="polite"></div>
+        <p class="mission-filter-note">分类按任务快照中的 API 分类字段整理。填写蓝图或奖励关键词会筛选其对应数据；所有筛选组合生效后仍每页显示 30 条。</p>
+      </details>
+      <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。中文词会优先由浏览器本机翻译；翻译模型首次使用可能需要下载。</p>
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
@@ -970,6 +1388,9 @@ export async function openMissionTool(container) {
 
   const form = container.querySelector('.mission-search');
   const input = form.querySelector('input');
+  const filterPanel = container.querySelector('.mission-filter-panel');
+  const categorySelect = container.querySelector('[name="category"]');
+  const filterLoading = container.querySelector('.mission-filter-loading');
   const status = container.querySelector('.mission-status');
   const results = container.querySelector('.mission-results');
   const pages = container.querySelector('.mission-pages');
@@ -982,11 +1403,15 @@ export async function openMissionTool(container) {
   const cache = new Map();
   let requestSerial = 0;
   let activePage = 1;
-  let activeQuery = '';
+  let activeFilters = { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false };
+  let activeFilterSummary = '';
   let activeEntries = [];
   let activeRequestController = null;
   let glossaryIndexes = null;
   let chineseTranslatorTask = null;
+  let allMissionRecords = null;
+  let allMissionRecordsTask = null;
+  const allMissionProgressListeners = new Set();
 
   const glossaryTask = loadTermIndexes().then((indexes) => {
     glossaryIndexes = indexes;
@@ -1009,6 +1434,67 @@ export async function openMissionTool(container) {
     return { getTranslator: () => translatorTask, getGlossary: () => glossaryTask };
   }
 
+  async function getAllMissionRecords(onProgress) {
+    const listener = (loaded, total) => onProgress?.(loaded, total);
+    allMissionProgressListeners.add(listener);
+    if (allMissionRecords) {
+      allMissionProgressListeners.delete(listener);
+      return allMissionRecords;
+    }
+    if (!allMissionRecordsTask) {
+      allMissionRecordsTask = (async () => {
+        const snapshot = await loadMissionSnapshot(lifecycleSignal);
+        return loadAllSnapshotPages(snapshot, lifecycleSignal, (loaded, total) => {
+          for (const listener of allMissionProgressListeners) listener(loaded, total);
+        });
+      })().then((records) => {
+        allMissionRecords = records;
+        return records;
+      }).finally(() => { allMissionRecordsTask = null; });
+    }
+    try { return await allMissionRecordsTask; }
+    finally { allMissionProgressListeners.delete(listener); }
+  }
+
+  async function loadCategoryOptions() {
+    if (!categorySelect.disabled) return;
+    const loader = createMissionLoader('正在整理任务分类', '从每日快照读取分类字段…', true);
+    filterLoading.replaceChildren(loader.element);
+    loader.setProgress(5);
+    const progressListener = (loaded, total) => {
+      loader.setProgress(8 + (loaded / Math.max(1, total)) * 84);
+      loader.update('正在整理任务分类', `读取任务快照 ${loaded}/${total} 页…`);
+    };
+    allMissionProgressListeners.add(progressListener);
+    try {
+      const [missions, indexes] = await Promise.all([getAllMissionRecords(), glossaryTask]);
+      if (!isCurrentRun()) return;
+      await loader.finish(lifecycleSignal);
+      if (!isCurrentRun()) return;
+      const categories = [...new Set(missions.map(missionCategory).filter(Boolean))]
+        .sort((left, right) => left.localeCompare(right, 'en'));
+      categorySelect.replaceChildren(new Option('全部分类', ''));
+      for (const category of categories) {
+        const option = new Option(exactGlossaryTerm(category, indexes?.english) || category, category);
+        categorySelect.append(option);
+      }
+      categorySelect.disabled = false;
+      if (!categories.length) categorySelect.replaceChildren(new Option('快照未提供分类', ''));
+      filterLoading.replaceChildren();
+    } catch (error) {
+      if (error?.name === 'AbortError') return;
+      categorySelect.replaceChildren(new Option('分类读取失败，重开面板重试', ''));
+      categorySelect.disabled = true;
+      filterLoading.replaceChildren(node('div', 'mission-data-note', '分类数据暂时无法读取；其他搜索筛选仍可使用。'));
+    } finally {
+      allMissionProgressListeners.delete(progressListener);
+    }
+  }
+
+  filterPanel.addEventListener('toggle', () => {
+    if (filterPanel.open) void loadCategoryOptions();
+  }, { signal: lifecycleSignal });
+
   function updatePagination(meta) {
     pages.replaceChildren();
     const lastPage = Math.max(1, meta.last_page);
@@ -1028,18 +1514,19 @@ export async function openMissionTool(container) {
       const button = node('button', 'mission-page-button', label);
       button.type = 'button';
       button.disabled = Boolean(disabled);
-      button.addEventListener('click', () => void loadPage(target, activeQuery));
+      button.addEventListener('click', () => void loadPage(target, activeFilters, activeFilterSummary));
       pages.append(button);
     }
   }
 
-  async function renderPayload(payload, page, query, serial) {
+  async function renderPayload(payload, page, filters, filterSummary, serial) {
     if (!isCurrentRun() || serial !== requestSerial) return;
     const indexes = await glossaryTask;
     if (!isCurrentRun() || serial !== requestSerial) return;
     if (indexes) glossaryIndexes = indexes;
     activePage = page;
-    activeQuery = query;
+    activeFilters = filters;
+    activeFilterSummary = filterSummary;
     results.replaceChildren();
     activeEntries = payload.data.map((mission) => {
       const entry = createTaskCard(mission, glossaryIndexes || { english: Object.create(null) });
@@ -1049,14 +1536,14 @@ export async function openMissionTool(container) {
       return entry;
     });
     if (!activeEntries.length) {
-      results.append(node('div', 'mission-empty', query ? '没有找到符合条件的任务，可以换一个任务名搜索。' : '当前没有可显示的任务。'));
+      results.append(node('div', 'mission-empty', hasMissionFilters(filters) ? '没有找到符合条件的任务，可以调整关键词或筛选条件。' : '当前没有可显示的任务。'));
     }
 
     const updatedTime = payload._updatedAt
       ? new Date(payload._updatedAt).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', hour12: false })
       : '时间未知';
     const staleText = payload._dataStale ? ' · 暂用上次成功读取的快照' : '';
-    const queryText = query ? ` · 搜索“${query}”` : '';
+    const queryText = filterSummary ? ` · 筛选：${filterSummary}` : '';
     const pageCount = Math.max(1, payload.meta.last_page);
     setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 每页 ${PAGE_SIZE} 条 · 数据更新于 ${updatedTime}${staleText}`);
     updatePagination(payload.meta);
@@ -1079,34 +1566,57 @@ export async function openMissionTool(container) {
     }
   }
 
-  async function loadPage(page, query = activeQuery) {
+  async function loadPage(page, filters = activeFilters, filterSummary = activeFilterSummary) {
     const serial = ++requestSerial;
     activeRequestController?.abort();
     activeRequestController = null;
-    const cleanQuery = String(query || '').trim().slice(0, 80);
-    const saved = loadCachedPayload(cache, page, cleanQuery);
+    const cleanFilters = {
+      query: String(filters.query || '').trim().slice(0, 80),
+      blueprint: String(filters.blueprint || '').trim().slice(0, 80),
+      reward: String(filters.reward || '').trim().slice(0, 80),
+      category: String(filters.category || '').trim(),
+      onlyBlueprint: Boolean(filters.onlyBlueprint),
+      onlyReward: Boolean(filters.onlyReward),
+    };
+    const saved = loadCachedPayload(cache, page, cleanFilters);
     if (saved) {
       setStatus(status, '使用本次打开期间已读取的任务数据…');
-      await renderPayload(saved, page, cleanQuery, serial);
+      await renderPayload(saved, page, cleanFilters, filterSummary, serial);
       return;
     }
 
-    results.replaceChildren(node('div', 'mission-empty', query ? '正在按需读取每日快照并搜索…' : `正在载入第 ${page} 页任务…`));
+    const filtered = hasMissionFilters(cleanFilters);
+    const loading = createMissionLoader(filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`, filtered
+      ? '逐页查找符合关键词、分类、蓝图与奖励条件的任务…'
+      : `读取每日快照第 ${page} 页，整理 ${PAGE_SIZE} 条任务记录…`);
+    loading.setProgress(4);
+    results.replaceChildren(loading.element);
     pages.replaceChildren();
-    setStatus(status, query
-      ? `正在从${SNAPSHOT_SOURCE_LABEL}按需扫描快照，以搜索“${query}”…`
+    setStatus(status, filtered
+      ? `正在从${SNAPSHOT_SOURCE_LABEL}按需扫描快照${filterSummary ? `（${filterSummary}）` : ''}…`
       : `正在从${SNAPSHOT_SOURCE_LABEL}读取结果第 ${page} 页（每页展示 ${PAGE_SIZE} 条）…`);
     const controller = new AbortController();
     activeRequestController = controller;
     const abortOnClose = () => controller.abort();
     lifecycleSignal.addEventListener('abort', abortOnClose, { once: true });
     try {
-      const payload = await requestPage(page, cleanQuery, controller.signal, (loaded, total) => {
-        if (isCurrentRun() && serial === requestSerial) setStatus(status, `全库搜索：读取每日快照 ${loaded}/${total} 页…`);
-      });
+      const indexes = glossaryIndexes || await glossaryTask;
+      const payload = await requestPage(page, cleanFilters, controller.signal, (loaded, total) => {
+        if (isCurrentRun() && serial === requestSerial) {
+          loading.setProgress(8 + (loaded / Math.max(1, total)) * 84);
+          loading.update(filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`, filtered
+            ? `读取每日快照 ${loaded}/${total} 页；筛选完成后仍按每页 ${PAGE_SIZE} 条展示…`
+            : `正在读取第 ${page} 页任务数据…`);
+          setStatus(status, filtered ? `全库搜索：读取每日快照 ${loaded}/${total} 页…` : `任务快照读取 ${loaded}/${total}…`);
+        }
+      }, indexes, getAllMissionRecords);
       if (!isCurrentRun() || serial !== requestSerial) return;
-      saveCachedPayload(cache, page, cleanQuery, payload);
-      await renderPayload(payload, page, cleanQuery, serial);
+      loading.update('目标已锁定 · 鱼雷发射', `任务快照已就绪，正在完成读取并展开 ${payload.data.length} 条任务记录…`);
+      loading.setProgress(94);
+      await loading.finish(controller.signal);
+      if (!isCurrentRun() || serial !== requestSerial) return;
+      saveCachedPayload(cache, page, cleanFilters, payload);
+      await renderPayload(payload, page, cleanFilters, filterSummary, serial);
     } catch (error) {
       if (!isCurrentRun() || serial !== requestSerial) return;
       results.replaceChildren(node('div', 'mission-empty', error.name === 'AbortError' ? '任务查询超时，请稍后重试。' : error.message));
@@ -1120,22 +1630,41 @@ export async function openMissionTool(container) {
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const query = input.value.trim();
-    if (query && query.length < 2) {
-      setStatus(status, '至少输入 2 个字符再搜索。', 'warn');
+    const rawFilters = {
+      query: input.value.trim().slice(0, 80),
+      blueprint: form.elements.namedItem('blueprint').value.trim().slice(0, 80),
+      reward: form.elements.namedItem('reward').value.trim().slice(0, 80),
+      category: categorySelect.value,
+      onlyBlueprint: form.elements.namedItem('onlyBlueprint').checked,
+      onlyReward: form.elements.namedItem('onlyReward').checked,
+    };
+    const shortTerm = [rawFilters.query, rawFilters.blueprint, rawFilters.reward].find((term) => term && term.length < 2);
+    if (shortTerm) {
+      setStatus(status, '搜索词至少输入 2 个字符；也可以只选择分类或勾选范围。', 'warn');
       return;
     }
-    if (!query) {
-      await loadPage(1, '');
+    if (!hasMissionFilters(rawFilters)) {
+      await loadPage(1, { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false }, '');
       return;
     }
 
-    let upstreamQuery = query;
-    if (isChineseQuery(query)) {
-      setStatus(status, '正在用浏览器本机模型转换中文检索词…');
+    const hasChinese = [rawFilters.query, rawFilters.blueprint, rawFilters.reward].some(isChineseQuery);
+    let translator = null;
+    let indexes = glossaryIndexes;
+    if (hasChinese) {
+      const loading = createMissionLoader('正在校准检索词', '将中文关键词转换为任务数据语言，再匹配快照…', true);
+      results.replaceChildren(loading.element);
+      pages.replaceChildren();
+      setStatus(status, '正在准备中文检索词…');
+      indexes ||= await glossaryTask;
       if (!chineseTranslatorTask) {
         chineseTranslatorTask = createLocalTranslator('zh', 'en', (message) => {
-          if (isCurrentRun()) setStatus(status, message);
+          if (isCurrentRun()) {
+            const percent = Number(message.match(/(\d{1,3})%/)?.[1]);
+            if (Number.isFinite(percent)) loading.setProgress(percent);
+            loading.update('正在准备本机翻译', message);
+            setStatus(status, message);
+          }
         }).then((value) => {
           if (value && !isCurrentRun()) {
             value.destroy?.();
@@ -1145,46 +1674,39 @@ export async function openMissionTool(container) {
           return value;
         });
       }
-      const [translator, indexes] = await Promise.all([chineseTranslatorTask, glossaryTask]);
-      if (!translator) {
-        let glossaryQuery = query;
-        if (indexes) {
-          const prepared = protectText(query, indexes.chinese, false);
-          glossaryQuery = prepared.restore(prepared.text).trim();
-        }
-        if (glossaryQuery && glossaryQuery !== query) {
-          setStatus(status, `正在用本地术语表搜索“${glossaryQuery}”…`);
-          await loadPage(1, glossaryQuery);
-          return;
-        }
-        const localMatches = activeEntries.filter((entry) =>
-          entry.state.translatedTitle.includes(query) || entry.state.sourceTitle.toLocaleLowerCase().includes(query.toLocaleLowerCase()));
-        results.replaceChildren(...localMatches.map((entry) => entry.card));
-        pages.replaceChildren();
-        setStatus(status, localMatches.length
-          ? `浏览器没有可用的中译英模型；仅在当前已载入的 ${activeEntries.length} 项中找到 ${localMatches.length} 项。`
-          : '浏览器没有可用的中译英模型；请改用英文任务名搜索。', 'warn');
-        return;
-      }
-      try {
-        upstreamQuery = await translateProtected(query, translator, indexes.chinese, false);
-      } catch (error) {
-        setStatus(status, '中文检索词转换失败，请改用英文任务名。', 'error');
-        return;
-      }
-      if (upstreamQuery.length > 80) upstreamQuery = upstreamQuery.slice(0, 80);
+      translator = await chineseTranslatorTask;
     }
     if (!isCurrentRun()) return;
-    setStatus(status, `正在搜索任务名“${upstreamQuery}”…`);
-    await loadPage(1, upstreamQuery);
+    const filters = {
+      query: await translateFilterValue(rawFilters.query, translator, indexes),
+      blueprint: await translateFilterValue(rawFilters.blueprint, translator, indexes),
+      reward: await translateFilterValue(rawFilters.reward, translator, indexes),
+      category: rawFilters.category,
+      onlyBlueprint: rawFilters.onlyBlueprint,
+      onlyReward: rawFilters.onlyReward,
+    };
+    if (!isCurrentRun()) return;
+    const labels = [];
+    if (rawFilters.query) labels.push(`关键词“${rawFilters.query}”`);
+    if (rawFilters.category) labels.push(`分类“${categorySelect.selectedOptions[0]?.textContent || rawFilters.category}”`);
+    if (rawFilters.blueprint) labels.push(`蓝图“${rawFilters.blueprint}”`);
+    if (rawFilters.reward) labels.push(`奖励“${rawFilters.reward}”`);
+    if (rawFilters.onlyBlueprint) labels.push('仅含蓝图');
+    if (rawFilters.onlyReward) labels.push('仅含奖励');
+    await loadPage(1, filters, labels.join('、'));
   });
 
   container.querySelector('[data-action="clear"]')?.addEventListener('click', () => {
     input.value = '';
-    void loadPage(1, '');
+    form.elements.namedItem('blueprint').value = '';
+    form.elements.namedItem('reward').value = '';
+    form.elements.namedItem('onlyBlueprint').checked = false;
+    form.elements.namedItem('onlyReward').checked = false;
+    categorySelect.value = '';
+    void loadPage(1, { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false }, '');
   });
 
-  await loadPage(1, '');
+  await loadPage(1, { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false }, '');
 }
 
 export function cancelMissionTool() {
