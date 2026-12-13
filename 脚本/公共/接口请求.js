@@ -1,5 +1,5 @@
 // 页面内部请求超时和共享频率控制
-import { createMissionLoader } from '../工具/任务查询.js?v=mission-query-12';
+import { createMissionLoader } from '../工具/任务查询.js?v=mission-query-20';
 
 const RATE_LIMIT_WINDOW_MS = 5 * 60 * 1000;
     const RATE_LIMIT_MAX_CALLS = 50;

@@ -13,6 +13,13 @@ const SNAPSHOT_BASE_URL = LOCAL_PREVIEW
 const SNAPSHOT_SOURCE_LABEL = LOCAL_PREVIEW ? '本地预览服务' : 'Cloudflare KV/边缘缓存';
 const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json';
 const RUN_STYLE_ID = 'mission-tool-styles';
+const MOZILLA_MODEL_FILE_SIZES = new Map([
+  ['model.enzh.intgemm.alphas.bin', 33375922],
+  ['lex.50.50.enzh.s2t.bin', 2536039],
+  ['srcvocab.enzh.spm', 407784],
+  ['trgvocab.enzh.spm', 425748],
+]);
+const MOZILLA_MODEL_TOTAL_BYTES = [...MOZILLA_MODEL_FILE_SIZES.values()].reduce((sum, size) => sum + size, 0);
 let glossaryPromise;
 let missionSnapshotCache = null;
 let missionSnapshotTask = null;
@@ -28,6 +35,7 @@ const missionFilterCache = new WeakMap();
 const MISSION_STYLES = `
   .mission-modal { width: min(96vw, 1280px) !important; max-width: 1280px !important; max-height: 91vh !important; padding: 22px !important; }
   .mission-tool { color: #d7e7ed; font-family: inherit; }
+  .mission-mobile-notice { display: none; }
   .mission-intro { margin: 0 0 14px; color: #a9c5d0; font-size: 14px; line-height: 1.65; }
   .mission-search { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 9px; margin: 14px 0 10px; }
   .mission-search input { box-sizing: border-box; width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid rgba(113, 194, 221, .32); border-radius: 9px; outline: 0; color: #eef8fb; background: rgba(5, 19, 31, .78); font: inherit; font-size: 16px; }
@@ -51,6 +59,22 @@ const MISSION_STYLES = `
   .mission-action:hover, .mission-page-button:hover:not(:disabled), .mission-original-button:hover:not(:disabled) { border-color: #55c7e3; background: rgba(42, 132, 160, .38); }
   .mission-action.secondary { color: #afc3cc; background: rgba(255,255,255,.035); }
   .mission-hint { margin: 0 0 13px; color: #819eaa; font-size: 12px; line-height: 1.6; }
+  .mission-mozilla-lab { margin: 0 0 13px; border: 1px solid rgba(82, 195, 222, .27); border-radius: 10px; background: linear-gradient(110deg, rgba(9, 43, 62, .55), rgba(12, 24, 39, .72)); }
+  .mission-mozilla-lab > summary { padding: 11px 14px; color: #a7e7f0; font-size: 14px; font-weight: 750; cursor: pointer; }
+  .mission-mozilla-lab[open] > summary { border-bottom: 1px solid rgba(105, 183, 208, .15); }
+  .mission-mozilla-inner { display: grid; gap: 9px; padding: 12px; }
+  .mission-mozilla-note { margin: 0; color: #98b6c2; font-size: 12px; line-height: 1.55; }
+  .mission-mozilla-input-label { display: grid; gap: 5px; color: #a9c5cf; font-size: 12px; font-weight: 650; }
+  .mission-mozilla-input { box-sizing: border-box; width: 100%; min-height: 76px; resize: vertical; padding: 10px 12px; border: 1px solid rgba(113, 194, 221, .25); border-radius: 8px; outline: 0; color: #e8f4f7; background: rgba(5, 19, 31, .78); font: inherit; font-size: 14px; line-height: 1.55; }
+  .mission-mozilla-input:focus { border-color: #55c7e3; box-shadow: 0 0 0 3px rgba(85, 199, 227, .1); }
+  .mission-mozilla-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
+  .mission-mozilla-button { min-height: 40px; padding: 0 13px; border: 1px solid rgba(83, 201, 224, .5); border-radius: 8px; color: #d9fbff; background: linear-gradient(110deg, rgba(14, 121, 148, .66), rgba(40, 75, 128, .58)); font: inherit; font-size: 13px; font-weight: 750; cursor: pointer; }
+  .mission-mozilla-button:hover:not(:disabled) { border-color: #82eafb; background: linear-gradient(110deg, rgba(18, 145, 169, .76), rgba(51, 88, 145, .7)); }
+  .mission-mozilla-button:disabled { opacity: .58; cursor: wait; }
+  .mission-mozilla-progress { width: min(100%, 260px); height: 8px; accent-color: #53d5e8; }
+  .mission-mozilla-status { min-width: 180px; color: #9dbbc6; font-size: 12px; }
+  .mission-mozilla-status.error { color: #ff9c9c; }
+  .mission-mozilla-output { min-height: 44px; padding: 10px 12px; border: 1px solid rgba(105, 183, 208, .16); border-radius: 8px; color: #e3f4f6; background: rgba(2, 12, 21, .45); font-size: 14px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
   .mission-status { min-height: 27px; margin: 0 0 12px; color: #9ec8d5; font-size: 13px; line-height: 1.6; }
   .mission-status.error { color: #ff8e91; }
   .mission-status.warn { color: #ffd08d; }
@@ -189,6 +213,8 @@ const MISSION_STYLES = `
   .mission-credit { margin: 14px 0 0; color: #819ba6; font-size: 11px; line-height: 1.6; }
   @media (max-width: 760px) {
     .mission-modal { width: 96vw !important; max-height: 94vh !important; padding: 14px !important; }
+    .mission-mobile-notice { display: flex; align-items: flex-start; gap: 9px; margin: 0 0 12px; padding: 11px 13px; border: 1px solid rgba(255, 181, 91, .58); border-left: 4px solid #ffb347; border-radius: 9px; color: #ffe0ad; background: linear-gradient(105deg, rgba(105, 61, 20, .36), rgba(56, 39, 26, .25)); font-size: 14px; font-weight: 700; line-height: 1.55; box-shadow: 0 4px 16px rgba(0, 0, 0, .16); }
+    .mission-mobile-notice::before { flex: 0 0 auto; content: '⚠'; color: #ffc05f; font-size: 17px; line-height: 1.35; }
     .mission-search { grid-template-columns: minmax(0,1fr) auto; }
     .mission-search .mission-action.secondary { grid-column: 1 / -1; }
     .mission-filter-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -1724,6 +1750,7 @@ export async function openMissionTool(container) {
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
+      <p class="mission-mobile-notice" role="note">移动端仅支持英文检索。Mozilla 翻译目前为可选试用，首次约需下载 42 MB；能否运行取决于设备、浏览器和网络。</p>
       <form id="mission-search-form" class="mission-search" role="search">
         <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明等" aria-label="任务搜索">
         <button class="mission-action" type="submit">搜索任务</button>
@@ -1749,7 +1776,22 @@ export async function openMissionTool(container) {
         <div class="mission-filter-loading" aria-live="polite"></div>
         <p class="mission-filter-note">分类按任务快照中的 API 分类字段整理。填写蓝图或奖励关键词会筛选其对应数据；所有筛选组合生效后仍每页显示 30 条。</p>
       </details>
-      <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。中文词会优先由浏览器本机翻译；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待。</p>
+      <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。在支持本机翻译的浏览器中，可尝试使用中文检索和翻译任务说明；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待。</p>
+      <details class="mission-mozilla-lab">
+        <summary>Mozilla 本机翻译试用 · 站内静态资源 · 英译简中 · 首次下载约 42 MB</summary>
+        <div class="mission-mozilla-inner">
+          <p class="mission-mozilla-note">本地试跑 Mozilla Firefox Translations 的 Bergamot WASM 引擎；模型和运行时从本站静态资源加载，走 Cloudflare Pages 边缘分发，不经过翻译 API。模型分片使用 gzip 压缩，首次约下载 42 MB；下载后会尝试放入浏览器缓存。部分手机可能因内存或浏览器限制无法启动。此试用只验证英文到简体中文。</p>
+          <label class="mission-mozilla-input-label">英文测试文本（可修改）
+            <textarea class="mission-mozilla-input" maxlength="5000" spellcheck="false">The Bounty Hunters Guild has authorized an official bounty. The target was last seen near Stanton. Check your mobiGlas for contract details.</textarea>
+          </label>
+          <div class="mission-mozilla-actions">
+            <button class="mission-mozilla-button" type="button">下载模型并翻译</button>
+            <progress class="mission-mozilla-progress" max="100" value="0" hidden></progress>
+            <span class="mission-mozilla-status" role="status" aria-live="polite">点击后才会开始下载模型。</span>
+          </div>
+          <div class="mission-mozilla-output" aria-live="polite">中文译文会显示在这里。</div>
+        </div>
+      </details>
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
@@ -1761,6 +1803,11 @@ export async function openMissionTool(container) {
   const filterPanel = container.querySelector('.mission-filter-panel');
   const categorySelect = container.querySelector('[name="category"]');
   const filterLoading = container.querySelector('.mission-filter-loading');
+  const mozillaButton = container.querySelector('.mission-mozilla-button');
+  const mozillaInput = container.querySelector('.mission-mozilla-input');
+  const mozillaProgress = container.querySelector('.mission-mozilla-progress');
+  const mozillaStatus = container.querySelector('.mission-mozilla-status');
+  const mozillaOutput = container.querySelector('.mission-mozilla-output');
   const status = container.querySelector('.mission-status');
   const results = container.querySelector('.mission-results');
   const pages = container.querySelector('.mission-pages');
@@ -1829,6 +1876,79 @@ export async function openMissionTool(container) {
   translatorTask = startTranslatorAttempt();
 
   const isCurrentRun = () => runId === runSequence && container.contains(status);
+
+  let mozillaTranslator = null;
+  let mozillaLoadTask = null;
+  let mozillaReady = false;
+  const mozillaLoadedFiles = new Map();
+  const updateMozillaProgress = (event) => {
+    if (!isCurrentRun()) return;
+    if (event?.status === 'progress' && event.file) {
+      const fileSize = MOZILLA_MODEL_FILE_SIZES.get(event.file) || Number(event.total) || 0;
+      const loaded = Number.isFinite(event.loaded)
+        ? event.loaded
+        : event.progress >= 100 ? fileSize : 0;
+      mozillaLoadedFiles.set(event.file, Math.max(0, Math.min(fileSize, loaded)));
+      const totalBytes = [...MOZILLA_MODEL_FILE_SIZES.values()].reduce((sum, size) => sum + size, 0);
+      const loadedBytes = [...mozillaLoadedFiles.values()].reduce((sum, size) => sum + size, 0);
+      const percent = Math.min(99, Math.round((loadedBytes / totalBytes) * 100));
+      mozillaProgress.value = percent;
+      mozillaStatus.textContent = `模型文件 ${percent}% · ${(loadedBytes / 1048576).toFixed(1)} / ${(MOZILLA_MODEL_TOTAL_BYTES / 1048576).toFixed(1)} MiB`;
+      mozillaStatus.classList.remove('error');
+    } else if (event?.status === 'loading') {
+      mozillaStatus.textContent = event.file ? `正在载入 ${event.file}…` : '正在启动 WASM 翻译引擎…';
+    } else if (event?.status === 'ready') {
+      mozillaProgress.value = 100;
+      mozillaStatus.textContent = '模型已就绪，正在本机翻译…';
+      mozillaStatus.classList.remove('error');
+    }
+  };
+
+  mozillaButton.addEventListener('click', async () => {
+    const sourceText = mozillaInput.value.trim();
+    if (!sourceText) {
+      mozillaStatus.textContent = '请先输入英文测试文本。';
+      mozillaStatus.classList.add('error');
+      return;
+    }
+    mozillaButton.disabled = true;
+    mozillaProgress.hidden = false;
+    mozillaStatus.classList.remove('error');
+    mozillaOutput.textContent = '准备本机翻译…';
+    try {
+      if (!mozillaLoadTask) {
+        mozillaStatus.textContent = '正在载入 Mozilla Bergamot 引擎…';
+        const { MozillaBergamotTranslator } = await import('./任务查询Mozilla引擎.js?v=mozilla-bergamot-3');
+        if (!isCurrentRun()) return;
+        mozillaTranslator = new MozillaBergamotTranslator(updateMozillaProgress);
+        activeTranslators.add(mozillaTranslator);
+        mozillaLoadTask = mozillaTranslator.load();
+      }
+      await mozillaLoadTask;
+      if (!isCurrentRun()) return;
+      mozillaReady = true;
+      const indexes = glossaryIndexes || await glossaryTask;
+      const translated = await translateProtected(sourceText, mozillaTranslator, indexes?.english, true);
+      if (!isCurrentRun()) return;
+      mozillaOutput.textContent = translated || '模型未返回译文。';
+      mozillaOutput.lang = 'zh';
+      protectKnownTerms(mozillaOutput, indexes);
+      mozillaProgress.value = 100;
+      mozillaStatus.textContent = '翻译完成 · 由当前设备本地处理';
+    } catch (error) {
+      if (mozillaTranslator && !mozillaReady) {
+        mozillaTranslator.destroy?.();
+        activeTranslators.delete(mozillaTranslator);
+        mozillaTranslator = null;
+        mozillaLoadTask = null;
+      }
+      mozillaStatus.textContent = `试用失败：${error?.message || '模型或引擎未能加载'}。可稍后重试。`;
+      mozillaStatus.classList.add('error');
+      mozillaOutput.textContent = '当前没有生成译文。';
+    } finally {
+      if (isCurrentRun()) mozillaButton.disabled = false;
+    }
+  }, { signal: lifecycleSignal });
 
   function getTaskStateTranslators() {
     return {
