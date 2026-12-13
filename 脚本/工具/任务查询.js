@@ -1778,9 +1778,9 @@ export async function openMissionTool(container) {
       </details>
       <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。在支持本机翻译的浏览器中，可尝试使用中文检索和翻译任务说明；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待。</p>
       <details class="mission-mozilla-lab">
-        <summary>Mozilla 本机翻译试用 · 国内 CDN 优先 · 英译简中 · 首次下载约 55 MB</summary>
+        <summary>Mozilla 本机翻译试用 · 阿里云 npmmirror 优先 · 英译简中 · 首次下载约 55 MB</summary>
         <div class="mission-mozilla-inner">
-          <p class="mission-mozilla-note">本地试跑 Mozilla Firefox Translations 的 Bergamot WASM 引擎；模型优先从国内 npm 静态 CDN 加载，并逐片校验 SHA-256；镜像不可用时自动切换到本站 Cloudflare Pages 备用资源。翻译在设备本地处理，不请求翻译 API。首次约下载 55 MB，完成后会尝试放入浏览器缓存；部分手机可能因内存或浏览器限制无法启动。此试用只验证英文到简体中文。</p>
+          <p class="mission-mozilla-note">本地试跑 Mozilla Firefox Translations 的 Bergamot WASM 引擎；模型先从阿里云赞助的 npmmirror 下载，失败后依次尝试 ZStatic 和本站 Cloudflare Pages；每份文件均校验大小与 SHA-256。翻译在设备本地处理，不请求翻译 API。首次约下载 55 MB，完成后会尝试放入浏览器缓存；页面状态会显示实际下载源，方便比较速度。部分手机可能因内存或浏览器限制无法启动。此试用只验证英文到简体中文。</p>
           <label class="mission-mozilla-input-label">英文测试文本（可修改）
             <textarea class="mission-mozilla-input" maxlength="5000" spellcheck="false">The Bounty Hunters Guild has authorized an official bounty. The target was last seen near Stanton. Check your mobiGlas for contract details.</textarea>
           </label>
@@ -1881,6 +1881,9 @@ export async function openMissionTool(container) {
   let mozillaLoadTask = null;
   let mozillaReady = false;
   const mozillaLoadedFiles = new Map();
+  let mozillaProgressSource = '';
+  let mozillaProgressStartedAt = 0;
+  let mozillaProgressSummary = '';
   const updateMozillaProgress = (event) => {
     if (!isCurrentRun()) return;
     if (event?.status === 'progress' && event.file) {
@@ -1893,13 +1896,26 @@ export async function openMissionTool(container) {
       const loadedBytes = [...mozillaLoadedFiles.values()].reduce((sum, size) => sum + size, 0);
       const percent = Math.min(99, Math.round((loadedBytes / totalBytes) * 100));
       mozillaProgress.value = percent;
-      mozillaStatus.textContent = `模型文件 ${percent}% · ${(loadedBytes / 1048576).toFixed(1)} / ${(MOZILLA_MODEL_TOTAL_BYTES / 1048576).toFixed(1)} MiB`;
+      const elapsed = mozillaProgressStartedAt ? (performance.now() - mozillaProgressStartedAt) / 1000 : 0;
+      const speed = elapsed >= 1 ? ` · 均速 ${(loadedBytes / 1048576 / elapsed).toFixed(2)} MiB/s` : '';
+      mozillaStatus.textContent = `${mozillaProgressSource ? `${mozillaProgressSource} · ` : ''}模型文件 ${percent}% · ${(loadedBytes / 1048576).toFixed(1)} / ${(MOZILLA_MODEL_TOTAL_BYTES / 1048576).toFixed(1)} MiB${speed}`;
       mozillaStatus.classList.remove('error');
+    } else if (event?.status === 'source') {
+      mozillaProgressSource = event.file || '';
+      if (!mozillaProgressStartedAt) mozillaProgressStartedAt = performance.now();
+      mozillaStatus.textContent = mozillaProgressSource;
     } else if (event?.status === 'loading') {
       mozillaStatus.textContent = event.file ? `正在载入 ${event.file}…` : '正在启动 WASM 翻译引擎…';
     } else if (event?.status === 'ready') {
       mozillaProgress.value = 100;
-      mozillaStatus.textContent = '模型已就绪，正在本机翻译…';
+      if (mozillaProgressSource.includes('浏览器已缓存模型')) {
+        mozillaProgressSummary = '模型命中浏览器缓存';
+      } else if (mozillaProgressStartedAt) {
+        const elapsed = (performance.now() - mozillaProgressStartedAt) / 1000;
+        const sourceLabel = mozillaProgressSource.replace(/^正在使用 /, '').replace(/ 下载模型…$/, '');
+        mozillaProgressSummary = `${sourceLabel ? `来源 ${sourceLabel} · ` : ''}本次准备 ${elapsed.toFixed(1)} 秒`;
+      }
+      mozillaStatus.textContent = `${mozillaProgressSource} · ${mozillaProgressSummary || '模型已就绪'} · 正在本机翻译…`;
       mozillaStatus.classList.remove('error');
     }
   };
@@ -1914,11 +1930,14 @@ export async function openMissionTool(container) {
     mozillaButton.disabled = true;
     mozillaProgress.hidden = false;
     mozillaStatus.classList.remove('error');
+    mozillaProgressSource = '';
+    mozillaProgressStartedAt = 0;
+    mozillaProgressSummary = '';
     mozillaOutput.textContent = '准备本机翻译…';
     try {
       if (!mozillaLoadTask) {
         mozillaStatus.textContent = '正在载入 Mozilla Bergamot 引擎…';
-        const { MozillaBergamotTranslator } = await import('./任务查询Mozilla引擎.js?v=mozilla-bergamot-4');
+        const { MozillaBergamotTranslator } = await import('./任务查询Mozilla引擎.js?v=mozilla-bergamot-5');
         if (!isCurrentRun()) return;
         mozillaTranslator = new MozillaBergamotTranslator(updateMozillaProgress);
         activeTranslators.add(mozillaTranslator);
@@ -1934,7 +1953,7 @@ export async function openMissionTool(container) {
       mozillaOutput.lang = 'zh';
       protectKnownTerms(mozillaOutput, indexes);
       mozillaProgress.value = 100;
-      mozillaStatus.textContent = '翻译完成 · 由当前设备本地处理';
+      mozillaStatus.textContent = `翻译完成 · 由当前设备本地处理${mozillaProgressSummary ? ` · ${mozillaProgressSummary}` : ''}`;
     } catch (error) {
       if (mozillaTranslator && !mozillaReady) {
         mozillaTranslator.destroy?.();
