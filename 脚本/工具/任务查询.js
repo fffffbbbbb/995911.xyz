@@ -1,7 +1,3 @@
-import { createLocalTranslationSession } from './本机翻译服务.js?v=mozilla-local-2';
-
-let activeTranslationSession = null;
-
 const PAGE_SIZE = 30;
 const SUPPORTED_SNAPSHOT_PAGE_SIZES = new Set([30, 200]);
 const NO_DATA = '未知';
@@ -25,13 +21,13 @@ const missionSnapshotNetworkListeners = new Set();
 let localMissionDbPromise = null;
 let runSequence = 0;
 let activeLifecycle;
+const activeTranslators = new Set();
 const translationCache = new Map();
 const missionFilterCache = new WeakMap();
 
 const MISSION_STYLES = `
   .mission-modal { width: min(96vw, 1280px) !important; max-width: 1280px !important; max-height: 91vh !important; padding: 22px !important; }
   .mission-tool { color: #d7e7ed; font-family: inherit; }
-  .mission-mobile-notice { display: none; }
   .mission-intro { margin: 0 0 14px; color: #a9c5d0; font-size: 14px; line-height: 1.65; }
   .mission-search { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 9px; margin: 14px 0 10px; }
   .mission-search input { box-sizing: border-box; width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid rgba(113, 194, 221, .32); border-radius: 9px; outline: 0; color: #eef8fb; background: rgba(5, 19, 31, .78); font: inherit; font-size: 16px; }
@@ -193,8 +189,6 @@ const MISSION_STYLES = `
   .mission-credit { margin: 14px 0 0; color: #819ba6; font-size: 11px; line-height: 1.6; }
   @media (max-width: 760px) {
     .mission-modal { width: 96vw !important; max-height: 94vh !important; padding: 14px !important; }
-    .mission-mobile-notice { display: flex; align-items: flex-start; gap: 9px; margin: 0 0 12px; padding: 11px 13px; border: 1px solid rgba(255, 181, 91, .58); border-left: 4px solid #ffb347; border-radius: 9px; color: #ffe0ad; background: linear-gradient(105deg, rgba(105, 61, 20, .36), rgba(56, 39, 26, .25)); font-size: 14px; font-weight: 700; line-height: 1.55; box-shadow: 0 4px 16px rgba(0, 0, 0, .16); }
-    .mission-mobile-notice::before { flex: 0 0 auto; content: '⚠'; color: #ffc05f; font-size: 17px; line-height: 1.35; }
     .mission-search { grid-template-columns: minmax(0,1fr) auto; }
     .mission-search .mission-action.secondary { grid-column: 1 / -1; }
     .mission-filter-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -512,10 +506,38 @@ function protectText(text, trie, asciiBoundary) {
   };
 }
 
+function createLocalTranslator(sourceLanguage, targetLanguage, onProgress = () => {}, onFailure = () => {}) {
+  if (!('Translator' in window) || typeof window.Translator.create !== 'function') {
+    const error = new Error('此浏览器没有提供本机翻译接口。');
+    error.name = 'NotSupportedError';
+    onFailure(error);
+    return Promise.resolve(null);
+  }
+  try {
+    onProgress('正在准备浏览器本机翻译模型…');
+    return Promise.resolve(window.Translator.create({
+      sourceLanguage,
+      targetLanguage,
+      monitor(monitor) {
+        monitor.addEventListener('downloadprogress', (event) => {
+          const percent = Math.max(0, Math.min(100, Math.round(event.loaded * 100)));
+          onProgress(`正在准备浏览器本机翻译模型 ${percent}%…`);
+        });
+      },
+    })).catch((error) => {
+      onFailure(error);
+      return null;
+    });
+  } catch (error) {
+    onFailure(error);
+    return Promise.resolve(null);
+  }
+}
+
 async function translateProtected(text, translator, trie, sourceIsEnglish = true) {
   if (!translator || !text) return text;
-  if (!sourceIsEnglish) return text;
-  const key = `en-zh|${text}`;
+  const languageDirection = sourceIsEnglish ? 'en-zh' : 'zh-en';
+  const key = `${languageDirection}|${text}`;
   if (translationCache.has(key)) return translationCache.get(key);
   const prepared = protectText(text, trie, sourceIsEnglish);
   const translated = await translator.translate(prepared.text);
@@ -893,7 +915,7 @@ function createTaskCard(mission, glossary) {
     protectKnownTerms(card, state.glossary);
   });
 
-  const canRetryLocalTranslation = () => true;
+  const canRetryLocalTranslation = () => typeof window.Translator?.create === 'function';
   const showTranslationFailure = (message, error = null) => {
     translationNote.hidden = false;
     translationMessage.textContent = message;
@@ -916,10 +938,10 @@ function createTaskCard(mission, glossary) {
         protectKnownTerms(description, indexes || state.glossary);
         const error = state.getTranslationError?.();
         const message = error?.name === 'NotSupportedError'
-          ? 'Mozilla 本机翻译未启用；任务说明保留 API 英文原文。'
+          ? '此浏览器未提供可用的本机翻译接口；任务说明保留 API 英文原文。'
           : error?.name === 'NotAllowedError'
-            ? 'Mozilla 本机翻译模型未启用；请点击重试并选择下载。'
-            : 'Mozilla 本机翻译模型未能载入；任务说明保留 API 英文原文。';
+            ? '浏览器拦截了本机翻译模型启动；请点击重试，并允许模型下载。'
+            : '本机翻译模型未能启动；任务说明保留 API 英文原文。';
         showTranslationFailure(message, error);
         state.descriptionPromise = null;
         return;
@@ -938,7 +960,7 @@ function createTaskCard(mission, glossary) {
       description.textContent = state.sourceDescription;
       description.lang = 'en';
       protectKnownTerms(description, state.glossary);
-      showTranslationFailure('Mozilla 本机翻译失败，任务说明保留 API 英文原文。可重试载入模型。', error);
+      showTranslationFailure('本机翻译失败，任务说明保留 API 英文原文。可重试本机翻译。', error);
       state.descriptionPromise = null;
     }
   };
@@ -1052,10 +1074,8 @@ async function pruneLocalMissionCache(snapshotId) {
         const cursor = request.result;
         if (!cursor) return;
         const record = cursor.value;
-        const key = String(record.key);
-        const oldPage = key.startsWith('page:') && !key.startsWith(pagePrefix);
-        const oldSearchIndex = key.startsWith('zh-search-index:') && !key.startsWith(`zh-search-index:${snapshotId}`);
-        if (!Number.isFinite(record.cachedAt) || record.cachedAt > Date.now() || record.cachedAt <= expiredBefore || oldPage || oldSearchIndex) cursor.delete();
+        const oldPage = String(record.key).startsWith('page:') && !String(record.key).startsWith(pagePrefix);
+        if (!Number.isFinite(record.cachedAt) || record.cachedAt > Date.now() || record.cachedAt <= expiredBefore || oldPage) cursor.delete();
         cursor.continue();
       };
       transaction.oncomplete = transaction.onerror = transaction.onabort = () => resolve();
@@ -1431,6 +1451,18 @@ export function createMissionLoader(message, detail, compact = false, options = 
   };
 }
 
+async function translateFilterValue(value, translator, indexes) {
+  const text = String(value || '').trim();
+  if (!text || !isChineseQuery(text)) return text;
+  if (translator && indexes) {
+    try { return (await translateProtected(text, translator, indexes.chinese, false)).slice(0, 80); }
+    catch (error) {}
+  }
+  if (!indexes) return text;
+  const prepared = protectText(text, indexes.chinese, false);
+  return prepared.restore(prepared.text).slice(0, 80);
+}
+
 function isChineseQuery(text) {
   return /[\u3400-\u9fff]/.test(text);
 }
@@ -1574,73 +1606,18 @@ function getMissionSearchIndex(mission, glossary) {
   return searchData;
 }
 
-function missionSearchSourceGroups(mission, glossary) {
-  const description = getDescription(mission);
-  const locations = getLocationEntries(mission).map((entry) => exactLocationTerm(entry.name, glossary, entry.isSystem));
-  const rewardTerms = [mission.reward_items, mission.reward_currency,
-    Number.isFinite(Number(mission.reward_min)) ? String(mission.reward_min) : '',
-    Number.isFinite(Number(mission.reward_max)) ? String(mission.reward_max) : ''];
-  const combine = (values) => [...new Set(values.flatMap((value) => collectSearchText(value))
-    .map((value) => value.trim()).filter(Boolean))].join('\n');
-  return {
-    query: combine([mission.title, mission.debug_name, mission.mission_giver, mission.faction,
-      mission.star_systems, mission.starmap_locations, mission.merged_locations, locations,
-      description, mission.blueprints, rewardTerms, mission.reward_scope, mission.category,
-      mission.category_name, mission.mission_type, mission.type, mission.legality_label,
-      mission.hauling_orders, mission.hauling_summary]),
-    blueprints: combine([mission.blueprints]),
-    reward: combine(rewardTerms),
-  };
-}
-
-async function translateProtectedMany(texts, translator, trie) {
-  const output = Array(texts.length).fill('');
-  const pending = [];
-  texts.forEach((text, index) => {
-    const source = String(text || '').trim();
-    if (!source) return;
-    const cacheKey = `en-zh|${source}`;
-    if (translationCache.has(cacheKey)) {
-      output[index] = translationCache.get(cacheKey);
-      return;
-    }
-    pending.push({ index, source, cacheKey, prepared: protectText(source, trie, true) });
-  });
-  if (!pending.length) return output;
-  const translated = typeof translator.translateMany === 'function'
-    ? await translator.translateMany(pending.map((item) => item.prepared.text))
-    : await Promise.all(pending.map((item) => translator.translate(item.prepared.text)));
-  pending.forEach((item, index) => {
-    const value = item.prepared.restore(String(translated[index] || '')).trim() || item.source;
-    output[item.index] = value;
-    translationCache.set(item.cacheKey, value);
-  });
-  while (translationCache.size > 500) translationCache.delete(translationCache.keys().next().value);
-  return output;
-}
-
-function matchesMissionFilters(mission, filters, glossary, localizedIndex = null) {
+function matchesMissionFilters(mission, filters, glossary) {
   const category = missionCategory(mission);
   if (filters.category && category.toLocaleLowerCase('en-US') !== filters.category.toLocaleLowerCase('en-US')) return false;
   if (filters.onlyBlueprint && !missionHasBlueprint(mission)) return false;
   if (filters.onlyReward && !missionHasReward(mission)) return false;
   const searchData = getMissionSearchIndex(mission, glossary);
-  const localized = localizedIndex?.get(mission.uuid);
   const queryTerms = [filters.query, filters.queryOriginal].filter(Boolean);
   const blueprintTerms = [filters.blueprint, filters.blueprintOriginal].filter(Boolean);
   const rewardTerms = [filters.reward, filters.rewardOriginal].filter(Boolean);
-  if (queryTerms.length && !queryTerms.some((term) => {
-    const fields = isChineseQuery(term) && localized ? [...searchData.queryFields, localized.query] : searchData.queryFields;
-    return fields.some((field) => fuzzyTextMatch(term, field));
-  })) return false;
-  if (blueprintTerms.length && !blueprintTerms.some((term) => {
-    const fields = isChineseQuery(term) && localized ? [searchData.blueprints, localized.blueprints] : [searchData.blueprints];
-    return fields.some((field) => fuzzyTextMatch(term, field));
-  })) return false;
-  if (rewardTerms.length && !rewardTerms.some((term) => {
-    const fields = isChineseQuery(term) && localized ? [searchData.reward, localized.reward] : [searchData.reward];
-    return fields.some((field) => fuzzyTextMatch(term, field));
-  })) return false;
+  if (queryTerms.length && !queryTerms.some((term) => searchData.queryFields.some((field) => fuzzyTextMatch(term, field)))) return false;
+  if (blueprintTerms.length && !blueprintTerms.some((term) => fuzzyTextMatch(term, searchData.blueprints))) return false;
+  if (rewardTerms.length && !rewardTerms.some((term) => fuzzyTextMatch(term, searchData.reward))) return false;
   return true;
 }
 
@@ -1664,7 +1641,7 @@ function saveCachedPayload(cache, page, filters, payload) {
   cache.set(`${page}\n${JSON.stringify(filters)}`, { cachedAt: Date.now(), payload });
 }
 
-async function requestPage(page, filters, requestSignal, onProgress, glossary, getAllRecords, onNetwork, getLocalizedIndex, onLocalizedProgress) {
+async function requestPage(page, filters, requestSignal, onProgress, glossary, getAllRecords, onNetwork) {
   const snapshot = await loadMissionSnapshot(onNetwork);
   if (!hasMissionFilters(filters)) {
     onProgress?.(0, 1);
@@ -1697,10 +1674,7 @@ async function requestPage(page, filters, requestSignal, onProgress, glossary, g
   } else {
     missions = await loadAllSnapshotPages(snapshot, requestSignal, onProgress, onNetwork);
   }
-  const localizedIndex = filters.hasChineseSearch
-    ? await getLocalizedIndex(missions, snapshot.snapshotId, requestSignal, onLocalizedProgress)
-    : null;
-  const matches = missions.filter((mission) => matchesMissionFilters(mission, filters, glossary, localizedIndex));
+  const matches = missions.filter((mission) => matchesMissionFilters(mission, filters, glossary));
   const lastPage = Math.max(1, Math.ceil(matches.length / PAGE_SIZE));
   const currentPage = Math.min(Math.max(1, page), lastPage);
   const start = (currentPage - 1) * PAGE_SIZE;
@@ -1742,8 +1716,6 @@ async function translateTitles(cards, translator, indexes, isCurrent, onProgress
 
 export async function openMissionTool(container) {
   const runId = ++runSequence;
-  activeTranslationSession?.destroy();
-  activeTranslationSession = null;
   activeLifecycle?.abort();
   activeLifecycle = new AbortController();
   const lifecycleSignal = activeLifecycle.signal;
@@ -1752,7 +1724,6 @@ export async function openMissionTool(container) {
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
-      <p class="mission-mobile-notice" role="note">移动端仅支持英文检索；中文搜索索引需要在支持 Mozilla 本机模型的桌面浏览器中建立。</p>
       <form id="mission-search-form" class="mission-search" role="search">
         <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明等" aria-label="任务搜索">
         <button class="mission-action" type="submit">搜索任务</button>
@@ -1778,8 +1749,7 @@ export async function openMissionTool(container) {
         <div class="mission-filter-loading" aria-live="polite"></div>
         <p class="mission-filter-note">分类按任务快照中的 API 分类字段整理。填写蓝图或奖励关键词会筛选其对应数据；所有筛选组合生效后仍每页显示 30 条。</p>
       </details>
-      <p class="mission-hint">支持模糊搜索任务名、发布者、地点、说明、蓝图和奖励。启用本机翻译后可直接用中文搜索；首次建立中文搜索索引时会逐批处理任务，并将结果保存在当前浏览器。</p>
-      <div data-local-translation-host></div>
+      <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。中文词会优先由浏览器本机翻译；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待。</p>
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
@@ -1791,12 +1761,6 @@ export async function openMissionTool(container) {
   const filterPanel = container.querySelector('.mission-filter-panel');
   const categorySelect = container.querySelector('[name="category"]');
   const filterLoading = container.querySelector('.mission-filter-loading');
-  const translationSession = createLocalTranslationSession({
-    container,
-    featureName: '任务查询',
-    host: container.querySelector('[data-local-translation-host]'),
-  });
-  activeTranslationSession = translationSession;
   const status = container.querySelector('.mission-status');
   const results = container.querySelector('.mission-results');
   const pages = container.querySelector('.mission-pages');
@@ -1814,12 +1778,7 @@ export async function openMissionTool(container) {
   let activeEntries = [];
   let activeRequestController = null;
   let glossaryIndexes = null;
-  let localizedMissionSearchIndex = null;
-  let localizedSearchSnapshotId = '';
-  let localizedSearchTask = null;
-  let localizedSearchTaskSnapshotId = '';
-  let localizedSearchProgress = { done: 0, total: 0 };
-  const localizedSearchProgressListeners = new Set();
+  let chineseTranslatorTask = null;
   let allMissionRecords = null;
   let allMissionRecordsSnapshotId = '';
   let allMissionRecordsCachedAt = 0;
@@ -1836,21 +1795,28 @@ export async function openMissionTool(container) {
   let translatorInstance = null;
   let translatorError = null;
   let translatorAttemptInProgress = false;
-  let translatorSetupPending = false;
-  let titleTranslationRunning = false;
-  const startTranslatorAttempt = (retry = false, onProgress = null) => {
+  const startTranslatorAttempt = (onProgress = null) => {
     translatorAttemptInProgress = true;
     translatorError = null;
-    const task = retry
-      ? translationSession.requestTranslator('en', 'zh', onProgress)
-      : translationSession.getTranslator('en', 'zh', onProgress);
+    const progress = (message) => {
+      onProgress?.(message);
+      if (runId === runSequence && container.contains(status)) setStatus(status, message);
+    };
+    const task = createLocalTranslator('en', 'zh', progress, (error) => { translatorError = error; });
     translatorTask = Promise.resolve(task).catch((error) => {
       translatorError = error;
       return null;
     }).then((translator) => {
       translatorAttemptInProgress = false;
-      translatorInstance = translator || null;
-      return translatorInstance;
+      if (translator && runId !== runSequence) {
+        translator.destroy?.();
+        return null;
+      }
+      if (translator) {
+        translatorInstance = translator;
+        activeTranslators.add(translator);
+      }
+      return translator;
     });
     return translatorTask;
   };
@@ -1858,24 +1824,11 @@ export async function openMissionTool(container) {
     if (translatorInstance) return Promise.resolve(translatorInstance);
     if (translatorAttemptInProgress && translatorTask) return translatorTask;
     if (!retry && translatorTask) return translatorTask;
-    return startTranslatorAttempt(retry, onProgress);
+    return startTranslatorAttempt(onProgress);
   };
+  translatorTask = startTranslatorAttempt();
 
   const isCurrentRun = () => runId === runSequence && container.contains(status);
-
-  container.addEventListener('sc-local-translation-ready', async (event) => {
-    if (event.detail?.direction !== 'en-zh' || translatorSetupPending || titleTranslationRunning || !activeEntries.length || !isCurrentRun()) return;
-    const serial = requestSerial;
-    const indexes = glossaryIndexes || await glossaryTask;
-    if (!indexes || !isCurrentRun() || serial !== requestSerial) return;
-    titleTranslationRunning = true;
-    try {
-      const translator = await getTaskTranslator(true);
-      if (translator && isCurrentRun() && serial === requestSerial) {
-        await translateTitles(activeEntries, translator, indexes, () => isCurrentRun() && serial === requestSerial, () => {});
-      }
-    } finally { titleTranslationRunning = false; }
-  }, { signal: lifecycleSignal });
 
   function getTaskStateTranslators() {
     return {
@@ -1927,76 +1880,6 @@ export async function openMissionTool(container) {
     } finally {
       allMissionProgressListeners.delete(listener);
       allMissionNetworkListeners.delete(networkListener);
-    }
-  }
-
-  async function getLocalizedMissionSearchIndex(missions, snapshotId, _signal, onProgress) {
-    const listener = typeof onProgress === 'function' ? onProgress : null;
-    if (listener) localizedSearchProgressListeners.add(listener);
-    try {
-      if (localizedMissionSearchIndex && localizedSearchSnapshotId === snapshotId) {
-        listener?.(missions.length, missions.length);
-        return localizedMissionSearchIndex;
-      }
-      if (localizedSearchTask && localizedSearchTaskSnapshotId === snapshotId) {
-        listener?.(localizedSearchProgress.done, localizedSearchProgress.total);
-        return await localizedSearchTask;
-      }
-      const task = (async () => {
-        const glossary = glossaryIndexes || await glossaryTask;
-        const cacheKey = `zh-search-index:${snapshotId}:${glossary?.version || 'no-glossary'}`;
-        const missionIds = new Set(missions.map((mission) => mission.uuid));
-        const cached = await readLocalMissionCache(cacheKey);
-        const index = new Map();
-        if (cached?.value?.snapshotId === snapshotId && cached.value.total === missions.length && Array.isArray(cached.value.entries)) {
-          for (const [uuid, value] of cached.value.entries) {
-            if (missionIds.has(uuid) && value && typeof value.query === 'string') index.set(uuid, value);
-          }
-        }
-        const pending = missions.filter((mission) => !index.has(mission.uuid));
-        const total = missions.length;
-        const reportProgress = (done) => {
-          localizedSearchProgress = { done, total };
-          for (const subscriber of localizedSearchProgressListeners) {
-            try { subscriber(done, total); } catch {}
-          }
-        };
-        reportProgress(index.size);
-        const trie = glossary?.english;
-        for (let offset = 0; offset < pending.length; offset += 6) {
-          if (lifecycleSignal.aborted) throw new DOMException('中文搜索索引已取消。', 'AbortError');
-          const batch = pending.slice(offset, offset + 6);
-          const groups = batch.map((mission) => missionSearchSourceGroups(mission, glossary));
-          const translated = await translateProtectedMany(groups.flatMap((group) => [group.query, group.blueprints, group.reward]), translatorInstance, trie);
-          batch.forEach((mission, indexInBatch) => {
-            const itemStart = indexInBatch * 3;
-            index.set(mission.uuid, {
-              query: normalizedSearchText(translated[itemStart]),
-              blueprints: normalizedSearchText(translated[itemStart + 1]),
-              reward: normalizedSearchText(translated[itemStart + 2]),
-            });
-          });
-          reportProgress(index.size);
-          if (index.size % 60 < batch.length || offset + batch.length >= pending.length) {
-            await writeLocalMissionCache(cacheKey, { snapshotId, total, entries: [...index.entries()] });
-          }
-        }
-        localizedMissionSearchIndex = index;
-        localizedSearchSnapshotId = snapshotId;
-        reportProgress(total);
-        return index;
-      })();
-      localizedSearchTask = task;
-      localizedSearchTaskSnapshotId = snapshotId;
-      try { return await task; }
-      finally {
-        if (localizedSearchTask === task) {
-          localizedSearchTask = null;
-          localizedSearchTaskSnapshotId = '';
-        }
-      }
-    } finally {
-      if (listener) localizedSearchProgressListeners.delete(listener);
     }
   }
 
@@ -2100,19 +1983,17 @@ export async function openMissionTool(container) {
     setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 每页 ${PAGE_SIZE} 条 · 数据更新于 ${updatedTime}${staleText}`);
     updatePagination(payload.meta);
 
-    translatorSetupPending = true;
     const translator = await getTaskTranslator();
-    translatorSetupPending = false;
     if (!isCurrentRun() || serial !== requestSerial) return;
     for (const entry of activeEntries) {
       entry.originalButton.title = translator && indexes
         ? '切换任务名称和任务说明的中文译文与 API 原文。'
-        : 'Mozilla 本机翻译未启用，正文保留 API 原文。';
+        : '当前浏览器未提供本机翻译，正文保留 API 原文。';
     }
     if (!translator || !indexes) {
       const message = !translator
         ? translatorError?.name === 'NotSupportedError'
-          ? 'Mozilla 本机翻译未启用；任务说明保留 API 英文原文。'
+          ? '当前浏览器未提供可用的本机翻译接口；任务说明保留 API 英文原文。'
           : translatorError?.name === 'NotAllowedError'
             ? '浏览器拦截了本机翻译模型启动；展开任务说明后可点击“重试本机翻译”。'
             : '本机翻译模型未能启动；展开任务说明后可点击“重试本机翻译”。'
@@ -2134,7 +2015,6 @@ export async function openMissionTool(container) {
     const cleanFilters = {
       query: String(filters.query || '').trim().slice(0, 80),
       queryOriginal: String(filters.queryOriginal || '').trim().slice(0, 80),
-      hasChineseSearch: Boolean(filters.hasChineseSearch),
       blueprint: String(filters.blueprint || '').trim().slice(0, 80),
       blueprintOriginal: String(filters.blueprintOriginal || '').trim().slice(0, 80),
       reward: String(filters.reward || '').trim().slice(0, 80),
@@ -2185,16 +2065,7 @@ export async function openMissionTool(container) {
           if (loading) loading.update(loadingTitle, detail);
           setStatus(status, loading ? detail : `正在读取本机缓存 ${loaded}/${total} 页…`);
         }
-      }, indexes, getAllMissionRecords, showNetworkLoader, getLocalizedMissionSearchIndex, (done, total) => {
-        if (!isCurrentRun() || serial !== requestSerial) return;
-        if (!loading) {
-          loading = createMissionLoader('正在建立中文搜索索引', `正在翻译任务字段 0/${total}…`);
-          results.replaceChildren(loading.element);
-        }
-        const detail = `正在翻译并整理中文搜索索引 ${done}/${total}…`;
-        loading.update('正在建立中文搜索索引', detail);
-        setStatus(status, detail);
-      });
+      }, indexes, getAllMissionRecords, showNetworkLoader);
       if (!isCurrentRun() || serial !== requestSerial) return;
       if (loading) {
         loading.update('任务数据已就绪 · 正在整理结果', `正在完成读取并展开 ${payload.data.length} 条任务记录…`);
@@ -2238,28 +2109,35 @@ export async function openMissionTool(container) {
     }
 
     const hasChinese = [rawFilters.query, rawFilters.blueprint, rawFilters.reward].some(isChineseQuery);
-    let indexes = glossaryIndexes || await glossaryTask;
+    let translator = null;
+    let indexes = glossaryIndexes;
     if (hasChinese) {
-      setStatus(status, '中文检索会先准备英译中模型，再逐批建立本地中文索引…');
-      const translator = await getTaskTranslator(true, (message) => {
-        if (isCurrentRun()) setStatus(status, message);
-      });
-      if (!isCurrentRun()) return;
-      if (!translator) {
-        setStatus(status, '中文检索需要启用 Mozilla 英译中模型；你可以关闭下载说明并继续使用英文检索。', 'warn');
-        return;
+      setStatus(status, '正在准备中文检索词…');
+      if (!chineseTranslatorTask) {
+        chineseTranslatorTask = createLocalTranslator('zh', 'en', (message) => {
+          if (isCurrentRun()) setStatus(status, message);
+        }).then((value) => {
+          if (value && !isCurrentRun()) {
+            value.destroy?.();
+            return null;
+          }
+          if (value) activeTranslators.add(value);
+          return value;
+        });
       }
-      indexes = indexes || await glossaryTask;
+      [indexes, translator] = await Promise.all([
+        indexes ? Promise.resolve(indexes) : glossaryTask,
+        chineseTranslatorTask,
+      ]);
     }
     if (!isCurrentRun()) return;
     const filters = {
-      query: rawFilters.query,
-      queryOriginal: '',
-      blueprint: rawFilters.blueprint,
-      blueprintOriginal: '',
-      reward: rawFilters.reward,
-      rewardOriginal: '',
-      hasChineseSearch: hasChinese,
+      query: await translateFilterValue(rawFilters.query, translator, indexes),
+      queryOriginal: isChineseQuery(rawFilters.query) ? rawFilters.query : '',
+      blueprint: await translateFilterValue(rawFilters.blueprint, translator, indexes),
+      blueprintOriginal: isChineseQuery(rawFilters.blueprint) ? rawFilters.blueprint : '',
+      reward: await translateFilterValue(rawFilters.reward, translator, indexes),
+      rewardOriginal: isChineseQuery(rawFilters.reward) ? rawFilters.reward : '',
       category: rawFilters.category,
       onlyBlueprint: rawFilters.onlyBlueprint,
       onlyReward: rawFilters.onlyReward,
@@ -2292,6 +2170,8 @@ export function cancelMissionTool() {
   runSequence += 1;
   activeLifecycle?.abort();
   activeLifecycle = null;
-  activeTranslationSession?.destroy();
-  activeTranslationSession = null;
+  for (const translator of activeTranslators) {
+    try { translator.destroy?.(); } catch (error) {}
+  }
+  activeTranslators.clear();
 }
