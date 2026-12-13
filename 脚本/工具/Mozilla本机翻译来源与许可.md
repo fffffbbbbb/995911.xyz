@@ -1,17 +1,34 @@
-# Mozilla 本机翻译试用：来源与说明
+# Mozilla 本机翻译：来源与 Cloudflare 配置
 
-任务查询里的 Mozilla 试用入口使用 Bergamot WASM 引擎和 Mozilla Firefox Translations 的英语到简体中文模型。
+任务查询及后续可复用的本机翻译服务使用 Bergamot WASM 引擎和 Mozilla Firefox Translations 的英语到简体中文模型。
 
-## 加载与缓存
+## 模型下载与缓存
 
-- 首次加载约下载 55 MB（约 52.6 MiB），其中包含约 50 MB 的模型文件和约 5 MB 的 WASM 引擎；具体时间取决于网络和设备。
-- 英译简中模型版本固定为 `llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g`；已与 2026-12-13 的 Mozilla 注册表核对，版本标识一致。
-- 模型优先从阿里云赞助的 npmmirror 固定包路径 `registry.npmmirror.com/@langle/mt-en-zh/2026.1125.0/files/` 下载；模型包的版本固定为 `2026.1125.0`。npmmirror 是公共 npm 镜像，不是本项目专属 CDN。
-- 42 MiB 模型分为 6 个分片；模型分片、词典和词表均逐文件校验大小及 SHA-256。阿里源不可用或校验失败时依次回退到 ZStatic 和项目 `静态资源/翻译模型/英译简中-v1/` 中的 gzip 备用模型。本站拆分文件用于满足 Cloudflare Pages 单文件 25 MiB 限制，浏览器下载后拼接并解压。Bergamot WASM 运行时仍由项目静态资源提供。
-- 模型与运行时下载不经过本网站的 Worker、KV、任务 API 或翻译 API。公共源不能保证一直可用；如 npmmirror 和 ZStatic 都不可用，站内 Cloudflare Pages 备用资源仍可供下载。
-- 为比较新源速度，本次更新了浏览器模型缓存键，首次打开会重新下载约 55 MB；页面会显示当前来源、实时均速和本次准备耗时。下载完成后会尝试存入浏览器 Cache Storage，后续使用会复用缓存。浏览器可能按自己的存储策略清理缓存。
-- 试用只开启英语到简体中文。中文检索仍按现有逻辑处理，不会因为试用按钮而额外下载反向模型。
+- 首次传输约 42 MB（约 40 MiB），包含 gzip 模型资源和 Bergamot WASM 运行时；浏览器下载后在本机解压、推理。速度取决于网络与设备。
+- 英译简中模型版本固定为 `llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g`；模型包版本固定为 `2026.1125.0`。
+- 优先从本站 Cloudflare Pages 静态资源下载；仅本站文件读取、解压或校验失败时，才依次回退到阿里云 npmmirror、ZStatic，并对镜像文件做 SHA-256 校验。本站模型、词典和词表以 gzip 文件拆分托管，单个模型分片约 16 MiB，低于 Pages 单文件 25 MiB 上限；浏览器下载后解压并组装。
+- 下载完成后会尝试存入浏览器 Cache Storage，后续使用优先复用缓存。浏览器可能根据自身存储策略清理缓存。
+- 全站只使用英语到简体中文这一套模型。中文检索按需把任务字段翻译成中文并建立本地搜索索引，不需要反向模型；索引按任务快照保存在当前浏览器。
 - 这个入口用于检验 Mozilla 模型效果和移动端可用性，不代表所有手机都能顺利运行。低内存设备、浏览器限制或网络拦截都可能导致失败。
+
+## 项目内 Cloudflare 路由检查
+
+- `_routes.json` 只把 `/api/*` 路由到 Pages Functions；模型所在的 `/静态资源/翻译模型/*` 不会进入 Function。
+- `_headers` 为模型静态资源设置一年缓存与 `immutable`。因此模型文件请求不会消耗 Workers/Pages Functions 的请求额度；浏览器和 Cloudflare 缓存也能减少重复传输。
+- 本次检查的是仓库里的 Pages 路由与响应头配置，没有读取 Cloudflare Dashboard 中可能另设的 Cache Rules、WAF 或其他 Zone 规则。
+
+## Cloudflare 使用条款风险判断
+
+- Cloudflare Pages 文档允许单个静态资源最大 25 MiB，并建议更大的文件考虑放到 R2。当前分片低于这个技术上限。
+- Pages 文档说明，不调用 Functions 的静态资源请求在免费和付费方案下均免费且不限请求数。这解决的是 Function 额度问题，不等于免除 CDN 使用条款。
+- Cloudflare 的 CDN 服务专项条款表示：非 Enterprise 客户通过 CDN 分发视频及其他大文件应使用指定付费服务；若被认为通过 CDN 分发了不成比例数量的大文件，Cloudflare 保留限制 CDN 或限制终端用户访问相关资源的权利，并表示会尽合理努力通知。
+- 条款没有说明机器翻译模型是否必然属于该“大文件”类别，也没有给出“不成比例”的定量阈值。因此，不能断言本站静态模型托管一定违规，也不能保证完全没有资源访问被限制的风险。条款明确提到的是 CDN/资源访问限制；它没有表示这种单一用途必然导致整个 Cloudflare 账户封禁。
+- 若要把风险降到最低，可先向 Cloudflare 支持确认 Pages 静态模型分片是否适用该条款；Cloudflare Pages 文档推荐 R2 托管超大资源，但需要另行核对 R2 方案的费用和适用条款。
+
+参考：
+- [Cloudflare Pages 限制](https://developers.cloudflare.com/pages/platform/limits/)
+- [Pages Functions 定价与静态请求](https://developers.cloudflare.com/pages/functions/pricing/)
+- [Cloudflare CDN 服务专项条款](https://www.cloudflare.com/service-specific-terms-application-services/)
 
 ## 第三方来源与许可证
 
@@ -21,4 +38,4 @@
 - 本地合并脚本由本项目提供，试用版将上游版本固定为 runonweb 0.1.0，Bergamot runtime 固定为 0.4.16。
 - 随项目附带 [MIT 许可文本](Mozilla试用MIT许可.txt)和 [MPL 2.0 许可文本](Mozilla试用MPL许可.txt)。Bergamot Worker 上游源码位于 runonweb 的 `src/translate/worker.ts`，本项目只把它打包为浏览器模块并提供轻量适配层。
 
-本入口只用于前端体验验证；决定长期使用前，应进一步评估上游维护状态、各浏览器存储策略与移动设备内存表现。
+英译简中模型由本机翻译服务统一管理；移动设备的 WebAssembly 和内存支持仍因浏览器与设备而异。
