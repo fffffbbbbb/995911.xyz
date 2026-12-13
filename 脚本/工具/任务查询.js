@@ -6,6 +6,7 @@ const SNAPSHOT_MANIFEST_TTL = SNAPSHOT_LOCAL_CACHE_TTL;
 const SNAPSHOT_LOCAL_DB_NAME = 'sc-mission-snapshot-cache-v1';
 const SNAPSHOT_LOCAL_STORE = 'entries';
 const SEARCH_PAGE_CONCURRENCY = 4;
+const MOBILE_TRANSLATOR_TIMEOUT_MS = 60_000;
 const LOCAL_PREVIEW = ['localhost', '127.0.0.1'].includes(location.hostname);
 const SNAPSHOT_BASE_URL = LOCAL_PREVIEW
   ? `${location.origin}/api/preview/missions/v1`
@@ -54,6 +55,9 @@ const MISSION_STYLES = `
   .mission-status { min-height: 27px; margin: 0 0 12px; color: #9ec8d5; font-size: 13px; line-height: 1.6; }
   .mission-status.error { color: #ff8e91; }
   .mission-status.warn { color: #ffd08d; }
+  .mission-translation-start { margin: 0 0 12px; padding: 7px 11px; border: 1px solid rgba(96, 190, 218, .45); border-radius: 8px; color: #bdeaf4; background: rgba(30, 91, 116, .34); font: inherit; cursor: pointer; }
+  .mission-translation-start:disabled { opacity: .6; cursor: wait; }
+  .mission-translation-start[hidden] { display: none; }
   .mission-results { display: grid; gap: 14px; }
   .mission-empty { padding: 34px 16px; border: 1px dashed rgba(115, 184, 205, .24); border-radius: 12px; color: #9bb5bf; text-align: center; }
   .mission-loader { position: relative; min-height: 270px; overflow: hidden; padding: 0; border: 1px solid rgba(116, 201, 221, .24); border-radius: 14px; isolation: isolate; background: radial-gradient(ellipse at 70% 50%, rgba(29, 75, 103, .36), transparent 40%), linear-gradient(105deg, #050d17 0%, #081624 46%, #100e1d 100%); box-shadow: inset 0 1px rgba(230, 250, 255, .045), 0 15px 36px rgba(0, 0, 0, .2); }
@@ -205,6 +209,13 @@ const MISSION_STYLES = `
     .mission-version { grid-column: 2; justify-self: start; margin-top: -3px; }
     .mission-card-body { padding: 12px 13px 15px; }
     .mission-details-inner { padding: 11px; }
+  }
+  @media (max-width: 760px), (pointer: coarse) {
+    #modal-overlay.mission-overlay { box-sizing: border-box; height: 100vh; height: 100dvh; min-height: 100dvh; align-items: flex-start; overflow-y: auto; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
+    #modal-overlay.mission-overlay .mission-modal { box-sizing: border-box; width: 100% !important; max-width: none !important; max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); margin: 0 auto; padding: 12px !important; border-radius: 12px; overscroll-behavior: contain; }
+    #modal-overlay.mission-overlay .modal-header { position: sticky; z-index: 5; top: 0; margin: -2px 0 12px; padding: 5px 0 9px; background: linear-gradient(145deg, #0f1528, #0a0f1f); }
+    #modal-overlay.mission-overlay .modal-header h2 { font-size: 18px; }
+    #modal-overlay.mission-overlay #modal-close-btn { display: grid; flex: 0 0 44px; width: 44px; height: 44px; place-items: center; border: 1px solid rgba(105, 190, 218, .36); border-radius: 8px; color: #d8f6ff; }
   }
   @media (max-width: 480px) {
     .mission-facts, .mission-reps { grid-template-columns: minmax(0,1fr); }
@@ -506,27 +517,54 @@ function protectText(text, trie, asciiBoundary) {
   };
 }
 
-function createLocalTranslator(sourceLanguage, targetLanguage, onProgress = () => {}, onFailure = () => {}) {
+function createLocalTranslator(sourceLanguage, targetLanguage, onProgress = () => {}, onFailure = () => {}, timeoutMs = 0) {
   if (!('Translator' in window) || typeof window.Translator.create !== 'function') {
     const error = new Error('此浏览器没有提供本机翻译接口。');
     error.name = 'NotSupportedError';
     onFailure(error);
     return Promise.resolve(null);
   }
+  let timedOut = false;
   try {
     onProgress('正在准备浏览器本机翻译模型…');
-    return Promise.resolve(window.Translator.create({
+    const creation = Promise.resolve(window.Translator.create({
       sourceLanguage,
       targetLanguage,
       monitor(monitor) {
         monitor.addEventListener('downloadprogress', (event) => {
+          if (timedOut) return;
           const percent = Math.max(0, Math.min(100, Math.round(event.loaded * 100)));
           onProgress(`正在准备浏览器本机翻译模型 ${percent}%…`);
         });
       },
-    })).catch((error) => {
-      onFailure(error);
-      return null;
+    }));
+    if (!timeoutMs) {
+      return creation.catch((error) => {
+        onFailure(error);
+        return null;
+      });
+    }
+    return new Promise((resolve) => {
+      const timer = setTimeout(() => {
+        timedOut = true;
+        const error = new Error(`移动端本机翻译模型在 ${Math.round(timeoutMs / 1000)} 秒内未就绪，已停止等待。`);
+        error.name = 'TimeoutError';
+        onFailure(error);
+        resolve(null);
+      }, timeoutMs);
+      creation.then((translator) => {
+        clearTimeout(timer);
+        if (timedOut) {
+          try { translator?.destroy?.(); } catch (error) {}
+          return;
+        }
+        resolve(translator);
+      }, (error) => {
+        clearTimeout(timer);
+        if (timedOut) return;
+        onFailure(error);
+        resolve(null);
+      });
     });
   } catch (error) {
     onFailure(error);
@@ -729,7 +767,7 @@ function ensureCardMetadataTranslated(card, state, translator, indexes, detailsO
   return state[promiseKey];
 }
 
-function createTaskCard(mission, glossary) {
+function createTaskCard(mission, glossary, mobileMode = false) {
   const card = node('article', 'mission-card');
   const state = {
     sourceTitle: asText(mission.title, NO_DATA),
@@ -737,6 +775,7 @@ function createTaskCard(mission, glossary) {
     sourceDescription: getDescription(mission),
     translatedDescription: '',
     mode: 'translated',
+    mobileMode,
     descriptionPromise: null,
     translatedMetadata: new Map(),
     metadataPromise: null,
@@ -915,7 +954,7 @@ function createTaskCard(mission, glossary) {
     protectKnownTerms(card, state.glossary);
   });
 
-  const canRetryLocalTranslation = () => typeof window.Translator?.create === 'function';
+  const canRetryLocalTranslation = () => !state.mobileMode && typeof window.Translator?.create === 'function';
   const showTranslationFailure = (message, error = null) => {
     translationNote.hidden = false;
     translationMessage.textContent = message;
@@ -937,11 +976,15 @@ function createTaskCard(mission, glossary) {
         description.lang = 'en';
         protectKnownTerms(description, indexes || state.glossary);
         const error = state.getTranslationError?.();
-        const message = error?.name === 'NotSupportedError'
-          ? '此浏览器未提供可用的本机翻译接口；任务说明保留 API 英文原文。'
-          : error?.name === 'NotAllowedError'
-            ? '浏览器拦截了本机翻译模型启动；请点击重试，并允许模型下载。'
-            : '本机翻译模型未能启动；任务说明保留 API 英文原文。';
+        const message = state.mobileMode
+          ? error?.name === 'TimeoutError'
+            ? '移动端模型等待超过 1 分钟，已停止等待；任务说明保留 API 英文原文。'
+            : '移动端暂不兼容本机翻译；任务说明保留 API 英文原文。'
+          : error?.name === 'NotSupportedError'
+            ? '此浏览器未提供可用的本机翻译接口；任务说明保留 API 英文原文。'
+            : error?.name === 'NotAllowedError'
+              ? '浏览器拦截了本机翻译模型启动；请点击重试，并允许模型下载。'
+              : '本机翻译模型未能启动；任务说明保留 API 英文原文。';
         showTranslationFailure(message, error);
         state.descriptionPromise = null;
         return;
@@ -1719,8 +1762,11 @@ export async function openMissionTool(container) {
   activeLifecycle?.abort();
   activeLifecycle = new AbortController();
   const lifecycleSignal = activeLifecycle.signal;
+  const mobileMode = window.matchMedia?.('(max-width: 760px), (pointer: coarse)').matches ?? window.innerWidth <= 760;
+  const overlay = document.getElementById('modal-overlay');
   ensureStyles();
   container.closest('.modal-content')?.classList.add('mission-modal');
+  overlay?.classList.add('mission-overlay');
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
@@ -1749,8 +1795,9 @@ export async function openMissionTool(container) {
         <div class="mission-filter-loading" aria-live="polite"></div>
         <p class="mission-filter-note">分类按任务快照中的 API 分类字段整理。填写蓝图或奖励关键词会筛选其对应数据；所有筛选组合生效后仍每页显示 30 条。</p>
       </details>
-      <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。中文词会优先由浏览器本机翻译；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待。</p>
+      <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。中文词会优先由浏览器本机翻译；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待<strong>（移动端不兼容中文搜索和翻译，只支持英文搜索）</strong></p>
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
+      <button class="mission-translation-start" type="button" hidden>启动 / 重试本机翻译</button>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
       <p class="mission-credit">任务数据与英文描述来自非官方社区项目 <a href="https://api.star-citizen.wiki/developers" target="_blank" rel="noopener noreferrer">Star Citizen Wiki API</a>，由服务器每日更新至 Cloudflare KV；网页优先使用此浏览器 24 小时本地缓存，缺少的快照页才从边缘缓存读取，不会逐次请求任务 API。页面不连接游戏账号，也不会接取任务。</p>
@@ -1762,10 +1809,15 @@ export async function openMissionTool(container) {
   const categorySelect = container.querySelector('[name="category"]');
   const filterLoading = container.querySelector('.mission-filter-loading');
   const status = container.querySelector('.mission-status');
+  const translationStartButton = container.querySelector('.mission-translation-start');
   const results = container.querySelector('.mission-results');
   const pages = container.querySelector('.mission-pages');
-  const overlay = document.getElementById('modal-overlay');
   const cancelOnClose = () => cancelMissionTool();
+  if (mobileMode) {
+    input.placeholder = '移动端仅支持英文搜索';
+    form.elements.namedItem('blueprint').placeholder = '仅支持英文蓝图名称';
+    form.elements.namedItem('reward').placeholder = '仅支持英文奖励关键词';
+  }
   document.getElementById('modal-close-btn')?.addEventListener('click', cancelOnClose, { signal: lifecycleSignal });
   overlay?.addEventListener('click', (event) => {
     if (event.target === overlay) cancelOnClose();
@@ -1802,7 +1854,8 @@ export async function openMissionTool(container) {
       onProgress?.(message);
       if (runId === runSequence && container.contains(status)) setStatus(status, message);
     };
-    const task = createLocalTranslator('en', 'zh', progress, (error) => { translatorError = error; });
+    const task = createLocalTranslator('en', 'zh', progress, (error) => { translatorError = error; },
+      mobileMode ? MOBILE_TRANSLATOR_TIMEOUT_MS : 0);
     translatorTask = Promise.resolve(task).catch((error) => {
       translatorError = error;
       return null;
@@ -1826,9 +1879,42 @@ export async function openMissionTool(container) {
     if (!retry && translatorTask) return translatorTask;
     return startTranslatorAttempt(onProgress);
   };
-  translatorTask = startTranslatorAttempt();
+  translatorTask = mobileMode ? null : startTranslatorAttempt();
 
   const isCurrentRun = () => runId === runSequence && container.contains(status);
+
+  translationStartButton.addEventListener('click', async () => {
+    if (!isCurrentRun() || translationStartButton.disabled) return;
+    const serial = requestSerial;
+    translationStartButton.disabled = true;
+    setStatus(status, '正在启动浏览器本机翻译；如果模型尚未下载，浏览器会在此步骤请求下载…');
+    const translator = await getTaskTranslator(true, (message) => setStatus(status, message));
+    if (!isCurrentRun() || serial !== requestSerial) return;
+    if (!translator) {
+      const error = translatorError;
+      const message = error?.name === 'NotAllowedError'
+        ? '浏览器仍未允许模型下载。请确认浏览器允许下载后，再点击“启动 / 重试本机翻译”。'
+        : error?.name === 'NotSupportedError'
+          ? '当前浏览器或设备不支持此翻译模型。'
+          : '本机翻译模型启动失败；请检查网络或浏览器下载设置后重试。';
+      setStatus(status, message, 'warn');
+      translationStartButton.disabled = false;
+      translationStartButton.hidden = error?.name === 'NotSupportedError';
+      return;
+    }
+    const indexes = await glossaryTask;
+    if (!isCurrentRun() || serial !== requestSerial) return;
+    translationStartButton.hidden = true;
+    const translationIndexes = indexes || { english: Object.create(null), chinese: Object.create(null) };
+    await translateTitles(activeEntries, translator, translationIndexes,
+      () => isCurrentRun() && serial === requestSerial,
+      (done, total) => setStatus(status, `正在翻译当前页任务名称 ${done}/${total}…`));
+    if (isCurrentRun() && serial === requestSerial) {
+      setStatus(status, indexes
+        ? '本机翻译已就绪；展开任务说明即可自动翻译。'
+        : '本机翻译已就绪，但术语表暂时无法载入。', indexes ? '' : 'warn');
+    }
+  }, { signal: lifecycleSignal });
 
   function getTaskStateTranslators() {
     return {
@@ -1836,6 +1922,7 @@ export async function openMissionTool(container) {
       retryTranslator: (onProgress) => getTaskTranslator(true, onProgress),
       getTranslationError: () => translatorError,
       getGlossary: () => glossaryTask,
+      mobileMode,
     };
   }
 
@@ -1964,7 +2051,7 @@ export async function openMissionTool(container) {
     activeFilterSummary = filterSummary;
     results.replaceChildren();
     activeEntries = payload.data.map((mission) => {
-      const entry = createTaskCard(mission, glossaryIndexes || { english: Object.create(null) });
+      const entry = createTaskCard(mission, glossaryIndexes || { english: Object.create(null) }, mobileMode);
       Object.assign(entry.state, getTaskStateTranslators());
       results.append(entry.card);
       if (glossaryIndexes) protectKnownTerms(entry.card, glossaryIndexes);
@@ -1983,6 +2070,15 @@ export async function openMissionTool(container) {
     setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 每页 ${PAGE_SIZE} 条 · 数据更新于 ${updatedTime}${staleText}`);
     updatePagination(payload.meta);
 
+    if (mobileMode) {
+      translationStartButton.hidden = true;
+      for (const entry of activeEntries) {
+        entry.originalButton.title = '移动端仅支持英文搜索；展开说明时可尝试本机翻译，最多等待 1 分钟。';
+      }
+      setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 移动端仅支持英文搜索，翻译模型按需启动并最多等待 1 分钟。`, 'warn');
+      return;
+    }
+
     const translator = await getTaskTranslator();
     if (!isCurrentRun() || serial !== requestSerial) return;
     for (const entry of activeEntries) {
@@ -1990,21 +2086,32 @@ export async function openMissionTool(container) {
         ? '切换任务名称和任务说明的中文译文与 API 原文。'
         : '当前浏览器未提供本机翻译，正文保留 API 原文。';
     }
-    if (!translator || !indexes) {
-      const message = !translator
-        ? translatorError?.name === 'NotSupportedError'
-          ? '当前浏览器未提供可用的本机翻译接口；任务说明保留 API 英文原文。'
+    if (!translator) {
+      const canRetry = !mobileMode && typeof window.Translator?.create === 'function'
+        && translatorError?.name !== 'NotSupportedError';
+      translationStartButton.hidden = !canRetry;
+      translationStartButton.disabled = false;
+      const message = mobileMode
+        ? translatorError?.name === 'TimeoutError'
+          ? '移动端本机翻译模型超过 1 分钟未就绪，已停止等待；任务文本保留 API 英文原文。'
+          : '移动端暂不兼容本机翻译；任务文本保留 API 英文原文。'
+        : translatorError?.name === 'NotSupportedError'
+          ? '当前浏览器未提供可用的本机翻译接口；任务标题与说明保留 API 英文原文。'
           : translatorError?.name === 'NotAllowedError'
-            ? '浏览器拦截了本机翻译模型启动；展开任务说明后可点击“重试本机翻译”。'
-            : '本机翻译模型未能启动；展开任务说明后可点击“重试本机翻译”。'
-        : '术语表暂时无法载入；任务标题保留原文，展开任务说明仍可尝试翻译。';
+            ? '浏览器要求通过明确点击启动模型；点击下方按钮以允许本机翻译下载。'
+            : '本机翻译模型未能启动；可点击下方按钮重试。';
       setStatus(status, message, 'warn');
       return;
     }
-    await translateTitles(activeEntries, translator, indexes, () => isCurrentRun() && serial === requestSerial,
+    translationStartButton.hidden = true;
+    const translationIndexes = indexes || { english: Object.create(null), chinese: Object.create(null) };
+    await translateTitles(activeEntries, translator, translationIndexes, () => isCurrentRun() && serial === requestSerial,
       (done, total) => setStatus(status, `共 ${formatNumber(payload.meta.total)} 项 · 第 ${payload.meta.current_page}/${pageCount} 页 · 本机翻译任务名称 ${done}/${total}…`));
     if (isCurrentRun() && serial === requestSerial) {
-      setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 每页 ${PAGE_SIZE} 条 · 数据更新于 ${updatedTime}${staleText} · 正文展开后自动翻译`);
+      setStatus(status, indexes
+        ? `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 每页 ${PAGE_SIZE} 条 · 数据更新于 ${updatedTime}${staleText} · 正文展开后自动翻译`
+        : `本机翻译已就绪；术语表暂时无法载入，专有词保护可能不完整。${queryText}`,
+      indexes ? '' : 'warn');
     }
   }
 
@@ -2098,6 +2205,10 @@ export async function openMissionTool(container) {
       onlyBlueprint: form.elements.namedItem('onlyBlueprint').checked,
       onlyReward: form.elements.namedItem('onlyReward').checked,
     };
+    if (mobileMode && [rawFilters.query, rawFilters.blueprint, rawFilters.reward].some(isChineseQuery)) {
+      setStatus(status, '移动端仅支持英文搜索；中文任务关键词、蓝图和奖励搜索不可用。', 'warn');
+      return;
+    }
     const shortTerm = [rawFilters.query, rawFilters.blueprint, rawFilters.reward].find((term) => term && term.length < 2);
     if (shortTerm) {
       setStatus(status, '搜索词至少输入 2 个字符；也可以只选择分类或勾选范围。', 'warn');
@@ -2170,6 +2281,8 @@ export function cancelMissionTool() {
   runSequence += 1;
   activeLifecycle?.abort();
   activeLifecycle = null;
+  document.getElementById('modal-overlay')?.classList.remove('mission-overlay');
+  document.querySelector('#modal-overlay .modal-content')?.classList.remove('mission-modal');
   for (const translator of activeTranslators) {
     try { translator.destroy?.(); } catch (error) {}
   }
