@@ -14,10 +14,10 @@ const SNAPSHOT_SOURCE_LABEL = LOCAL_PREVIEW ? '本地预览服务' : 'Cloudflare
 const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json';
 const RUN_STYLE_ID = 'mission-tool-styles';
 const MOZILLA_MODEL_FILE_SIZES = new Map([
-  ['model.enzh.intgemm.alphas.bin', 33375922],
-  ['lex.50.50.enzh.s2t.bin', 2536039],
-  ['srcvocab.enzh.spm', 407784],
-  ['trgvocab.enzh.spm', 425748],
+  ['model.enzh.intgemm.alphas.bin', 43849787],
+  ['lex.50.50.enzh.s2t.bin', 4485184],
+  ['srcvocab.enzh.spm', 806952],
+  ['trgvocab.enzh.spm', 772004],
 ]);
 const MOZILLA_MODEL_TOTAL_BYTES = [...MOZILLA_MODEL_FILE_SIZES.values()].reduce((sum, size) => sum + size, 0);
 let glossaryPromise;
@@ -1750,7 +1750,7 @@ export async function openMissionTool(container) {
 
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
-      <p class="mission-mobile-notice" role="note">移动端仅支持英文检索。Mozilla 翻译目前为可选试用，首次约需下载 42 MB；能否运行取决于设备、浏览器和网络。</p>
+      <p class="mission-mobile-notice" role="note">移动端仅支持英文检索。Mozilla 翻译目前为可选试用，首次约需下载 55 MB；能否运行取决于设备、浏览器和网络。</p>
       <form id="mission-search-form" class="mission-search" role="search">
         <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明等" aria-label="任务搜索">
         <button class="mission-action" type="submit">搜索任务</button>
@@ -1778,9 +1778,9 @@ export async function openMissionTool(container) {
       </details>
       <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。在支持本机翻译的浏览器中，可尝试使用中文检索和翻译任务说明；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待。</p>
       <details class="mission-mozilla-lab">
-        <summary>Mozilla 本机翻译试用 · 站内静态资源 · 英译简中 · 首次下载约 42 MB</summary>
+        <summary>Mozilla 本机翻译试用 · 国内 CDN 优先 · 英译简中 · 首次下载约 55 MB</summary>
         <div class="mission-mozilla-inner">
-          <p class="mission-mozilla-note">本地试跑 Mozilla Firefox Translations 的 Bergamot WASM 引擎；模型和运行时从本站静态资源加载，走 Cloudflare Pages 边缘分发，不经过翻译 API。模型分片使用 gzip 压缩，首次约下载 42 MB；下载后会尝试放入浏览器缓存。部分手机可能因内存或浏览器限制无法启动。此试用只验证英文到简体中文。</p>
+          <p class="mission-mozilla-note">本地试跑 Mozilla Firefox Translations 的 Bergamot WASM 引擎；模型优先从国内 npm 静态 CDN 加载，并逐片校验 SHA-256；镜像不可用时自动切换到本站 Cloudflare Pages 备用资源。翻译在设备本地处理，不请求翻译 API。首次约下载 55 MB，完成后会尝试放入浏览器缓存；部分手机可能因内存或浏览器限制无法启动。此试用只验证英文到简体中文。</p>
           <label class="mission-mozilla-input-label">英文测试文本（可修改）
             <textarea class="mission-mozilla-input" maxlength="5000" spellcheck="false">The Bounty Hunters Guild has authorized an official bounty. The target was last seen near Stanton. Check your mobiGlas for contract details.</textarea>
           </label>
@@ -1918,7 +1918,7 @@ export async function openMissionTool(container) {
     try {
       if (!mozillaLoadTask) {
         mozillaStatus.textContent = '正在载入 Mozilla Bergamot 引擎…';
-        const { MozillaBergamotTranslator } = await import('./任务查询Mozilla引擎.js?v=mozilla-bergamot-3');
+        const { MozillaBergamotTranslator } = await import('./任务查询Mozilla引擎.js?v=mozilla-bergamot-4');
         if (!isCurrentRun()) return;
         mozillaTranslator = new MozillaBergamotTranslator(updateMozillaProgress);
         activeTranslators.add(mozillaTranslator);
