@@ -19,6 +19,13 @@ const SNAPSHOT_SOURCE_LABEL = LOCAL_PREVIEW ? '本地预览服务' : 'Cloudflare
 const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json';
 const MISSION_TRANSLATION_URL = '/脚本/数据/任务预翻译.json?v=mission-pretranslation-2';
 const RUN_STYLE_ID = 'mission-tool-styles';
+const MISSION_CATEGORY_LABELS = new Map([
+  ['bounty hunter', '赏金猎人'],
+  ['investigation', '调查'],
+  ['other', '其他'],
+  ['recovery', '回收'],
+  ['security', '安保'],
+]);
 let glossaryPromise;
 let missionTranslationsPromise;
 let missionSnapshotCache = null;
@@ -1688,6 +1695,11 @@ function missionCategory(mission) {
     || mission.mission_type || mission.type).trim();
 }
 
+function missionCategoryLabel(category, glossary) {
+  const key = String(category || '').trim().toLocaleLowerCase('en-US');
+  return MISSION_CATEGORY_LABELS.get(key) || exactGlossaryTerm(category, glossary?.english) || category;
+}
+
 function missionHasBlueprint(mission) {
   return collectSearchText(mission.blueprints).length > 0;
 }
@@ -2046,7 +2058,7 @@ export async function openMissionTool(container) {
         .sort((left, right) => left.localeCompare(right, 'en'));
       categorySelect.replaceChildren(new Option('全部分类', ''));
       for (const category of categories) {
-        const option = new Option(exactGlossaryTerm(category, indexes?.english) || category, category);
+        const option = new Option(missionCategoryLabel(category, indexes), category);
         categorySelect.append(option);
       }
       categorySelect.disabled = false;
