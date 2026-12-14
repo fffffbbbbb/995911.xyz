@@ -20,12 +20,83 @@ const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json';
 const MISSION_TRANSLATION_URL = '/脚本/数据/任务预翻译.json?v=mission-pretranslation-2';
 const RUN_STYLE_ID = 'mission-tool-styles';
 const MISSION_CATEGORY_LABELS = new Map([
+  ['assassination', '暗杀行动'],
   ['bounty hunter', '赏金猎人'],
+  ['combat', '战斗行动'],
+  ['dark ops', '暗影行动'],
+  ['delivery', '配送'],
+  ['hauling', '货运'],
   ['investigation', '调查'],
+  ['maintenance', '维修'],
+  ['mercenary', '雇佣兵行动'],
+  ['mining', '采矿'],
   ['other', '其他'],
+  ['patrol', '巡逻'],
   ['recovery', '回收'],
+  ['salvage', '打捞'],
   ['security', '安保'],
+  ['service beacon', '求救信标'],
+  ['transport', '运输'],
 ]);
+const MISSION_DETAIL_TERM_TRANSLATIONS = new Map([
+  ['associate', '合作成员'],
+  ['dedicated racer', '专注赛车手'],
+  ['elite contractor', '精英承包商'],
+  ['experienced racer', '资深赛车手'],
+  ['factionreputation', '阵营声望'],
+  ['faction reputation', '阵营声望'],
+  ['faction_reputation', '阵营声望'],
+  ['faction standing', '阵营声望'],
+  ['guildreputation', '公会声望'],
+  ['guild reputation', '公会声望'],
+  ['guild_reputation', '公会声望'],
+  ['head contractor', '首席承包商'],
+  ['jr. contractor', '初级承包商'],
+  ['missiongiverreputation', '任务发布者声望'],
+  ['mission giver reputation', '任务发布者声望'],
+  ['mission_giver_reputation', '任务发布者声望'],
+  ['personalcooldown', '个人冷却'],
+  ['missioncooldown', '任务冷却'],
+  ['missionitem', '任务物品'],
+  ['mission item', '任务物品'],
+  ['novice racer', '初级赛车手'],
+  ['not eligible', '不符合资格'],
+  ['none', '无'],
+  ['no cooldown', '无冷却'],
+  ['once', '仅一次'],
+  ['package', '包裹'],
+  ['practiced racer', '进阶赛车手'],
+  ['prestige 1', '威望等级 1'],
+  ['prestige 2', '威望等级 2'],
+  ['prestige 3', '威望等级 3'],
+  ['prospective associate', '预备合作成员'],
+  ['racer', '赛车手'],
+  ['racing enthusiast', '赛车爱好者'],
+  ['resource', '指定货物'],
+  ['rookie racer', '新手赛车手'],
+  ['senior contractor', '资深承包商'],
+  ['sr. contractor', '资深承包商'],
+  ['tagmatch', '标签匹配'],
+  ['tag match', '标签匹配'],
+  ['trusted associate', '可信赖的合作成员'],
+  ['veteran contractor', '老练承包商'],
+  ['weekly', '每周刷新'],
+  ['daily', '每日刷新'],
+  ['cooldown', '冷却'],
+  ['personal cooldown', '个人冷却'],
+  ['mission cooldown', '任务冷却'],
+  ['specificitem', '指定物品'],
+  ['specific item', '指定物品'],
+  ['commodity', '商品'],
+  ['cargo', '货物'],
+  ['never', '无冷却'],
+  ['unknown', '未知'],
+  ['n/a', '未知'],
+]);
+const MISSION_GIVER_FILTERS = [
+  { key: 'giver:wikelo', match: 'wikelo', label: '维洛克' },
+  { key: 'giver:battaglia', match: 'battaglia', label: '巴塔利亚' },
+];
 let glossaryPromise;
 let missionTranslationsPromise;
 let missionSnapshotCache = null;
@@ -44,22 +115,45 @@ const MISSION_STYLES = `
   .mission-tool { color: #d7e7ed; font-family: inherit; }
   .mission-intro { margin: 0 0 14px; color: #a9c5d0; font-size: 14px; line-height: 1.65; }
   .mission-search { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 9px; margin: 14px 0 10px; }
-  .mission-search input { box-sizing: border-box; width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid rgba(113, 194, 221, .32); border-radius: 9px; outline: 0; color: #eef8fb; background: rgba(5, 19, 31, .78); font: inherit; font-size: 16px; }
-  .mission-search input:focus { border-color: #55c7e3; box-shadow: 0 0 0 3px rgba(85, 199, 227, .12); }
-  .mission-filter-panel { margin: 0 0 12px; border: 1px solid rgba(105, 183, 208, .18); border-radius: 10px; background: rgba(4, 15, 24, .22); }
-  .mission-filter-panel > summary { padding: 10px 13px; color: #a8dce7; font-size: 14px; font-weight: 700; cursor: pointer; }
-  .mission-filter-panel[open] > summary { border-bottom: 1px solid rgba(105, 183, 208, .15); }
-  .mission-filter-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; padding: 12px; }
-  .mission-filter-field { display: grid; gap: 5px; min-width: 0; color: #9bb7c1; font-size: 12px; }
-  .mission-filter-field input, .mission-filter-field select { box-sizing: border-box; width: 100%; min-height: 40px; padding: 8px 10px; border: 1px solid rgba(113, 194, 221, .25); border-radius: 8px; outline: 0; color: #e8f4f7; background: rgba(5, 19, 31, .78); font: inherit; font-size: 14px; }
-  .mission-filter-field input:focus, .mission-filter-field select:focus { border-color: #55c7e3; box-shadow: 0 0 0 3px rgba(85, 199, 227, .1); }
-  .mission-filter-field option { color: #e8f4f7; background: #102638; }
-  .mission-filter-toggles { display: flex; flex-wrap: wrap; gap: 10px 18px; padding: 0 12px 12px; }
-  .mission-filter-toggle { display: inline-flex; align-items: center; gap: 7px; color: #c1d6dd; font-size: 13px; cursor: pointer; }
-  .mission-filter-toggle input { accent-color: #52c9e5; }
-  .mission-filter-loading { padding: 0 12px 12px; }
-  .mission-filter-loading:empty { display: none; }
-  .mission-filter-note { margin: 0 12px 12px; color: #7795a1; font-size: 11px; line-height: 1.5; }
+  .mission-search-entry { position: relative; min-width: 0; }
+  .mission-search-entry input[type="search"] { box-sizing: border-box; width: 100%; min-height: 48px; padding: 10px 126px 10px 14px; border: 1px solid rgba(113, 194, 221, .32); border-radius: 9px; outline: 0; color: #eef8fb; background: rgba(5, 19, 31, .78); font: inherit; font-size: 16px; }
+  .mission-search-entry input[type="search"]:focus { border-color: #55c7e3; box-shadow: 0 0 0 3px rgba(85, 199, 227, .12); }
+  .mission-search-mode { position: absolute; top: 50%; right: 9px; display: inline-flex; align-items: center; gap: 7px; padding: 4px 6px; border: 1px solid rgba(113, 194, 221, .2); border-radius: 999px; color: #7999a6; background: rgba(5, 19, 31, .92); font-size: 12px; font-weight: 700; cursor: pointer; transform: translateY(-50%); user-select: none; }
+  .mission-search-mode-label { color: #c7e7ee; white-space: nowrap; }
+  .mission-search-mode input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; clip-path: inset(50%); }
+  .mission-search-switch { position: relative; width: 34px; height: 19px; border: 1px solid rgba(100, 182, 204, .38); border-radius: 99px; background: #152b3b; transition: background .2s ease, border-color .2s ease; }
+  .mission-search-switch::before { position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; content: ''; background: #91aeb9; box-shadow: 0 1px 4px rgba(0,0,0,.35); transition: transform .2s cubic-bezier(.2,.75,.25,1), background .2s ease; }
+  .mission-search-mode input:checked + .mission-search-switch { border-color: #49cde7; background: rgba(26, 135, 160, .65); }
+  .mission-search-mode input:checked + .mission-search-switch::before { background: #e6fbff; transform: translateX(15px); }
+  .mission-search-mode:focus-within { outline: 2px solid rgba(77, 211, 237, .72); outline-offset: 2px; }
+  .mission-filter-panel { margin: 0 0 12px; padding: 12px 14px; border: 1px solid rgba(105, 183, 208, .2); border-radius: 11px; background: linear-gradient(145deg, rgba(13, 32, 47, .78), rgba(4, 15, 24, .45)); }
+  .mission-filter-title { margin: 0 0 11px; color: #a8dce7; font-size: 15px; font-weight: 750; letter-spacing: .02em; }
+  .mission-filter-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; padding: 0; }
+  .mission-category-browser { grid-column: 1 / -1; display: grid; gap: 14px; min-width: 0; }
+  .mission-category-group { display: grid; gap: 8px; }
+  .mission-category-group-heading { display: flex; align-items: baseline; gap: 9px; color: #d9edf2; font-size: 14px; font-weight: 750; }
+  .mission-category-group-heading small { color: #7896a2; font-size: 12px; font-weight: 500; }
+  .mission-category-options { display: flex; flex-wrap: wrap; gap: 8px; }
+  .mission-category-chip { display: inline-flex; align-items: center; justify-content: space-between; gap: 11px; min-height: 40px; padding: 7px 12px; border: 1px solid rgba(107, 177, 200, .23); border-radius: 10px; color: #bad4dc; background: linear-gradient(145deg, rgba(19, 46, 64, .84), rgba(9, 24, 39, .88)); font: inherit; font-size: 14px; font-weight: 650; cursor: pointer; transition: border-color .16s ease, background .16s ease, transform .16s ease, color .16s ease; }
+  .mission-category-chip:hover { border-color: rgba(88, 214, 238, .7); color: #e7fbff; transform: translateY(-1px); }
+  .mission-category-chip:focus-visible { outline: 2px solid #55c7e3; outline-offset: 2px; }
+  .mission-category-chip[aria-pressed="true"] { border-color: #51cfe9; color: #effcff; background: linear-gradient(135deg, rgba(26, 133, 161, .48), rgba(27, 68, 100, .68)); box-shadow: inset 0 0 0 1px rgba(100, 226, 245, .12), 0 0 18px rgba(63, 194, 224, .1); }
+  .mission-category-chip.giver { border-color: rgba(170, 130, 226, .3); background: linear-gradient(145deg, rgba(56, 40, 87, .42), rgba(21, 26, 49, .86)); }
+  .mission-category-chip.giver[aria-pressed="true"] { border-color: #bd91f5; background: linear-gradient(135deg, rgba(122, 73, 179, .48), rgba(47, 47, 92, .72)); }
+  .mission-category-chip.blueprint { border-color: rgba(244, 182, 91, .34); color: #e8c98f; background: linear-gradient(145deg, rgba(86, 63, 30, .42), rgba(35, 29, 19, .86)); }
+  .mission-category-chip.blueprint[aria-pressed="true"] { border-color: #e8b957; color: #fff0c9; background: linear-gradient(135deg, rgba(159, 112, 35, .5), rgba(73, 54, 26, .75)); }
+  .mission-native-select { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
+  .mission-filter-note { margin: 9px 0 0; color: #91aeb8; font-size: 13px; line-height: 1.55; }
+  .mission-reward-filters { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin-top: 13px; }
+  .mission-range-filter { display: grid; gap: 7px; min-width: 0; padding: 10px 12px; border: 1px solid rgba(105, 183, 208, .15); border-radius: 9px; background: rgba(4, 15, 24, .3); }
+  .mission-range-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 10px; color: #cfe2e8; font-size: 14px; font-weight: 700; }
+  .mission-range-value { display: inline-flex; align-items: center; gap: 6px; color: #83e4f2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .mission-range-number { box-sizing: border-box; width: 112px; min-height: 34px; padding: 5px 8px; border: 1px solid rgba(84, 199, 224, .36); border-radius: 7px; outline: 0; color: #dffaff; background: rgba(3, 15, 25, .8); font: inherit; font-size: 14px; font-weight: 750; text-align: right; font-variant-numeric: tabular-nums; }
+  .mission-range-number:focus { border-color: #55c7e3; box-shadow: 0 0 0 2px rgba(85, 199, 227, .13); }
+  .mission-range-filter input[type="range"] { width: 100%; margin: 2px 0 0; accent-color: #52cce5; cursor: pointer; }
+  .mission-range-ticks { display: flex; justify-content: space-between; gap: 4px; color: #7899a6; font-size: 11px; font-variant-numeric: tabular-nums; }
+  .mission-range-ticks > span { display: grid; justify-items: center; gap: 3px; }
+  .mission-range-ticks > span::before { width: 1px; height: 5px; content: ''; background: rgba(126, 180, 196, .52); }
   .mission-action, .mission-page-button, .mission-original-button { border: 1px solid rgba(96, 190, 218, .35); border-radius: 8px; color: #bdeaf4; background: rgba(30, 91, 116, .34); font: inherit; font-weight: 650; cursor: pointer; }
   .mission-action { min-height: 44px; padding: 0 16px; font-size: 14px; }
   .mission-action:hover, .mission-page-button:hover:not(:disabled), .mission-original-button:hover:not(:disabled) { border-color: #55c7e3; background: rgba(42, 132, 160, .38); }
@@ -68,7 +162,8 @@ const MISSION_STYLES = `
   .mission-status { min-height: 27px; margin: 0 0 12px; color: #9ec8d5; font-size: 13px; line-height: 1.6; }
   .mission-status.error { color: #ff8e91; }
   .mission-status.warn { color: #ffd08d; }
-  .mission-results { display: grid; gap: 14px; }
+  .mission-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 14px; min-width: 0; }
+  .mission-results > .mission-loader, .mission-results > .mission-empty { grid-column: 1 / -1; }
   .mission-empty { padding: 34px 16px; border: 1px dashed rgba(115, 184, 205, .24); border-radius: 12px; color: #9bb5bf; text-align: center; }
   .mission-loader { position: relative; min-height: 270px; overflow: hidden; padding: 0; border: 1px solid rgba(116, 201, 221, .24); border-radius: 14px; isolation: isolate; background: radial-gradient(ellipse at 70% 50%, rgba(29, 75, 103, .36), transparent 40%), linear-gradient(105deg, #050d17 0%, #081624 46%, #100e1d 100%); box-shadow: inset 0 1px rgba(230, 250, 255, .045), 0 15px 36px rgba(0, 0, 0, .2); }
   .mission-loader::before, .mission-loader::after { position: absolute; z-index: 2; inset: 0; pointer-events: none; content: ''; }
@@ -150,33 +245,48 @@ const MISSION_STYLES = `
   @keyframes mission-impact-flare { 0% { opacity: 0; transform: translate(50%,-50%) scale(.1); } 12% { opacity: 1; } 52% { opacity: .88; transform: translate(50%,-50%) scale(4.8); } 100% { opacity: 0; transform: translate(50%,-50%) scale(8); } }
   @keyframes mission-kingship-break { 0%,12% { opacity: 1; filter: brightness(1); transform: translate(0,0) rotate(0); } 21% { filter: brightness(3.4) saturate(.2); } 45% { opacity: .96; filter: brightness(1.8) sepia(.2); transform: translate(5px,-1px) rotate(.5deg); } 100% { opacity: .18; filter: brightness(.45) blur(2px); transform: translate(12px,5px) rotate(1.4deg); } }
   @keyframes mission-debris-burst { 0%,14% { opacity: 0; transform: translate(0,0) scale(.5) rotate(0); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) scale(.2) rotate(150deg); } }
-  @media (prefers-reduced-motion: reduce) { .mission-loader::after, .mission-loader-nebula, .mission-loader-starfield, .mission-loader-planet, .mission-loader-orbit, .mission-loader-javelin, .mission-loader-kingship, .mission-loader-torpedo, .mission-loader-engine, .mission-loader-glint, .mission-impact-active .mission-loader-impact-flash, .mission-impact-active .mission-loader-kingship-hull, .mission-impact-active .mission-loader-debris { animation: none !important; transition: none !important; } }
-  .mission-card { overflow: hidden; border: 1px solid rgba(105, 183, 208, .22); border-radius: 14px; background: linear-gradient(150deg, rgba(23, 46, 65, .96), rgba(9, 23, 37, .96)); box-shadow: 0 8px 24px rgba(0, 0, 0, .16); }
-  .mission-card-head { display: grid; grid-template-columns: 42px minmax(0,1fr) auto; align-items: center; gap: 12px; padding: 16px 19px; border-bottom: 1px solid rgba(119, 190, 211, .15); background: rgba(3, 17, 29, .28); }
+  @media (prefers-reduced-motion: reduce) { .mission-loader::after, .mission-loader-nebula, .mission-loader-starfield, .mission-loader-planet, .mission-loader-orbit, .mission-loader-javelin, .mission-loader-kingship, .mission-loader-torpedo, .mission-loader-engine, .mission-loader-glint, .mission-card-expand, .mission-card-chevron, .mission-search-switch, .mission-search-switch::before, .mission-impact-active .mission-loader-impact-flash, .mission-impact-active .mission-loader-kingship-hull, .mission-impact-active .mission-loader-debris { animation: none !important; transition: none !important; } }
+  .mission-card { position: relative; display: block; width: 100%; min-width: 0; box-sizing: border-box; margin: 0; overflow: hidden; border: 1px solid rgba(105, 183, 208, .24); border-radius: 14px; background: linear-gradient(150deg, rgba(23, 46, 65, .96), rgba(9, 23, 37, .96)); box-shadow: 0 8px 24px rgba(0, 0, 0, .16); transition: border-color .2s ease, box-shadow .2s ease; }
+  .mission-card:not(.is-expanded):hover { border-color: rgba(82, 211, 235, .55); box-shadow: 0 12px 30px rgba(0, 0, 0, .23), 0 0 20px rgba(42, 173, 202, .08); }
+  .mission-card.is-expanded { grid-column: 1 / -1; z-index: 1; border-color: rgba(83, 203, 226, .42); }
+  .mission-card-head { display: block; width: 100%; box-sizing: border-box; padding: 14px 17px 15px; border: 0; color: inherit; background: rgba(3, 17, 29, .28); text-align: left; font: inherit; cursor: pointer; }
+  .mission-card-head:focus-visible { outline: 2px solid #55c7e3; outline-offset: -3px; }
+  .mission-card-heading { display: grid; grid-template-columns: 42px minmax(0,1fr) 22px; align-items: center; gap: 12px; }
+  .mission-card-heading-copy { min-width: 0; }
   .mission-mark { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(73, 212, 233, .34); border-radius: 12px; color: #57d7ec; background: rgba(30, 151, 174, .11); font-size: 21px; }
-  .mission-kicker { margin-bottom: 3px; color: #92cbd8; font-size: 12px; font-weight: 650; letter-spacing: .04em; }
-  .mission-title { margin: 0; color: #f2f8fa; font-size: 20px; line-height: 1.35; overflow-wrap: anywhere; }
-  .mission-title-source { margin-top: 3px; color: #97aeb8; font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; }
-  .mission-version { align-self: start; padding: 5px 8px; border: 1px solid rgba(125, 165, 183, .2); border-radius: 7px; color: #a8c5cf; font-size: 11px; white-space: nowrap; }
-  .mission-card-body { padding: 15px 19px 18px; }
-  .mission-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
-  .mission-tag { display: inline-flex; align-items: center; min-height: 25px; padding: 3px 9px; border: 1px solid rgba(106, 183, 204, .23); border-radius: 999px; color: #b8d4dc; background: rgba(27, 108, 130, .12); font-size: 12px; }
-  .mission-tag.good { border-color: rgba(91, 202, 146, .28); color: #9ce0ba; background: rgba(40, 138, 87, .12); }
-  .mission-tag.warn { border-color: rgba(246, 144, 102, .35); color: #ffc19f; background: rgba(162, 75, 43, .13); }
-  .mission-summary { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; margin-bottom: 11px; }
+  .mission-kicker { margin-bottom: 4px; color: #9ad8e5; font-size: 14px; font-weight: 700; letter-spacing: .025em; }
+  .mission-title { margin: 0; color: #f2f8fa; font-size: 21px; line-height: 1.34; overflow-wrap: anywhere; }
+  .mission-title-source { margin-top: 4px; color: #a8bec7; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+  .mission-card-chevron { color: #55d3e9; font-size: 22px; line-height: 1; transition: transform .32s ease; }
+  .mission-card.is-expanded .mission-card-chevron { transform: rotate(90deg); }
+  .mission-card-expand { display: grid; grid-template-rows: 0fr; visibility: hidden; opacity: 0; transition: grid-template-rows .42s cubic-bezier(.2,.75,.25,1), opacity .22s ease, visibility 0s linear .42s; }
+  .mission-card-expand-clip { min-height: 0; overflow: hidden; }
+  .mission-card.is-expanded .mission-card-expand { grid-template-rows: 1fr; visibility: visible; opacity: 1; transition: grid-template-rows .42s cubic-bezier(.2,.75,.25,1), opacity .22s ease, visibility 0s; }
+  .mission-card-body { padding: 12px 18px 14px; }
+  .mission-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 11px; }
+  .mission-tag { display: inline-flex; align-items: center; min-height: 31px; padding: 4px 12px; border: 1px solid rgba(106, 183, 204, .3); border-radius: 999px; color: #d0e8ef; background: rgba(27, 108, 130, .18); font-size: 14px; font-weight: 700; }
+  .mission-tag.category.tone-0 { border-color: rgba(80, 202, 232, .42); color: #93e8f6; background: rgba(25, 133, 161, .18); }
+  .mission-tag.category.tone-1 { border-color: rgba(176, 137, 244, .42); color: #d1b8ff; background: rgba(103, 70, 160, .2); }
+  .mission-tag.category.tone-2 { border-color: rgba(235, 174, 95, .42); color: #ffd29b; background: rgba(145, 93, 37, .2); }
+  .mission-tag.category.tone-3 { border-color: rgba(92, 211, 155, .4); color: #a0e7bf; background: rgba(37, 125, 83, .2); }
+  .mission-tag.category.tone-4 { border-color: rgba(239, 126, 150, .4); color: #ffb3c2; background: rgba(149, 54, 83, .2); }
+  .mission-tag.blueprint { border-color: rgba(244, 182, 91, .48); color: #ffe0a4; background: rgba(145, 93, 37, .24); }
+  .mission-tag.good { border-color: rgba(91, 202, 146, .42); color: #a7edc5; background: rgba(40, 138, 87, .19); }
+  .mission-tag.warn { border-color: rgba(246, 113, 102, .48); color: #ffaaa2; background: rgba(162, 54, 43, .2); }
+  .mission-tag.conflict { border-color: rgba(246, 185, 91, .52); color: #ffda9f; background: rgba(151, 99, 24, .2); }
+  .mission-tag.neutral { border-color: rgba(141, 167, 181, .3); color: #c0d0d7; background: rgba(100, 121, 137, .14); }
+  .mission-summary { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; margin: 0; }
   .mission-summary-item, .mission-fact, .mission-rep, .mission-standing { min-width: 0; padding: 9px 11px; border: 1px solid rgba(123, 166, 185, .11); border-radius: 9px; background: rgba(4, 15, 24, .30); }
-  .mission-label { display: block; margin-bottom: 3px; color: #92aeb9; font-size: 11px; }
-  .mission-value { display: block; color: #edf7fa; font-size: 14px; font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; }
-  .mission-details { margin-top: 12px; border: 1px solid rgba(105, 183, 208, .18); border-radius: 10px; background: rgba(3, 14, 24, .25); }
-  .mission-details > summary { padding: 11px 13px; color: #9fe1ed; font-size: 14px; font-weight: 700; cursor: pointer; }
-  .mission-details[open] > summary { border-bottom: 1px solid rgba(105, 183, 208, .15); }
+  .mission-label { display: block; margin-bottom: 4px; color: #a5c0ca; font-size: 13px; }
+  .mission-value { display: block; color: #edf7fa; font-size: 16px; font-weight: 750; line-height: 1.42; overflow-wrap: anywhere; }
+  .mission-details { margin-top: 10px; border: 1px solid rgba(105, 183, 208, .22); border-radius: 10px; background: rgba(3, 14, 24, .25); }
   .mission-details-inner { padding: 14px; }
   .mission-section { margin: 0 0 15px; }
   .mission-section:last-child { margin-bottom: 0; }
-  .mission-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 8px; color: #eff8fb; font-size: 16px; }
+  .mission-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 9px; color: #eff8fb; font-size: 17px; }
   .mission-section-heading::before { content: ''; width: 3px; height: 16px; margin-right: -4px; border-radius: 4px; background: #4dd1e8; }
   .mission-section-heading span { margin-right: auto; }
-  .mission-description { min-height: 36px; padding: 12px 13px; border: 1px solid rgba(109, 171, 193, .14); border-radius: 9px; color: #d5e3e8; background: rgba(3, 13, 21, .35); font-size: 14px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .mission-description { min-height: 36px; padding: 13px 14px; border: 1px solid rgba(109, 171, 193, .14); border-radius: 9px; color: #d5e3e8; background: rgba(3, 13, 21, .35); font-size: 16px; line-height: 1.72; white-space: pre-wrap; overflow-wrap: anywhere; }
   .mission-original-button { flex: 0 0 auto; padding: 6px 10px; font-size: 12px; }
   .mission-original-button:disabled { opacity: .5; cursor: default; }
   .mission-translation-retry { margin-left: 8px; padding: 3px 8px; border: 1px solid rgba(83, 201, 224, .4); border-radius: 6px; color: #93e7f3; background: rgba(31, 119, 145, .16); font: inherit; cursor: pointer; }
@@ -184,16 +294,23 @@ const MISSION_STYLES = `
   .mission-location-list { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0; }
   .mission-location-term { display: inline; }
   .mission-facts, .mission-reps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; }
+  .mission-hauling-order-list { display: grid; gap: 8px; }
+  .mission-hauling-order { min-width: 0; padding: 10px; border: 1px solid rgba(123, 166, 185, .14); border-radius: 9px; background: rgba(4, 15, 24, .24); }
+  .mission-hauling-order-heading { margin: 0 0 7px; color: #9fe1ed; font-size: 15px; }
+  .mission-hauling-matches { margin-top: 8px; color: #9fc7d1; font-size: 14px; }
+  .mission-hauling-matches > summary { cursor: pointer; }
+  .mission-hauling-match-list { display: flex; flex-wrap: wrap; gap: 6px; max-height: 190px; margin-top: 8px; overflow: auto; }
+  .mission-hauling-match { padding: 3px 8px; border: 1px solid rgba(105, 183, 208, .17); border-radius: 999px; color: #c8dfe5; background: rgba(15, 40, 55, .5); }
   .mission-fact { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-  .mission-fact .mission-label { flex: 0 0 auto; margin: 0; font-size: 12px; }
-  .mission-fact .mission-value { text-align: right; font-size: 13px; }
-  .mission-rep { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; color: #abc1ca; font-size: 13px; }
+  .mission-fact .mission-label { flex: 0 0 auto; margin: 0; font-size: 14px; }
+  .mission-fact .mission-value { text-align: right; font-size: 15px; }
+  .mission-rep { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; color: #abc1ca; font-size: 15px; }
   .mission-rep strong { color: #edf7fa; white-space: nowrap; }
   .mission-standings { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 6px; }
-  .mission-standing-name { display: block; margin-bottom: 3px; color: #a9c0c9; font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
-  .mission-standing-value { display: block; color: #edf7fa; font-size: 13px; font-weight: 700; }
-  .mission-data-note { margin: 8px 0 0; color: #ffd08d; font-size: 12px; line-height: 1.6; }
-  .mission-card-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; padding: 11px 19px; border-top: 1px solid rgba(105, 183, 208, .15); color: #839da7; font-size: 11px; }
+  .mission-standing-name { display: block; margin-bottom: 4px; color: #b5cbd3; font-size: 14px; line-height: 1.42; overflow-wrap: anywhere; }
+  .mission-standing-value { display: block; color: #edf7fa; font-size: 15px; font-weight: 750; }
+  .mission-data-note { margin: 8px 0 0; color: #ffd08d; font-size: 14px; line-height: 1.6; }
+  .mission-card-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; padding: 10px 18px; border-top: 1px solid rgba(105, 183, 208, .15); color: #91aab4; font-size: 13px; }
   .mission-card-foot a, .mission-credit a { color: #69d8e9; text-decoration: none; }
   .mission-card-foot a:hover, .mission-credit a:hover { text-decoration: underline; }
   .mission-pages { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 7px; margin: 15px 0 4px; }
@@ -204,7 +321,10 @@ const MISSION_STYLES = `
   @media (max-width: 760px) {
     .mission-modal { width: 96vw !important; max-height: 94vh !important; padding: 14px !important; }
     .mission-search { grid-template-columns: minmax(0,1fr) auto; }
+    .mission-search-entry input[type="search"] { padding-right: 120px; }
     .mission-search .mission-action.secondary { grid-column: 1 / -1; }
+    .mission-results { grid-template-columns: minmax(0,1fr); gap: 12px; }
+    .mission-reward-filters { grid-template-columns: minmax(0,1fr); }
     .mission-filter-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .mission-loader { min-height: 236px; }
     .mission-loader-planet { top: -29%; left: 44%; width: 250px; }
@@ -214,9 +334,9 @@ const MISSION_STYLES = `
     .mission-loader-readout { top: 15px; right: 16px; left: auto; text-align: right; }
     .mission-summary { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .mission-standings { grid-template-columns: repeat(2,minmax(0,1fr)); }
-    .mission-card-head { grid-template-columns: 36px minmax(0,1fr); gap: 10px; padding: 13px; }
+    .mission-card-head { padding: 13px; }
+    .mission-card-heading { grid-template-columns: 36px minmax(0,1fr) 20px; gap: 10px; }
     .mission-mark { width: 36px; height: 36px; }
-    .mission-version { grid-column: 2; justify-self: start; margin-top: -3px; }
     .mission-card-body { padding: 12px 13px 15px; }
     .mission-details-inner { padding: 11px; }
   }
@@ -232,7 +352,6 @@ const MISSION_STYLES = `
   }
   @media (max-width: 480px) {
     .mission-facts, .mission-reps { grid-template-columns: minmax(0,1fr); }
-    .mission-filter-grid { grid-template-columns: minmax(0,1fr); }
     .mission-loader { min-height: 218px; }
     .mission-loader-planet { top: -42%; left: 46%; width: 190px; }
     .mission-loader-orbit { top: 5%; right: -15%; width: 78%; height: 70%; }
@@ -249,6 +368,8 @@ const MISSION_STYLES = `
     .mission-fact { align-items: flex-start; flex-direction: column; gap: 4px; }
     .mission-fact .mission-value { text-align: left; }
     .mission-section-heading { align-items: flex-start; flex-wrap: wrap; }
+    .mission-title { font-size: 21px; }
+    .mission-category-chip { min-height: 42px; padding: 8px 11px; }
   }
 `;
 
@@ -705,24 +826,135 @@ function factGrid(entries) {
   return grid;
 }
 
-function formatStanding(value, fallbackName, glossary) {
-  const standing = value && typeof value === 'object' ? value : {};
-  const rawName = asText(standing.name || fallbackName, NO_DATA);
-  const name = /PLACEHOLDER/i.test(rawName)
-    ? NO_DATA
-    : glossary?.english ? exactGlossaryTerm(rawName, glossary.english) || rawName : rawName;
-  const points = Number.isFinite(standing.min_reputation) ? formatNumber(standing.min_reputation) : NO_DATA;
-  if (name === NO_DATA && points === NO_DATA) return NO_DATA;
-  return `${name}（${points}）`;
+function localizedMissionTerm(value, glossaryTrie) {
+  const source = asText(value).trim();
+  if (!source) return source;
+  const fixed = MISSION_DETAIL_TERM_TRANSLATIONS.get(source.toLocaleLowerCase('en-US'));
+  if (fixed) return fixed;
+  return exactGlossaryTerm(source, glossaryTrie) || source;
 }
 
-function cooldownFacts(cooldown) {
+function formatStanding(value, fallbackName, glossary) {
+  const standing = value && typeof value === 'object' ? value : {};
+  const rawName = asText(typeof value === 'string' ? value : standing.name || standing.display_name || fallbackName, NO_DATA);
+  const name = /PLACEHOLDER/i.test(rawName)
+    ? NO_DATA
+    : localizedMissionTerm(rawName, glossary?.english);
+  const points = Number.isFinite(standing.min_reputation) ? formatNumber(standing.min_reputation) : NO_DATA;
+  if (name === NO_DATA && points === NO_DATA) return NO_DATA;
+  return points === NO_DATA ? name : `${name}（${points} 点）`;
+}
+
+function localizedCooldownLabel(value, glossaryTrie) {
+  const source = asText(value).trim();
+  if (!source) return NO_DATA;
+  if (/^(?:none|n\/a|not applicable)$/i.test(source)) return '无冷却';
+  const known = localizedMissionTerm(source, glossaryTrie);
+  if (known !== source) return known;
+  const duration = source.match(/^(?:(?:personal|mission|player)\s+)?cooldown\s*(?:of|:)?\s*(\d+(?:\.\d+)?)\s*(seconds?|minutes?|hours?|days?)$/i)
+    || source.match(/^(\d+(?:\.\d+)?)\s*(seconds?|minutes?|hours?|days?)\s*cooldown$/i);
+  if (duration) {
+    const units = { second: '秒', minute: '分钟', hour: '小时', day: '天' };
+    const unit = duration[2].toLowerCase().replace(/s$/, '');
+    return `${duration[1]}${units[unit] || duration[2]}冷却`;
+  }
+  const recurrence = source.match(/^(?:once\s+)?(?:every|per)\s+(\d+(?:\.\d+)?)\s*(seconds?|minutes?|hours?|days?)$/i);
+  if (recurrence) {
+    const units = { second: '秒', minute: '分钟', hour: '小时', day: '天' };
+    const unit = recurrence[2].toLowerCase().replace(/s$/, '');
+    return `每${recurrence[1]}${units[unit] || recurrence[2]}一次`;
+  }
+  return source;
+}
+
+function cooldownFacts(cooldown, glossaryTrie) {
   const value = cooldown && typeof cooldown === 'object' ? cooldown : {};
   return [
-    ['冷却说明', asText(value.label, NO_DATA)],
+    ['冷却说明', localizedCooldownLabel(typeof cooldown === 'string'
+      ? cooldown : value.label || value.description || value.type || value.name, glossaryTrie)],
     ['正常接取后个人冷却', Number.isFinite(value.personal_seconds) ? `${value.personal_seconds} 秒` : NO_DATA],
     ['放弃任务后冷却', Number.isFinite(value.abandoned_seconds) ? `${value.abandoned_seconds} 秒` : NO_DATA],
   ];
+}
+
+function haulingOrderTitle(order, glossaryTrie) {
+  const source = asText(order.display_name || order.name || order.title || order.label || order.summary || order.description || order.text || order.value).trim();
+  if (!source) return '';
+  const matching = source.match(/^items\s+matching\s+(.+?)\s*\((?:tag\s*match)\)$/i)
+    || source.match(/^items\s+matching\s+(.+)$/i);
+  if (matching) return `匹配货物：${matching[1].trim()}（标签匹配）`;
+  return localizedMissionTerm(source, glossaryTrie);
+}
+
+function haulingQuantity(order) {
+  const number = (value) => value !== null && value !== undefined && value !== '' && Number.isFinite(Number(value))
+    ? Number(value) : null;
+  const range = (minValue, maxValue, unit) => {
+    const min = number(minValue);
+    const max = number(maxValue);
+    if (min === null && max === null) return '';
+    if (min !== null && max !== null && min !== max && max > 0) return `${formatNumber(min)}–${formatNumber(max)} ${unit}`;
+    if (min !== null && min > 0) return min === max ? `${formatNumber(min)} ${unit}` : `至少 ${formatNumber(min)} ${unit}`;
+    if (max !== null && max > 0) return `至多 ${formatNumber(max)} ${unit}`;
+    return '';
+  };
+  return range(order.min_scu, order.max_scu, 'SCU')
+    || range(order.min_amount, order.max_amount, '件')
+    || asText(order.quantity || order.amount);
+}
+
+function addHaulingOrdersSection(parent, mission, glossaryTrie) {
+  const rawOrders = mission.hauling_orders;
+  const raw = Array.isArray(rawOrders) && !rawOrders.length
+    ? mission.hauling_summary : (rawOrders || mission.hauling_summary);
+  const orders = Array.isArray(raw) ? raw : raw && typeof raw === 'object' ? [raw] : [];
+  const list = node('div', 'mission-hauling-order-list');
+  if (!orders.length) {
+    appendFact(list, '数据', typeof raw === 'string' ? haulingOrderTitle({ summary: raw }, glossaryTrie) || NO_DATA : NO_DATA);
+    parent.append(section('货运订单摘要', list));
+    return;
+  }
+
+  orders.forEach((rawOrder, index) => {
+    const order = rawOrder && typeof rawOrder === 'object' && !Array.isArray(rawOrder)
+      ? rawOrder : { name: asText(rawOrder) };
+    const entries = [];
+    const kind = localizedMissionTerm(order.kind || order.type, glossaryTrie);
+    const title = haulingOrderTitle(order, glossaryTrie);
+    const quantity = haulingQuantity(order);
+    if (kind && kind !== NO_DATA) entries.push(['订单类型', kind]);
+    if (title) entries.push(['货物 / 匹配规则', title]);
+    else if (kind === '标签匹配') entries.push(['货物 / 匹配规则', '按标签匹配货物']);
+    if (quantity) entries.push(['数量 / 货运量', quantity]);
+    const containerSize = order.max_container_size ?? order.container_size ?? order.maxContainerSize;
+    if (containerSize !== null && containerSize !== undefined && containerSize !== ''
+        && (!Number.isFinite(Number(containerSize)) || Number(containerSize) > 0)) {
+      entries.push(['货箱尺寸', asText(containerSize)]);
+    }
+    const tagValues = order.tags || order.required_tags || order.matching_tags || order.tag;
+    const tags = Array.isArray(tagValues) ? tagValues : tagValues ? [tagValues] : [];
+    if (tags.length) entries.push(['匹配标签', tags.map((tag) => localizedMissionTerm(tag, glossaryTrie)).filter(Boolean).join('、')]);
+    if (!entries.length) entries.push(['订单内容', localizedMissionTerm(asText(order.description || order.text), glossaryTrie) || NO_DATA]);
+
+    const orderBlock = node('div', 'mission-hauling-order');
+    orderBlock.append(node('h5', 'mission-hauling-order-heading', `订单 ${index + 1}`), factGrid(entries));
+    const itemValues = order.items || order.matching_items || order.matched_items || order.item_candidates
+      || order.candidates || order.possible_items || order.cargo_items;
+    const items = Array.isArray(itemValues) ? itemValues : [];
+    if (items.length) {
+      const disclosure = node('details', 'mission-hauling-matches');
+      disclosure.append(node('summary', '', `可匹配物品（${items.length}）`));
+      const itemList = node('div', 'mission-hauling-match-list');
+      for (const item of items) {
+        const name = localizedMissionTerm(item, glossaryTrie);
+        if (name) itemList.append(node('span', 'mission-hauling-match', name));
+      }
+      disclosure.append(itemList);
+      orderBlock.append(disclosure);
+    }
+    list.append(orderBlock);
+  });
+  parent.append(section('货运订单摘要', list));
 }
 
 function getLocations(mission) {
@@ -762,11 +994,6 @@ function hasLegalityConflict(mission) {
   const label = asText(mission.legality_label).toLowerCase();
   return (label.includes('illegal') && mission.illegal === false)
     || ((label === 'legal' || label.includes('lawful')) && mission.illegal === true);
-}
-
-function addTag(parent, label, kind = '') {
-  if (!label) return;
-  parent.append(node('span', `mission-tag${kind ? ` ${kind}` : ''}`, label));
 }
 
 function addValue(parent, label, value) {
@@ -870,46 +1097,49 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
   };
   card._missionState = state;
 
-  const head = node('header', 'mission-card-head');
-  head.append(node('div', 'mission-mark', '✦'));
-  const titleBox = node('div');
-  const kickerText = [asText(mission.reward_scope), asText(mission.mission_giver)].filter(Boolean).join(' · ')
-    || NO_DATA;
+  const head = node('button', 'mission-card-head');
+  head.type = 'button';
+  head.setAttribute('aria-expanded', 'false');
+  const tags = node('div', 'mission-tags');
+  const rawCategory = missionCategory(mission);
+  const categoryLabel = missionCategoryLabel(rawCategory, glossary) || NO_DATA;
+  const categoryTag = node('span', `mission-tag category ${categoryTone(rawCategory)}`, categoryLabel);
+  categoryTag.title = rawCategory ? `任务分类：${rawCategory}` : 'API 未提供任务分类';
+  tags.append(categoryTag);
+  const legality = missionLegality(mission);
+  const legalityTag = node('span', `mission-tag ${legality.kind}`, legality.label);
+  legalityTag.title = legality.title;
+  tags.append(legalityTag);
+  if (missionHasBlueprint(mission)) {
+    tags.append(node('span', 'mission-tag blueprint', '蓝图'));
+  }
+  head.append(tags);
+  const heading = node('div', 'mission-card-heading');
+  heading.append(node('div', 'mission-mark', '✦'));
+  const titleBox = node('div', 'mission-card-heading-copy');
+  const kickerText = `任务发布者 · ${exactGlossaryTerm(mission.mission_giver, glossary.english) || NO_DATA}`;
   const title = node('h3', 'mission-title', state.translatedTitle || state.sourceTitle);
   const titleSource = node('div', 'mission-title-source', `API 原文：${state.sourceTitle}`);
   titleBox.append(node('div', 'mission-kicker', kickerText), title, titleSource);
-  head.append(titleBox);
+  heading.append(titleBox, node('span', 'mission-card-chevron', '›'));
+  head.append(heading);
   const version = asText(mission.version || mission.game_version);
-  head.append(node('span', 'mission-version', version || NO_DATA));
-  card.append(head);
 
+  const expand = node('div', 'mission-card-expand');
+  expand.id = `mission-details-${String(mission.uuid || Math.random().toString(36).slice(2)).replace(/[^a-zA-Z0-9_-]/g, '-')}`;
+  head.setAttribute('aria-controls', expand.id);
+  expand.setAttribute('aria-hidden', 'true');
+  expand.inert = true;
+  const expandClip = node('div', 'mission-card-expand-clip');
   const body = node('div', 'mission-card-body');
-  const tags = node('div', 'mission-tags');
-  const typeTag = exactGlossaryTerm(asText(mission.reward_scope), glossary.english);
-  addTag(tags, typeTag || NO_DATA);
-  const legalityLabel = asText(mission.legality_label, NO_DATA);
-  const legalityTag = node('span', `mission-tag${/illegal/i.test(legalityLabel) ? ' warn' : ''}`);
-  legalityTag.append(node('span', '', 'API 标记：'),
-    node('span', 'mission-tag-value', exactGlossaryTerm(legalityLabel, glossary.english)));
-  tags.append(legalityTag);
-  if (mission.released === true) addTag(tags, '已发布', 'good');
-  else if (mission.released === false) addTag(tags, '未发布', 'warn');
-  else addTag(tags, `发布状态：${NO_DATA}`);
-  if (mission.once_only === true) addTag(tags, '一次性');
-  if (mission.shareable === true) addTag(tags, '可分享');
-  if (mission.has_combat === true) addTag(tags, '含战斗', 'warn');
-  body.append(tags);
 
   const summary = node('div', 'mission-summary');
   addValue(summary, '奖励金额', rewardText(mission));
-  addValue(summary, '任务发布者', exactGlossaryTerm(mission.mission_giver, glossary.english) || NO_DATA);
   addValue(summary, '星系 / 地点', createLocationValue(mission, glossary, state));
   addValue(summary, '最高玩家数', Number.isFinite(mission.max_players_per_instance) ? `${mission.max_players_per_instance} 人` : NO_DATA);
   body.append(summary);
 
-  const details = node('details', 'mission-details');
-  const detailsSummary = node('summary', '', '展开任务说明、接取条件与完整数据');
-  details.append(detailsSummary);
+  const details = node('div', 'mission-details');
   const detailsContent = node('div', 'mission-details-inner');
   const descriptionSection = node('section', 'mission-section');
   const descriptionHeading = node('h4', 'mission-section-heading');
@@ -932,6 +1162,8 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
   detailsContent.append(descriptionSection);
 
   const conditions = [
+    ['游戏版本', version || NO_DATA],
+    ['分类原文', rawCategory || NO_DATA],
     ['任务发布者', exactGlossaryTerm(mission.mission_giver, glossary.english)],
     ['关联阵营', exactGlossaryTerm(mission.faction?.name, glossary.english)],
     ['阵营总部', exactGlossaryTerm(mission.faction?.headquarters, glossary.english)],
@@ -941,12 +1173,21 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
     ['最高声望', formatStanding(mission.max_standing, mission.max_standing_name, glossary)],
     ['声望前置条件', asText(mission.reputation_prerequisite)],
     ['前置任务', typeof mission.has_prerequisites === 'boolean' ? booleanText(mission.has_prerequisites) : null],
-    ['一次性任务', typeof mission.once_only === 'boolean' ? booleanText(mission.once_only) : null],
     ['犯罪等级要求', Number.isFinite(mission.min_crime_stat) || Number.isFinite(mission.max_crime_stat)
       ? `${Number.isFinite(mission.min_crime_stat) ? mission.min_crime_stat : NO_DATA} – ${Number.isFinite(mission.max_crime_stat) ? mission.max_crime_stat : NO_DATA}` : NO_DATA],
-    ['分享任务', typeof mission.shareable === 'boolean' ? booleanText(mission.shareable) : null],
   ];
   detailsContent.append(section('接取条件与地点', factGrid(conditions)));
+
+  const propertyEntries = [
+    ['发布状态', typeof mission.released === 'boolean' ? (mission.released ? '已发布' : '未发布') : null],
+    ['一次性任务', typeof mission.once_only === 'boolean' ? booleanText(mission.once_only) : null],
+    ['可分享', typeof mission.shareable === 'boolean' ? booleanText(mission.shareable) : null],
+    ['包含战斗', typeof mission.has_combat === 'boolean' ? booleanText(mission.has_combat) : null],
+    ['包含防守目标', typeof mission.has_defend_objective === 'boolean' ? booleanText(mission.has_defend_objective) : null],
+    ['合法性原始标记', asText(mission.legality_label, NO_DATA)],
+    ['illegal 原始字段', typeof mission.illegal === 'boolean' ? booleanText(mission.illegal) : NO_DATA],
+  ];
+  detailsContent.append(section('任务属性', factGrid(propertyEntries)));
 
   const gain = Array.isArray(mission.reputation_gained) ? mission.reputation_gained : [];
   const lost = Array.isArray(mission.reputation_lost) ? mission.reputation_lost : [];
@@ -959,13 +1200,13 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
       const row = node('div', 'mission-rep');
       const label = node('span', 'mission-rep-label');
       label.append(document.createTextNode(`${entry.direction} · `),
-        node('span', '', exactGlossaryTerm(entry.faction, glossary.english) || NO_DATA),
+        node('span', '', localizedMissionTerm(entry.faction, glossary.english) || NO_DATA),
         document.createTextNode(' · '),
-        node('span', '', exactGlossaryTerm(entry.scope, glossary.english) || asText(entry.scope, NO_DATA)));
+        node('span', '', localizedMissionTerm(entry.scope || entry.reputation_scope || entry.type, glossary.english) || NO_DATA));
       row.append(label);
       const amount = Number(entry.amount);
       row.append(node('strong', '', entry.amount !== null && entry.amount !== undefined && entry.amount !== '' && Number.isFinite(amount)
-        ? `${amount > 0 && entry.direction === '获得' ? '+' : ''}${formatNumber(amount)}` : NO_DATA));
+        ? `${amount > 0 && entry.direction === '获得' ? '+' : ''}${formatNumber(amount)} 点` : NO_DATA));
       repList.append(row);
     }
     detailsContent.append(section('声望变化', repList));
@@ -976,7 +1217,7 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
     const standingGrid = node('div', 'mission-standings');
     for (const standing of Array.isArray(standings) ? standings : []) {
       const item = node('div', 'mission-standing');
-      item.append(node('span', 'mission-standing-name', exactGlossaryTerm(standing.display_name || standing.name, glossary.english) || NO_DATA));
+      item.append(node('span', 'mission-standing-name', localizedMissionTerm(standing.display_name || standing.name, glossary.english) || NO_DATA));
       item.append(node('strong', 'mission-standing-value', Number.isFinite(standing.min_reputation) ? formatNumber(standing.min_reputation) : NO_DATA));
       standingGrid.append(item);
     }
@@ -985,7 +1226,7 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
       missing.append(node('span', 'mission-standing-name', NO_DATA), node('strong', 'mission-standing-value', NO_DATA));
       standingGrid.append(missing);
     }
-    body.append(section('阵营声望等级', standingGrid));
+    detailsContent.append(section('阵营声望等级', standingGrid));
   }
 
   const limitationEntries = [
@@ -995,32 +1236,28 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
     ['变为罪犯后任务失败', typeof mission.fail_if_became_criminal === 'boolean' ? booleanText(mission.fail_if_became_criminal) : null],
     ['监狱中可接取', typeof mission.available_in_prison === 'boolean' ? booleanText(mission.available_in_prison) : null],
     ['最多并行实例', Number.isFinite(mission.max_instances_per_player) ? (mission.max_instances_per_player < 0 ? '不设上限' : `${mission.max_instances_per_player}`) : null],
-    ['任务包含战斗', typeof mission.has_combat === 'boolean' ? booleanText(mission.has_combat) : null],
-    ['包含防守目标', typeof mission.has_defend_objective === 'boolean' ? booleanText(mission.has_defend_objective) : null],
-    ['犯罪等级下限', Number.isFinite(mission.min_crime_stat) ? mission.min_crime_stat : null],
-    ['犯罪等级上限', Number.isFinite(mission.max_crime_stat) ? mission.max_crime_stat : null],
-    ...cooldownFacts(mission.cooldown),
+    ...cooldownFacts(mission.cooldown, glossary.english),
   ];
   const limitationGrid = factGrid(limitationEntries);
   const limitationSection = section('任务限制与周期数据', limitationGrid);
   if (hasLegalityConflict(mission)) {
     limitationSection.append(node('p', 'mission-data-note', '注意：API 的 legality_label 与 illegal 字段不一致；本卡分别照录，不据此推导其他结论。'));
   }
-  if (limitationGrid.childElementCount || limitationSection.querySelector('.mission-data-note')) {
-    body.insertBefore(limitationSection, summary.nextSibling);
-  }
+  detailsContent.append(limitationSection);
 
   addListSection(detailsContent, '任务奖励物品', mission.reward_items, glossary.english);
   addListSection(detailsContent, '相关蓝图', mission.blueprints, glossary.english);
-  addListSection(detailsContent, '货运订单摘要', mission.hauling_orders || mission.hauling_summary, glossary.english);
+  addHaulingOrdersSection(detailsContent, mission, glossary.english);
 
   details.append(detailsContent);
   body.append(details);
-  card.append(body);
 
   const footer = node('footer', 'mission-card-foot');
   addLinks(footer, mission);
-  card.append(footer);
+  body.append(footer);
+  expandClip.append(body);
+  expand.append(expandClip);
+  card.append(head, expand);
 
   originalButton.addEventListener('click', () => {
     if (!state.translatedDescription) return;
@@ -1107,12 +1344,12 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
     retryTranslationButton.disabled = true;
     state.descriptionPromise = translateDescription(true);
   });
-  details.addEventListener('toggle', () => {
-    if (!details.open || state.descriptionPromise || state.translatedDescription || !state.hasSourceDescription) return;
+  const translateOnExpand = () => {
+    if (state.descriptionPromise || state.translatedDescription || !state.hasSourceDescription) return;
     state.descriptionPromise = translateDescription(false);
-  });
+  };
 
-  return { card, state, title, titleSource, originalButton };
+  return { card, head, expand, translateOnExpand, state, title, titleSource, originalButton };
 }
 
 function openLocalMissionCache() {
@@ -1700,14 +1937,66 @@ function missionCategoryLabel(category, glossary) {
   return MISSION_CATEGORY_LABELS.get(key) || exactGlossaryTerm(category, glossary?.english) || category;
 }
 
-function missionHasBlueprint(mission) {
-  return collectSearchText(mission.blueprints).length > 0;
+function missionGiverMatches(mission, filter) {
+  const searchText = [mission.mission_giver, mission.faction?.name, mission.faction?.code]
+    .map((value) => asText(value).toLocaleLowerCase('en-US'))
+    .filter(Boolean)
+    .join(' ');
+  return searchText.includes(filter.match);
 }
 
-function missionHasReward(mission) {
-  const amount = Number(mission.reward_min) > 0 || Number(mission.reward_max) > 0;
-  const items = Array.isArray(mission.reward_items) ? mission.reward_items.length > 0 : Boolean(mission.reward_items);
-  return amount || items;
+function missionHasBlueprint(mission) {
+  return collectSearchText(mission.blueprints).some((value) => value.trim());
+}
+
+function missionAuecReward(mission) {
+  const currency = asText(mission.reward_currency).trim().toLocaleLowerCase('en-US');
+  if (currency !== 'uec' && currency !== 'auec') return null;
+  const amount = Number(mission.reward_min);
+  return Number.isFinite(amount) && amount > 0 ? amount : null;
+}
+
+function missionReputationReward(mission) {
+  const values = (Array.isArray(mission.reputation_gained) ? mission.reputation_gained : [])
+    .map((entry) => entry?.amount)
+    .filter((amount) => amount !== null && amount !== undefined && amount !== '')
+    .map(Number)
+    .filter((amount) => Number.isFinite(amount) && amount > 0);
+  return values.length ? Math.max(...values) : null;
+}
+
+function missionMatchesCategorySelection(mission, selection) {
+  if (!selection) return true;
+  if (selection === 'has:blueprint') return missionHasBlueprint(mission);
+  if (selection.startsWith('giver:')) {
+    const filter = MISSION_GIVER_FILTERS.find((item) => item.key === selection);
+    return filter ? missionGiverMatches(mission, filter) : false;
+  }
+  const expected = selection.startsWith('scope:') ? selection.slice('scope:'.length) : selection;
+  return missionCategory(mission).toLocaleLowerCase('en-US') === expected.toLocaleLowerCase('en-US');
+}
+
+function missionLegality(mission) {
+  if (hasLegalityConflict(mission)) {
+    return { label: '合法性冲突', kind: 'conflict', title: 'API 的 illegal 与 legality_label 字段不一致，暂不推断合法性。' };
+  }
+  if (typeof mission.illegal === 'boolean') {
+    return mission.illegal
+      ? { label: '非法', kind: 'warn', title: '根据 API 的 illegal 字段显示。' }
+      : { label: '合法', kind: 'good', title: '根据 API 的 illegal 字段显示。' };
+  }
+  const label = asText(mission.legality_label).toLocaleLowerCase('en-US');
+  if (/illegal|unlawful|criminal/.test(label)) return { label: '非法', kind: 'warn', title: '根据 API 的 legality_label 字段显示。' };
+  if (/^legal$|lawful/.test(label)) return { label: '合法', kind: 'good', title: '根据 API 的 legality_label 字段显示。' };
+  return { label: NO_DATA, kind: 'neutral', title: 'API 未提供可确认的合法性数据。' };
+}
+
+function categoryTone(category) {
+  let hash = 0;
+  for (const character of String(category || '').toLocaleLowerCase('en-US')) {
+    hash = (hash * 31 + character.charCodeAt(0)) | 0;
+  }
+  return `tone-${Math.abs(hash) % 5}`;
 }
 
 function searchableField(values, englishTrie) {
@@ -1727,7 +2016,6 @@ function getMissionSearchIndex(mission, glossary, pretranslation) {
     || String(mission.description_html || '').replace(/<[^>]*>/g, ' ').replace(/&(?:nbsp|amp|lt|gt|quot|#39);/gi, ' ');
   const glossaryTitle = exactGlossaryTerm(mission.title, glossary?.english);
   const translatedLocations = locations.map((entry) => exactLocationTerm(entry.name, glossary, entry.isSystem));
-  const blueprintTerms = collectSearchText(mission.blueprints);
   const rewardTerms = [...collectSearchText(mission.reward_items), asText(mission.reward_currency),
     Number.isFinite(Number(mission.reward_min)) ? String(mission.reward_min) : '',
     Number.isFinite(Number(mission.reward_max)) ? String(mission.reward_max) : ''];
@@ -1742,31 +2030,31 @@ function getMissionSearchIndex(mission, glossary, pretranslation) {
       searchableField(rewardTerms, glossary?.english),
       searchableField([mission.reward_scope, mission.legality_label, mission.hauling_orders, mission.hauling_summary], glossary?.english),
     ].filter(Boolean),
-    blueprints: searchableField(blueprintTerms, glossary?.english),
-    reward: searchableField(rewardTerms, glossary?.english),
   };
   missionFilterCache.set(mission, { translationKey, searchData });
   return searchData;
 }
 
 function matchesMissionFilters(mission, filters, glossary, missionTranslations) {
-  const category = missionCategory(mission);
-  if (filters.category && category.toLocaleLowerCase('en-US') !== filters.category.toLocaleLowerCase('en-US')) return false;
+  if (!missionMatchesCategorySelection(mission, filters.category)) return false;
   if (filters.onlyBlueprint && !missionHasBlueprint(mission)) return false;
-  if (filters.onlyReward && !missionHasReward(mission)) return false;
+  if (filters.minAuec > 0) {
+    const reward = missionAuecReward(mission);
+    if (reward === null || reward < filters.minAuec) return false;
+  }
+  if (filters.minReputation > 0) {
+    const reward = missionReputationReward(mission);
+    if (reward === null || reward < filters.minReputation) return false;
+  }
   const searchData = getMissionSearchIndex(mission, glossary, missionTranslations?.[mission.uuid]);
   const queryTerms = [filters.query, filters.queryOriginal].filter(Boolean);
-  const blueprintTerms = [filters.blueprint, filters.blueprintOriginal].filter(Boolean);
-  const rewardTerms = [filters.reward, filters.rewardOriginal].filter(Boolean);
   if (queryTerms.length && !queryTerms.some((term) => searchData.queryFields.some((field) => fuzzyTextMatch(term, field)))) return false;
-  if (blueprintTerms.length && !blueprintTerms.some((term) => fuzzyTextMatch(term, searchData.blueprints))) return false;
-  if (rewardTerms.length && !rewardTerms.some((term) => fuzzyTextMatch(term, searchData.reward))) return false;
   return true;
 }
 
 function hasMissionFilters(filters) {
-  return Boolean(filters.query || filters.queryOriginal || filters.blueprint || filters.blueprintOriginal
-    || filters.reward || filters.rewardOriginal || filters.category || filters.onlyBlueprint || filters.onlyReward);
+  return Boolean(filters.query || filters.queryOriginal || filters.category || filters.onlyBlueprint
+    || filters.minAuec > 0 || filters.minReputation > 0);
 }
 
 function loadCachedPayload(cache, page, filters) {
@@ -1843,30 +2131,38 @@ export async function openMissionTool(container) {
   container.innerHTML = `
     <section class="mission-tool" aria-label="任务查询">
       <form id="mission-search-form" class="mission-search" role="search">
-        <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明等" aria-label="任务搜索">
-        <button class="mission-action" type="submit">搜索任务</button>
+        <div class="mission-search-entry">
+          <input type="search" name="q" maxlength="80" autocomplete="off" placeholder="模糊搜索任务名、发布者、地点、说明、蓝图和奖励" aria-label="任务搜索">
+          <label class="mission-search-mode" title="只显示关联蓝图的任务">
+            <span class="mission-search-mode-label">仅含蓝图</span>
+            <input type="checkbox" name="onlyBlueprint" aria-label="只显示带蓝图的任务">
+            <span class="mission-search-switch" aria-hidden="true"></span>
+          </label>
+        </div>
+        <button class="mission-action" type="submit">搜索</button>
         <button class="mission-action secondary" type="button" data-action="clear">清除条件</button>
       </form>
-      <details class="mission-filter-panel">
-        <summary>高级筛选 · 分类、蓝图与奖励</summary>
+      <section class="mission-filter-panel" aria-label="任务筛选">
+        <h3 class="mission-filter-title">任务分类筛选</h3>
         <div class="mission-filter-grid">
-          <label class="mission-filter-field">任务分类
-            <select name="category" form="mission-search-form" disabled><option value="">打开后读取分类…</option></select>
-          </label>
-          <label class="mission-filter-field">蓝图名称搜索
-            <input type="search" name="blueprint" form="mission-search-form" maxlength="80" autocomplete="off" placeholder="输入蓝图名称">
-          </label>
-          <label class="mission-filter-field">奖励搜索
-            <input type="search" name="reward" form="mission-search-form" maxlength="80" autocomplete="off" placeholder="物品、aUEC 或奖励内容">
-          </label>
-          <div class="mission-filter-field"><span>筛选范围</span>
-            <label class="mission-filter-toggle"><input type="checkbox" name="onlyBlueprint" form="mission-search-form"> 仅含蓝图任务</label>
-            <label class="mission-filter-toggle"><input type="checkbox" name="onlyReward" form="mission-search-form"> 仅含奖励数据</label>
+          <div class="mission-category-browser" aria-label="任务分类筛选">
+            <div class="mission-category-options" data-category-group="all" role="group" aria-label="按任务类型、发布者或蓝图筛选"></div>
+            <select class="mission-native-select" name="category" form="mission-search-form" aria-label="任务分类"><option value="">全部任务</option></select>
           </div>
         </div>
-        <div class="mission-filter-loading" aria-live="polite"></div>
-        <p class="mission-filter-note">分类按任务快照中的 API 分类字段整理。填写蓝图或奖励关键词会筛选其对应数据；所有筛选组合生效后仍每页显示 30 条。</p>
-      </details>
+        <div class="mission-reward-filters" aria-label="奖励数值筛选">
+          <div class="mission-range-filter">
+            <div class="mission-range-heading"><span>最低 aUEC 奖励</span><span class="mission-range-value"><input class="mission-range-number" type="text" inputmode="numeric" autocomplete="off" maxlength="10" name="minAuec" form="mission-search-form" value="" placeholder="不限" aria-label="最低 aUEC 奖励数值"><span data-range-unit="auec">aUEC 起</span></span></div>
+            <input type="range" data-range-slider="auec" min="0" max="5000000" step="1000" value="0" aria-label="拖动选择最低 aUEC 奖励">
+            <span class="mission-range-ticks" aria-hidden="true"><span>0</span><span>100万</span><span>200万</span><span>300万</span><span>400万</span><span>500万</span></span>
+          </div>
+          <div class="mission-range-filter">
+            <div class="mission-range-heading"><span>最低声望奖励</span><span class="mission-range-value"><input class="mission-range-number" type="text" inputmode="numeric" autocomplete="off" maxlength="7" name="minReputation" form="mission-search-form" value="" placeholder="不限" aria-label="最低声望奖励数值"><span data-range-unit="reputation">点起</span></span></div>
+            <input type="range" data-range-slider="reputation" min="0" max="100000" step="1" value="0" aria-label="拖动选择最低声望奖励">
+            <span class="mission-range-ticks" aria-hidden="true"><span>0</span><span>20,000</span><span>40,000</span><span>60,000</span><span>80,000</span><span>100,000</span></span>
+          </div>
+        </div>
+      </section>
       <p class="mission-hint">搜索支持模糊匹配任务名、发布者、地点、说明、蓝图和奖励。中文检索使用预译任务内容与专用词表，不会调用翻译模型；尚无预译或词表匹配的数据可用英文搜索。</p>
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
@@ -1875,19 +2171,85 @@ export async function openMissionTool(container) {
     </section>`;
 
   const form = container.querySelector('.mission-search');
-  const input = form.querySelector('input');
-  const filterPanel = container.querySelector('.mission-filter-panel');
+  const input = form.querySelector('input[name="q"]');
+  const onlyBlueprint = form.querySelector('input[name="onlyBlueprint"]');
   const categorySelect = container.querySelector('[name="category"]');
-  const filterLoading = container.querySelector('.mission-filter-loading');
+  const auecInput = container.querySelector('input[name="minAuec"]');
+  const reputationInput = container.querySelector('input[name="minReputation"]');
+  const auecRange = container.querySelector('[data-range-slider="auec"]');
+  const reputationRange = container.querySelector('[data-range-slider="reputation"]');
+  const auecUnit = container.querySelector('[data-range-unit="auec"]');
+  const reputationUnit = container.querySelector('[data-range-unit="reputation"]');
+  const categoryGroups = Object.fromEntries([...container.querySelectorAll('[data-category-group]')]
+    .map((group) => [group.dataset.categoryGroup, group]));
   const status = container.querySelector('.mission-status');
   const results = container.querySelector('.mission-results');
   const pages = container.querySelector('.mission-pages');
   const cancelOnClose = () => cancelMissionTool();
-  if (mobileMode) {
-    input.placeholder = '支持中文或英文搜索任务';
-    form.elements.namedItem('blueprint').placeholder = '蓝图名称（中文词表/英文）';
-    form.elements.namedItem('reward').placeholder = '奖励内容（中文词表/英文）';
+  const readRangeInput = (inputElement, maximum) => {
+    const digits = String(inputElement.value || '').replace(/\D/g, '');
+    if (!digits) return 0;
+    const value = Number(digits);
+    return Number.isFinite(value) ? Math.min(maximum, Math.max(0, value)) : maximum;
+  };
+  const updateRangeOutputs = () => {
+    const auec = Number(auecRange.value);
+    const reputation = Number(reputationRange.value);
+    auecInput.value = auec > 0 ? formatNumber(auec) : '';
+    reputationInput.value = reputation > 0 ? formatNumber(reputation) : '';
+    auecUnit.hidden = auec <= 0;
+    reputationUnit.hidden = reputation <= 0;
+  };
+  const syncRangeFromInput = (inputElement, rangeElement) => {
+    rangeElement.value = String(readRangeInput(inputElement, Number(rangeElement.max)));
+  };
+  const createCategoryChip = (value, label) => {
+    const classes = ['mission-category-chip'];
+    if (value.startsWith('giver:')) classes.push('giver');
+    if (value === 'has:blueprint') classes.push('blueprint');
+    const button = node('button', classes.join(' '), label);
+    button.type = 'button';
+    button.dataset.categoryValue = value;
+    button.setAttribute('aria-pressed', String(categorySelect.value === value));
+    button.addEventListener('click', () => {
+      categorySelect.value = value;
+      for (const chip of container.querySelectorAll('.mission-category-chip')) {
+        chip.setAttribute('aria-pressed', String(chip.dataset.categoryValue === value));
+      }
+      form.requestSubmit();
+    });
+    return button;
+  };
+  const categoryGroup = categoryGroups.all;
+  categorySelect.replaceChildren(new Option('全部任务', ''));
+  categoryGroup.replaceChildren(createCategoryChip('', '全部任务'));
+  for (const [category, label] of MISSION_CATEGORY_LABELS) {
+    categorySelect.append(new Option(label, `scope:${category}`));
+    categoryGroup.append(createCategoryChip(`scope:${category}`, label));
   }
+  for (const filter of MISSION_GIVER_FILTERS) {
+    categorySelect.append(new Option(filter.label, filter.key));
+    categoryGroup.append(createCategoryChip(filter.key, filter.label));
+  }
+  categorySelect.append(new Option('蓝图', 'has:blueprint'));
+  categoryGroup.append(createCategoryChip('has:blueprint', '蓝图'));
+  onlyBlueprint.addEventListener('change', () => form.requestSubmit());
+  for (const [range, inputElement] of [[auecRange, auecInput], [reputationRange, reputationInput]]) {
+    range.addEventListener('input', updateRangeOutputs);
+    range.addEventListener('change', () => form.requestSubmit());
+    inputElement.addEventListener('input', () => {
+      syncRangeFromInput(inputElement, range);
+      const unit = range === auecRange ? auecUnit : reputationUnit;
+      unit.hidden = readRangeInput(inputElement, Number(range.max)) <= 0;
+    });
+    inputElement.addEventListener('blur', () => {
+      const value = readRangeInput(inputElement, Number(range.max));
+      inputElement.value = value > 0 ? formatNumber(value) : '';
+      const unit = range === auecRange ? auecUnit : reputationUnit;
+      unit.hidden = value <= 0;
+    });
+  }
+  updateRangeOutputs();
   document.getElementById('modal-close-btn')?.addEventListener('click', cancelOnClose, { signal: lifecycleSignal });
   overlay?.addEventListener('click', (event) => {
     if (event.target === overlay) cancelOnClose();
@@ -1895,10 +2257,12 @@ export async function openMissionTool(container) {
   const cache = new Map();
   let requestSerial = 0;
   let activePage = 1;
-  let activeFilters = { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false };
+  let activeFilters = { query: '', queryOriginal: '', category: '', onlyBlueprint: false, minAuec: 0, minReputation: 0 };
+  let initialLoadAnimationPlayed = false;
   let activeFilterSummary = '';
   let activeEntries = [];
   let activeRequestController = null;
+  let initialLoadAnimation = null;
   let glossaryIndexes = null;
   let missionTranslations = null;
   let chineseTranslatorTask = null;
@@ -2031,53 +2395,6 @@ export async function openMissionTool(container) {
     }
   }
 
-  async function loadCategoryOptions() {
-    if (!categorySelect.disabled) return;
-    let loader = null;
-    filterLoading.replaceChildren(node('div', 'mission-data-note', '正在检查浏览器本地的 24 小时任务缓存…'));
-    const progressListener = (loaded, total) => {
-      if (loader) loader.update('正在整理任务分类', `读取任务快照 ${loaded}/${total} 页…`);
-      else filterLoading.replaceChildren(node('div', 'mission-data-note', `正在读取浏览器本地缓存 ${loaded}/${total} 页…`));
-    };
-    const networkListener = (request) => {
-      if (!isCurrentRun()) return;
-      if (!loader) {
-        loader = createMissionLoader('正在整理任务分类', '本地缓存缺少任务页，正在读取每日快照…', true);
-        filterLoading.replaceChildren(loader.element);
-      }
-      loader.update('正在整理任务分类', request.kind === 'page'
-        ? `浏览器缓存缺少第 ${request.page} 页，正在从${SNAPSHOT_SOURCE_LABEL}读取…`
-        : `浏览器缓存缺少快照索引，正在从${SNAPSHOT_SOURCE_LABEL}读取…`);
-    };
-    try {
-      const [missions, indexes] = await Promise.all([getAllMissionRecords(progressListener, networkListener), glossaryTask]);
-      if (!isCurrentRun()) return;
-      if (loader) await loader.finish(lifecycleSignal);
-      if (!isCurrentRun()) return;
-      const categories = [...new Set(missions.map(missionCategory).filter(Boolean))]
-        .sort((left, right) => left.localeCompare(right, 'en'));
-      categorySelect.replaceChildren(new Option('全部分类', ''));
-      for (const category of categories) {
-        const option = new Option(missionCategoryLabel(category, indexes), category);
-        categorySelect.append(option);
-      }
-      categorySelect.disabled = false;
-      if (!categories.length) categorySelect.replaceChildren(new Option('快照未提供分类', ''));
-      filterLoading.replaceChildren();
-    } catch (error) {
-      if (error?.name === 'AbortError') return;
-      categorySelect.replaceChildren(new Option('分类读取失败，重开面板重试', ''));
-      categorySelect.disabled = true;
-      filterLoading.replaceChildren(node('div', 'mission-data-note', '分类数据暂时无法读取；其他搜索筛选仍可使用。'));
-    } finally {
-      loader?.cancel();
-    }
-  }
-
-  filterPanel.addEventListener('toggle', () => {
-    if (filterPanel.open) void loadCategoryOptions();
-  }, { signal: lifecycleSignal });
-
   function updatePagination(meta) {
     pages.replaceChildren();
     if (meta.total === 0) return;
@@ -2127,6 +2444,42 @@ export async function openMissionTool(container) {
       if (glossaryIndexes) protectKnownTerms(entry.card, glossaryIndexes);
       return entry;
     });
+    for (const entry of activeEntries) {
+      entry.head.addEventListener('click', () => {
+        const before = new Map(activeEntries.map((item) => [item.card, item.card.getBoundingClientRect()]));
+        const expanding = !entry.card.classList.contains('is-expanded');
+        if (expanding) {
+          for (const other of activeEntries) {
+            if (other === entry) continue;
+            other.card.classList.remove('is-expanded');
+            other.head.setAttribute('aria-expanded', 'false');
+            other.expand.setAttribute('aria-hidden', 'true');
+            other.expand.inert = true;
+          }
+        }
+        entry.card.classList.toggle('is-expanded', expanding);
+        entry.head.setAttribute('aria-expanded', String(expanding));
+        entry.expand.setAttribute('aria-hidden', String(!expanding));
+        entry.expand.inert = !expanding;
+        if (expanding) entry.translateOnExpand();
+        requestAnimationFrame(() => {
+          if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+          for (const item of activeEntries) {
+            const from = before.get(item.card);
+            if (!from || !item.card.isConnected || typeof item.card.animate !== 'function') continue;
+            const to = item.card.getBoundingClientRect();
+            const dx = from.left - to.left;
+            const dy = from.top - to.top;
+            const scaleX = to.width ? from.width / to.width : 1;
+            if (Math.abs(dx) < 1 && Math.abs(dy) < 1 && Math.abs(scaleX - 1) < .01) continue;
+            item.card.animate([
+              { transform: `translate(${dx}px, ${dy}px) scaleX(${scaleX})`, transformOrigin: 'top left' },
+              { transform: 'translate(0, 0) scaleX(1)', transformOrigin: 'top left' },
+            ], { duration: 420, easing: 'cubic-bezier(.2,.75,.25,1)' });
+          }
+        });
+      }, { signal: lifecycleSignal });
+    }
     if (!activeEntries.length) {
       results.append(node('div', 'mission-empty', hasMissionFilters(filters) ? '没有找到符合条件的任务，可以调整关键词或筛选条件。' : '当前没有可显示的任务。'));
     }
@@ -2164,26 +2517,37 @@ export async function openMissionTool(container) {
     const serial = ++requestSerial;
     activeRequestController?.abort();
     activeRequestController = null;
+    initialLoadAnimation?.cancel();
+    initialLoadAnimation = null;
     const cleanFilters = {
       query: String(filters.query || '').trim().slice(0, 80),
       queryOriginal: String(filters.queryOriginal || '').trim().slice(0, 80),
-      blueprint: String(filters.blueprint || '').trim().slice(0, 80),
-      blueprintOriginal: String(filters.blueprintOriginal || '').trim().slice(0, 80),
-      reward: String(filters.reward || '').trim().slice(0, 80),
-      rewardOriginal: String(filters.rewardOriginal || '').trim().slice(0, 80),
       category: String(filters.category || '').trim(),
       onlyBlueprint: Boolean(filters.onlyBlueprint),
-      onlyReward: Boolean(filters.onlyReward),
+      minAuec: Math.max(0, Number(filters.minAuec) || 0),
+      minReputation: Math.max(0, Number(filters.minReputation) || 0),
     };
+    const filtered = hasMissionFilters(cleanFilters);
+    let loading = null;
+    if (!initialLoadAnimationPlayed) {
+      initialLoadAnimationPlayed = true;
+      loading = createMissionLoader('正在建立任务档案连接', '正在读取第一批任务数据并整理筛选结果…');
+      initialLoadAnimation = loading;
+      results.replaceChildren(loading.element);
+    }
     const saved = loadCachedPayload(cache, page, cleanFilters);
     if (saved) {
       setStatus(status, '使用本机已读取的任务数据…');
+      if (loading) {
+        loading.update('任务数据已就绪 · 正在整理结果', '正在读取浏览器本地缓存…');
+        await loading.finish(lifecycleSignal);
+        loading.cancel();
+        if (initialLoadAnimation === loading) initialLoadAnimation = null;
+      }
       await renderPayload(saved, page, cleanFilters, filterSummary, serial);
       return;
     }
 
-    const filtered = hasMissionFilters(cleanFilters);
-    let loading = null;
     const loadingTitle = filtered ? '正在扫描任务档案' : `正在载入第 ${page} 页任务`;
     const showNetworkLoader = (request) => {
       if (!isCurrentRun() || serial !== requestSerial) return;
@@ -2198,7 +2562,7 @@ export async function openMissionTool(container) {
       }
       setStatus(status, detail);
     };
-    results.replaceChildren();
+    if (!loading) results.replaceChildren();
     pages.replaceChildren();
     setStatus(status, filtered
       ? `正在检查本机 24 小时缓存并准备筛选${filterSummary ? `（${filterSummary}）` : ''}…`
@@ -2209,8 +2573,7 @@ export async function openMissionTool(container) {
     lifecycleSignal.addEventListener('abort', abortOnClose, { once: true });
     try {
       const indexes = glossaryIndexes || await glossaryTask;
-      const hasChineseFilter = [cleanFilters.query, cleanFilters.queryOriginal, cleanFilters.blueprint,
-        cleanFilters.blueprintOriginal, cleanFilters.reward, cleanFilters.rewardOriginal].some(isChineseQuery);
+      const hasChineseFilter = [cleanFilters.query, cleanFilters.queryOriginal].some(isChineseQuery);
       const translationsForSearch = hasChineseFilter
         ? (missionTranslations || await missionTranslationsTask)
         : missionTranslations;
@@ -2240,6 +2603,7 @@ export async function openMissionTool(container) {
       setStatus(status, '任务列表暂时无法载入。', 'error');
     } finally {
       loading?.cancel();
+      if (initialLoadAnimation === loading) initialLoadAnimation = null;
       lifecycleSignal.removeEventListener('abort', abortOnClose);
       if (activeRequestController === controller) activeRequestController = null;
     }
@@ -2247,27 +2611,27 @@ export async function openMissionTool(container) {
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
+    const rawTerm = input.value.trim().slice(0, 80);
     const rawFilters = {
-      query: input.value.trim().slice(0, 80),
-      blueprint: form.elements.namedItem('blueprint').value.trim().slice(0, 80),
-      reward: form.elements.namedItem('reward').value.trim().slice(0, 80),
+      query: rawTerm,
       category: categorySelect.value,
-      onlyBlueprint: form.elements.namedItem('onlyBlueprint').checked,
-      onlyReward: form.elements.namedItem('onlyReward').checked,
+      onlyBlueprint: onlyBlueprint.checked,
+      minAuec: readRangeInput(auecInput, Number(auecRange.max)),
+      minReputation: readRangeInput(reputationInput, Number(reputationRange.max)),
     };
-    const shortTerm = [rawFilters.query, rawFilters.blueprint, rawFilters.reward].find((term) => term && term.length < 2);
+    const shortTerm = rawFilters.query && rawFilters.query.length < 2 ? rawFilters.query : '';
     if (shortTerm) {
-      results.replaceChildren(node('div', 'mission-empty', '搜索词至少输入 2 个字符；也可以只选择分类或勾选范围。'));
+      results.replaceChildren(node('div', 'mission-empty', '搜索词至少输入 2 个字符；也可以只选择任务分类。'));
       pages.replaceChildren();
-      setStatus(status, '搜索词至少输入 2 个字符；也可以只选择分类或勾选范围。', 'warn');
+      setStatus(status, '搜索词至少输入 2 个字符；也可以只选择任务分类。', 'warn');
       return;
     }
     if (!hasMissionFilters(rawFilters)) {
-      await loadPage(1, { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false }, '');
+      await loadPage(1, { query: '', queryOriginal: '', category: '', onlyBlueprint: false, minAuec: 0, minReputation: 0 }, '');
       return;
     }
 
-    const hasChinese = [rawFilters.query, rawFilters.blueprint, rawFilters.reward].some(isChineseQuery);
+    const hasChinese = isChineseQuery(rawFilters.query);
     let translator = null;
     let indexes = glossaryIndexes;
     if (hasChinese) {
@@ -2301,22 +2665,18 @@ export async function openMissionTool(container) {
     const filters = {
       query: await translateFilterValue(rawFilters.query, translator, indexes),
       queryOriginal: isChineseQuery(rawFilters.query) ? rawFilters.query : '',
-      blueprint: await translateFilterValue(rawFilters.blueprint, translator, indexes),
-      blueprintOriginal: isChineseQuery(rawFilters.blueprint) ? rawFilters.blueprint : '',
-      reward: await translateFilterValue(rawFilters.reward, translator, indexes),
-      rewardOriginal: isChineseQuery(rawFilters.reward) ? rawFilters.reward : '',
       category: rawFilters.category,
       onlyBlueprint: rawFilters.onlyBlueprint,
-      onlyReward: rawFilters.onlyReward,
+      minAuec: rawFilters.minAuec,
+      minReputation: rawFilters.minReputation,
     };
     if (!isCurrentRun()) return;
     const labels = [];
     if (rawFilters.query) labels.push(`关键词“${rawFilters.query}”`);
     if (rawFilters.category) labels.push(`分类“${categorySelect.selectedOptions[0]?.textContent || rawFilters.category}”`);
-    if (rawFilters.blueprint) labels.push(`蓝图“${rawFilters.blueprint}”`);
-    if (rawFilters.reward) labels.push(`奖励“${rawFilters.reward}”`);
     if (rawFilters.onlyBlueprint) labels.push('仅含蓝图');
-    if (rawFilters.onlyReward) labels.push('仅含奖励');
+    if (rawFilters.minAuec > 0) labels.push(`最低奖励 ${formatNumber(rawFilters.minAuec)} aUEC`);
+    if (rawFilters.minReputation > 0) labels.push(`最低声望 ${formatNumber(rawFilters.minReputation)} 点`);
     await loadPage(1, filters, labels.join('、'));
     if (hasChinese && !translator && !mobileMode && isCurrentRun()) {
       const reason = chineseTranslatorError?.name === 'NotSupportedError'
@@ -2332,15 +2692,18 @@ export async function openMissionTool(container) {
 
   container.querySelector('[data-action="clear"]')?.addEventListener('click', () => {
     input.value = '';
-    form.elements.namedItem('blueprint').value = '';
-    form.elements.namedItem('reward').value = '';
-    form.elements.namedItem('onlyBlueprint').checked = false;
-    form.elements.namedItem('onlyReward').checked = false;
+    onlyBlueprint.checked = false;
     categorySelect.value = '';
-    void loadPage(1, { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false }, '');
+    auecRange.value = '0';
+    reputationRange.value = '0';
+    updateRangeOutputs();
+    for (const chip of container.querySelectorAll('.mission-category-chip')) {
+      chip.setAttribute('aria-pressed', String(chip.dataset.categoryValue === ''));
+    }
+    void loadPage(1, { query: '', queryOriginal: '', category: '', onlyBlueprint: false, minAuec: 0, minReputation: 0 }, '');
   });
 
-  await loadPage(1, { query: '', blueprint: '', reward: '', category: '', onlyBlueprint: false, onlyReward: false }, '');
+  await loadPage(1, { query: '', queryOriginal: '', category: '', onlyBlueprint: false, minAuec: 0, minReputation: 0 }, '');
 }
 
 export function cancelMissionTool() {
