@@ -1123,7 +1123,6 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
   titleBox.append(node('div', 'mission-kicker', kickerText), title, titleSource);
   heading.append(titleBox, node('span', 'mission-card-chevron', '›'));
   head.append(heading);
-  const version = asText(mission.version || mission.game_version);
 
   const expand = node('div', 'mission-card-expand');
   expand.id = `mission-details-${String(mission.uuid || Math.random().toString(36).slice(2)).replace(/[^a-zA-Z0-9_-]/g, '-')}`;
@@ -1162,8 +1161,6 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
   detailsContent.append(descriptionSection);
 
   const conditions = [
-    ['游戏版本', version || NO_DATA],
-    ['分类原文', rawCategory || NO_DATA],
     ['任务发布者', exactGlossaryTerm(mission.mission_giver, glossary.english)],
     ['关联阵营', exactGlossaryTerm(mission.faction?.name, glossary.english)],
     ['阵营总部', exactGlossaryTerm(mission.faction?.headquarters, glossary.english)],
@@ -1184,8 +1181,6 @@ function createTaskCard(mission, glossary, missionTranslations, mobileMode = fal
     ['可分享', typeof mission.shareable === 'boolean' ? booleanText(mission.shareable) : null],
     ['包含战斗', typeof mission.has_combat === 'boolean' ? booleanText(mission.has_combat) : null],
     ['包含防守目标', typeof mission.has_defend_objective === 'boolean' ? booleanText(mission.has_defend_objective) : null],
-    ['合法性原始标记', asText(mission.legality_label, NO_DATA)],
-    ['illegal 原始字段', typeof mission.illegal === 'boolean' ? booleanText(mission.illegal) : NO_DATA],
   ];
   detailsContent.append(section('任务属性', factGrid(propertyEntries)));
 
