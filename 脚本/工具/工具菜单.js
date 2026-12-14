@@ -4,6 +4,7 @@ import { openExchangeRateTool } from './汇率查询.js?v=loading-animation-6';
 import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js';
+import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=executive-hangar-5';
 import { setToolMessage } from '../公共/接口请求.js?v=mission-query-37';
 
 const toolTitles = {
@@ -15,6 +16,7 @@ const toolTitles = {
     invoice: '发票下载器',
     citizen: '玩家查询',
     missions: '任务查询',
+    'executive-hangar': '行政机库',
 };
 
 const invoiceContent = '<div style="text-align:center;padding:30px 16px;">'
@@ -29,7 +31,9 @@ export function initToolMenu() {
         item.addEventListener('click', () => {
             const tool = item.dataset.tool;
             cancelMissionTool();
+            cancelExecutiveHangarTool();
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('mission-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('executive-hangar-modal');
             const body = openToolModal(toolTitles[tool] || '工具箱', '');
             if (!body) return;
 
@@ -47,6 +51,10 @@ export function initToolMenu() {
             }
             if (tool === 'missions') {
                 openMissionTool(body);
+                return;
+            }
+            if (tool === 'executive-hangar') {
+                openExecutiveHangarTool(body);
                 return;
             }
             if (tool === 'invoice') {
