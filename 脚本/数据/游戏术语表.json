@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": {
-    "name": "StarCitizenToolBox 简体中文 + Dymerz 英文 global.ini",
+    "name": "StarCitizenToolBox 简体中文 + Dymerz 英文 global.ini + Star Citizen Wiki API 任务声望名称",
     "url": "https://raw.githubusercontent.com/StarCitizenToolBox/LocalizationData/main/chinese_(simplified)/global.ini",
     "englishUrl": "https://raw.githubusercontent.com/Dymerz/StarCitizen-Localization/main/data/Localization/english/global.ini",
     "file": "_本地化源/global.ini",
@@ -10,10 +10,10 @@
     "bytes": 10228176,
     "englishBytes": 10608804,
     "matchedKeys": 91358,
-    "termCount": 13295,
+    "termCount": 13314,
     "indexedSourceKeys": 13854,
     "syncedAt": "2026-12-11T09:08:23.615Z",
-    "notes": "完整候选表来自两份公开 global.ini 的同资源键配对；同一英文的不同中文译文均保留并标记复核。覆盖物品、舰船、配件、护甲、武器、货币、地点、制造商、商店、阵营声望和游戏机制等类。"
+    "notes": "完整候选表来自两份公开 global.ini 的同资源键配对；同一英文的不同中文译文均保留并标记复核。覆盖物品、舰船、配件、护甲、武器、货币、地点、制造商、商店、阵营声望和游戏机制等类。 另补充 19 条任务声望等级名称，译法采用简译；Not Eligible 统一为“不符合资格”。"
   },
   "terms": [
     {"english":"Jump Point","chinese":"跳跃点","aliases":["Jump Gate"],"category":"飞行与导航","sourceKeys":["Bacchus_JumpPoint_Geddon","Nyx_JumpPoint_Stanton"],"reviewStatus":"上下文抽取（待复核）","notes":"来源名称格式为“星系 - 星系 跳跃点”。 保留的初始人工词条；请与当前 INI 同键内容核对。 保留的初始人工词条；请与当前 INI 同键内容核对。 部分关联源键是包含该词条的 INI 上下文，不是词条本身的直接等值行。"},
@@ -10086,8 +10086,8 @@
     {"english":"New Customer","chinese":"新客户","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Barter_Rank0_Name"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
     {"english":"New Tracks Unlocked","chinese":"新赛道解锁","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Perk_NewTracks"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
     {"english":"No Additional Perks","chinese":"无额外津贴","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Bounty_Applicant_Perks","RepStanding_Bounty_LegendaryBountyHunter_Perks","RepStanding_Emergency_Junior_Perks_CrusaderSecurity","RepStanding_Emergency_MidLevel_Perks_CrusaderSecurity","RepStanding_Emergency_Probation_Perks_CDF","RepStanding_Emergency_Probation_Perks_CrusaderSecurity","RepStanding_Emergency_Senior_Perks_CrusaderSecurity","RepStanding_Perk_None"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
-    {"english":"Not Eligible","chinese":"不符合条件","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Emergency_NotEligible_Name_CDF","RepStanding_Emergency_NotEligible_Name_CrusaderSecurity"],"reviewStatus":"同一英文多译法需复核","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 同一英文对应多个中文译法，保留各源键译文供复核。"},
-    {"english":"Not Eligible","chinese":"不合格","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Bounty_NotEligible_Name","RepStanding_NotEligible"],"reviewStatus":"同一英文多译法需复核","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 同一英文对应多个中文译法，保留各源键译文供复核。"},
+    {"english":"Not Eligible","chinese":"不符合资格","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Emergency_NotEligible_Name_CDF","RepStanding_Emergency_NotEligible_Name_CrusaderSecurity"],"reviewStatus":"API声望字段统一译法","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 同一英文对应多个中文译法，保留各源键译文供复核。 任务 API 的最低/最高声望字段统一使用“不符合资格”，消除原有同词多译冲突。"},
+    {"english":"Not Eligible","chinese":"不符合资格","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Bounty_NotEligible_Name","RepStanding_NotEligible"],"reviewStatus":"API声望字段统一译法","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 同一英文对应多个中文译法，保留各源键译文供复核。 任务 API 的最低/最高声望字段统一使用“不符合资格”，消除原有同词多译冲突。"},
     {"english":"Probationary Guild Member","chinese":"试用公会成员","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Bounty_Probation_Name"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
     {"english":"Probationary Livery Pilot","chinese":"见习客运驾驶员","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Livery_Rank0"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
     {"english":"Prospective Scavenger","chinese":"预备清道夫","aliases":[],"category":"阵营声望与等级","sourceKeys":["RepStanding_Scavenging_Rank0"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
@@ -13310,6 +13310,25 @@
     {"english":"Zeus Mk II ES Standard Flight Blade","chinese":"宙斯 Mk II ES 标准 飞行刀片","aliases":[],"category":"装备与游戏物品","sourceKeys":["item_name_FLBL_RSI_Zeus_ES_Standard"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
     {"english":"Zeus Mk II ES TSB Flight Blade","chinese":"宙斯 Mk II ES TSB 飞行刀片","aliases":[],"category":"装备与游戏物品","sourceKeys":["item_name_FLBL_RSI_Zeus_ES_Speed"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
     {"english":"Zeus Plushie","chinese":"宙斯 毛绒玩具","aliases":[],"category":"装备与游戏物品","sourceKeys":["item_NamePlushy_zeus_1_a"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
-    {"english":"Zeus Trophy","chinese":"宙斯奖杯","aliases":[],"category":"装备与游戏物品","sourceKeys":["item_NameFlair_Trophy_Zeus"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"}
+    {"english":"Zeus Trophy","chinese":"宙斯奖杯","aliases":[],"category":"装备与游戏物品","sourceKeys":["item_NameFlair_Trophy_Zeus"],"reviewStatus":"同键配对（译法待复核）","notes":"英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"},
+    {"english":"Associate","chinese":"合作成员","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Dedicated Racer","chinese":"专注赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Elite Contractor","chinese":"精英承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Experienced Racer","chinese":"资深赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Head Contractor","chinese":"首席承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Jr. Contractor","chinese":"初级承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Novice Racer","chinese":"初级赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Practiced Racer","chinese":"进阶赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Prestige 1","chinese":"威望等级 1","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Prestige 2","chinese":"威望等级 2","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Prestige 3","chinese":"威望等级 3","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Prospective Associate","chinese":"预备合作成员","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Racer","chinese":"赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Racing Enthusiast","chinese":"赛车爱好者","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Rookie Racer","chinese":"新手赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Skilled Racer","chinese":"熟练赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Sr. Contractor","chinese":"资深承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Trusted Associate","chinese":"可信赖的合作成员","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Veteran Contractor","chinese":"老练承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"}
   ]
 }
