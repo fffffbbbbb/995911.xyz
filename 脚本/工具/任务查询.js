@@ -17,7 +17,7 @@ const SNAPSHOT_BASE_URL = LOCAL_PREVIEW
   : `${location.origin}/missions/v1`;
 const SNAPSHOT_SOURCE_LABEL = LOCAL_PREVIEW ? '本地预览服务' : 'Cloudflare KV/边缘缓存';
 const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json';
-const MISSION_TRANSLATION_URL = '/脚本/数据/任务预翻译.json?v=mission-pretranslation-1';
+const MISSION_TRANSLATION_URL = '/脚本/数据/任务预翻译.json?v=mission-pretranslation-2';
 const RUN_STYLE_ID = 'mission-tool-styles';
 let glossaryPromise;
 let missionTranslationsPromise;
@@ -219,6 +219,9 @@ const MISSION_STYLES = `
     #modal-overlay.mission-overlay .modal-header { position: sticky; z-index: 5; top: 0; margin: -2px 0 12px; padding: 5px 0 9px; background: linear-gradient(145deg, #0f1528, #0a0f1f); }
     #modal-overlay.mission-overlay .modal-header h2 { font-size: 18px; }
     #modal-overlay.mission-overlay #modal-close-btn { display: grid; flex: 0 0 44px; width: 44px; height: 44px; place-items: center; border: 1px solid rgba(105, 190, 218, .36); border-radius: 8px; color: #d8f6ff; }
+    #modal-overlay.mission-overlay .mission-pages:not(:empty) { position: sticky; z-index: 6; bottom: -12px; margin: auto -12px -12px; padding: 9px 8px calc(9px + env(safe-area-inset-bottom)); border-top: 1px solid rgba(87, 176, 203, .22); background: linear-gradient(180deg, rgba(9, 20, 35, .92), #0b1424 28%); backdrop-filter: blur(12px); }
+    .mission-page-button { min-height: 40px; padding: 6px 10px; }
+    .mission-page-indicator { flex: 1 0 100%; order: -1; text-align: center; font-size: 13px; }
   }
   @media (max-width: 480px) {
     .mission-facts, .mission-reps { grid-template-columns: minmax(0,1fr); }
@@ -1701,13 +1704,16 @@ function searchableField(values, englishTrie) {
   return normalizedSearchText([...raw, localized].join(' '));
 }
 
-function getMissionSearchIndex(mission, glossary) {
+function getMissionSearchIndex(mission, glossary, pretranslation) {
+  const translatedTitle = String(pretranslation?.title || '').trim();
+  const translatedDescription = String(pretranslation?.description || '').trim();
+  const translationKey = `${translatedTitle}\n${translatedDescription}`;
   const cached = missionFilterCache.get(mission);
-  if (cached) return cached;
+  if (cached?.translationKey === translationKey) return cached.searchData;
   const locations = getLocationEntries(mission);
   const description = asText(mission.description)
     || String(mission.description_html || '').replace(/<[^>]*>/g, ' ').replace(/&(?:nbsp|amp|lt|gt|quot|#39);/gi, ' ');
-  const translatedTitle = exactGlossaryTerm(mission.title, glossary?.english);
+  const glossaryTitle = exactGlossaryTerm(mission.title, glossary?.english);
   const translatedLocations = locations.map((entry) => exactLocationTerm(entry.name, glossary, entry.isSystem));
   const blueprintTerms = collectSearchText(mission.blueprints);
   const rewardTerms = [...collectSearchText(mission.reward_items), asText(mission.reward_currency),
@@ -1715,11 +1721,11 @@ function getMissionSearchIndex(mission, glossary) {
     Number.isFinite(Number(mission.reward_max)) ? String(mission.reward_max) : ''];
   const searchData = {
     queryFields: [
-      searchableField([mission.title, mission.debug_name, translatedTitle], glossary?.english),
+      searchableField([mission.title, mission.debug_name, glossaryTitle, translatedTitle], glossary?.english),
       searchableField([mission.mission_giver, mission.faction], glossary?.english),
       searchableField([mission.star_systems, mission.starmap_locations, mission.merged_locations,
         locations.map((entry) => entry.name), translatedLocations], glossary?.english),
-      searchableField([description], glossary?.english),
+      searchableField([description, translatedDescription], glossary?.english),
       searchableField([mission.blueprints], glossary?.english),
       searchableField(rewardTerms, glossary?.english),
       searchableField([mission.reward_scope, mission.legality_label, mission.hauling_orders, mission.hauling_summary], glossary?.english),
@@ -1727,16 +1733,16 @@ function getMissionSearchIndex(mission, glossary) {
     blueprints: searchableField(blueprintTerms, glossary?.english),
     reward: searchableField(rewardTerms, glossary?.english),
   };
-  missionFilterCache.set(mission, searchData);
+  missionFilterCache.set(mission, { translationKey, searchData });
   return searchData;
 }
 
-function matchesMissionFilters(mission, filters, glossary) {
+function matchesMissionFilters(mission, filters, glossary, missionTranslations) {
   const category = missionCategory(mission);
   if (filters.category && category.toLocaleLowerCase('en-US') !== filters.category.toLocaleLowerCase('en-US')) return false;
   if (filters.onlyBlueprint && !missionHasBlueprint(mission)) return false;
   if (filters.onlyReward && !missionHasReward(mission)) return false;
-  const searchData = getMissionSearchIndex(mission, glossary);
+  const searchData = getMissionSearchIndex(mission, glossary, missionTranslations?.[mission.uuid]);
   const queryTerms = [filters.query, filters.queryOriginal].filter(Boolean);
   const blueprintTerms = [filters.blueprint, filters.blueprintOriginal].filter(Boolean);
   const rewardTerms = [filters.reward, filters.rewardOriginal].filter(Boolean);
@@ -1766,7 +1772,7 @@ function saveCachedPayload(cache, page, filters, payload) {
   cache.set(`${page}\n${JSON.stringify(filters)}`, { cachedAt: Date.now(), payload });
 }
 
-async function requestPage(page, filters, requestSignal, onProgress, glossary, getAllRecords, onNetwork) {
+async function requestPage(page, filters, requestSignal, onProgress, glossary, getAllRecords, onNetwork, missionTranslations) {
   const snapshot = await loadMissionSnapshot(onNetwork);
   if (!hasMissionFilters(filters)) {
     onProgress?.(0, 1);
@@ -1799,7 +1805,7 @@ async function requestPage(page, filters, requestSignal, onProgress, glossary, g
   } else {
     missions = await loadAllSnapshotPages(snapshot, requestSignal, onProgress, onNetwork);
   }
-  const matches = missions.filter((mission) => matchesMissionFilters(mission, filters, glossary));
+  const matches = missions.filter((mission) => matchesMissionFilters(mission, filters, glossary, missionTranslations));
   const lastPage = Math.max(1, Math.ceil(matches.length / PAGE_SIZE));
   const currentPage = Math.min(Math.max(1, page), lastPage);
   const start = (currentPage - 1) * PAGE_SIZE;
@@ -1849,7 +1855,7 @@ export async function openMissionTool(container) {
         <div class="mission-filter-loading" aria-live="polite"></div>
         <p class="mission-filter-note">分类按任务快照中的 API 分类字段整理。填写蓝图或奖励关键词会筛选其对应数据；所有筛选组合生效后仍每页显示 30 条。</p>
       </details>
-      <p class="mission-hint">搜索支持少量拼写误差，并覆盖任务名、发布者、地点、描述、蓝图和奖励。中文词会优先由浏览器本机翻译；翻译模型首次使用可能需要下载。首次加载全部内容可能较慢，请耐心等待<strong>（移动端不兼容中文搜索和翻译，只支持英文搜索）</strong></p>
+      <p class="mission-hint">搜索支持模糊匹配任务名、发布者、地点、说明、蓝图和奖励。中文检索使用预译任务内容与专用词表，不会调用翻译模型；尚无预译或词表匹配的数据可用英文搜索。</p>
       <div class="mission-status" role="status" aria-live="polite">准备读取每日任务快照…</div>
       <div class="mission-results"></div>
       <nav class="mission-pages" aria-label="任务结果分页"></nav>
@@ -1866,9 +1872,9 @@ export async function openMissionTool(container) {
   const pages = container.querySelector('.mission-pages');
   const cancelOnClose = () => cancelMissionTool();
   if (mobileMode) {
-    input.placeholder = '移动端仅支持英文搜索';
-    form.elements.namedItem('blueprint').placeholder = '仅支持英文蓝图名称';
-    form.elements.namedItem('reward').placeholder = '仅支持英文奖励关键词';
+    input.placeholder = '支持中文或英文搜索任务';
+    form.elements.namedItem('blueprint').placeholder = '蓝图名称（中文词表/英文）';
+    form.elements.namedItem('reward').placeholder = '奖励内容（中文词表/英文）';
   }
   document.getElementById('modal-close-btn')?.addEventListener('click', cancelOnClose, { signal: lifecycleSignal });
   overlay?.addEventListener('click', (event) => {
@@ -2064,22 +2070,30 @@ export async function openMissionTool(container) {
     pages.replaceChildren();
     if (meta.total === 0) return;
     const lastPage = Math.max(1, meta.last_page);
-    const controls = [
-      ['« 首页', 1, meta.current_page <= 1],
-      ['‹ 上一页', meta.current_page - 1, meta.current_page <= 1],
-      [`第 ${meta.current_page} / ${lastPage} 页`, null, true],
-      ['下一页 ›', meta.current_page + 1, meta.current_page >= lastPage],
-      ['末页 »', lastPage, meta.current_page >= lastPage],
+    const controls = mobileMode ? [
+      { label: '«', title: '跳到第一页', ariaLabel: '跳到第一页', target: 1, disabled: meta.current_page <= 1 },
+      { label: '‹', title: '上一页', ariaLabel: '上一页', target: meta.current_page - 1, disabled: meta.current_page <= 1 },
+      { label: `第 ${meta.current_page} / ${lastPage} 页 · 共 ${formatNumber(meta.total)} 项`, target: null },
+      { label: '›', title: '下一页', ariaLabel: '下一页', target: meta.current_page + 1, disabled: meta.current_page >= lastPage },
+      { label: '»', title: '跳到最后一页', ariaLabel: '跳到最后一页', target: lastPage, disabled: meta.current_page >= lastPage },
+    ] : [
+      { label: '« 首页', title: '跳到第一页', ariaLabel: '跳到第一页', target: 1, disabled: meta.current_page <= 1 },
+      { label: '‹ 上一页', title: '上一页', ariaLabel: '上一页', target: meta.current_page - 1, disabled: meta.current_page <= 1 },
+      { label: `第 ${meta.current_page} / ${lastPage} 页 · 共 ${formatNumber(meta.total)} 项`, target: null },
+      { label: '下一页 ›', title: '下一页', ariaLabel: '下一页', target: meta.current_page + 1, disabled: meta.current_page >= lastPage },
+      { label: '末页 »', title: '跳到最后一页', ariaLabel: '跳到最后一页', target: lastPage, disabled: meta.current_page >= lastPage },
     ];
-    for (const [label, target, disabled] of controls) {
-      if (target === null) {
-        pages.append(node('span', 'mission-page-indicator', label));
+    for (const control of controls) {
+      if (control.target === null) {
+        pages.append(node('span', 'mission-page-indicator', control.label));
         continue;
       }
-      const button = node('button', 'mission-page-button', label);
+      const button = node('button', 'mission-page-button', control.label);
       button.type = 'button';
-      button.disabled = Boolean(disabled);
-      button.addEventListener('click', () => void loadPage(target, activeFilters, activeFilterSummary));
+      button.title = control.title;
+      button.setAttribute('aria-label', control.ariaLabel);
+      button.disabled = Boolean(control.disabled);
+      button.addEventListener('click', () => void loadPage(control.target, activeFilters, activeFilterSummary));
       pages.append(button);
     }
   }
@@ -2118,9 +2132,9 @@ export async function openMissionTool(container) {
       for (const entry of activeEntries) {
         entry.originalButton.title = entry.state.hasPretranslatedDescription
           ? '切换任务名称和任务说明的预译中文与 API 原文。'
-          : '移动端仅支持英文检索；缺少预译的任务正文保留原文。';
+          : '这条任务没有预译说明，当前显示 API 英文原文。';
       }
-      setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 移动端仅支持英文检索${missionTranslations ? ' · 任务标题与说明使用预译中文' : ' · 预译文件暂不可用，缺译内容显示原文'}.`, missionTranslations ? '' : 'warn');
+      setStatus(status, `共 ${formatNumber(payload.meta.total)} 项${queryText} · 第 ${payload.meta.current_page}/${pageCount} 页 · 中文检索使用预译任务名、说明与术语词表${missionTranslations ? '' : '；预译文件暂不可用，中文任务文本可能无法命中'}.`, missionTranslations ? '' : 'warn');
       return;
     }
 
@@ -2183,6 +2197,11 @@ export async function openMissionTool(container) {
     lifecycleSignal.addEventListener('abort', abortOnClose, { once: true });
     try {
       const indexes = glossaryIndexes || await glossaryTask;
+      const hasChineseFilter = [cleanFilters.query, cleanFilters.queryOriginal, cleanFilters.blueprint,
+        cleanFilters.blueprintOriginal, cleanFilters.reward, cleanFilters.rewardOriginal].some(isChineseQuery);
+      const translationsForSearch = hasChineseFilter
+        ? (missionTranslations || await missionTranslationsTask)
+        : missionTranslations;
       const payload = await requestPage(page, cleanFilters, controller.signal, (loaded, total) => {
         if (isCurrentRun() && serial === requestSerial) {
           const detail = filtered
@@ -2191,7 +2210,7 @@ export async function openMissionTool(container) {
           if (loading) loading.update(loadingTitle, detail);
           setStatus(status, loading ? detail : `正在读取本机缓存 ${loaded}/${total} 页…`);
         }
-      }, indexes, getAllMissionRecords, showNetworkLoader);
+      }, indexes, getAllMissionRecords, showNetworkLoader, translationsForSearch);
       if (!isCurrentRun() || serial !== requestSerial) return;
       if (loading) {
         loading.update('任务数据已就绪 · 正在整理结果', `正在完成读取并展开 ${payload.data.length} 条任务记录…`);
@@ -2224,12 +2243,10 @@ export async function openMissionTool(container) {
       onlyBlueprint: form.elements.namedItem('onlyBlueprint').checked,
       onlyReward: form.elements.namedItem('onlyReward').checked,
     };
-    if (mobileMode && [rawFilters.query, rawFilters.blueprint, rawFilters.reward].some(isChineseQuery)) {
-      setStatus(status, '移动端仅支持英文搜索；中文任务关键词、蓝图和奖励搜索不可用。', 'warn');
-      return;
-    }
     const shortTerm = [rawFilters.query, rawFilters.blueprint, rawFilters.reward].find((term) => term && term.length < 2);
     if (shortTerm) {
+      results.replaceChildren(node('div', 'mission-empty', '搜索词至少输入 2 个字符；也可以只选择分类或勾选范围。'));
+      pages.replaceChildren();
       setStatus(status, '搜索词至少输入 2 个字符；也可以只选择分类或勾选范围。', 'warn');
       return;
     }
@@ -2242,27 +2259,31 @@ export async function openMissionTool(container) {
     let translator = null;
     let indexes = glossaryIndexes;
     if (hasChinese) {
-      setStatus(status, '正在准备中文检索词…');
-      if (!chineseTranslatorTask) {
-        chineseTranslatorError = null;
-        chineseTranslatorTask = createLocalTranslator({ sourceLanguage: 'zh', targetLanguage: 'en' }, (message) => {
-          if (isCurrentRun()) setStatus(status, message);
-        }, (error) => {
-          chineseTranslatorError = error;
-        }, DESKTOP_TRANSLATOR_IDLE_TIMEOUT_MS, true).then((value) => {
-          if (value && !isCurrentRun()) {
-            value.destroy?.();
-            return null;
-          }
-          if (value) activeTranslators.add(value);
-          else chineseTranslatorTask = null;
-          return value;
-        });
+      setStatus(status, mobileMode ? '正在用预译中文和术语词表整理检索词…' : '正在准备中文检索词…');
+      if (mobileMode) {
+        indexes = indexes || await glossaryTask;
+      } else {
+        if (!chineseTranslatorTask) {
+          chineseTranslatorError = null;
+          chineseTranslatorTask = createLocalTranslator({ sourceLanguage: 'zh', targetLanguage: 'en' }, (message) => {
+            if (isCurrentRun()) setStatus(status, message);
+          }, (error) => {
+            chineseTranslatorError = error;
+          }, DESKTOP_TRANSLATOR_IDLE_TIMEOUT_MS, true).then((value) => {
+            if (value && !isCurrentRun()) {
+              value.destroy?.();
+              return null;
+            }
+            if (value) activeTranslators.add(value);
+            else chineseTranslatorTask = null;
+            return value;
+          });
+        }
+        [indexes, translator] = await Promise.all([
+          indexes ? Promise.resolve(indexes) : glossaryTask,
+          chineseTranslatorTask,
+        ]);
       }
-      [indexes, translator] = await Promise.all([
-        indexes ? Promise.resolve(indexes) : glossaryTask,
-        chineseTranslatorTask,
-      ]);
     }
     if (!isCurrentRun()) return;
     const filters = {
@@ -2285,7 +2306,7 @@ export async function openMissionTool(container) {
     if (rawFilters.onlyBlueprint) labels.push('仅含蓝图');
     if (rawFilters.onlyReward) labels.push('仅含奖励');
     await loadPage(1, filters, labels.join('、'));
-    if (hasChinese && !translator && isCurrentRun()) {
+    if (hasChinese && !translator && !mobileMode && isCurrentRun()) {
       const reason = chineseTranslatorError?.name === 'NotSupportedError'
         ? '此浏览器或设备暂不支持中文到英文的翻译。'
         : chineseTranslatorError?.name === 'NotAllowedError'
