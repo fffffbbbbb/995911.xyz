@@ -1,4 +1,4 @@
-import { taskCarouselImages } from '../数据/图片数据.js';
+import { taskCarouselImages } from '../数据/图片数据.js?v=avif-preview-2';
 
 export function initImageViewer() {
 // =====================================================================

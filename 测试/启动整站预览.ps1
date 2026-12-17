@@ -1,111 +1,87 @@
-﻿$ErrorActionPreference = 'Stop'
+﻿param(
+    [switch]$NoBrowser
+)
+
+$ErrorActionPreference = 'Stop'
 
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $serverScript = Join-Path $projectRoot '本地预览服务器.mjs'
-$previewUrl = 'http://127.0.0.1:3000/%E6%B5%8B%E8%AF%95/%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88%E4%B8%8E%E8%87%AA%E6%B5%8B.html'
-$healthUrl = 'http://127.0.0.1:3000/__preview-health'
+$blueprintModule = Join-Path $projectRoot '云端任务/任务快照/蓝图目录.mjs'
+$previewPath = '/%E6%B5%8B%E8%AF%95/%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88%E4%B8%8E%E8%87%AA%E6%B5%8B.html'
 
-function Test-ProjectPreview {
+function Test-ProjectPreview([int]$Port) {
     try {
-        $response = Invoke-WebRequest -Uri $previewUrl -UseBasicParsing -TimeoutSec 2
-        if ($response.StatusCode -ne 200 -or -not $response.Content.Contains('id="project-preview"')) { return $false }
-        $health = Invoke-RestMethod -Uri $healthUrl -TimeoutSec 2
-        return ($health.version -eq 7)
+        $baseUrl = "http://127.0.0.1:$Port"
+        $health = Invoke-RestMethod -Uri "$baseUrl/__preview-health" -TimeoutSec 2
+        if ($health.version -ne 10) { return $false }
+        $fingerprint = (@($serverScript, $blueprintModule) | ForEach-Object {
+            (Get-FileHash -LiteralPath $_ -Algorithm SHA256).Hash.ToLowerInvariant()
+        }) -join ':'
+        if ($health.codeFingerprint -ne $fingerprint) { return $false }
+        $response = Invoke-WebRequest -Uri ($baseUrl + $previewPath) -UseBasicParsing -TimeoutSec 2
+        return ($response.StatusCode -eq 200 -and $response.Content.Contains('id="project-preview"'))
     }
-    catch {
-        return $false
-    }
+    catch { return $false }
 }
 
-function Test-LocalPort {
+function Test-LocalPort([int]$Port) {
     $client = New-Object System.Net.Sockets.TcpClient
     try {
-        $connection = $client.ConnectAsync('127.0.0.1', 3000)
+        $connection = $client.ConnectAsync('127.0.0.1', $Port)
         return ($connection.Wait(250) -and $client.Connected)
     }
-    catch {
-        return $false
-    }
-    finally {
-        $client.Dispose()
-    }
-}
-
-function Get-ProjectPreviewListener {
-    try {
-        $listenerIds = @(Get-NetTCPConnection -State Listen -LocalPort 3000 -ErrorAction Stop |
-            Select-Object -ExpandProperty OwningProcess -Unique)
-        if ($listenerIds.Count -eq 0) { return @() }
-
-        return @(Get-CimInstance Win32_Process | Where-Object {
-            $listenerIds -contains $_.ProcessId -and
-            $_.Name -eq 'node.exe' -and
-            $_.CommandLine -and
-            $_.CommandLine.IndexOf($serverScript, [StringComparison]::OrdinalIgnoreCase) -ge 0
-        })
-    }
-    catch {
-        return @()
-    }
+    catch { return $false }
+    finally { $client.Dispose() }
 }
 
 try {
-    if (-not (Test-ProjectPreview)) {
-        if (Test-LocalPort) {
-            $staleServers = @(Get-ProjectPreviewListener)
-            if ($staleServers.Count -eq 0) {
-                throw 'Port 3000 is occupied by another program or an unrecognized server; it was left untouched.'
-            }
-
-            foreach ($staleServer in $staleServers) {
-                Stop-Process -Id $staleServer.ProcessId -Force
-            }
-
-            $portReleased = $false
-            for ($attempt = 0; $attempt -lt 40 -and -not $portReleased; $attempt++) {
-                Start-Sleep -Milliseconds 250
-                $portReleased = -not (Test-LocalPort)
-            }
-            if (-not $portReleased) { throw 'The old project preview server did not release port 3000.' }
+    $port = $null
+    foreach ($candidate in 3000..3010) {
+        if ((Test-LocalPort $candidate) -and (Test-ProjectPreview $candidate)) {
+            $port = $candidate
+            break
         }
+    }
 
-        $node = Get-Command node.exe -ErrorAction SilentlyContinue | Select-Object -First 1
-        if (-not $node) {
-            throw 'Node.js was not found. Install Node.js or start 本地预览服务器.mjs manually.'
+    if ($null -eq $port) {
+        foreach ($candidate in 3000..3010) {
+            if (-not (Test-LocalPort $candidate)) {
+                $port = $candidate
+                break
+            }
         }
+        if ($null -eq $port) { throw 'Ports 3000-3010 are occupied.' }
 
-        if (-not (Test-Path -LiteralPath $serverScript)) {
-            throw '本地预览服务器.mjs was not found beside the project.'
+        $node = Get-Command node.exe -ErrorAction Stop
+        $serverErrorLog = Join-Path $env:TEMP ('995911-preview-' + [guid]::NewGuid().ToString('N') + '.log')
+        $oldPort = $env:TREE_LOCAL_PREVIEW_PORT
+        try {
+            $env:TREE_LOCAL_PREVIEW_PORT = [string]$port
+            $serverProcess = Start-Process -FilePath $node.Source -ArgumentList ('"{0}"' -f $serverScript) -WorkingDirectory $projectRoot -WindowStyle Hidden -PassThru -RedirectStandardError $serverErrorLog
         }
-
-        $serverErrorLog = Join-Path $env:TEMP '995911-preview-server-error.log'
-        $serverArguments = '"{0}"' -f $serverScript
-        $serverProcess = Start-Process -FilePath $node.Source -ArgumentList $serverArguments -WorkingDirectory $projectRoot -WindowStyle Hidden -PassThru -RedirectStandardError $serverErrorLog
+        finally { $env:TREE_LOCAL_PREVIEW_PORT = $oldPort }
 
         $ready = $false
         for ($attempt = 0; $attempt -lt 40 -and -not $ready; $attempt++) {
             Start-Sleep -Milliseconds 250
-            $ready = Test-LocalPort
+            $ready = Test-ProjectPreview $port
+            if ($serverProcess.HasExited) { break }
         }
-
         if (-not $ready) {
-            if ($serverProcess.HasExited -and (Test-Path -LiteralPath $serverErrorLog)) {
+            if (Test-Path -LiteralPath $serverErrorLog) {
                 $serverError = Get-Content -LiteralPath $serverErrorLog -Raw
-                if ($serverError) { throw ('本地预览服务器启动失败：' + $serverError.Trim()) }
+                if ($serverError) { throw ('Preview startup failed: ' + $serverError.Trim()) }
             }
-            throw 'The local server did not open port 3000 within 10 seconds.'
-        }
-
-        if (-not (Test-ProjectPreview)) {
-            throw 'Port 3000 opened, but the preview page did not respond correctly.'
+            throw 'Preview server did not become ready.'
         }
     }
 
-    Start-Process -FilePath $previewUrl
+    $previewUrl = "http://127.0.0.1:$port$previewPath"
+    Write-Output $previewUrl
+    if (-not $NoBrowser) { Start-Process -FilePath $previewUrl }
     exit 0
 }
 catch {
-    Write-Host ''
-    Write-Host ('Preview launcher error: ' + $_.Exception.Message) -ForegroundColor Red
+    Write-Host ('Preview launch failed: ' + $_.Exception.Message) -ForegroundColor Red
     exit 1
 }

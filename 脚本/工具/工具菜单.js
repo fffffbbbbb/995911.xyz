@@ -1,11 +1,12 @@
 import { openCitizenTool } from './公民查询.js?v=loading-animation-6';
-import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-37';
+import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-44';
+import { cancelBlueprintTool, openBlueprintTool } from './蓝图查询.js?v=blueprint-query-12';
 import { openExchangeRateTool } from './汇率查询.js?v=loading-animation-6';
 import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
-import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js';
-import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=executive-hangar-5';
-import { setToolMessage } from '../公共/接口请求.js?v=mission-query-37';
+import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js?v=avif-assets-1';
+import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
+import { setToolMessage } from '../公共/接口请求.js?v=mission-query-44';
 
 const toolTitles = {
     errors: '常见错误码查询',
@@ -16,6 +17,7 @@ const toolTitles = {
     invoice: '发票下载器',
     citizen: '玩家查询',
     missions: '任务查询',
+    blueprints: '蓝图查询',
     'executive-hangar': '行政机库',
 };
 
@@ -32,8 +34,11 @@ export function initToolMenu() {
             const tool = item.dataset.tool;
             cancelMissionTool();
             cancelExecutiveHangarTool();
+            cancelBlueprintTool();
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('mission-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('executive-hangar-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-sample-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-query-modal');
             const body = openToolModal(toolTitles[tool] || '工具箱', '');
             if (!body) return;
 
@@ -51,6 +56,10 @@ export function initToolMenu() {
             }
             if (tool === 'missions') {
                 openMissionTool(body);
+                return;
+            }
+            if (tool === 'blueprints') {
+                openBlueprintTool(body);
                 return;
             }
             if (tool === 'executive-hangar') {

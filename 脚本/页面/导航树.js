@@ -1,4 +1,4 @@
-import { treeData } from '../数据/教程数据.js';
+import { treeData } from '../数据/教程数据.js?v=avif-assets-1';
 
 function updateTreeConnectors(container) {
     const layer = container.querySelector('.tree-connector-layer');

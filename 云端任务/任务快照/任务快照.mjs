@@ -1,3 +1,5 @@
+import { serveBlueprintCatalog } from './蓝图目录.mjs';
+
 const UPSTREAM = 'https://api.star-citizen.wiki/api/missions';
 const UPSTREAM_PAGE_SIZE = 200;
 const MAX_MISSIONS = 5000;
@@ -265,25 +267,12 @@ async function serveSnapshot(request, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, context) {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
     }
     if (request.method === 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET' } });
+    if (new URL(request.url).pathname.startsWith('/blueprints/v1/')) return serveBlueprintCatalog(request, env);
     return serveSnapshot(request, env);
-  },
-  async scheduled(controller, env) {
-    try {
-      const manifest = await refreshMissionSnapshot(env, controller.scheduledTime);
-      if (manifest.staged) {
-        console.log(`任务快照已暂存：${manifest.total} 条，${manifest.pageCount} 页，下一批从第 ${manifest.nextPage} 页开始。`);
-      } else if (manifest.alreadyPublished) {
-        console.log(`任务快照本日已发布：${manifest.total} 条，${manifest.pageCount} 页。`);
-      } else {
-        console.log(`任务快照更新完成：${manifest.total} 条，${manifest.pageCount} 页，版本 ${manifest.snapshotId}`);
-      }
-    } catch (error) {
-      console.error('任务快照更新失败；保留上一次发布的快照。', error);
-    }
   },
 };

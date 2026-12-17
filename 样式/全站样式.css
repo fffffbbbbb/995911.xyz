@@ -360,7 +360,7 @@
         .error-evidence-label.is-simulated { border: 1px solid rgba(255, 188, 88, .36); background: rgba(167, 102, 21, .2); color: #ffd28d; }
         .error-official-image { display: block; width: 100%; max-height: 260px; object-fit: contain; border-radius: 5px; }
         .error-guide-evidence.has-official-image::after { content: ''; position: absolute; top: 34px; right: 16px; width: 34px; height: 34px;
-            background: url('/社区徽标.png') center/contain no-repeat; opacity: .55; pointer-events: none; }
+            background: url('/社区徽标.avif') center/contain no-repeat; opacity: .55; pointer-events: none; }
         .error-mock-window { overflow: hidden; min-height: 145px; border: 1px solid rgba(133, 147, 161, .54); border-radius: 7px;
             background: linear-gradient(160deg, #080d13, #111a23); box-shadow: 0 8px 22px rgba(0, 0, 0, .35); color: #e2e8ef; }
         .error-mock-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 34px; padding: 6px 10px;
@@ -1444,7 +1444,7 @@
         /* 官方要求：徽章需出现在所有图像角落，不透明度不低于 50%，且尺寸可辨 */
         .article-image { position: relative; }
         .article-image::after { content: ''; position: absolute; right: 8px; bottom: 8px; width: 42px; height: 42px;
-            background: url('/社区徽标.png') center/contain no-repeat; opacity: .55; pointer-events: none; }
+            background: url('/社区徽标.avif') center/contain no-repeat; opacity: .55; pointer-events: none; }
         .action-note { margin-top: 10px; color: var(--text-muted); font-size: 12.5px; line-height: 1.7; }
 
         /* ===== 演示区水印（防截图裁剪后误认）===== */

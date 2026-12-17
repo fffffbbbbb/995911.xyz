@@ -10,7 +10,7 @@
     "bytes": 10228176,
     "englishBytes": 10608804,
     "matchedKeys": 91358,
-    "termCount": 13314,
+    "termCount": 13315,
     "indexedSourceKeys": 13854,
     "syncedAt": "2026-12-11T09:08:23.615Z",
     "notes": "完整候选表来自两份公开 global.ini 的同资源键配对；同一英文的不同中文译文均保留并标记复核。覆盖物品、舰船、配件、护甲、武器、货币、地点、制造商、商店、阵营声望和游戏机制等类。 另补充 19 条任务声望等级名称，译法采用简译；Not Eligible 统一为“不符合资格”。"
@@ -13329,6 +13329,7 @@
     {"english":"Skilled Racer","chinese":"熟练赛车手","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
     {"english":"Sr. Contractor","chinese":"资深承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
     {"english":"Trusted Associate","chinese":"可信赖的合作成员","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
-    {"english":"Veteran Contractor","chinese":"老练承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"}
+    {"english":"Veteran Contractor","chinese":"老练承包商","aliases":[],"category":"阵营声望与等级","sourceKeys":[],"reviewStatus":"API字段简译（待复核）","notes":"根据 Star Citizen Wiki API 的 min_standing/max_standing 声望等级字段补充；采用简明译法。"},
+    {"english":"Barrel","chinese":"炮管","aliases":["Barrels"],"category":"武器与配件","sourceKeys":[],"reviewStatus":"人工指定","notes":"蓝图制造部位中的 Barrel / Barrels 统一译为炮管。"}
   ]
 }

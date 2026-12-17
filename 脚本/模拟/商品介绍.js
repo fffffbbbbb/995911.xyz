@@ -13,12 +13,12 @@ const productTypes = [
     ]
   },
   {
-    id: 'wbccu', title: '活动升级包 · WBCCU', label: '活动优惠', thumb: '商品介绍1.avif', image: '商品介绍1.avif', badge: 'WB',
+    id: 'wbccu', title: '活动升级包 · WBCCU', label: '活动优惠', thumb: '商品介绍-WBCCU.avif', image: '商品介绍-WBCCU.avif', badge: 'WB',
     summary: 'Warbond 版本的升级包，活动和付款条件要逐项确认。',
     steps: [
-      { title: 'WBCCU 仍然是升级包', copy: '它本质上仍是 CCU；“Warbond”表示该商品采用特定活动或付款条件。', focus: '升级商品', box: [20, 4, 77, 13] },
-      { title: '优惠伴随付款限制', copy: '本素材只展示升级条目，没有显示 Warbond 付款条件。活动商品可能要求新现金，能否使用信用点要看当期结账说明。', focus: '付款条件请查看当期商品说明', box: null },
-      { title: '库存和规则会变化', copy: '这张素材没有当前活动的库存和期限信息；活动是否仍在售、何时结束，以 RSI 当期商品页为准。', focus: '截图未展示活动期限与库存', box: null }
+      { title: 'WBCCU 仍然是升级包', copy: '标题中的 WARBOND 标明这是 Warbond 升级版本。机库中的 Apply upgrade 用于应用升级。', focus: 'WARBOND 升级标识', box: [20, 7, 76, 8] },
+      { title: '优惠伴随付款限制', copy: '这张机库截图没有显示付款条件。Warbond 商品可能要求新现金，能否使用信用点要看当期结账说明。', focus: '付款条件请查看当期商品说明', box: null },
+      { title: '库存和规则会变化', copy: '机库截图没有当前活动的库存和期限信息。是否仍在售、何时结束，以 RSI 当期商品页为准。', focus: '截图未展示活动期限与库存', box: null }
     ]
   },
   {
@@ -34,7 +34,7 @@ const productTypes = [
     id: 'direct', title: 'CCU’d 与直升船', label: '获得方式', thumb: '商品介绍2.avif', image: '商品介绍2.avif',
     summary: '一个是通过升级得到，一个是直接购买目标舰船。',
     steps: [
-      { title: 'CCU’d：升级得到', image: '商品介绍1.avif', copy: '舰船经过一张或多张 CCU 升级到当前形态，玩家会称它为 CCU’d。', focus: '升级得到', box: [20, 4, 77, 13] },
+      { title: 'CCU’d：升级得到', image: '商品介绍-CCUd.avif', copy: '舰船经过一张或多张 CCU 升级到当前形态，玩家会称它为 CCU’d。图中展示机库条目，单凭截图无法确认升级历史。', focus: '机库条目示例', box: null },
       { title: '直升船：直接购买', copy: '直接买下目标舰船，中间没有用升级链逐段变更。社区说“直升”通常指这种取得方式。', focus: '直接购买', box: [34, 2, 60, 14] },
       { title: '先看自己的用途', copy: '两种方式描述的是取得路径；实际价值、保险和可处理规则仍取决于账号机库里的具体商品。', focus: '机库中的实际商品', box: [8, 35, 83, 30] }
     ]
@@ -94,12 +94,12 @@ const productTypes = [
     ]
   },
   {
-    id: 'risk', title: '交易与账号风险', label: '安全提醒', art: 'risk',
-    summary: '账号代操作、AUEC 私下交易及第三方市场交易都有风险。',
+    id: 'risk', title: '代肝、代抢、AUEC 的交易与账号风险', label: '安全提醒', art: 'risk',
+    summary: '代肝、代抢和 AUEC 私下交易都可能带来账号、付款与交付风险。',
     steps: [
-      { title: '账号信息只由本人掌握', copy: '不要把密码、邮箱控制权或多因素验证码交给代肝、代抢或陌生卖家。', focus: '账号凭证', box: [5, 24, 26, 52] },
-      { title: '第三方市场可能影响账号', copy: 'RSI 不认可灰色市场交易；购买或出售都存在物品追回和账号处罚风险。请先查看 RSI 当前条款。', focus: '第三方买卖', box: [36, 24, 28, 52] },
-      { title: '不要买卖游戏币', copy: 'AUEC 私下交易和来源不明的币可能带来账号与财产风险。赠礼领取步骤请看“礼物领取”教程。', focus: '停止高风险交易', box: [69, 24, 26, 52] }
+      { title: '代肝涉及账号授权', copy: '代肝可能要求他人登录账号。不要交出密码、邮箱控制权或多因素验证码，账号和个人资料可能因此受到影响。', focus: '保护账号凭证', box: null },
+      { title: '代抢留意付款与交付', copy: '代抢可能出现付款后未交付、订单不符或退款争议。核对交易条件，避免向陌生人提供账号控制权。', focus: '核对付款与交付', box: null },
+      { title: 'AUEC 私下交易有风险', copy: '来源不明的 AUEC 可能涉及违规交易，相关账号存在被调查或处理的风险。具体以 RSI 条款和调查结果为准。', focus: '留意货币来源', box: null }
     ]
   }
 ];
@@ -113,7 +113,7 @@ function cardVisual(product) {
     return '<div class="sim-product-tile-art sim-product-chain-art" aria-hidden="true"><span>起点</span><i>→</i><b>CCU</b><i>→</i><b>CCU</b><i>→</i><span>目标</span></div>';
   }
   if (product.art === 'risk') {
-    return '<div class="sim-product-tile-art sim-product-risk-art" aria-hidden="true"><span>账号凭证</span><i>→</i><b>第三方交易</b><i>→</i><strong>处罚风险</strong></div>';
+    return '<div class="sim-product-tile-art sim-product-risk-art" aria-hidden="true"><span>代肝</span><i>·</i><b>代抢</b><i>·</i><strong>AUEC</strong></div>';
   }
   return '<div class="sim-product-tile-art"><img src="' + escapeHtml(product.thumb) + '" alt="" loading="lazy">' +
     (product.badge ? '<span class="sim-product-image-badge">' + escapeHtml(product.badge) + '</span>' : '') + '</div>';
@@ -122,9 +122,9 @@ function cardVisual(product) {
 function customVisual(product, stepIndex, focus) {
   if (product.art === 'risk') {
     const blocks = [
-      ['账号凭证', '密码 · 邮箱 · MFA', 'risk-account'],
-      ['第三方交易', '买卖 · 代操作 · AUEC', 'risk-market'],
-      ['账号风险', '追回 · 限制 · 处罚', 'risk-penalty']
+      ['代肝', '账号授权 · 凭证', 'risk-account'],
+      ['代抢', '付款 · 交付', 'risk-market'],
+      ['AUEC', '来源 · 交易风险', 'risk-penalty']
     ];
     return '<div class="sim-product-risk-visual">' + blocks.map((item, index) =>
       '<div class="sim-product-risk-node' + (index === stepIndex ? ' is-current' : '') + '"><b>' + item[0] + '</b><small>' + item[1] + '</small></div>' +

@@ -52,7 +52,7 @@
       }
     }
     </script>
-    <link rel="stylesheet" href="/样式/全站样式.css?v=executive-hangar-3">
+    <link rel="stylesheet" href="/样式/全站样式.css?v=avif-assets-1">
 </head>
 <body>
     <h1 class="sr-only">星际公民中文教学站</h1>
@@ -155,6 +155,16 @@
                 </div>
                 <div class="tool-arrow">&#8250;</div>
             </div>
+            <div class="tool-item" data-tool="blueprints">
+                <div class="tool-icon">
+                    <svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5z"/><path d="m3 7 9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>
+                </div>
+                <div>
+                    <div class="tool-name">蓝图查询</div>
+                    <div class="tool-desc">搜索蓝图，模拟材料品质与查看解锁来源</div>
+                </div>
+                <div class="tool-arrow">&#8250;</div>
+            </div>
             <div class="tool-item" data-tool="executive-hangar">
                 <div class="tool-icon">
                     <svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V8l6-4 6 4v12M9 20v-6h6v6M9 9h.01M15 9h.01"/><path d="M3 8h18"/></svg>
@@ -247,6 +257,11 @@
                         <div class="mt-info"><div class="mt-name">任务查询</div><div class="mt-desc">搜索全库任务，查看详情与中文翻译</div></div>
                         <div class="mt-arrow">&#8250;</div>
                     </div>
+                    <div class="modal-tool-item" data-tool="blueprints">
+                        <div class="mt-icon"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5z"/><path d="m3 7 9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg></div>
+                        <div class="mt-info"><div class="mt-name">蓝图查询</div><div class="mt-desc">搜索蓝图，模拟材料品质与查看解锁来源</div></div>
+                        <div class="mt-arrow">&#8250;</div>
+                    </div>
                     <div class="modal-tool-item" data-tool="executive-hangar">
                         <div class="mt-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V8l6-4 6 4v12M9 20v-6h6v6M9 9h.01M15 9h.01"/><path d="M3 8h18"/></svg></div>
                         <div class="mt-info"><div class="mt-name">行政机库</div><div class="mt-desc">查看充放电周期、插卡时段、计算板位置和前置钥匙卡</div></div>
@@ -302,6 +317,6 @@
     <div id="floating-tip"></div>
 
     <!-- 页面模块入口；其他功能由启动模块按依赖关系导入。 -->
-    <script type="module" src="/脚本/页面/启动.js?v=executive-hangar-5"></script>
+        <script type="module" src="/脚本/页面/启动.js?v=blueprint-query-12"></script>
 </body>
 </html>

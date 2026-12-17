@@ -145,7 +145,7 @@ export const taskContent = {
                 },
                 {
                     type: 'error', code: '19000 / 19005', product: 'CIG 服务', title: '账号登录认证失败',
-                    image: '/图片/错误码/错误码19000-官方截图.png', imageAlt: 'RSI 官方错误 19000 登录认证失败窗口截图',
+                    image: '/图片/错误码/错误码19000-官方截图.avif', imageAlt: 'RSI 官方错误 19000 登录认证失败窗口截图',
                     cause: '这不是双重验证（MFA）错误。RSI 列出的可能原因包括账号没有游戏资格包、网络或运营商问题、安全软件拦截、文件损坏，以及服务器负载过高。',
                     actions: ['先检查 RSI 服务状态；刚更新或活动期间也可以稍后重试。', '确认启动的是 RSI Launcher.exe，并确保没有同时运行多个启动器。', '仍无法登录时，在启动器设置中验证游戏文件；避免先删除账号缓存或重装。'],
                     sourceLabel: 'RSI 错误码 19000 / 19005 说明',
@@ -153,7 +153,7 @@ export const taskContent = {
                 },
                 {
                     type: 'error', code: '30000', product: '游戏连接', title: '与游戏服务器的连接中断',
-                    image: '/图片/错误码/错误码30000-官方截图.jpg', imageAlt: 'RSI 官方错误 30000 连接中断窗口截图',
+                    image: '/图片/错误码/错误码30000-官方截图.avif', imageAlt: 'RSI 官方错误 30000 连接中断窗口截图',
                     cause: 'RSI 将 30000 定义为通用超时：玩家可能与游戏服务器断开，或连接游戏服务器超时但仍连着 Hub。它不是显卡驱动错误。',
                     actions: ['先检查 RSI 服务状态，并重新尝试进入游戏。', '完全退出 RSI Launcher 后重新登录，确认没有多个启动器实例。', '持续发生时再验证游戏文件；若使用 VPN，可临时关闭后对比。'],
                     sourceLabel: 'RSI 错误码 30000 说明',
@@ -161,7 +161,7 @@ export const taskContent = {
                 },
                 {
                     type: 'error', code: '30003', product: '网络错误', title: '网络数据包异常',
-                    image: '/图片/错误码/错误码30003-官方截图.png', imageAlt: 'RSI 官方错误 30003 网络数据包异常窗口截图',
+                    image: '/图片/错误码/错误码30003-官方截图.avif', imageAlt: 'RSI 官方错误 30003 网络数据包异常窗口截图',
                     cause: 'RSI 表示该问题仍在调查。报告多指向网络问题及可能随之出现的文件损坏；管理网络流量的软件也可能造成干扰，因此不应简单归结成某一种原因。',
                     actions: ['先在启动器设置中验证游戏文件。', '检查 cFosSpeed、Gigabyte Speed、XFast LAN 等网络流量管理功能是否干扰连接。', '排查网络或防火墙；如需检查端口，只配置必要的出站规则，不做端口转发。'],
                     sourceLabel: 'RSI 错误码 30003 说明',

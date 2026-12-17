@@ -1,4 +1,4 @@
-import { taskContent } from '../数据/教程数据.js';
+import { taskContent } from '../数据/教程数据.js?v=avif-assets-1';
 
 function createLookupFrame(container, options) {
     const frame = document.createElement('section');

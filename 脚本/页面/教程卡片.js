@@ -1,13 +1,12 @@
-import { treeData, taskContent } from '../数据/教程数据.js?v=4b362bf-105';
-import { navigateToTask } from './导航树.js?v=4b362bf-104';
-import { taskCarouselImages } from '../数据/图片数据.js';
-import { appendSiteFooter } from './页脚.js';
+import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
+import { navigateToTask } from './导航树.js?v=avif-assets-1';
+import { appendSiteFooter } from './页脚.js?v=avif-assets-1';
 import { createSimPlayer } from '../模拟/播放器.js';
 import { registerFlow } from '../模拟/注册流程.js';
 import { packageFlow } from '../模拟/资格包购买.js';
 import { localizationFlow } from '../模拟/汉化流程.js';
 import { launcherFlow } from '../模拟/认识启动器.js';
-import { mountProductCatalog } from '../模拟/商品介绍.js';
+import { mountProductCatalog } from '../模拟/商品介绍.js?v=product-images-2';
 import { mountGiftGuide } from '../模拟/礼物领取.js';
 import { mountGiftSendGuide } from '../模拟/礼物发送.js';
 import { mountOfficialStoreGuide } from '../模拟/官网购买.js?v=4b362bf-105';
