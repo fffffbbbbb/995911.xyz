@@ -20,8 +20,7 @@ const blueprintSample = {
   ],
   dismantle: { seconds: 15, efficiency: 0.5, returns: [{ name: 'Agricium', amount: '0.18 SCU' }] },
   missions: [{ title: 'Tactical Strike Group Needed', category: 'Assassination', chance: 1 }],
-  webUrl: 'https://api.star-citizen.wiki/blueprints/omnisky-iii-cannon',
-  apiUrl: `https://api.star-citizen.wiki/api/blueprints/${BLUEPRINT_UUID}`,
+  webUrl: 'https://github.com/StarCitizenWiki/scunpacked-data',
 };
 
 const qualitySample = {
@@ -503,7 +502,7 @@ function renderBlueprint(container, glossary, entry, original) {
   titleBox.append(
     node('div', 'blueprint-sample-eyebrow', 'CRAFTING BLUEPRINT · API SAMPLE'),
     node('h3', 'blueprint-sample-title', original ? blueprintSample.outputName : blueprintSample.outputNameZh),
-    node('div', 'blueprint-sample-original', original ? '中文译名按术语表优先匹配，缺项读取共用预译文件' : `API 原文：${blueprintSample.outputName}`),
+    node('div', 'blueprint-sample-original', original ? '中文译名按术语表优先匹配，缺项读取共用预译文件' : `原文：${blueprintSample.outputName}`),
   );
   head.append(titleBox);
   card.append(head);
@@ -550,15 +549,11 @@ function renderBlueprint(container, glossary, entry, original) {
 
   const footer = node('footer', 'blueprint-sample-foot');
   const links = node('span');
-  const apiLink = node('a', '', 'API 详情 ↗');
-  apiLink.href = blueprintSample.apiUrl;
-  apiLink.target = '_blank';
-  apiLink.rel = 'noopener noreferrer';
-  const webLink = node('a', '', '百科条目 ↗');
+  const webLink = node('a', '', '静态数据来源 ↗');
   webLink.href = blueprintSample.webUrl;
   webLink.target = '_blank';
   webLink.rel = 'noopener noreferrer';
-  links.append(apiLink, document.createTextNode('　'), webLink);
+  links.append(webLink);
   footer.append(links);
   card.append(footer);
   container.replaceChildren(card);
@@ -567,7 +562,7 @@ function renderBlueprint(container, glossary, entry, original) {
 export async function openBlueprintSample(container) {
   ensureStyles();
   document.querySelector('#modal-overlay .modal-content')?.classList.add('blueprint-sample-modal');
-  container.innerHTML = '<div class="blueprint-sample"><p class="blueprint-sample-intro">蓝图卡片视觉与翻译流程样例。当前只展示一条真实 API 记录，不启动全量查询，也不连接 R2。</p><div class="blueprint-sample-loading">正在读取任务共用的术语词典与预译文件…</div></div>';
+  container.innerHTML = '<div class="blueprint-sample"><p class="blueprint-sample-intro">蓝图卡片视觉与翻译流程样例。当前只展示一条示例记录。</p><div class="blueprint-sample-loading">正在读取任务共用的术语词典与预译文件…</div></div>';
   try {
     const [glossary, bundle] = await Promise.all([loadTermIndexes(), loadMissionTranslationBundle()]);
     if (!container.isConnected || !document.getElementById('modal-overlay')?.classList.contains('show')) return;

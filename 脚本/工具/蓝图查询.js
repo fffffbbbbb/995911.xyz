@@ -1,12 +1,11 @@
 import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-44';
 import { isFreshBlueprintRecord, readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
-import { loadBlueprintDetail, loadBlueprintItemPreview } from './蓝图接口.js?v=4';
-import { loadBlueprintManifest, loadBlueprintPage, validBlueprintPage } from './蓝图分页.js?v=2';
+import { loadBlueprintDetail } from './蓝图接口.js?v=6';
+import { loadBlueprintManifest, loadBlueprintPage } from './蓝图分页.js?v=3';
 import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数据/蓝图术语.js?v=1';
 
 const STATIC_BLUEPRINT_BASE = '/脚本/数据/静态快照/v1/蓝图';
 const CATALOG_URL = STATIC_BLUEPRINT_BASE + '/catalog.json';
-const SEED_URL = '/脚本/数据/蓝图目录.json';
 const BLUEPRINT_IMAGE_INDEX_URL = '/图片/蓝图成品/索引.json?v=1';
 const PAGE_SIZE = 30;
 const BASELINE = 500;
@@ -17,13 +16,12 @@ const RATINGS = [
 ];
 let catalogPromise;
 let catalogRecord;
+let catalogFetching = false;
+const catalogListeners = new Set();
 let blueprintImageIndexPromise;
 let blueprintImageIndexPending = false;
 let blueprintImageIndexRecord;
 let activeTool = null;
-const blueprintImageFallbackQueue = [];
-const blueprintImageFallbackRequests = new Map();
-let blueprintImageFallbackActive = 0;
 
 function el(tag, className = '', text = '') {
   const node = document.createElement(tag);
@@ -38,12 +36,6 @@ function readableErrorMessage(error, fallback = '蓝图内容暂时无法载入�
   return candidates.find((value) => typeof value === 'string' && value.trim())?.trim() || fallback;
 }
 
-function makeBlueprintLoader(message, detail, compact = true, options = {}) {
-  const control = createMissionLoader(message, detail, compact, options);
-  control.element.classList.add('bp-shared-loader');
-  return control;
-}
-
 function button(text, className, action) {
   const node = el('button', className, text);
   node.type = 'button';
@@ -56,12 +48,44 @@ function ensureStyles() {
   const link = el('link');
   link.id = 'blueprint-query-style';
   link.rel = 'stylesheet';
-  link.href = '/样式/蓝图查询.css?v=3';
+  link.href = '/样式/蓝图查询.css?v=4';
   document.head.append(link);
 }
 
+// 只在缓存未命中且已发起文件请求时显示统一动画，快速响应不闪屏。
+function createNetworkFeedback(state, host, title, detail) {
+  let timer = 0;
+  let loader = null;
+  let stopped = false;
+  const stop = () => {
+    stopped = true;
+    clearTimeout(timer);
+    loader?.cancel();
+    loader?.element.remove();
+    state.feedback.delete(stop);
+  };
+  state.feedback.add(stop);
+  return {
+    onNetwork() {
+      if (stopped || timer || loader) return;
+      timer = setTimeout(() => {
+        timer = 0;
+        if (stopped || !host.isConnected || !stillOpen(state)) return;
+        loader = createMissionLoader(title, detail, true);
+        host.append(loader.element);
+      }, 150);
+    },
+    stop,
+  };
+}
+
+function clearNetworkFeedback(state) {
+  for (const stop of state?.feedback || []) stop();
+}
+
 function validCatalog(data) {
-  return data?.schemaVersion === 1 && Number.isInteger(data.total) && data.total > 0
+  return data?.schemaVersion === 1 && /^[\da-f]{40}$/i.test(data.sourceSha || '')
+    && Number.isInteger(data.total) && data.total > 0
     && Array.isArray(data.items) && data.items.length === data.total
     && data.items.every((item) => typeof item?.uuid === 'string');
 }
@@ -72,34 +96,43 @@ async function readCatalog(onNetwork) {
     const manifest = await loadBlueprintManifest(onNetwork);
     staticUrl += '?v=' + encodeURIComponent(manifest.sourceSha);
   } catch {}
-  for (const url of [staticUrl, SEED_URL]) {
-    try {
-      if (url === staticUrl) onNetwork?.({ kind: 'catalog' });
-      const response = await fetch(url, { signal: AbortSignal.timeout(8000), cache: 'default' });
-      if (!response.ok) continue;
+  try {
+    onNetwork?.({ kind: 'catalog' });
+    const response = await fetch(staticUrl, { signal: AbortSignal.timeout(8000), cache: 'default' });
+    if (response.ok) {
       const data = await response.json();
-      if (validCatalog(data)) return { ...data, isSeed: url === SEED_URL };
-    } catch {}
-  }
+      if (validCatalog(data)) return data;
+    }
+  } catch {}
   throw new Error('蓝图目录暂时无法载入，请稍后重试。');
 }
 
-function getCatalog(onNetwork) {
-  if (isFreshBlueprintRecord(catalogRecord)) return Promise.resolve(catalogRecord.value);
-  if (!catalogPromise) {
-    catalogPromise = (async () => {
-      const cached = await readBlueprintCache('catalog');
-      if (cached && validCatalog(cached.value) && !cached.value.isSeed) {
-        catalogRecord = cached;
-        return cached.value;
-      }
-      const catalog = await readCatalog(onNetwork);
-      // 备用静态快照不缓存 24 小时，以便恢复后及时读取最新目录。
-      if (!catalog.isSeed) catalogRecord = await writeBlueprintCache('catalog', catalog);
-      return catalog;
-    })().finally(() => { catalogPromise = null; });
+async function getCatalog(onNetwork) {
+  if (isFreshBlueprintRecord(catalogRecord)) return catalogRecord.value;
+  if (onNetwork) {
+    catalogListeners.add(onNetwork);
+    if (catalogFetching) onNetwork({ kind: 'catalog' });
   }
-  return catalogPromise;
+  try {
+    if (!catalogPromise) {
+      catalogPromise = (async () => {
+        const cached = await readBlueprintCache('static-catalog:v1');
+        if (cached && validCatalog(cached.value)) {
+          catalogRecord = cached;
+          return cached.value;
+        }
+        const catalog = await readCatalog((event) => {
+          catalogFetching = true;
+          for (const listener of catalogListeners) listener(event);
+        });
+        catalogRecord = await writeBlueprintCache('static-catalog:v1', catalog);
+        return catalog;
+      })().finally(() => { catalogPromise = null; catalogFetching = false; });
+    }
+    return await catalogPromise;
+  } finally {
+    if (onNetwork) catalogListeners.delete(onNetwork);
+  }
 }
 
 function translate(source, state, uuid = '') {
@@ -165,7 +198,7 @@ function getDetailPage(state, item) {
   return 1;
 }
 
-function getBlueprintImageIndex(onNetwork) {
+function getBlueprintImageIndex() {
   if (blueprintImageIndexPending) return blueprintImageIndexPromise;
   if (isFreshBlueprintRecord(blueprintImageIndexRecord)) {
     return Promise.resolve(blueprintImageIndexRecord.value);
@@ -179,7 +212,6 @@ function getBlueprintImageIndex(onNetwork) {
         blueprintImageIndexRecord = cached;
         return cached.value;
       }
-      onNetwork?.({ kind: 'image-index' });
       const response = await fetch(BLUEPRINT_IMAGE_INDEX_URL, { cache: 'default' });
       if (!response.ok) throw new Error('蓝图图片索引暂时不可用');
       const data = await response.json();
@@ -204,123 +236,18 @@ function getBlueprintImageIndex(onNetwork) {
 async function mountBlueprintImages(container) {
   const images = [...container.querySelectorAll('img[data-output-item-uuid]')];
   if (!images.length) return;
-  const useRemoteImage = (image) => {
-    const remote = image.dataset.remoteImageUrl || '';
-    try {
-      const url = new URL(remote);
-      if (url.protocol === 'https:' && url.hostname === 'media.starcitizen.tools'
-          && !url.username && !url.password && image.dataset.remoteTried !== '1') {
-        image.dataset.remoteTried = '1';
-        image.src = url.href;
-        return true;
-      }
-    } catch {}
-    const head = image.closest('.bp-detail-head');
-    image.remove();
-    head?.classList.remove('has-cover');
-    return false;
-  };
-  let index;
-  try { index = await getBlueprintImageIndex(); }
-  catch {
-    for (const image of images) {
-      if (image.closest('.bp-list-card')) queueBlueprintImageFallback(image);
-      else useRemoteImage(image);
-    }
-    return;
-  }
+  const index = await getBlueprintImageIndex().catch(() => ({}));
   if (!container.isConnected) return;
   for (const image of images) {
     if (!image.isConnected) continue;
     const file = index[image.dataset.outputItemUuid];
     if (!file) {
-      if (!image.closest('.bp-list-card')) useRemoteImage(image);
+      image.closest('.bp-detail-head')?.classList.remove('has-cover');
+      image.remove();
       continue;
     }
     image.src = '/图片/蓝图成品/' + file;
   }
-  const missing = images.filter((image) => image.isConnected && image.closest('.bp-list-card')
-    && !index[image.dataset.outputItemUuid]);
-  if (!missing.length) return;
-  if (typeof IntersectionObserver === 'function') {
-    const observer = new IntersectionObserver((entries) => {
-      if (!container.isConnected) { observer.disconnect(); return; }
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        observer.unobserve(entry.target);
-        queueBlueprintImageFallback(entry.target);
-      }
-    }, { root: container.closest('.modal-content') || null, rootMargin: '180px' });
-    for (const image of missing) observer.observe(image);
-  } else {
-    for (const image of missing) queueBlueprintImageFallback(image);
-  }
-}
-
-function queueBlueprintImageFallback(image) {
-  const itemId = image.dataset.outputItemUuid || '';
-  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(itemId)
-      || image.dataset.previewQueued === '1') return;
-  image.dataset.previewQueued = '1';
-  blueprintImageFallbackQueue.push(image);
-  drainBlueprintImageFallbackQueue();
-}
-
-function drainBlueprintImageFallbackQueue() {
-  while (blueprintImageFallbackActive < 3 && blueprintImageFallbackQueue.length) {
-    const image = blueprintImageFallbackQueue.shift();
-    if (!image?.isConnected) continue;
-    blueprintImageFallbackActive += 1;
-    const itemId = image.dataset.outputItemUuid;
-    const visual = image.closest('.bp-card-visual');
-    let request = blueprintImageFallbackRequests.get(itemId);
-    let loaderControl = null;
-    if (!request) {
-      request = loadBlueprintItemPreview(itemId, { game_version: image.dataset.gameVersion || '' }, {
-        onNetwork: () => {
-          if (!visual?.isConnected || visual.querySelector('.bp-image-loader')) return;
-          loaderControl = makeBlueprintLoader('正在读取成品图片', '正在查询蓝图对应图片…', true, { inline: true });
-          loaderControl.element.classList.add('bp-image-loader');
-          visual.append(loaderControl.element);
-        },
-      }).finally(() => blueprintImageFallbackRequests.delete(itemId));
-      blueprintImageFallbackRequests.set(itemId, request);
-    }
-    request.then((preview) => {
-      if (!image.isConnected) return;
-      if (preview?.imageUrl) {
-        image.dataset.remoteImageUrl = preview.imageUrl;
-        useImageUrlForCard(image, preview.imageUrl);
-      } else {
-        image.remove();
-      }
-    }).catch(() => {
-      if (image.isConnected) image.remove();
-    }).finally(async () => {
-      if (loaderControl) {
-        try { await loaderControl.finish(); } catch {}
-        loaderControl.cancel();
-        loaderControl.element.remove();
-      }
-      visual?.querySelector('.bp-image-loader')?.remove();
-      blueprintImageFallbackActive = Math.max(0, blueprintImageFallbackActive - 1);
-      drainBlueprintImageFallbackQueue();
-    });
-  }
-}
-
-function useImageUrlForCard(image, value) {
-  try {
-    const url = new URL(value);
-    if (url.protocol === 'https:' && url.hostname === 'media.starcitizen.tools'
-        && !url.username && !url.password && image.dataset.remoteTried !== '1') {
-      image.dataset.remoteTried = '1';
-      image.src = url.href;
-      return true;
-    }
-  } catch {}
-  image.remove();
-  return false;
 }
 
 function showModalWidth() {
@@ -349,20 +276,19 @@ function refreshLocalizedState(state) {
 
 async function ensureSearchCatalog(state, onNetwork) {
   if (state.catalog) return state.catalog;
-  if (!state.catalogTask) {
-    state.catalogTask = getCatalog(onNetwork).then((catalog) => {
-      state.catalog = catalog;
-      state.searchIndex = new Map(catalog.items.map((item) => {
-        const text = searchText(item, state);
-        return [item.uuid, { text, compact: text.replace(/ /g, '') }];
-      }));
-      return catalog;
-    }).finally(() => { state.catalogTask = null; });
+  const catalog = await getCatalog(onNetwork);
+  if (!state.catalog) {
+    state.catalog = catalog;
+    state.searchIndex = new Map(catalog.items.map((item) => {
+      const text = searchText(item, state);
+      return [item.uuid, { text, compact: text.replace(/ /g, '') }];
+    }));
   }
-  return state.catalogTask;
+  return state.catalog;
 }
 
 function renderList(state) {
+  clearNetworkFeedback(state);
   state.view = 'list';
   state.original = false;
   state.currentDetail = null;
@@ -411,35 +337,27 @@ function renderList(state) {
   toolbar.append(search, category, type, availableLabel);
   const status = el('div', 'bp-list-status');
   status.setAttribute('aria-live', 'polite');
+  const feedbackHost = el('div', 'bp-network-feedback');
   const grid = el('div', 'bp-list-grid');
   const pager = el('div', 'bp-pager');
-  shell.append(toolbar, status, grid, pager);
+  shell.append(toolbar, status, feedbackHost, grid, pager);
   state.root.replaceChildren(shell);
   let timer;
   let sequence = 0;
+  let activeFeedback;
   async function update() {
     const current = ++sequence;
-    state.listLoader?.cancel();
-    state.listLoader = null;
+    activeFeedback?.stop();
+    const feedback = createNetworkFeedback(state, feedbackHost, '正在读取蓝图目录', '正在从本站下载所需的静态数据…');
+    activeFeedback = feedback;
     const words = normalize(state.query).split(' ').filter(Boolean);
     const filtered = Boolean(words.length || state.category || state.type || state.available);
     let rows, total, pages, seed;
     try {
-      const showNetworkLoader = (request = {}) => {
-        if (!shell.isConnected) return;
-        status.textContent = request.kind === 'catalog'
-          ? '正在读取完整蓝图目录…' : '正在读取蓝图数据…';
-        const detail = request.kind === 'catalog' ? '正在载入完整目录以整理搜索条件…' : '正在读取蓝图分页…';
-        if (!state.listLoader) {
-          state.listLoader = makeBlueprintLoader('正在读取蓝图数据', detail, true);
-          grid.replaceChildren(state.listLoader.element);
-        } else state.listLoader.update('正在读取蓝图数据', detail);
-      };
       if (filtered) {
         if (!state.catalog) status.textContent = '正在载入完整目录以搜索与筛选…';
-        const catalog = await ensureSearchCatalog(state, showNetworkLoader);
+        const catalog = await ensureSearchCatalog(state, feedback.onNetwork);
         if (current !== sequence || !shell.isConnected || state.view !== 'list') {
-          state.listLoader?.cancel();
           return;
         }
         const matches = catalog.items.filter((item) => {
@@ -458,9 +376,8 @@ function renderList(state) {
       } else {
         if (state.page !== 1) status.textContent = '正在载入第 ' + state.page + ' 页…';
         const page = state.page === 1 ? state.firstPage
-          : await loadBlueprintPage(state.page, getCatalog, showNetworkLoader);
+          : await loadBlueprintPage(state.page, getCatalog, feedback.onNetwork);
         if (current !== sequence || !shell.isConnected || state.view !== 'list') {
-          state.listLoader?.cancel();
           return;
         }
         state.currentListPage = page;
@@ -468,25 +385,19 @@ function renderList(state) {
       }
     } catch (error) {
       if (current !== sequence || !shell.isConnected) return;
-      state.listLoader?.cancel();
-      state.listLoader = null;
       status.textContent = '蓝图目录载入失败';
       grid.replaceChildren(el('div', 'bp-empty', readableErrorMessage(error, '请稍后重试')),
         button('重试', 'bp-page-button', update));
       pager.replaceChildren();
       return;
-    }
-    if (state.listLoader) {
-      const loader = state.listLoader;
-      await loader.finish();
-      if (state.listLoader === loader) state.listLoader = null;
-      if (current !== sequence || !shell.isConnected || state.view !== 'list') return;
-    }
+    } finally { feedback.stop(); }
     status.textContent = '共 ' + total + ' 条 · 第 ' + state.page + ' / ' + pages + ' 页'
       + (seed ? ' · 本站目录快照' : '');
     grid.replaceChildren();
+    const listSource = filtered ? state.catalog : state.currentListPage;
     for (const item of rows) {
-      const card = button('', 'bp-list-card', () => openDetail(state, item));
+      const detailPage = filtered ? getDetailPage(state, item) : listSource.page;
+      const card = button('', 'bp-list-card', () => openDetail(state, item, listSource.sourceSha, detailPage));
       const visual = el('span', 'bp-card-visual');
       const mark = el('span', 'bp-card-mark', '⬡');
       const image = el('img', 'bp-card-image');
@@ -495,18 +406,10 @@ function renderList(state) {
       image.decoding = 'async';
       image.style.visibility = 'hidden';
       image.dataset.outputItemUuid = String(item.outputItemUuid || '').toLowerCase();
-      image.dataset.gameVersion = String(item.version || '');
       image.addEventListener('load', () => {
         if (image.isConnected) { mark.hidden = true; image.style.visibility = 'visible'; }
       });
-      image.addEventListener('error', () => {
-        const localImage = image.src && new URL(image.src, location.href).origin === location.origin;
-        if (localImage && image.closest('.bp-list-card') && image.dataset.previewQueued !== '1') {
-          queueBlueprintImageFallback(image);
-        } else {
-          image.remove();
-        }
-      });
+      image.addEventListener('error', () => image.remove());
       visual.append(mark, image);
       const copy = el('span', 'bp-card-copy');
       copy.append(el('strong', 'bp-card-title', displayName(item, state)));
@@ -617,7 +520,7 @@ function flattenRequirements(groups) {
   return { aspects, aspectGroups };
 }
 
-function prepareDetail(data, tierIndex = 0, preview = null) {
+function prepareDetail(data, tierIndex = 0) {
   const tier = data.tiers?.[tierIndex];
   const provided = tierIndex === 0 ? data.aspects?.aspects : null;
   const fallback = !Array.isArray(provided) || !provided.length
@@ -635,7 +538,7 @@ function prepareDetail(data, tierIndex = 0, preview = null) {
   const quality = new Map(aspects.map((aspect, index) => {
     return [index, qualityBounds(aspect).initial];
   }));
-  return { data, aspects, groups, selected, quality, tierIndex, preview };
+  return { data, aspects, groups, selected, quality, tierIndex };
 }
 
 function createDial(detail, index, onChange) {
@@ -734,27 +637,21 @@ function renderEffects(target, detail, state, uuid) {
   }
   target.replaceChildren();
   if (!effects.size) {
-    target.append(el('p', 'bp-empty', '接口未提供成品属性修正数据。'));
+    target.append(el('p', 'bp-empty', '静态数据未提供成品属性修正数据。'));
     return;
   }
-  for (const [key, effect] of effects) {
+  for (const effect of effects.values()) {
     const row = el('div', 'bp-effect');
     const copy = el('div');
     copy.append(el('strong', '', translate(effect.label, state, uuid)));
     if (effect.sources.length) copy.append(el('div', 'bp-effect-source', '影响材料 · ' + [...new Set(effect.sources)].join('、')));
     row.append(copy);
     const values = el('div', 'bp-effect-values');
-    const base = detail.preview?.baseValues?.[key];
-    const format = (number) => Number(number.toFixed(2)).toLocaleString('zh-CN', { maximumFractionDigits: 2 });
     if (effect.changes.length && effect.changes.every((v) => v !== null)) {
       const percent = Number((effect.changes.reduce((sum, v) => sum + (v - 1), 0) * 100).toFixed(2));
-      if (Number.isFinite(base)) {
-        values.append(el('span', 'bp-effect-base', percent === 0 ? format(base) : format(base) + ' → ' + format(base * (1 + percent / 100))));
-      }
       if (percent !== 0) values.append(el('strong', 'bp-effect-percent ' + (percent > 0 ? 'positive' : 'negative'),
         (percent > 0 ? '+' : '−') + Math.abs(percent) + '%'));
     } else {
-      if (Number.isFinite(base)) values.append(el('span', 'bp-effect-base', format(base)));
       values.append(el('span', 'bp-effect-source', effect.changes.length ? '修正曲线未知' : '无品质修正数据'));
     }
     if (values.childElementCount) row.append(values);
@@ -795,7 +692,7 @@ function renderDetail(state, item, detail, scroll = true) {
       option.value = String(index); tiers.append(option);
     });
     tiers.value = String(detail.tierIndex);
-    tiers.addEventListener('change', () => renderDetail(state, item, prepareDetail(data, Number(tiers.value), detail.preview)));
+    tiers.addEventListener('change', () => renderDetail(state, item, prepareDetail(data, Number(tiers.value))));
     navigation.append(tiers);
   }
   const head = el('header', 'bp-detail-head');
@@ -806,20 +703,7 @@ function renderDetail(state, item, detail, scroll = true) {
     image.loading = 'lazy';
     image.decoding = 'async';
     image.dataset.outputItemUuid = item.outputItemUuid.toLowerCase();
-    if (detail.preview?.imageUrl) image.dataset.remoteImageUrl = detail.preview.imageUrl;
     image.addEventListener('error', () => {
-      try {
-        const localImage = new URL(image.src, location.href).origin === location.origin;
-        if (localImage && detail.preview?.imageUrl) {
-          image.dataset.remoteImageUrl = detail.preview.imageUrl;
-          const remote = new URL(detail.preview.imageUrl);
-          if (remote.protocol === 'https:' && remote.hostname === 'media.starcitizen.tools') {
-            image.dataset.remoteTried = '1';
-            image.src = remote.href;
-            return;
-          }
-        }
-      } catch {}
       image.remove(); head.classList.remove('has-cover');
     });
     head.classList.add('has-cover');
@@ -834,13 +718,6 @@ function renderDetail(state, item, detail, scroll = true) {
     el('span', item.availableByDefault ? 'bp-tag green' : 'bp-tag gold', availabilityLabel(item)));
   if (item.grade != null && item.grade !== '') tags.append(el('span', 'bp-tag muted', '等级 ' + item.grade));
   headCopy.append(tags);
-  const description = state.original ? detail.preview?.descriptionEn : detail.preview?.descriptionZh
-    || detail.preview?.descriptionEn;
-  if (description) {
-    const details = el('details', 'bp-description');
-    details.append(el('summary', '', '物品介绍'), el('p', '', description.replaceAll('\\n', '\n')));
-    headCopy.append(details);
-  }
   head.append(headCopy);
   shell.append(navigation, head);
 
@@ -915,11 +792,11 @@ function renderDetail(state, item, detail, scroll = true) {
       if (cards.childElementCount) groupNode.append(cards);
       if (groupNode.childElementCount) slots.append(groupNode);
     }
-    if (!slots.childElementCount) slots.append(el('p', 'bp-empty', '接口未提供制造材料。'));
+    if (!slots.childElementCount) slots.append(el('p', 'bp-empty', '静态数据未提供制造材料。'));
   }
   renderMaterials();
   materials.append(meta, summary, slots, resultSection);
-  if (detail.aspects.length) materials.append(el('p', 'bp-note', '属性百分比按各材料修正相加估算，接口未提供的成品基础数值不作推算。'));
+  if (detail.aspects.length) materials.append(el('p', 'bp-note', '属性百分比按各材料修正相加估算，未提供的成品基础数值不作推算。'));
   updateResults();
   shell.append(materials);
 
@@ -932,7 +809,7 @@ function renderDetail(state, item, detail, scroll = true) {
     el('span', '', '返还效率 · ' + (Number.isFinite(efficiency) ? Math.round(efficiency * 100) + '%' : '未知')));
   dismantle.append(dismantleMeta);
   const returns = data.dismantle_returns || [];
-  if (!returns.length) dismantle.append(el('p', 'bp-empty', '接口未提供返还材料。'));
+  if (!returns.length) dismantle.append(el('p', 'bp-empty', '静态数据未提供返还材料。'));
   for (const entry of returns) {
     const row = el('div', 'bp-row');
     row.append(el('strong', '', tr(entry.name) || '未知材料'), el('span', '', quantity(entry)));
@@ -943,7 +820,7 @@ function renderDetail(state, item, detail, scroll = true) {
   const missions = el('section', 'bp-section');
   missions.append(el('h3', 'bp-section-title', '蓝图解锁任务'));
   const list = data.unlocking_missions || [];
-  if (!list.length) missions.append(el('p', 'bp-empty', '接口未提供关联任务。'));
+  if (!list.length) missions.append(el('p', 'bp-empty', '静态数据未提供关联任务。'));
   for (const mission of list) {
     const row = el('div', 'bp-row');
     const copy = el('div');
@@ -971,8 +848,6 @@ function previewPendingDetail(state, item) {
   const nav = el('div', 'bp-detail-nav');
   nav.append(button('‹ 返回蓝图列表', 'bp-page-button', () => {
     state.detailController?.abort();
-    state.detailLoader?.cancel();
-    state.detailLoader = null;
     renderList(state);
   }));
   const head = el('header', 'bp-detail-head');
@@ -985,71 +860,54 @@ function previewPendingDetail(state, item) {
     row.dataset.blueprintTerm = name;
     section.append(row);
   }
-  const loader = makeBlueprintLoader('正在读取蓝图数据', '正在准备制造材料与属性…', true);
-  loader.element.classList.add('bp-detail-loader');
-  shell._missionLoader = loader;
-  shell.append(nav, head, section, loader.element);
+  shell.append(nav, head, section, el('div', 'bp-network-feedback'), el('p', 'bp-note', '正在读取制造属性…'));
   return shell;
 }
 
-async function openDetail(state, item) {
+async function openDetail(state, item, sourceSha, detailPage) {
+  clearNetworkFeedback(state);
   state.view = 'detail';
   state.original = false;
   state.currentItem = item;
   state.currentDetail = null;
   state.detailController?.abort();
-  state.detailLoader?.cancel();
   const controller = new AbortController();
   state.detailController = controller;
   const pending = previewPendingDetail(state, item);
-  state.detailLoader = pending._missionLoader;
+  let feedback;
   try {
-    const cacheKey = 'detail:v3:' + item.uuid.toLowerCase();
+    const cacheKey = 'detail:v4:' + sourceSha + ':' + item.uuid.toLowerCase();
     let record = state.details.get(item.uuid);
     if (!isFreshBlueprintRecord(record)) record = await readBlueprintCache(cacheKey);
     if (!stillOpen(state) || controller.signal.aborted || state.view !== 'detail') return;
     if (record?.value?.data?.uuid?.toLowerCase() !== item.uuid.toLowerCase()) {
       state.root.replaceChildren(pending);
-      const showNetworkLoader = () => {
-        if (!pending.isConnected) return;
-        pending._missionLoader?.update('正在读取蓝图数据', '正在从静态快照整理制造材料与属性…');
-      };
-      const imageIndex = await getBlueprintImageIndex(showNetworkLoader).catch(() => ({}));
+      feedback = createNetworkFeedback(state, pending.querySelector('.bp-network-feedback'), '正在读取蓝图详情', '正在从本站下载制造材料与属性…');
       const payload = await loadBlueprintDetail(item.uuid, {
-        signal: controller.signal,
-        sourceSha: state.catalog?.sourceSha || state.firstPage?.sourceSha || '',
-        detailPage: getDetailPage(state, item),
+        sourceSha,
+        detailPage,
         gameVersion: item.version || '',
         unlockingMissions: item.unlockingMissions || [],
-        localImageAvailable: Boolean(imageIndex[String(item.outputItemUuid || '').toLowerCase()]),
-        onNetwork: showNetworkLoader,
+        onNetwork: feedback.onNetwork,
       });
-      record = await writeBlueprintCache(cacheKey, { data: payload.data, preview: payload.item_preview || null });
-      await pending._missionLoader?.finish(controller.signal);
-    } else {
-      pending._missionLoader?.cancel();
+      record = await writeBlueprintCache(cacheKey, { data: payload.data });
     }
     state.details.set(item.uuid, record);
     if (!stillOpen(state) || controller.signal.aborted || state.view !== 'detail') return;
-    state.detailLoader = null;
     const saved = record.value;
-    renderDetail(state, item, prepareDetail(saved.data, 0, saved.preview));
+    renderDetail(state, item, prepareDetail(saved.data));
   } catch (error) {
     if (!stillOpen(state) || controller.signal.aborted) return;
-    pending._missionLoader?.cancel();
-    state.detailLoader = null;
     pending.replaceChildren(button('‹ 返回蓝图列表', 'bp-page-button', () => renderList(state)),
       el('div', 'bp-empty', readableErrorMessage(error, '蓝图详情暂时无法载入，请检查连接后重试。')),
-      button('重试', 'bp-page-button', () => openDetail(state, item)));
+      button('重试', 'bp-page-button', () => openDetail(state, item, sourceSha, detailPage)));
     state.root.replaceChildren(pending);
-  }
+  } finally { feedback?.stop(); }
 }
 
 export function cancelBlueprintTool() {
   activeTool?.detailController?.abort();
-  activeTool?.detailLoader?.cancel();
-  activeTool?.listLoader?.cancel();
-  activeTool?.initialLoader?.cancel();
+  clearNetworkFeedback(activeTool);
   activeTool = null;
 }
 
@@ -1058,10 +916,12 @@ export async function openBlueprintTool(container) {
   ensureStyles(); showModalWidth();
   const root = el('div', 'bp-query-root');
   const state = { root, query: '', category: '', type: '', available: false, page: 1, original: false,
-    details: new Map() };
+    details: new Map(), feedback: new Set() };
   activeTool = state;
   container.replaceChildren(root);
-  root.append(el('p', 'bp-note', '蓝图目录准备中…'));
+  const feedbackHost = el('div', 'bp-network-feedback');
+  root.append(feedbackHost, el('p', 'bp-note', '蓝图目录准备中…'));
+  const feedback = createNetworkFeedback(state, feedbackHost, '正在读取蓝图目录', '正在从本站下载第一页数据…');
   // 共用预译与术语在后台读取，目录和详情无需等待它们完成。
   const glossaryTask = loadTermIndexes().then((glossary) => {
     state.glossary = glossary;
@@ -1072,28 +932,14 @@ export async function openBlueprintTool(container) {
     refreshLocalizedState(state);
   }).catch(() => {});
   void Promise.allSettled([glossaryTask, bundleTask]).then(() => refreshLocalizedState(state));
-  let initialLoader = null;
   try {
-    let loadingShown = false;
-    const showInitialLoader = () => {
-      if (loadingShown || !stillOpen(state)) return;
-      loadingShown = true;
-      initialLoader = makeBlueprintLoader('正在读取蓝图目录', '正在从本站静态快照读取第一页数据…', true);
-      state.initialLoader = initialLoader;
-      root.replaceChildren(initialLoader.element);
-    };
-    const firstPage = await loadBlueprintPage(1, getCatalog, showInitialLoader);
-    if (!stillOpen(state)) return;
-    if (initialLoader) await initialLoader.finish();
-    state.initialLoader = null;
+    const firstPage = await loadBlueprintPage(1, getCatalog, feedback.onNetwork);
     if (!stillOpen(state)) return;
     state.firstPage = firstPage;
     renderList(state);
   } catch (error) {
     if (!stillOpen(state)) return;
-    initialLoader?.cancel();
-    state.initialLoader = null;
     root.replaceChildren(el('div', 'bp-empty', readableErrorMessage(error, '蓝图目录暂时无法载入')),
       button('重试', 'bp-page-button', () => openBlueprintTool(container)));
-  }
+  } finally { feedback.stop(); }
 }

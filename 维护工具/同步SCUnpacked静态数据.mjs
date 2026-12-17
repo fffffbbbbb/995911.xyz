@@ -483,7 +483,7 @@ async function readPreviousState() {
 
 async function readCurrentGameVersion() {
   try {
-    const current = JSON.parse(await readFile(join(ROOT, '脚本', '数据', '蓝图目录.json'), 'utf8'));
+    const current = JSON.parse(await readFile(join(BLUEPRINT_ROOT, 'catalog.json'), 'utf8'));
     const version = current.items?.find((item) => typeof item.version === 'string')?.version;
     return typeof version === 'string' ? version : '';
   } catch { return ''; }

@@ -6,15 +6,14 @@ $ErrorActionPreference = 'Stop'
 
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $serverScript = Join-Path $projectRoot '本地预览服务器.mjs'
-$blueprintModule = Join-Path $projectRoot '云端任务/任务快照/蓝图目录.mjs'
 $previewPath = '/%E6%B5%8B%E8%AF%95/%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88%E4%B8%8E%E8%87%AA%E6%B5%8B.html'
 
 function Test-ProjectPreview([int]$Port) {
     try {
         $baseUrl = "http://127.0.0.1:$Port"
         $health = Invoke-RestMethod -Uri "$baseUrl/__preview-health" -TimeoutSec 2
-        if ($health.version -ne 10) { return $false }
-        $fingerprint = (@($serverScript, $blueprintModule) | ForEach-Object {
+        if ($health.version -ne 11) { return $false }
+        $fingerprint = (@($serverScript) | ForEach-Object {
             (Get-FileHash -LiteralPath $_ -Algorithm SHA256).Hash.ToLowerInvariant()
         }) -join ':'
         if ($health.codeFingerprint -ne $fingerprint) { return $false }

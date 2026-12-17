@@ -20,10 +20,6 @@
     {
       "pattern": "995911.xyz/missions/v1/*",
       "zone_name": "995911.xyz"
-    },
-    {
-      "pattern": "995911.xyz/blueprints/v1/*",
-      "zone_name": "995911.xyz"
     }
   ],
   "kv_namespaces": [

@@ -1,6 +1,6 @@
 import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
-import { loadBlueprintDetail, loadBlueprintItemPreview } from '../脚本/工具/蓝图接口.js';
+import { loadBlueprintDetail } from '../脚本/工具/蓝图接口.js';
 
 const id = '280f47b7-8434-410c-b854-380768fdccec';
 const itemId = '26838ca7-418a-47d2-8429-7339ebbb8993';
@@ -20,16 +20,17 @@ function pageFixture() {
   };
 }
 
-test('从本站静态页读取并整理蓝图详情', async () => {
+test('只从本站静态页读取详情，即使没有本地图片也不请求物品 API', async () => {
   const calls = [];
-  const payload = await loadBlueprintDetail(id, { sourceSha, localImageAvailable: true,
+  const payload = await loadBlueprintDetail(id, { sourceSha,
     fetcher: async (url) => { calls.push(String(url)); return Response.json(pageFixture()); } });
   assert.equal(payload.data.uuid, id);
   assert.equal(payload.data.output_item_uuid, itemId);
   assert.equal(payload.data.craft_time_seconds, 60);
-  assert.equal(payload.item_preview, null);
+  assert.equal(payload.item_preview, undefined);
   assert.equal(calls.length, 1);
   const url = new URL(calls[0]);
+  assert.equal(url.origin, 'http://localhost');
   assert.equal(decodeURIComponent(url.pathname), '/脚本/数据/静态快照/v1/蓝图/details/' + sourceSha + '/page-1.json');
   assert.equal(url.searchParams.get('v'), sourceSha);
 });
@@ -40,14 +41,4 @@ test('拒绝无效标识、失败响应和不完整的静态页', async () => {
     fetcher: async () => new Response('', { status: 404 }) }), /HTTP 404/);
   await assert.rejects(loadBlueprintDetail(id, { sourceSha,
     fetcher: async () => Response.json({ ...pageFixture(), items: [] }) }), /格式不正确/);
-});
-
-test('缺少本地图片时校验物品预览，失败时允许继续显示详情', async () => {
-  const preview = await loadBlueprintItemPreview(itemId, { game_version: 'v1' }, {
-    fetcher: async () => Response.json({ data: { uuid: itemId, version: 'v1', durability: { health: 640 } } }),
-  });
-  assert.equal(preview.baseValues.health_maxhealth, 640);
-  assert.equal(await loadBlueprintItemPreview(itemId, {}, {
-    fetcher: async () => new Response('', { status: 404 }),
-  }), null);
 });

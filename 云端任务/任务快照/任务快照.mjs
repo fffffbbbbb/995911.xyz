@@ -1,4 +1,3 @@
-import { serveBlueprintCatalog } from './蓝图目录.mjs';
 
 const UPSTREAM = 'https://api.star-citizen.wiki/api/missions';
 const UPSTREAM_PAGE_SIZE = 200;
@@ -272,7 +271,6 @@ export default {
       return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
     }
     if (request.method === 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET' } });
-    if (new URL(request.url).pathname.startsWith('/blueprints/v1/')) return serveBlueprintCatalog(request, env);
     return serveSnapshot(request, env);
   },
 };

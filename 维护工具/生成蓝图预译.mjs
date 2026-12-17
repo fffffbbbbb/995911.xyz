@@ -68,7 +68,7 @@ export async function updateBlueprintTranslations() {
   const file = (name) => resolve(root, '脚本/数据', name);
   const readJson = async (name) => JSON.parse(await readFile(file(name), 'utf8'));
   const [catalog, glossary, original] = await Promise.all([
-    readJson('蓝图目录.json'), readJson('游戏术语表.json'), readJson('任务预翻译.json'),
+    readJson('静态快照/v1/蓝图/catalog.json'), readJson('游戏术语表.json'), readJson('任务预翻译.json'),
   ]);
   const bundle = buildBlueprintTranslations(catalog, glossary, original);
   const destination = file('任务预翻译.json');

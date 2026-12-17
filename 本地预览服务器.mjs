@@ -8,10 +8,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { makeBlueprintPage, serveBlueprintDetail } from './云端任务/任务快照/蓝图目录.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const previewCodeFingerprint = ['本地预览服务器.mjs', '云端任务/任务快照/蓝图目录.mjs']
+const previewCodeFingerprint = ['本地预览服务器.mjs']
   .map((file) => createHash('sha256').update(fs.readFileSync(path.join(__dirname, file))).digest('hex'))
   .join(':');
 const PORT = Number(process.env.TREE_LOCAL_PREVIEW_PORT || 3000);
@@ -227,40 +226,12 @@ http.createServer((req, res) => {
 
   if (url.pathname === '/__preview-health') {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
-    res.end(JSON.stringify({ version: 10, codeFingerprint: previewCodeFingerprint }));
+    res.end(JSON.stringify({ version: 11, codeFingerprint: previewCodeFingerprint }));
     return;
   }
 
   if (url.pathname.startsWith('/api/preview/missions/v1/')) {
     return serveMissionPreviewSnapshot(url, res);
-  }
-
-  if (url.pathname === '/blueprints/v1/catalog.json' && !url.search && req.method === 'GET') {
-    return serveFile(res, path.join(__dirname, '脚本', '数据', '蓝图目录.json'));
-  }
-  const blueprintPage = url.pathname.match(/^\/blueprints\/v1\/pages\/([1-9]\d{0,2})\.json$/);
-  if (blueprintPage && !url.search && req.method === 'GET') {
-    try {
-      const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '脚本', '数据', '蓝图目录.json'), 'utf8'));
-      const page = makeBlueprintPage(catalog, Number(blueprintPage[1]));
-      res.writeHead(page ? 200 : 404, { 'Content-Type': 'application/json; charset=utf-8' });
-      res.end(JSON.stringify(page || { error: '蓝图页码不存在' }));
-    } catch {
-      res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
-      res.end(JSON.stringify({ error: '蓝图目录暂时无法载入' }));
-    }
-    return;
-  }
-  if (url.pathname.startsWith('/api/blueprint-details/')) {
-    const request = new Request(url, { method: req.method, headers: req.headers });
-    serveBlueprintDetail(request).then(async (response) => {
-      res.writeHead(response.status, Object.fromEntries(response.headers));
-      res.end(Buffer.from(await response.arrayBuffer()));
-    }).catch(() => {
-      if (!res.headersSent) res.writeHead(502, { 'Content-Type': 'application/json; charset=utf-8' });
-      res.end(JSON.stringify({ error: '蓝图详情暂时无法载入' }));
-    });
-    return;
   }
 
   if (url.pathname === '/api/server-status') {

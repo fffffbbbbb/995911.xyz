@@ -1,20 +1,9 @@
 import { readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
-import { loadBlueprintManifest } from './蓝图分页.js?v=2';
+import { loadBlueprintManifest } from './蓝图分页.js?v=3';
 
-const UPSTREAM = 'https://api.star-citizen.wiki/api';
 const STATIC_BASE = '/脚本/数据/静态快照/v1/蓝图';
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const sourceRequests = new Map();
-const sourcePending = new Set();
-
-function safeBlueprintImageUrl(value) {
-  try {
-    const url = new URL(value);
-    if (url.protocol === 'https:' && url.hostname === 'media.starcitizen.tools'
-        && !url.username && !url.password) return url.href.slice(0, 2048);
-  } catch {}
-  return '';
-}
 
 async function loadSourceBlueprints(sourceSha, pageNumber, fetcher, onNetwork) {
   let version = /^[\da-f]{40}$/i.test(sourceSha || '') ? sourceSha : '';
@@ -30,11 +19,11 @@ async function loadSourceBlueprints(sourceSha, pageNumber, fetcher, onNetwork) {
     return new Map(cached.value.items.map((row) => [row.UUID.toLowerCase(), row]));
   }
   const requestKey = version + ':' + pageNumber;
+  // 同一页正在下载时，共用请求的调用方也需要显示等待状态。
+  onNetwork?.({ kind: 'detail', page: pageNumber });
   if (!sourceRequests.has(requestKey)) {
     const url = new URL(`${STATIC_BASE}/details/${version}/page-${pageNumber}.json`, location.origin);
     url.searchParams.set('v', version);
-    onNetwork?.({ kind: 'source' });
-    sourcePending.add(requestKey);
     const task = (async () => {
       const response = await fetcher(url, {
         signal: AbortSignal.timeout(60000), headers: { Accept: 'application/json' }, cache: 'default',
@@ -54,12 +43,11 @@ async function loadSourceBlueprints(sourceSha, pageNumber, fetcher, onNetwork) {
       await writeBlueprintCache(cacheKey, sourcePage);
       return new Map(sourcePage.items.map((row) => [row.UUID.toLowerCase(), row]));
     })().finally(() => {
-      sourcePending.delete(requestKey);
       if (sourceRequests.get(requestKey) === task) sourceRequests.delete(requestKey);
     });
     sourceRequests.set(requestKey, task);
     task.catch(() => {});
-  } else if (sourcePending.has(requestKey)) onNetwork?.({ kind: 'source' });
+  }
   return sourceRequests.get(requestKey);
 }
 
@@ -179,54 +167,11 @@ function normalizeBlueprint(source, gameVersion, unlockingMissions, sourceSha) {
   return data;
 }
 
-export async function loadBlueprintItemPreview(itemId, blueprint = {}, {
-  signal,
-  onNetwork,
-  fetcher = fetch,
-} = {}) {
-  if (!UUID_PATTERN.test(itemId || '')) return null;
-  const normalizedId = itemId.toLowerCase();
-  const cacheKey = 'item-preview:v1:' + normalizedId;
-  const cached = await readBlueprintCache(cacheKey);
-  if (cached?.value?.schemaVersion === 1 && Object.prototype.hasOwnProperty.call(cached.value, 'preview')) {
-    return cached.value.preview || null;
-  }
-  try {
-    const timeout = AbortSignal.timeout(6000);
-    const previewSignal = signal && typeof AbortSignal.any === 'function' ? AbortSignal.any([signal, timeout]) : signal || timeout;
-    onNetwork?.({ kind: 'image' });
-    const response = await fetcher(UPSTREAM + '/items/' + normalizedId, { signal: previewSignal, credentials: 'omit' });
-    if (!response.ok) {
-      if (response.status === 404) await writeBlueprintCache(cacheKey, { schemaVersion: 1, preview: null });
-      return null;
-    }
-    const item = (await response.json())?.data;
-    if (item?.uuid?.toLowerCase() !== normalizedId) return null;
-    const values = {
-      health_maxhealth: item.durability?.health,
-      itemresource_coolantgeneration: item.cooler?.coolant_segment_generation,
-      itemresource_powergeneration: item.power_plant?.power_segment_generation,
-      shield_maxhealth: item.shield?.max_shield_health ?? item.shield?.max_health,
-    };
-    const preview = {
-      imageUrl: safeBlueprintImageUrl(item.images?.thumbnail_url || item.images?.original_url),
-      descriptionZh: String(item.description?.zh_CN || '').slice(0, 6000),
-      descriptionEn: String(item.description?.en_EN || '').slice(0, 6000),
-      baseValues: item.version && item.version === blueprint.game_version
-        ? Object.fromEntries(Object.entries(values).filter(([, value]) => Number.isFinite(value))) : {},
-    };
-    await writeBlueprintCache(cacheKey, { schemaVersion: 1, preview });
-    return preview;
-  } catch { return null; }
-}
-
 export async function loadBlueprintDetail(uuid, {
-  signal,
   sourceSha = '',
   detailPage = 1,
   gameVersion = '',
   unlockingMissions = [],
-  localImageAvailable = false,
   onNetwork,
   fetcher = fetch,
 } = {}) {
@@ -238,7 +183,5 @@ export async function loadBlueprintDetail(uuid, {
   const raw = source.get(uuid.toLowerCase());
   if (!raw) throw new Error('本站静态蓝图数据中没有找到这条记录');
   const data = normalizeBlueprint(raw, gameVersion, unlockingMissions, version);
-  const preview = localImageAvailable ? null : await loadBlueprintItemPreview(data.output_item_uuid, data,
-    { signal, fetcher, onNetwork });
-  return { data, item_preview: preview };
+  return { data };
 }
