@@ -8,12 +8,42 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { loadMerchantRates } from './functions/api/_商家汇率.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const previewCodeFingerprint = ['本地预览服务器.mjs']
   .map((file) => createHash('sha256').update(fs.readFileSync(path.join(__dirname, file))).digest('hex'))
   .join(':');
 const PORT = Number(process.env.TREE_LOCAL_PREVIEW_PORT || 3000);
+let merchantRateCache = null;
+let merchantRateRequest = null;
+
+async function serveMerchantRates(req, res) {
+  if (req.method !== 'GET') {
+    res.writeHead(405);
+    res.end();
+    return;
+  }
+  if (!merchantRateCache || Date.now() - merchantRateCache.time >= 900_000) {
+    if (!merchantRateRequest) {
+      merchantRateRequest = (async () => {
+        const response = await loadMerchantRates();
+        const body = await response.text();
+        if (response.ok) merchantRateCache = { body, time: Date.now() };
+        return { status: response.status, body };
+      })().finally(() => { merchantRateRequest = null; });
+    }
+    const result = await merchantRateRequest;
+    res.writeHead(result.status, {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': result.status === 200 ? 'public, max-age=300' : 'no-store',
+    });
+    res.end(result.body);
+    return;
+  }
+  res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=300' });
+  res.end(merchantRateCache.body);
+}
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'application/javascript',
   '.css': 'text/css', '.png': 'image/png', '.avif': 'image/avif',
@@ -244,6 +274,11 @@ http.createServer((req, res) => {
 
   if (url.pathname === '/api/boc-rates') {
     return proxyGet('https://www.boc.cn/sourcedb/whpj/', res, 'text/html; charset=utf-8');
+  }
+
+  if (url.pathname === '/api/merchant-rates') {
+    void serveMerchantRates(req, res);
+    return;
   }
 
   if (url.pathname === '/api/crowdfund-stats') {

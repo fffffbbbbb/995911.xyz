@@ -5,6 +5,7 @@ const API_ROUTES = {
   '/api/festivals': { methods: ['GET'], maxBodyBytes: 0 },
   '/api/boc-rates': { methods: ['GET'], maxBodyBytes: 0 },
   '/api/exchange-rate': { methods: ['GET'], maxBodyBytes: 0 },
+  '/api/merchant-rates': { methods: ['GET'], maxBodyBytes: 0 },
   '/api/citizen': { methods: ['GET'], maxBodyBytes: 0 },
   '/api/crowdfund-stats': { methods: ['POST'], maxBodyBytes: 512, jsonBody: true },
   '/api/wbccu': { methods: ['POST'], maxBodyBytes: 0 },

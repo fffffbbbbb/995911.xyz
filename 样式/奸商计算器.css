@@ -1,0 +1,80 @@
+#modal-overlay .modal-content.merchant-calc-modal {
+  width: min(960px, 94vw);
+  max-width: 960px;
+}
+
+.merchant-calc {
+  --mc-line: rgba(105, 181, 205, 0.22);
+  --mc-muted: #9db6c2;
+  --mc-cyan: #65dcef;
+  --mc-gold: #f2c875;
+  color: #e3f1f5;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.merchant-calc * { box-sizing: border-box; }
+.merchant-calc [hidden] { display: none !important; }
+.mc-heading { margin-bottom: 16px; }
+.mc-kicker { color: var(--mc-cyan); font-size: 11px; font-weight: 800; letter-spacing: 0.16em; }
+.mc-heading h2 { margin: 2px 0; font-size: 27px; line-height: 1.3; }
+.mc-heading p, .mc-note, .mc-rate-status { margin: 0; color: var(--mc-muted); }
+.mc-rates, .mc-panel {
+  border: 1px solid var(--mc-line);
+  border-radius: 13px;
+  background: linear-gradient(140deg, rgba(25, 53, 68, 0.72), rgba(12, 27, 39, 0.85));
+  padding: 17px;
+}
+.mc-rates { margin-bottom: 14px; }
+.mc-rates-top, .mc-tax-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.mc-rates-top a { color: var(--mc-cyan); font-size: 13px; margin-left: 6px; }
+.merchant-calc button, .merchant-calc input[type="number"], .merchant-calc select {
+  color: #e6f5fa;
+  border: 1px solid var(--mc-line);
+  border-radius: 8px;
+  background: #102432;
+  font: inherit;
+}
+.merchant-calc button { padding: 6px 11px; cursor: pointer; color: var(--mc-cyan); }
+.merchant-calc button:disabled { opacity: 0.55; cursor: wait; }
+.mc-rate-status { font-size: 13px; margin: 7px 0; overflow-wrap: anywhere; }
+.merchant-calc .mc-check { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #bed3dc; cursor: pointer; }
+.merchant-calc input[type="checkbox"] { accent-color: #4ed0e5; width: 17px; height: 17px; }
+.mc-manual, .mc-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.mc-manual { margin-top: 10px; }
+.mc-columns { margin-bottom: 14px; }
+.mc-panel { min-width: 0; }
+.mc-panel h3 { margin: 0 0 13px; font-size: 19px; color: #f0f8fa; }
+.mc-panel h3 span { color: var(--mc-cyan); font-size: 13px; margin-right: 5px; letter-spacing: 0.08em; }
+.merchant-calc label:not(.mc-check) { display: grid; gap: 5px; color: #b9ced8; font-size: 14px; }
+.mc-panel > label { margin-bottom: 11px; }
+.merchant-calc input[type="number"], .merchant-calc select { width: 100%; min-width: 0; padding: 8px 10px; }
+.merchant-calc input:read-only { color: var(--mc-muted); }
+.merchant-calc input:focus-visible, .merchant-calc select:focus-visible, .merchant-calc button:focus-visible {
+  outline: 2px solid var(--mc-cyan);
+  outline-offset: 2px;
+}
+.mc-result { border: 1px solid var(--mc-line); border-radius: 10px; padding: 10px 12px; margin-top: 10px; background: rgba(9, 24, 34, 0.58); }
+.mc-result > div { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.mc-result > div + div { margin-top: 4px; }
+.mc-result span { color: var(--mc-muted); font-size: 13px; }
+.mc-result strong { font-size: 20px; color: #e5f5fa; font-variant-numeric: tabular-nums; }
+.mc-result b { font-size: 15px; font-variant-numeric: tabular-nums; }
+.mc-accent { border-color: rgba(101, 220, 239, 0.4); }
+.mc-accent strong, .mc-accent b { color: var(--mc-cyan); }
+.mc-note { margin-top: 9px; font-size: 12px; }
+.mc-tax-head h3 { margin-bottom: 0; }
+.mc-tax-head label { grid-template-columns: auto auto; align-items: center; gap: 8px !important; }
+.mc-tax-table { margin-top: 12px; border: 1px solid var(--mc-line); border-radius: 9px; overflow: hidden; }
+.mc-tax-row { display: grid; grid-template-columns: 1fr 0.8fr 1.25fr 1.25fr; gap: 6px; padding: 8px 10px; align-items: center; font-variant-numeric: tabular-nums; }
+.mc-tax-row + .mc-tax-row, [data-mc-tax-rows] .mc-tax-row { border-top: 1px solid var(--mc-line); }
+.mc-tax-label { color: var(--mc-muted); font-size: 12px; background: rgba(10, 26, 36, 0.6); }
+[data-mc-tax-rows] .mc-tax-row { font-size: 14px; }
+[data-mc-tax-rows] .mc-tax-row span:last-child { color: var(--mc-gold); font-weight: 700; }
+[data-mc-tax-rows] .mc-note { padding: 0 10px 10px; }
+@media (max-width: 650px) {
+  #modal-overlay .modal-content.merchant-calc-modal { width: 96vw; padding: 14px; max-height: 88vh; }
+  .mc-manual, .mc-columns { grid-template-columns: 1fr; }
+  .mc-rates, .mc-panel { padding: 12px; }
+  .mc-tax-row { padding: 7px 5px; gap: 4px; }
+  [data-mc-tax-rows] .mc-tax-row { font-size: 11px; }
+}

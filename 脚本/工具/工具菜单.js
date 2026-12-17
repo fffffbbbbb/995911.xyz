@@ -6,6 +6,7 @@ import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js?v=avif-assets-1';
 import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
+import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
 import { setToolMessage } from '../公共/接口请求.js?v=mission-query-45';
 
 const toolTitles = {
@@ -15,6 +16,7 @@ const toolTitles = {
     wbccu: 'WBCCU 查询',
     exchange: '汇率查询',
     invoice: '发票下载器',
+    'merchant-calculator': '奸商计算器',
     citizen: '玩家查询',
     missions: '任务查询',
     blueprints: '蓝图查询',
@@ -39,6 +41,7 @@ export function initToolMenu() {
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('executive-hangar-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-sample-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-query-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('merchant-calc-modal');
             const body = openToolModal(toolTitles[tool] || '工具箱', '');
             if (!body) return;
 
@@ -68,6 +71,10 @@ export function initToolMenu() {
             }
             if (tool === 'invoice') {
                 body.innerHTML = invoiceContent;
+                return;
+            }
+            if (tool === 'merchant-calculator') {
+                openMerchantCalculator(body);
                 return;
             }
 
