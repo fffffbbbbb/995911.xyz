@@ -1,9 +1,10 @@
 import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-47';
 import { isFreshBlueprintRecord, readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
-import { loadBlueprintDetail } from './蓝图接口.js?v=6';
-import { blueprintEffectTone, blueprintEffectHint } from './蓝图属性方向.js?v=1';
+import { loadBlueprintDetail } from './蓝图接口.js?v=8';
+import { blueprintEffectStyle } from './蓝图属性方向.js?v=4';
+import { blueprintModifierAt, blueprintModifierEndpoints, combineBlueprintChanges, blueprintBaseChange, formatBlueprintAmount, formatBlueprintSigned } from './蓝图数值.js?v=2';
 import { loadBlueprintManifest, loadBlueprintPage } from './蓝图分页.js?v=3';
-import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数据/蓝图术语.js?v=2';
+import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数据/蓝图术语.js?v=3';
 
 const STATIC_BLUEPRINT_BASE = '/脚本/数据/静态快照/v1/蓝图';
 const CATALOG_URL = STATIC_BLUEPRINT_BASE + '/catalog.json';
@@ -49,7 +50,7 @@ function ensureStyles() {
   const link = el('link');
   link.id = 'blueprint-query-style';
   link.rel = 'stylesheet';
-  link.href = '/样式/蓝图查询.css?v=5';
+  link.href = '/样式/蓝图查询.css?v=9';
   document.head.append(link);
 }
 
@@ -481,24 +482,6 @@ function rating(value) {
   return RATINGS.find(([max]) => value <= max) || RATINGS.at(-1);
 }
 
-function modifierAt(modifier, quality) {
-  const segments = Array.isArray(modifier?.value_segments) ? modifier.value_segments : [];
-  const segment = segments.find((part) => quality >= part.quality_min && quality <= part.quality_max);
-  let min, max, start, end;
-  if (segment) {
-    min = segment.quality_min; max = segment.quality_max;
-    start = segment.modifier_at_start; end = segment.modifier_at_end;
-  } else {
-    if (segments.length || modifier?.value_range_type !== 'linear') return null;
-    min = modifier.quality_range?.min; max = modifier.quality_range?.max;
-    start = modifier.modifier_range?.at_min_quality; end = modifier.modifier_range?.at_max_quality;
-  }
-  if (![min, max, start, end].every(Number.isFinite)) return null;
-  if (max === min) return start;
-  const fraction = Math.max(0, Math.min(1, (quality - min) / (max - min)));
-  return start + (end - start) * fraction;
-}
-
 function qualityBounds(aspect) {
   const max = Math.max(0, Math.min(1000, Number.isFinite(aspect.slider_max) ? aspect.slider_max : 1000));
   const min = Math.min(max, Math.max(0, Number.isFinite(aspect.slider_min) ? aspect.slider_min : 0,
@@ -638,11 +621,13 @@ function renderEffects(target, detail, state, uuid) {
     for (const modifier of aspect.modifiers || []) {
       const key = modifier.property_key || modifier.property_uuid || modifier.label;
       if (!key) continue;
-      if (!effects.has(key)) effects.set(key, { label: modifier.label || key, changes: [], sources: [] });
+      if (!effects.has(key)) effects.set(key, { label: modifier.label || key, changes: [], sources: [], fixedSources: [] });
       const entry = effects.get(key);
-      const value = modifierAt(modifier, detail.quality.get(index));
+      const value = blueprintModifierAt(modifier, detail.quality.get(index));
       entry.changes.push(value);
-      entry.sources.push(translate(aspect.name, state, uuid));
+      const source = translate(aspect.name, state, uuid);
+      if (value?.kind === 'fixed') entry.fixedSources.push(source);
+      else entry.sources.push(source);
     }
   }
   for (const property of detail.data.summary_properties || []) {
@@ -657,23 +642,31 @@ function renderEffects(target, detail, state, uuid) {
   }
   for (const [key, effect] of effects) {
     const row = el('div', 'bp-effect');
-    const copy = el('div');
-    copy.append(el('strong', '', translate(effect.label, state, uuid)));
-    if (effect.sources.length) copy.append(el('div', 'bp-effect-source', '影响材料 · ' + [...new Set(effect.sources)].join('、')));
-    row.append(copy);
-    const values = el('div', 'bp-effect-values');
-    if (effect.changes.length && effect.changes.every((v) => v !== null)) {
-      const percent = Number((effect.changes.reduce((sum, v) => sum + (v - 1), 0) * 100).toFixed(2));
-      if (percent !== 0) {
-        const value = el('strong', 'bp-effect-percent ' + blueprintEffectTone(key, percent),
-          (percent > 0 ? '+' : '−') + Math.abs(percent) + '%');
-        value.title = blueprintEffectHint(key);
-        values.append(value);
-      }
-    } else {
-      values.append(el('span', 'bp-effect-source', effect.changes.length ? '修正曲线未知' : '无品质修正数据'));
+    row.append(el('strong', 'bp-effect-title', translate(effect.label, state, uuid)));
+    const change = combineBlueprintChanges(effect.changes);
+    const rawBase = detail.data.base_stats?.[key];
+    const base = change ? blueprintBaseChange(rawBase, change) : null;
+    if (change && change.value !== 0 && (change.kind === 'multiplier' || !base)) {
+      const unit = change.kind === 'multiplier' ? '%' : '';
+      row.append(el('strong', 'bp-effect-change-main ' + blueprintEffectStyle(change.value), formatBlueprintSigned(change.value, unit)));
     }
-    if (values.childElementCount) row.append(values);
+    if (base) {
+      const line = el('div', 'bp-effect-base');
+      const amounts = change.value === 0 ? formatBlueprintAmount(base.base, base.unit)
+        : formatBlueprintAmount(base.base, base.unit) + ' → ' + formatBlueprintAmount(base.result, base.unit);
+      line.append(el('span', '', (base.label || '基础') + ' · ' + amounts));
+      if (change.value !== 0 && base.delta !== 0) {
+        const delta = formatBlueprintSigned(base.delta, base.unit === '%' && change.kind === 'multiplier' ? '个百分点' : base.unit);
+        line.append(el('span', 'bp-effect-change-delta', '（' + delta + '）'));
+      }
+      row.append(line);
+    } else if (Array.isArray(rawBase) && Number.isFinite(rawBase[0])) {
+      row.append(el('div', 'bp-effect-base', (rawBase[2] || '基础') + ' · ' + formatBlueprintAmount(rawBase[0], rawBase[1] || '')));
+    }
+    if (effect.sources.length) row.append(el('div', 'bp-effect-source', '影响材料 · ' + [...new Set(effect.sources)].join('、')));
+    else if (effect.fixedSources?.length) row.append(el('div', 'bp-effect-source', '固定材料 · ' + [...new Set(effect.fixedSources)].join('、')));
+    if (change?.kind === 'fixed') row.append(el('div', 'bp-effect-source', '固定，无品质修正'));
+    else if (!change) row.append(el('div', 'bp-effect-source', effect.changes.length ? '修正曲线未知' : '无品质修正数据'));
     target.append(row);
   }
 }
@@ -799,19 +792,20 @@ function renderDetail(state, item, detail, scroll = true) {
         copy.append(el('strong', 'bp-material-name', tr(input.name) || '未知材料'));
         copy.append(el('div', 'bp-material-meta', [tr(aspect.name), input.kind === 'resource' ? '资源' : input.kind === 'item' ? '物品' : '', quantity(input)].filter(Boolean).join(' · ')));
         for (const modifier of aspect.modifiers || []) {
-          const range = modifier.modifier_range;
           const effectLine = el('div', 'bp-material-effect', tr(modifier.label || modifier.property_key));
-          if (Number.isFinite(range?.at_min_quality) && Number.isFinite(range?.at_max_quality)) {
+          const endpoints = blueprintModifierEndpoints(modifier);
+          if (modifier.value_range_type === 'fixed') {
+            effectLine.append(document.createTextNode(' · 固定，无品质修正'));
+          } else if (endpoints) {
             const key = modifier.property_key;
-            const endpoint = (multiplier) => {
-              const change = Number(((multiplier - 1) * 100).toFixed(1));
-              const value = el('span', 'bp-effect-endpoint ' + blueprintEffectTone(key, change),
-                (change > 0 ? '+' : change < 0 ? '−' : '±') + Math.abs(change) + '%');
-              value.title = blueprintEffectHint(key);
-              return value;
+            const endpoint = (entry) => {
+              const change = Number((entry.kind === 'multiplier' ? (entry.value - 1) * 100 : entry.value).toFixed(1));
+              const text = change === 0 ? '±0' + (entry.kind === 'multiplier' ? '%' : '')
+                : formatBlueprintSigned(change, entry.kind === 'multiplier' ? '%' : '');
+              return el('span', 'bp-effect-endpoint ' + blueprintEffectStyle(change), text);
             };
-            effectLine.append(document.createTextNode(' · '), endpoint(range.at_min_quality),
-              document.createTextNode(' → '), endpoint(range.at_max_quality));
+            effectLine.append(document.createTextNode(' · '), endpoint(endpoints[0]),
+              document.createTextNode(' → '), endpoint(endpoints[1]));
           }
           copy.append(effectLine);
         }
@@ -826,7 +820,7 @@ function renderDetail(state, item, detail, scroll = true) {
   }
   renderMaterials();
   materials.append(meta, summary, slots, resultSection);
-  if (detail.aspects.length) materials.append(el('p', 'bp-note', '属性百分比按各材料修正相加估算，未提供的成品基础数值不作推算。'));
+  if (detail.aspects.length) materials.append(el('p', 'bp-note', '正数（+）显示红色，负数（−）显示绿色。'));
   updateResults();
   shell.append(materials);
 
@@ -906,11 +900,12 @@ async function openDetail(state, item, sourceSha, detailPage) {
   const pending = previewPendingDetail(state, item);
   let feedback;
   try {
-    const cacheKey = 'detail:v4:' + sourceSha + ':' + item.uuid.toLowerCase();
+    const cacheKey = 'detail:v6:' + sourceSha + ':' + item.uuid.toLowerCase();
     let record = state.details.get(item.uuid);
     if (!isFreshBlueprintRecord(record)) record = await readBlueprintCache(cacheKey);
     if (!stillOpen(state) || controller.signal.aborted || state.view !== 'detail') return;
-    if (record?.value?.data?.uuid?.toLowerCase() !== item.uuid.toLowerCase()) {
+    if (record?.value?.data?.uuid?.toLowerCase() !== item.uuid.toLowerCase()
+        || record.value.data.base_stats_ready !== true) {
       state.root.replaceChildren(pending);
       feedback = createNetworkFeedback(state, pending.querySelector('.bp-network-feedback'), '正在读取蓝图详情', '正在从本站下载制造材料与属性…');
       const payload = await loadBlueprintDetail(item.uuid, {

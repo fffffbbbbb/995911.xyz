@@ -1,9 +1,47 @@
 import { readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
 import { loadBlueprintManifest } from './蓝图分页.js?v=3';
+import { resolveBlueprintModifiers } from './蓝图数值.js?v=2';
 
 const STATIC_BASE = '/脚本/数据/静态快照/v1/蓝图';
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const sourceRequests = new Map();
+const baseStatsRequests = new Map();
+const baseStatsMemory = new Map();
+
+function validBaseStats(value, version) {
+  return value?.schemaVersion === 1 && value.sourceSha === version && value.items
+    && typeof value.items === 'object' && !Array.isArray(value.items);
+}
+
+async function loadBaseStats(version, fetcher, onNetwork) {
+  if (baseStatsMemory.has(version)) return baseStatsMemory.get(version);
+  const cached = await readBlueprintCache('base-stats:' + version);
+  if (validBaseStats(cached?.value, version)) {
+    baseStatsMemory.set(version, cached.value);
+    return cached.value;
+  }
+  if (!baseStatsRequests.has(version)) {
+    onNetwork?.({ kind: 'base-stats' });
+    const url = new URL(`${STATIC_BASE}/基础属性/${version}.json`, location.origin);
+    url.searchParams.set('v', version);
+    const task = (async () => {
+      const response = await fetcher(url, {
+        signal: AbortSignal.timeout(8000), headers: { Accept: 'application/json' }, cache: 'default',
+      });
+      if (!response.ok) throw new Error('蓝图基础属性载入失败');
+      const value = await response.json();
+      if (!validBaseStats(value, version)) throw new Error('蓝图基础属性格式不正确');
+      baseStatsMemory.set(version, value);
+      await writeBlueprintCache('base-stats:' + version, value);
+      return value;
+    })().finally(() => {
+      if (baseStatsRequests.get(version) === task) baseStatsRequests.delete(version);
+    });
+    baseStatsRequests.set(version, task);
+    task.catch(() => {});
+  }
+  return baseStatsRequests.get(version);
+}
 
 async function loadSourceBlueprints(sourceSha, pageNumber, fetcher, onNetwork) {
   let version = /^[\da-f]{40}$/i.test(sourceSha || '') ? sourceSha : '';
@@ -55,11 +93,14 @@ function mapModifier(modifier) {
   if (!modifier || typeof modifier !== 'object') return null;
   const quality = modifier.QualityRange || {};
   const range = modifier.ModifierRange || {};
+  const fixed = !modifier.ValueRangeType && Array.isArray(modifier.QualityRange) && !modifier.QualityRange.length
+    && Array.isArray(modifier.ModifierRange) && !modifier.ModifierRange.length
+    && (!Array.isArray(modifier.ValueSegments) || !modifier.ValueSegments.length);
   return {
     property_key: typeof modifier.Key === 'string' ? modifier.Key : '',
     property_uuid: typeof modifier.UUID === 'string' ? modifier.UUID : '',
     label: typeof modifier.Name === 'string' ? modifier.Name : '',
-    value_range_type: String(modifier.ValueRangeType || '').toLowerCase(),
+    value_range_type: fixed ? 'fixed' : String(modifier.ValueRangeType || '').toLowerCase(),
     quality_range: {
       min: Number.isFinite(quality.Min) ? quality.Min : null,
       max: Number.isFinite(quality.Max) ? quality.Max : null,
@@ -68,13 +109,23 @@ function mapModifier(modifier) {
       at_min_quality: Number.isFinite(range.AtMinQuality) ? range.AtMinQuality : null,
       at_max_quality: Number.isFinite(range.AtMaxQuality) ? range.AtMaxQuality : null,
     },
+    value_segments: (Array.isArray(modifier.ValueSegments) ? modifier.ValueSegments : []).map((segment) => ({
+      quality_min: Number.isFinite(segment.QualityMin) ? segment.QualityMin : null,
+      quality_max: Number.isFinite(segment.QualityMax) ? segment.QualityMax : null,
+      additive_at_start: Number.isFinite(segment.AdditiveAtStart) ? segment.AdditiveAtStart : null,
+      additive_at_end: Number.isFinite(segment.AdditiveAtEnd) ? segment.AdditiveAtEnd : null,
+      modifier_at_start: Number.isFinite(segment.ModifierAtStart) ? segment.ModifierAtStart : null,
+      modifier_at_end: Number.isFinite(segment.ModifierAtEnd) ? segment.ModifierAtEnd : null,
+    })),
   };
 }
 
-function mapRequirement(node) {
+function mapRequirement(node, inherited = []) {
   if (!node || typeof node !== 'object') return null;
   const kind = String(node.Kind || '').toLowerCase();
-  const modifiers = (Array.isArray(node.Modifiers) ? node.Modifiers : []).map(mapModifier).filter(Boolean);
+  const modifiers = resolveBlueprintModifiers(
+    (Array.isArray(node.Modifiers) ? node.Modifiers : []).map(mapModifier).filter(Boolean), inherited,
+  );
   if (kind === 'group' || Array.isArray(node.Children)) {
     return {
       kind: 'group',
@@ -82,7 +133,8 @@ function mapRequirement(node) {
       name: String(node.Name || ''),
       required_count: Number.isFinite(node.RequiredCount) ? node.RequiredCount : 1,
       modifiers,
-      children: (Array.isArray(node.Children) ? node.Children : []).map(mapRequirement).filter(Boolean),
+      children: (Array.isArray(node.Children) ? node.Children : [])
+        .map((child) => mapRequirement(child, modifiers.length ? modifiers : inherited)).filter(Boolean),
     };
   }
   return {
@@ -112,7 +164,7 @@ function normalizeBlueprint(source, gameVersion, unlockingMissions, sourceSha) {
     requirements: {
       kind: String(tier.Requirements?.Kind || 'root'),
       children: (Array.isArray(tier.Requirements?.Children) ? tier.Requirements.Children : [])
-        .map(mapRequirement).filter(Boolean),
+        .map((child) => mapRequirement(child, (tier.Requirements?.Modifiers || []).map(mapModifier).filter(Boolean))).filter(Boolean),
     },
   }));
   const modifiers = new Map();
@@ -183,5 +235,13 @@ export async function loadBlueprintDetail(uuid, {
   const raw = source.get(uuid.toLowerCase());
   if (!raw) throw new Error('本站静态蓝图数据中没有找到这条记录');
   const data = normalizeBlueprint(raw, gameVersion, unlockingMissions, version);
+  data.base_stats_ready = true;
+  if (data.summary_properties.length && data.output_item_uuid) {
+    // 基础属性是可选数据，缺失时仍显示来源提供的修正。
+    try {
+      const stats = await loadBaseStats(version, fetcher, onNetwork);
+      data.base_stats = stats.items[data.output_item_uuid] || {};
+    } catch { data.base_stats = {}; data.base_stats_ready = false; }
+  } else data.base_stats = {};
   return { data };
 }

@@ -3,6 +3,7 @@ import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { summarizeMissionCategories } from '../脚本/数据/任务分类.js';
+import { buildBlueprintBaseStats } from './蓝图基础属性.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DATA_ROOT = join(ROOT, '脚本', '数据', '静态快照', 'v1');
@@ -349,10 +350,11 @@ async function readScunpackedSource(sourceDir, sourceSha, gameVersion) {
   if (!files.length || files.length > MAX_CONTRACTS) fail('SCUnpacked 合约文件数量不符合预期');
   const starmapPath = join(sourceDir, 'starmap.json');
   const blueprintsPath = join(sourceDir, 'blueprints.json');
-  const [starmap, positions, blueprints] = await Promise.all([
+  const [starmap, positions, blueprints, items] = await Promise.all([
     readFile(starmapPath, 'utf8').then(JSON.parse),
     readFile(join(sourceDir, 'starmap_positions.json'), 'utf8').then(JSON.parse),
     readFile(blueprintsPath, 'utf8').then(JSON.parse),
+    readFile(join(sourceDir, 'items.json'), 'utf8').then(JSON.parse),
   ]);
   if (!Array.isArray(starmap) || !Array.isArray(positions?.entities) || !Array.isArray(blueprints)) {
     fail('SCUnpacked 星图或蓝图数据格式不符合预期');
@@ -370,7 +372,8 @@ async function readScunpackedSource(sourceDir, sourceSha, gameVersion) {
     if (task) tasks.push(task);
   }
   if (!tasks.length || tasks.length > MAX_TASKS) fail(`SCUnpacked 任务数量 ${tasks.length} 不符合预期`);
-  return { contracts: files.length, tasks, blueprints, entryTypes };
+  if (!Array.isArray(items)) fail('SCUnpacked 物品数据格式不符合预期');
+  return { contracts: files.length, tasks, blueprints, items, entryTypes };
 }
 
 function readSourceCommit(sourceDir) {
@@ -498,7 +501,7 @@ async function writeJson(path, payload) {
   await rename(temporary, path);
 }
 
-async function writeBlueprintData(source, updatedAt, sourceSha, gameVersion, missionIndex, outputRoot = BLUEPRINT_ROOT) {
+async function writeBlueprintData(source, updatedAt, sourceSha, gameVersion, missionIndex, baseStats, outputRoot = BLUEPRINT_ROOT) {
   const sourceHistoryPath = join(BLUEPRINT_ROOT, 'source-history.json');
   let previousSourceHistory = [];
   try {
@@ -512,9 +515,14 @@ async function writeBlueprintData(source, updatedAt, sourceSha, gameVersion, mis
       const retainedDetails = join(outputRoot, 'details', oldSha);
       await mkdir(dirname(retainedDetails), { recursive: true });
       await cp(oldDetails, retainedDetails, { recursive: true, force: true });
+      try {
+        await mkdir(join(outputRoot, '基础属性'), { recursive: true });
+        await cp(join(BLUEPRINT_ROOT, '基础属性', oldSha + '.json'), join(outputRoot, '基础属性', oldSha + '.json'), { force: true });
+      } catch {}
     } catch {}
   }
   await writeJson(join(outputRoot, 'source-history.json'), { schemaVersion: 1, sources: sourceHistory });
+  await writeJson(join(outputRoot, '基础属性', sourceSha + '.json'), baseStats);
   const catalog = {
     schemaVersion: 1,
     updatedAt,
@@ -619,7 +627,8 @@ export async function syncScUnpackedStaticData({ force = false, log = console.lo
   await writeJson(join(stageTaskRoot, 'latest.json'), latest);
   const missionIndex = buildBlueprintMissionIndex(taskSnapshot.pages);
   const blueprintSummary = await writeBlueprintData(
-    source.blueprints, updatedAt, sourceSha, gameVersion, missionIndex, stageBlueprintRoot,
+    source.blueprints, updatedAt, sourceSha, gameVersion, missionIndex,
+    buildBlueprintBaseStats(source.blueprints, source.items, sourceSha), stageBlueprintRoot,
   );
   await cleanupTaskSnapshots(taskSnapshotId, stageTaskRoot);
   try { await rename(DATA_ROOT, backupRoot); } catch {}

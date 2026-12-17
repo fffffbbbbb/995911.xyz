@@ -57,6 +57,7 @@ jobs:
           sparse-checkout: |
             /contracts/**
             /blueprints.json
+            /items.json
             /starmap.json
             /starmap_positions.json
           sparse-checkout-cone-mode: false

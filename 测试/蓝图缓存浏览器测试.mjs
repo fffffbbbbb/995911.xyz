@@ -1,13 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
-import { spawn } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
+import { promisify } from 'node:util';
 import { existsSync } from 'node:fs';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 
 const edge = process.env.EDGE_TEST_PATH || 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
+const runFile = promisify(execFile);
 
 test('浏览器刷新后仍能读取蓝图缓存，过期后忽略旧数据', {
   skip: process.platform !== 'win32' || !existsSync(edge), timeout: 40000,
@@ -69,6 +71,12 @@ test('浏览器刷新后仍能读取蓝图缓存，过期后忽略旧数据', {
     assert.equal(outcome.ok, true, outcome.error);
   } finally {
     clearTimeout(timer);
+    if (browser?.pid) {
+      const cleanup = `$processes = Get-CimInstance Win32_Process -Filter "Name = 'msedge.exe'" | Where-Object { $_.CommandLine -and $_.CommandLine.IndexOf($env:BLUEPRINT_TEST_PROFILE, [StringComparison]::OrdinalIgnoreCase) -ge 0 -and $_.CommandLine -notmatch '--type=' }; foreach ($process in $processes) { taskkill.exe /PID $process.ProcessId /T /F | Out-Null }`;
+      await runFile('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', cleanup], {
+        windowsHide: true, timeout: 10000, env: { ...process.env, BLUEPRINT_TEST_PROFILE: profile },
+      }).catch(() => {});
+    }
     if (browser?.pid && browser.exitCode === null) {
       await new Promise((resolve) => {
         const stop = spawn('taskkill.exe', ['/PID', String(browser.pid), '/T', '/F'], { windowsHide: true, stdio: 'ignore' });
@@ -76,6 +84,7 @@ test('浏览器刷新后仍能读取蓝图缓存，过期后忽略旧数据', {
         stop.on('exit', resolve);
       });
     }
+    server.closeAllConnections();
     await new Promise((resolve) => server.close(resolve));
     const resolved = path.resolve(profile);
     if (path.dirname(resolved) === tempRoot && path.basename(resolved).startsWith('blueprint-cache-test-')) {

@@ -27,7 +27,7 @@ const nativeFetch = window.fetch.bind(window);
 window.fetch = async (...args) => {
   const url = new URL(args[0], location.href);
   const name = decodeURIComponent(url.pathname);
-  if (name.includes('/静态快照/v1/蓝图/') && /latest\\.json|\\/pages\\/|\\/details\\//.test(name)) {
+  if (name.includes('/静态快照/v1/蓝图/') && /latest\\.json|\\/pages\\/|\\/details\\/|\\/基础属性\\//.test(name)) {
     calls.push(name);
     await wait(400);
   }
@@ -71,6 +71,70 @@ try {
     await until('.bp-detail-footer');
     await wait(100);
     check(calls.length === 0 && loaders === afterIntro, '重复查看详情不应加载动画');
+    document.querySelector('.bp-detail-nav button').click();
+    const search = await until('.bp-search');
+    search.value = 'FS-9 LMG';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+    let fs9;
+    for (let i = 0; i < 100 && !fs9; i++) {
+      fs9 = [...document.querySelectorAll('.bp-list-card')].find(node => node.textContent.includes('FS-9 LMG'));
+      if (!fs9) await wait(50);
+    }
+    check(fs9, '未找到 FS-9 蓝图');
+    fs9.click();
+    await until('.bp-detail-footer');
+    for (const preset of document.querySelectorAll('.bp-dial-preset[aria-label^="最大值"]')) preset.click();
+    const damage = [...document.querySelectorAll('.bp-effect')].find(node => node.textContent.includes('伤害'));
+    check(damage?.textContent.includes('14.5 → 15.59'), '缺少伤害基础值和变化');
+    check(getComputedStyle(damage.querySelector('.bp-effect-change-main')).color === 'rgb(255, 155, 144)', '正值应为红色');
+    const title = damage.querySelector('.bp-effect-title').getBoundingClientRect();
+    const percent = damage.querySelector('.bp-effect-change-main').getBoundingClientRect();
+    const base = damage.querySelector('.bp-effect-base');
+    const delta = base.querySelector('.bp-effect-change-delta');
+    check(percent.left >= title.right - 1 && Math.abs(percent.top - title.top) < 8, '百分比未位于右上角');
+    check(base.getBoundingClientRect().top >= title.bottom - 1, '基础值未位于下方');
+    check(delta?.textContent === '（+1.09）' && getComputedStyle(delta).color === getComputedStyle(base).color, '增减量应紧跟基础值且为白色');
+    const recoil = [...document.querySelectorAll('.bp-effect')].find(node => node.textContent.includes('枪口上跳'));
+    check(recoil?.querySelector('.bp-effect-change-main')?.textContent === '−40%', '枪口上跳数值改变');
+    check(getComputedStyle(recoil.querySelector('.bp-effect-change-main')).color === 'rgb(124, 227, 175)', '负值应为绿色');
+    for (const width of [235, 420, 900]) {
+      const list = document.querySelector('.bp-effect-list');
+      list.style.width = width + 'px';
+      for (const card of list.querySelectorAll('.bp-effect')) {
+        const bounds = card.getBoundingClientRect();
+        for (const child of card.querySelectorAll('.bp-effect-base, .bp-effect-change-main, .bp-effect-change-delta')) {
+          const rect = child.getBoundingClientRect();
+          check(rect.left >= bounds.left - 1 && rect.right <= bounds.right + 1, '数值超出属性卡片');
+        }
+        check(card.scrollWidth <= card.clientWidth + 1, '属性卡片出现横向溢出');
+      }
+    }
+    document.querySelector('.bp-effect-list').style.width = '';
+    for (const preset of document.querySelectorAll('.bp-dial-preset[aria-label^="最小值"]')) preset.click();
+    const penalty = [...document.querySelectorAll('.bp-effect')].find(node => node.textContent.includes('伤害'));
+    check(getComputedStyle(penalty.querySelector('.bp-effect-change-main')).color === 'rgb(124, 227, 175)', '负值应为绿色');
+    async function openNamedBlueprint(name) {
+      document.querySelector('.bp-detail-nav button').click();
+      const input = await until('.bp-search');
+      input.value = name;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      let card;
+      for (let i = 0; i < 100 && !card; i++) {
+        card = [...document.querySelectorAll('.bp-list-card')].find(node => node.textContent.includes(name));
+        if (!card) await wait(50);
+      }
+      check(card, '未找到 ' + name);
+      card.click();
+      await until('.bp-detail-footer');
+      for (const preset of document.querySelectorAll('.bp-dial-preset[aria-label^="最大值"]')) preset.click();
+    }
+    await openNamedBlueprint('Aves Arms');
+    check(document.querySelector('.bp-detail').textContent.includes('固定，无品质修正'), '固定材料标记缺失');
+    check(!document.querySelector('.bp-results').textContent.includes('修正曲线未知'), '护甲有效曲线被固定标记覆盖');
+    check([...document.querySelectorAll('.bp-effect-change-main')].some(node => node.textContent === '+10%'), '护甲修正缺失');
+    await openNamedBlueprint('Parallax Energy Assault Rifle');
+    check(!document.querySelector('.bp-results').textContent.includes('修正曲线未知'), '子项未继承上级曲线');
+    check([...document.querySelectorAll('.bp-effect-change-main')].some(node => node.textContent === '+20%'), '子项继承修正缺失');
     await nativeFetch('/__result', { method: 'POST', body: JSON.stringify({ ok: true }) });
   }
 } catch (error) {
