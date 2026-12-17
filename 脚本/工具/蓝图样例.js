@@ -2,7 +2,7 @@ import {
   exactGlossaryTerm,
   loadMissionTranslationBundle,
   loadTermIndexes,
-} from './任务查询.js?v=mission-query-45';
+} from './任务查询.js?v=mission-query-47';
 
 const BLUEPRINT_UUID = '280f47b7-8434-410c-b854-380768fdccec';
 const STYLE_ID = 'blueprint-sample-styles';
@@ -480,6 +480,11 @@ function renderQualitySimulator(container, glossary, entry) {
 }
 function translatedTerm(source, glossary, entry, counters, original) {
   if (original) return source;
+  const scoped = glossary?.blueprint?.get(String(source).toLocaleLowerCase('en-US'));
+  if (scoped) {
+    counters.glossary += 1;
+    return scoped;
+  }
   const fromGlossary = exactGlossaryTerm(source, glossary?.english);
   if (fromGlossary !== source) {
     counters.glossary += 1;

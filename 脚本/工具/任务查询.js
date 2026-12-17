@@ -1,3 +1,8 @@
+import {
+  MISSION_CATEGORY_LABELS, categoryKey, missionCategoryValue,
+  missionCategoryOptions, matchesMissionCategory,
+} from '../数据/任务分类.js?v=1';
+
 const PAGE_SIZE = 30;
 const SUPPORTED_SNAPSHOT_PAGE_SIZES = new Set([30, 200]);
 const NO_DATA = '未知';
@@ -10,28 +15,9 @@ const SEARCH_PAGE_CONCURRENCY = 4;
 const TERM_INDEX_TIMEOUT_MS = 15_000;
 const SNAPSHOT_BASE_URL = '/脚本/数据/静态快照/v1/任务';
 const SNAPSHOT_SOURCE_LABEL = 'GitHub 静态快照';
-const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json?v=terms-2';
+const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json?v=terms-4';
 const MISSION_TRANSLATION_URL = '/脚本/数据/任务预翻译.json?v=mission-pretranslation-7';
 const RUN_STYLE_ID = 'mission-tool-styles';
-const MISSION_CATEGORY_LABELS = new Map([
-  ['assassination', '暗杀行动'],
-  ['bounty hunter', '赏金猎人'],
-  ['combat', '战斗行动'],
-  ['dark ops', '暗影行动'],
-  ['delivery', '配送'],
-  ['hauling', '货运'],
-  ['investigation', '调查'],
-  ['maintenance', '维修'],
-  ['mercenary', '雇佣兵行动'],
-  ['mining', '采矿'],
-  ['other', '其他'],
-  ['patrol', '巡逻'],
-  ['recovery', '回收'],
-  ['salvage', '打捞'],
-  ['security', '安保'],
-  ['service beacon', '求救信标'],
-  ['transport', '运输'],
-]);
 const MISSION_DETAIL_TERM_TRANSLATIONS = new Map([
   ['associate', '合作成员'],
   ['dedicated racer', '专注赛车手'],
@@ -130,6 +116,7 @@ const MISSION_STYLES = `
   .mission-category-chip { display: inline-flex; align-items: center; justify-content: space-between; gap: 11px; min-height: 40px; padding: 7px 12px; border: 1px solid rgba(107, 177, 200, .23); border-radius: 10px; color: #bad4dc; background: linear-gradient(145deg, rgba(19, 46, 64, .84), rgba(9, 24, 39, .88)); font: inherit; font-size: 14px; font-weight: 650; cursor: pointer; transition: border-color .16s ease, background .16s ease, transform .16s ease, color .16s ease; }
   .mission-category-chip:hover { border-color: rgba(88, 214, 238, .7); color: #e7fbff; transform: translateY(-1px); }
   .mission-category-chip:focus-visible { outline: 2px solid #55c7e3; outline-offset: 2px; }
+  .mission-category-count { color: #8ba9b6; font-size: 11px; font-variant-numeric: tabular-nums; font-weight: 550; }
   .mission-category-chip[aria-pressed="true"] { border-color: #51cfe9; color: #effcff; background: linear-gradient(135deg, rgba(26, 133, 161, .48), rgba(27, 68, 100, .68)); box-shadow: inset 0 0 0 1px rgba(100, 226, 245, .12), 0 0 18px rgba(63, 194, 224, .1); }
   .mission-category-chip.giver { border-color: rgba(170, 130, 226, .3); background: linear-gradient(145deg, rgba(56, 40, 87, .42), rgba(21, 26, 49, .86)); }
   .mission-category-chip.giver[aria-pressed="true"] { border-color: #bd91f5; background: linear-gradient(135deg, rgba(122, 73, 179, .48), rgba(47, 47, 92, .72)); }
@@ -464,6 +451,7 @@ function getNames(values) {
 function collectTermPairs(rows, version = '') {
   const englishTargets = new Map();
   const chineseTargets = new Map();
+  const blueprintTargets = new Map();
   const englishCandidates = new Map();
   const protectedChineseTerms = new Set();
   const add = (map, source, target) => {
@@ -485,7 +473,13 @@ function collectTermPairs(rows, version = '') {
 
   for (const row of rows) {
     if (!Array.isArray(row) || row.length < 2) continue;
-    const [english, chinese, aliases] = row;
+    const [english, chinese, aliases, scope] = row;
+    // 制造部位的通用英文词只在蓝图语境中使用。
+    if (scope === 'blueprint') {
+      add(blueprintTargets, english, chinese);
+      for (const alias of Array.isArray(aliases) ? aliases : []) add(blueprintTargets, alias, chinese);
+      continue;
+    }
     add(englishTargets, english, chinese);
     addCandidate(english, chinese);
     add(chineseTargets, chinese, english);
@@ -505,6 +499,7 @@ function collectTermPairs(rows, version = '') {
   return {
     english: makeTrie(unique(englishTargets)),
     englishCandidates,
+    blueprint: new Map(unique(blueprintTargets).map(([name, label]) => [name.toLocaleLowerCase('en-US'), label])),
     chinese: makeTrie(unique(chineseTargets)),
     protectedChinese: makeTrie([...protectedChineseTerms].map((term) => [term, term])),
     version,
@@ -1275,6 +1270,8 @@ function snapshotStateFromManifest(manifest, cachedAt = Date.now()) {
     total: manifest.total,
     pageCount: manifest.pageCount,
     pageSize: manifest.pageSize,
+    categoryCounts: manifest.categoryCounts,
+    giverCounts: manifest.giverCounts,
     pages: new Map(),
     pageFetchedAt: new Map(),
     pendingPages: new Map(),
@@ -1330,11 +1327,14 @@ async function loadMissionSnapshot(onNetwork) {
     return missionSnapshotCache;
   }
   const cachedManifest = await readLocalMissionCache('manifest');
-  if (cachedManifest && validSnapshotManifest(cachedManifest.value)) {
+  if (cachedManifest && validSnapshotManifest(cachedManifest.value)
+      && Array.isArray(cachedManifest.value.categoryCounts)) {
     if (sameSnapshotShape(missionSnapshotCache, cachedManifest.value)) {
       missionSnapshotCache = {
         ...missionSnapshotCache,
         updatedAt: cachedManifest.value.updatedAt,
+        categoryCounts: cachedManifest.value.categoryCounts,
+        giverCounts: cachedManifest.value.giverCounts,
         manifestFetchedAt: cachedManifest.cachedAt,
         stale: false,
       };
@@ -1364,7 +1364,11 @@ async function loadMissionSnapshot(onNetwork) {
       const manifest = await fetchSnapshotJson(manifestUrl, null, '任务快照索引');
       if (!validSnapshotManifest(manifest)) throw new Error('任务快照索引格式不正确。');
       if (sameSnapshotShape(missionSnapshotCache, manifest)) {
-        missionSnapshotCache = { ...missionSnapshotCache, updatedAt: manifest.updatedAt, manifestFetchedAt: Date.now(), stale: false };
+        missionSnapshotCache = {
+          ...missionSnapshotCache, updatedAt: manifest.updatedAt,
+          categoryCounts: manifest.categoryCounts, giverCounts: manifest.giverCounts,
+          manifestFetchedAt: Date.now(), stale: false,
+        };
       } else {
         missionSnapshotCache = snapshotStateFromManifest(manifest);
       }
@@ -1373,6 +1377,10 @@ async function loadMissionSnapshot(onNetwork) {
       return missionSnapshotCache;
     } catch (error) {
       if (error?.name !== 'AbortError' && missionSnapshotCache) {
+        return { ...missionSnapshotCache, stale: true };
+      }
+      if (error?.name !== 'AbortError' && cachedManifest && validSnapshotManifest(cachedManifest.value)) {
+        missionSnapshotCache = snapshotStateFromManifest(cachedManifest.value, cachedManifest.cachedAt);
         return { ...missionSnapshotCache, stale: true };
       }
       throw error;
@@ -1742,13 +1750,11 @@ function localizedSearchText(values, englishTrie) {
 }
 
 function missionCategory(mission) {
-  return asText(mission.reward_scope || mission.category || mission.category_name
-    || mission.mission_type || mission.type).trim();
+  return missionCategoryValue(mission);
 }
 
-function missionCategoryLabel(category, glossary) {
-  const key = String(category || '').trim().toLocaleLowerCase('en-US');
-  return MISSION_CATEGORY_LABELS.get(key) || exactGlossaryTerm(category, glossary?.english) || category;
+function missionCategoryLabel(category) {
+  return MISSION_CATEGORY_LABELS.get(categoryKey(category)) || '未分类';
 }
 
 function missionGiverMatches(mission, filter) {
@@ -1787,7 +1793,7 @@ function missionMatchesCategorySelection(mission, selection) {
     return filter ? missionGiverMatches(mission, filter) : false;
   }
   const expected = selection.startsWith('scope:') ? selection.slice('scope:'.length) : selection;
-  return missionCategory(mission).toLocaleLowerCase('en-US') === expected.toLocaleLowerCase('en-US');
+  return matchesMissionCategory(mission, expected);
 }
 
 function missionLegality(mission) {
@@ -2017,11 +2023,14 @@ export async function openMissionTool(container) {
   const syncRangeFromInput = (inputElement, rangeElement) => {
     rangeElement.value = String(readRangeInput(inputElement, Number(rangeElement.max)));
   };
-  const createCategoryChip = (value, label) => {
+  const createCategoryChip = (value, label, count) => {
     const classes = ['mission-category-chip'];
     if (value.startsWith('giver:')) classes.push('giver');
     if (value === 'has:blueprint') classes.push('blueprint');
     const button = node('button', classes.join(' '), label);
+    if (Number.isInteger(count)) {
+      button.append(node('span', 'mission-category-count', formatNumber(count)));
+    }
     button.type = 'button';
     button.dataset.categoryValue = value;
     button.setAttribute('aria-pressed', String(categorySelect.value === value));
@@ -2035,18 +2044,33 @@ export async function openMissionTool(container) {
     return button;
   };
   const categoryGroup = categoryGroups.all;
-  categorySelect.replaceChildren(new Option('全部任务', ''));
-  categoryGroup.replaceChildren(createCategoryChip('', '全部任务'));
-  for (const [category, label] of MISSION_CATEGORY_LABELS) {
-    categorySelect.append(new Option(label, `scope:${category}`));
-    categoryGroup.append(createCategoryChip(`scope:${category}`, label));
-  }
-  for (const filter of MISSION_GIVER_FILTERS) {
-    categorySelect.append(new Option(filter.label, filter.key));
-    categoryGroup.append(createCategoryChip(filter.key, filter.label));
-  }
-  categorySelect.append(new Option('蓝图', 'has:blueprint'));
-  categoryGroup.append(createCategoryChip('has:blueprint', '蓝图'));
+  let categoryOptionsVersion;
+  const updateCategoryOptions = (snapshot) => {
+    const version = snapshot ? JSON.stringify([snapshot.snapshotId, snapshot.categoryCounts, snapshot.giverCounts]) : '';
+    if (categoryOptionsVersion === version) return;
+    categoryOptionsVersion = version;
+    const selected = categorySelect.value;
+    categorySelect.replaceChildren(new Option('全部任务', ''));
+    categoryGroup.replaceChildren(createCategoryChip('', '全部任务', snapshot?.total));
+    for (const { name, label, count } of snapshot ? missionCategoryOptions(snapshot.categoryCounts) : []) {
+      const value = `scope:${name}`;
+      categorySelect.append(new Option(label, value));
+      categoryGroup.append(createCategoryChip(value, label, count));
+    }
+    for (const filter of MISSION_GIVER_FILTERS) {
+      const count = snapshot?.giverCounts?.[filter.match];
+      if (!snapshot || (snapshot.giverCounts && !count)) continue;
+      categorySelect.append(new Option(filter.label, filter.key));
+      categoryGroup.append(createCategoryChip(filter.key, filter.label, count));
+    }
+    categorySelect.append(new Option('蓝图', 'has:blueprint'));
+    categoryGroup.append(createCategoryChip('has:blueprint', '蓝图'));
+    if ([...categorySelect.options].some((option) => option.value === selected)) categorySelect.value = selected;
+    for (const chip of categoryGroup.querySelectorAll('.mission-category-chip')) {
+      chip.setAttribute('aria-pressed', String(chip.dataset.categoryValue === categorySelect.value));
+    }
+  };
+  updateCategoryOptions(missionSnapshotCache);
   onlyBlueprint.addEventListener('change', () => form.requestSubmit());
   for (const [range, inputElement] of [[auecRange, auecInput], [reputationRange, reputationInput]]) {
     range.addEventListener('input', updateRangeOutputs);
@@ -2175,6 +2199,7 @@ export async function openMissionTool(container) {
 
   async function renderPayload(payload, page, filters, filterSummary, serial) {
     if (!isCurrentRun() || serial !== requestSerial) return;
+    updateCategoryOptions(missionSnapshotCache);
     const [indexes, translations] = await Promise.all([glossaryTask, missionTranslationsTask]);
     if (!isCurrentRun() || serial !== requestSerial) return;
     if (indexes) glossaryIndexes = indexes;

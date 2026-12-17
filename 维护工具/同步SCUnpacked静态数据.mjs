@@ -2,6 +2,7 @@ import { cp, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/pro
 import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { summarizeMissionCategories } from '../脚本/数据/任务分类.js';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DATA_ROOT = join(ROOT, '脚本', '数据', '静态快照', 'v1');
@@ -337,7 +338,7 @@ function makeTaskSnapshot(tasks, sourceSha, updatedAt) {
       source_sha: sourceSha,
     });
   }
-  return { pages, total: ordered.length, pageCount, snapshotId };
+  return { pages, total: ordered.length, pageCount, snapshotId, ...summarizeMissionCategories(ordered) };
 }
 
 async function readScunpackedSource(sourceDir, sourceSha, gameVersion) {
@@ -596,6 +597,8 @@ export async function syncScUnpackedStaticData({ force = false, log = console.lo
     pageSize: TASK_PAGE_SIZE,
     pageCount: taskSnapshot.pageCount,
     total: taskSnapshot.total,
+    categoryCounts: taskSnapshot.categoryCounts,
+    giverCounts: taskSnapshot.giverCounts,
     source: `https://github.com/${SOURCE_REPO}/tree/${sourceSha}`,
     sourceSha,
     gameVersion,

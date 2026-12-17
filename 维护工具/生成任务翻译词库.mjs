@@ -12,7 +12,8 @@ const terms = glossary.terms
   .filter((term) => typeof term.english === 'string' && term.english.trim()
     && typeof term.chinese === 'string' && term.chinese.trim())
   .map((term) => [term.english.trim(), term.chinese.trim(),
-    Array.isArray(term.aliases) ? term.aliases.filter((alias) => typeof alias === 'string' && alias.trim()) : []]);
+    Array.isArray(term.aliases) ? term.aliases.filter((alias) => typeof alias === 'string' && alias.trim()) : [],
+    ...(term.category === '蓝图制造' ? ['blueprint'] : [])]);
 
 const compactIndex = {
   schemaVersion: 1,

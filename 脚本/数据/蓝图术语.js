@@ -12,6 +12,8 @@ export const BLUEPRINT_TYPES = new Map([
 export const BLUEPRINT_TERMS = new Map([
   ['Shell', '外壳'], ['Coolant', '冷却液'], ['Pump Impeller', '泵叶轮'],
   ['Integrity', '结构完整性'], ['Coolant Rating', '冷却效率'], ['Frame', '机架'],
+  ['Impact Force', '冲击力'], ['Emitter', '发射器'], ['Aperture Iris', '虹膜光阑'],
+  ['FRAME', '机架'], ['ASPECTS', '制造部位'],
 ]);
 
 // 同一英文在 INI 中有多个译法时，按蓝图标识保留已选译名。

@@ -1,8 +1,8 @@
-import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-45';
+import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-47';
 import { isFreshBlueprintRecord, readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
 import { loadBlueprintDetail } from './蓝图接口.js?v=6';
 import { loadBlueprintManifest, loadBlueprintPage } from './蓝图分页.js?v=3';
-import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数据/蓝图术语.js?v=1';
+import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数据/蓝图术语.js?v=2';
 
 const STATIC_BLUEPRINT_BASE = '/脚本/数据/静态快照/v1/蓝图';
 const CATALOG_URL = STATIC_BLUEPRINT_BASE + '/catalog.json';
@@ -147,7 +147,8 @@ async function getCatalog(onNetwork) {
 function translate(source, state, uuid = '') {
   const text = String(source ?? '').trim();
   if (!text || state.original) return text;
-  const contextual = TERMS.get(text) || TYPE_LABELS.get(text);
+  const contextual = TERMS.get(text) || TYPE_LABELS.get(text)
+    || state.glossary?.blueprint?.get(text.toLocaleLowerCase('en-US'));
   if (contextual) return contextual;
   const saved = state.bundle?.blueprints?.[uuid]?.terms?.[text]
     || state.bundle?.blueprints?.[uuid]?.missions?.[text];
@@ -509,19 +510,20 @@ function flattenRequirements(groups) {
   const aspects = [];
   const aspectGroups = [];
   function visit(group, inherited = []) {
+    const name = /^<=.*=>$/.test(group.name || '') ? (group.key || '') : group.name;
     const modifiers = group.modifiers?.length ? group.modifiers : inherited;
     const indexes = [];
     for (const child of group.children || []) {
       if (Array.isArray(child.children)) visit(child, modifiers);
       else if (child.name) {
         const index = aspects.length;
-        aspects.push({ name: group.name || child.name, input: child, modifiers: child.modifiers?.length ? child.modifiers : modifiers,
+        aspects.push({ name: name || child.name, input: child, modifiers: child.modifiers?.length ? child.modifiers : modifiers,
           initial_quality: BASELINE, slider_min: child.min_quality ?? 0, slider_max: 1000, is_selected: true });
         indexes.push(index);
       }
     }
     if (indexes.length) aspectGroups.push({
-      key: group.key || 'group-' + indexes[0], name: group.name || '',
+      key: group.key || 'group-' + indexes[0], name: name || '',
       aspect_indexes: indexes, required_count: group.required_count ?? indexes.length,
     });
   }
