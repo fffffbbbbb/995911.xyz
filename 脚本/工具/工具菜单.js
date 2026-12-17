@@ -1,6 +1,6 @@
 import { openCitizenTool } from './公民查询.js?v=loading-animation-6';
 import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-45';
-import { cancelBlueprintTool, openBlueprintTool } from './蓝图查询.js?v=blueprint-query-15';
+import { cancelBlueprintTool, openBlueprintTool } from './蓝图查询.js?v=blueprint-query-16';
 import { openExchangeRateTool } from './汇率查询.js?v=loading-animation-6';
 import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';

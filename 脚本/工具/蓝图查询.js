@@ -52,32 +52,30 @@ function ensureStyles() {
   document.head.append(link);
 }
 
-// 首次下载播放完整过场，后续下载使用短等待反馈，缓存命中直接展示。
+// 打开功能时播放完整过场，单张卡片仅在实际下载时显示等待反馈。
 function createNetworkFeedback(state, host, title, detail, initial = false) {
-  let timer = 0;
   let loader = null;
   let stopped = false;
   const controller = new AbortController();
   const stop = () => {
     stopped = true;
     controller.abort();
-    clearTimeout(timer);
     loader?.cancel();
     loader?.element.remove();
     state.feedback.delete(stop);
   };
   const show = () => {
-    timer = 0;
-    if (stopped || !host.isConnected || !stillOpen(state)) return;
+    if (stopped || loader || !host.isConnected || !stillOpen(state)) return;
     loader = createMissionLoader(title, detail, !initial, initial ? { minimumDurationMs: 5000 } : {});
     host.append(loader.element);
   };
   state.feedback.add(stop);
   return {
-    onNetwork() {
-      if (stopped || timer || loader) return;
+    startIntro() {
       if (initial) show();
-      else timer = setTimeout(show, 150);
+    },
+    onNetwork() {
+      if (!initial) show();
     },
     async finish() {
       if (initial && loader && !stopped) {
@@ -933,6 +931,7 @@ export async function openBlueprintTool(container) {
   const feedbackHost = el('div', 'bp-network-feedback');
   root.append(feedbackHost, el('p', 'bp-note', '蓝图目录准备中…'));
   const feedback = createNetworkFeedback(state, feedbackHost, '正在建立蓝图档案连接', '正在读取第一批蓝图数据并整理目录…', true);
+  feedback.startIntro();
   // 共用预译与术语在后台读取，目录和详情无需等待它们完成。
   const glossaryTask = loadTermIndexes().then((glossary) => {
     state.glossary = glossary;

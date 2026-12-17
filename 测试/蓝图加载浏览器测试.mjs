@@ -43,19 +43,21 @@ try {
   const reloaded = sessionStorage.getItem('blueprint-tested') === 'yes';
   const started = performance.now();
   const opening = openBlueprintTool(document.getElementById('body'));
-  if (!reloaded) {
-    const intro = await until('.mission-loader');
-    check(!intro.classList.contains('compact'), '首次打开应使用任务同款完整过场');
-  }
+  const intro = await until('.mission-loader');
+  check(!intro.classList.contains('compact'), '每次打开应使用任务同款完整过场');
   await opening;
-  if (!reloaded) check(performance.now() - started >= 4900, '首次过场不足 5 秒');
+  check(performance.now() - started >= 4900, '打开过场不足 5 秒');
   const card = await until('.bp-list-card');
+  const afterIntro = loaders;
   if (reloaded) {
     await wait(500);
-    check(calls.length === 0 && loaders === 0, '刷新后目录应命中缓存且无动画');
+    check(calls.length === 0, '刷新后目录应命中缓存');
   }
   card.click();
-  if (!reloaded) await until('.mission-loader');
+  if (!reloaded) {
+    const loading = await until('.mission-loader');
+    check(loading.classList.contains('compact'), '详情应显示简版加载动画');
+  }
   await until('.bp-detail-footer');
   await wait(100);
   if (!reloaded) {
@@ -63,7 +65,12 @@ try {
     sessionStorage.setItem('blueprint-tested', 'yes');
     location.reload();
   } else {
-    check(calls.length === 0 && loaders === 0, '刷新后详情应命中缓存且无动画');
+    check(calls.length === 0 && loaders === afterIntro, '刷新后详情应命中缓存且无动画');
+    document.querySelector('.bp-detail-nav button').click();
+    (await until('.bp-list-card')).click();
+    await until('.bp-detail-footer');
+    await wait(100);
+    check(calls.length === 0 && loaders === afterIntro, '重复查看详情不应加载动画');
     await nativeFetch('/__result', { method: 'POST', body: JSON.stringify({ ok: true }) });
   }
 } catch (error) {
@@ -71,7 +78,7 @@ try {
 }
 </script>`;
 
-test('首次下载显示统一动画，刷新后缓存命中不显示动画', {
+test('每次打开播放五秒过场，缓存详情不显示加载动画', {
   skip: process.platform !== 'win32' || !existsSync(edge), timeout: 40000,
 }, async () => {
   const temp = path.resolve(os.tmpdir());
