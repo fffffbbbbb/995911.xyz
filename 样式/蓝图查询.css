@@ -89,6 +89,9 @@
 .bp-effect .bp-effect-percent { font-size: 23px; font-weight: 900; white-space: nowrap; }
 .bp-effect-percent.positive { color: #7ce3af; }
 .bp-effect-percent.negative { color: #ff9b90; }
+.bp-effect-percent.neutral, .bp-effect-endpoint.neutral { color: #a9c3ce; }
+.bp-effect-endpoint.positive { color: #7ce3af; }
+.bp-effect-endpoint.negative { color: #ff9b90; }
 .bp-note { margin: 10px 0 0; font-size: 14px; line-height: 1.5; }
 .bp-row { margin-top: 7px; flex-wrap: wrap; }
 .bp-source-link { color: #71d6eb; text-decoration: none; }

@@ -1,6 +1,7 @@
 import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-47';
 import { isFreshBlueprintRecord, readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
 import { loadBlueprintDetail } from './蓝图接口.js?v=6';
+import { blueprintEffectTone, blueprintEffectHint } from './蓝图属性方向.js?v=1';
 import { loadBlueprintManifest, loadBlueprintPage } from './蓝图分页.js?v=3';
 import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数据/蓝图术语.js?v=2';
 
@@ -48,7 +49,7 @@ function ensureStyles() {
   const link = el('link');
   link.id = 'blueprint-query-style';
   link.rel = 'stylesheet';
-  link.href = '/样式/蓝图查询.css?v=4';
+  link.href = '/样式/蓝图查询.css?v=5';
   document.head.append(link);
 }
 
@@ -630,6 +631,8 @@ function createDial(detail, index, onChange) {
 
 function renderEffects(target, detail, state, uuid) {
   const effects = new Map();
+  const availableKeys = new Set(detail.aspects.flatMap((aspect) => (aspect.modifiers || [])
+    .map((modifier) => modifier.property_key || modifier.property_uuid || modifier.label)).filter(Boolean));
   for (const index of detail.selected) {
     const aspect = detail.aspects[index];
     for (const modifier of aspect.modifiers || []) {
@@ -644,14 +647,15 @@ function renderEffects(target, detail, state, uuid) {
   }
   for (const property of detail.data.summary_properties || []) {
     const key = property.property_key || property.property_uuid || property.label;
-    if (key && !effects.has(key)) effects.set(key, { label: property.label || key, changes: [], sources: [] });
+    // 未选材料的属性不应出现在当前成品的影响列表中。
+    if (key && !effects.has(key) && !availableKeys.has(key)) effects.set(key, { label: property.label || key, changes: [], sources: [] });
   }
   target.replaceChildren();
   if (!effects.size) {
     target.append(el('p', 'bp-empty', '静态数据未提供成品属性修正数据。'));
     return;
   }
-  for (const effect of effects.values()) {
+  for (const [key, effect] of effects) {
     const row = el('div', 'bp-effect');
     const copy = el('div');
     copy.append(el('strong', '', translate(effect.label, state, uuid)));
@@ -660,8 +664,12 @@ function renderEffects(target, detail, state, uuid) {
     const values = el('div', 'bp-effect-values');
     if (effect.changes.length && effect.changes.every((v) => v !== null)) {
       const percent = Number((effect.changes.reduce((sum, v) => sum + (v - 1), 0) * 100).toFixed(2));
-      if (percent !== 0) values.append(el('strong', 'bp-effect-percent ' + (percent > 0 ? 'positive' : 'negative'),
-        (percent > 0 ? '+' : '−') + Math.abs(percent) + '%'));
+      if (percent !== 0) {
+        const value = el('strong', 'bp-effect-percent ' + blueprintEffectTone(key, percent),
+          (percent > 0 ? '+' : '−') + Math.abs(percent) + '%');
+        value.title = blueprintEffectHint(key);
+        values.append(value);
+      }
     } else {
       values.append(el('span', 'bp-effect-source', effect.changes.length ? '修正曲线未知' : '无品质修正数据'));
     }
@@ -792,9 +800,20 @@ function renderDetail(state, item, detail, scroll = true) {
         copy.append(el('div', 'bp-material-meta', [tr(aspect.name), input.kind === 'resource' ? '资源' : input.kind === 'item' ? '物品' : '', quantity(input)].filter(Boolean).join(' · ')));
         for (const modifier of aspect.modifiers || []) {
           const range = modifier.modifier_range;
-          const rangeText = Number.isFinite(range?.at_min_quality) && Number.isFinite(range?.at_max_quality)
-            ? ' · ' + Number((range.at_min_quality * 100).toFixed(1)) + '%–' + Number((range.at_max_quality * 100).toFixed(1)) + '%' : '';
-          copy.append(el('div', 'bp-material-effect', tr(modifier.label || modifier.property_key) + rangeText));
+          const effectLine = el('div', 'bp-material-effect', tr(modifier.label || modifier.property_key));
+          if (Number.isFinite(range?.at_min_quality) && Number.isFinite(range?.at_max_quality)) {
+            const key = modifier.property_key;
+            const endpoint = (multiplier) => {
+              const change = Number(((multiplier - 1) * 100).toFixed(1));
+              const value = el('span', 'bp-effect-endpoint ' + blueprintEffectTone(key, change),
+                (change > 0 ? '+' : change < 0 ? '−' : '±') + Math.abs(change) + '%');
+              value.title = blueprintEffectHint(key);
+              return value;
+            };
+            effectLine.append(document.createTextNode(' · '), endpoint(range.at_min_quality),
+              document.createTextNode(' → '), endpoint(range.at_max_quality));
+          }
+          copy.append(effectLine);
         }
         if (Number.isFinite(input.min_quality)) copy.append(el('div', 'bp-material-meta', '最低品质 · ' + input.min_quality));
         card.append(copy, createDial(detail, index, updateResults));
