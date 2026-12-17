@@ -1,7 +1,7 @@
 import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-47';
 import { isFreshBlueprintRecord, readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
 import { loadBlueprintDetail } from './蓝图接口.js?v=8';
-import { blueprintEffectStyle } from './蓝图属性方向.js?v=4';
+import { blueprintEffectStyle } from './蓝图属性方向.js?v=5';
 import { blueprintModifierAt, blueprintModifierEndpoints, combineBlueprintChanges, blueprintBaseChange, formatBlueprintAmount, formatBlueprintSigned } from './蓝图数值.js?v=2';
 import { loadBlueprintManifest, loadBlueprintPage } from './蓝图分页.js?v=3';
 import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数据/蓝图术语.js?v=3';
@@ -50,7 +50,7 @@ function ensureStyles() {
   const link = el('link');
   link.id = 'blueprint-query-style';
   link.rel = 'stylesheet';
-  link.href = '/样式/蓝图查询.css?v=9';
+  link.href = '/样式/蓝图查询.css?v=10';
   document.head.append(link);
 }
 
@@ -430,7 +430,7 @@ function renderList(state) {
       const tags = el('span', 'bp-tags');
       tags.append(el('span', 'bp-tag', translate(item.typeLabel, state) || '未分类'));
       tags.append(el('span', item.availableByDefault ? 'bp-tag green' : 'bp-tag gold', availabilityLabel(item)));
-      if (item.grade != null && item.grade !== '') tags.append(el('span', 'bp-tag muted', '等级 ' + item.grade));
+      if (item.grade != null && item.grade !== '') tags.append(el('span', 'bp-tag muted', '尺寸 ' + item.grade));
       copy.append(tags);
       card.append(visual, copy, el('span', 'bp-chevron', '›'));
       grid.append(card);
@@ -648,7 +648,7 @@ function renderEffects(target, detail, state, uuid) {
     const base = change ? blueprintBaseChange(rawBase, change) : null;
     if (change && change.value !== 0 && (change.kind === 'multiplier' || !base)) {
       const unit = change.kind === 'multiplier' ? '%' : '';
-      row.append(el('strong', 'bp-effect-change-main ' + blueprintEffectStyle(change.value), formatBlueprintSigned(change.value, unit)));
+      row.append(el('strong', 'bp-effect-change-main ' + blueprintEffectStyle(change.value, change.kind === 'multiplier' ? key : ''), formatBlueprintSigned(change.value, unit)));
     }
     if (base) {
       const line = el('div', 'bp-effect-base');
@@ -728,7 +728,7 @@ function renderDetail(state, item, detail, scroll = true) {
   const tags = el('div', 'bp-tags');
   tags.append(el('span', 'bp-tag', tr(item.typeLabel) || '未分类'),
     el('span', item.availableByDefault ? 'bp-tag green' : 'bp-tag gold', availabilityLabel(item)));
-  if (item.grade != null && item.grade !== '') tags.append(el('span', 'bp-tag muted', '等级 ' + item.grade));
+  if (item.grade != null && item.grade !== '') tags.append(el('span', 'bp-tag muted', '尺寸 ' + item.grade));
   headCopy.append(tags);
   head.append(headCopy);
   shell.append(navigation, head);
@@ -748,7 +748,8 @@ function renderDetail(state, item, detail, scroll = true) {
     const values = [...detail.selected].map((index) => detail.quality.get(index));
     if (values.length) {
       const score = Math.round(values.reduce((a, b) => a + b, 0) / values.length);
-      const [, label, color] = rating(score);
+      const [, defaultLabel, color] = rating(score);
+      const label = item.typeLabel === 'FPS Weapon' ? '无统一评价标准，具体好坏看个人手感需求。' : defaultLabel;
       summary.style.setProperty('--bp-quality', color);
       summary.textContent = '综合品质（' + score + '）' + label;
     } else summary.textContent = '综合品质未知';
@@ -802,7 +803,7 @@ function renderDetail(state, item, detail, scroll = true) {
               const change = Number((entry.kind === 'multiplier' ? (entry.value - 1) * 100 : entry.value).toFixed(1));
               const text = change === 0 ? '±0' + (entry.kind === 'multiplier' ? '%' : '')
                 : formatBlueprintSigned(change, entry.kind === 'multiplier' ? '%' : '');
-              return el('span', 'bp-effect-endpoint ' + blueprintEffectStyle(change), text);
+              return el('span', 'bp-effect-endpoint ' + blueprintEffectStyle(change, entry.kind === 'multiplier' ? key : ''), text);
             };
             effectLine.append(document.createTextNode(' · '), endpoint(endpoints[0]),
               document.createTextNode(' → '), endpoint(endpoints[1]));
@@ -820,7 +821,14 @@ function renderDetail(state, item, detail, scroll = true) {
   }
   renderMaterials();
   materials.append(meta, summary, slots, resultSection);
-  if (detail.aspects.length) materials.append(el('p', 'bp-note', '正数（+）显示红色，负数（−）显示绿色。'));
+  if (detail.aspects.length) {
+    const legend = el('p', 'bp-note');
+    legend.append(el('strong', 'bp-note-benefit', '红色'),
+      document.createTextNode('代表此数值对制造物品具有实际增益效果，'),
+      el('strong', 'bp-note-detriment', '绿色'),
+      document.createTextNode('代表此数值对制造物品具有实际负面效果。'));
+    materials.append(legend);
+  }
   updateResults();
   shell.append(materials);
 

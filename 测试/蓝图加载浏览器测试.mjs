@@ -81,10 +81,17 @@ try {
       if (!fs9) await wait(50);
     }
     check(fs9, '未找到 FS-9 蓝图');
+    check(fs9.querySelector('.bp-tag.muted')?.textContent === '尺寸 1', '列表尺寸标签错误');
     fs9.click();
     await until('.bp-detail-footer');
+    check(document.querySelector('.bp-detail-head .bp-tag.muted')?.textContent === '尺寸 1', '详情尺寸标签错误');
     for (const preset of document.querySelectorAll('.bp-dial-preset[aria-label^="最大值"]')) preset.click();
+    check(document.querySelector('.bp-quality-summary').textContent.includes('无统一评价标准，具体好坏看个人手感需求。'), '个人武器评价未更新');
     const damage = [...document.querySelectorAll('.bp-effect')].find(node => node.textContent.includes('伤害'));
+    const benefit = document.querySelector('.bp-note-benefit');
+    const detriment = document.querySelector('.bp-note-detriment');
+    check(benefit?.textContent === '红色' && getComputedStyle(benefit).color === 'rgb(255, 69, 69)', '增益说明颜色错误');
+    check(detriment?.textContent === '绿色' && getComputedStyle(detriment).color === 'rgb(53, 223, 120)', '负面说明颜色错误');
     check(damage?.textContent.includes('14.5 → 15.59'), '缺少伤害基础值和变化');
     check(getComputedStyle(damage.querySelector('.bp-effect-change-main')).color === 'rgb(255, 155, 144)', '正值应为红色');
     const title = damage.querySelector('.bp-effect-title').getBoundingClientRect();
@@ -96,7 +103,7 @@ try {
     check(delta?.textContent === '（+1.09）' && getComputedStyle(delta).color === getComputedStyle(base).color, '增减量应紧跟基础值且为白色');
     const recoil = [...document.querySelectorAll('.bp-effect')].find(node => node.textContent.includes('枪口上跳'));
     check(recoil?.querySelector('.bp-effect-change-main')?.textContent === '−40%', '枪口上跳数值改变');
-    check(getComputedStyle(recoil.querySelector('.bp-effect-change-main')).color === 'rgb(124, 227, 175)', '负值应为绿色');
+    check(getComputedStyle(recoil.querySelector('.bp-effect-change-main')).color === 'rgb(255, 155, 144)', '枪口上跳负值应为红色');
     for (const width of [235, 420, 900]) {
       const list = document.querySelector('.bp-effect-list');
       list.style.width = width + 'px';
@@ -112,7 +119,11 @@ try {
     document.querySelector('.bp-effect-list').style.width = '';
     for (const preset of document.querySelectorAll('.bp-dial-preset[aria-label^="最小值"]')) preset.click();
     const penalty = [...document.querySelectorAll('.bp-effect')].find(node => node.textContent.includes('伤害'));
+    check(document.querySelector('.bp-quality-summary').textContent.includes('无统一评价标准，具体好坏看个人手感需求。'), '个人武器评价不应随品质改变');
     check(getComputedStyle(penalty.querySelector('.bp-effect-change-main')).color === 'rgb(124, 227, 175)', '负值应为绿色');
+    const recoilAtMin = [...document.querySelectorAll('.bp-effect')].find(node => node.textContent.includes('枪口上跳'));
+    check(recoilAtMin.querySelector('.bp-effect-change-main').textContent === '+40%', '枪口上跳原始正值改变');
+    check(getComputedStyle(recoilAtMin.querySelector('.bp-effect-change-main')).color === 'rgb(124, 227, 175)', '枪口上跳正值应为绿色');
     async function openNamedBlueprint(name) {
       document.querySelector('.bp-detail-nav button').click();
       const input = await until('.bp-search');
@@ -129,6 +140,8 @@ try {
       for (const preset of document.querySelectorAll('.bp-dial-preset[aria-label^="最大值"]')) preset.click();
     }
     await openNamedBlueprint('Aves Arms');
+    check(!document.querySelector('.bp-quality-summary').textContent.includes('无统一评价标准'), '护甲评价不应改变');
+    check(/你做出来干嘛|不如去商店买|能用了将就用|这下好用多了|建议当传家宝/.test(document.querySelector('.bp-quality-summary').textContent), '护甲原评价缺失');
     check(document.querySelector('.bp-detail').textContent.includes('固定，无品质修正'), '固定材料标记缺失');
     check(!document.querySelector('.bp-results').textContent.includes('修正曲线未知'), '护甲有效曲线被固定标记覆盖');
     check([...document.querySelectorAll('.bp-effect-change-main')].some(node => node.textContent === '+10%'), '护甲修正缺失');

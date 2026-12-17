@@ -95,6 +95,8 @@
 .bp-effect-change-main.negative, .bp-effect-endpoint.negative { color: #7ce3af; }
 .bp-effect-change-main.neutral, .bp-effect-endpoint.neutral { color: #a9c3ce; }
 .bp-note { margin: 10px 0 0; font-size: 14px; line-height: 1.5; }
+.bp-note-benefit { color: #ff4545; font-weight: 800; }
+.bp-note-detriment { color: #35df78; font-weight: 800; }
 .bp-row { margin-top: 7px; flex-wrap: wrap; }
 .bp-source-link { color: #71d6eb; text-decoration: none; }
 .bp-source-link:hover { text-decoration: underline; }
