@@ -2,7 +2,7 @@ import {
   exactGlossaryTerm,
   loadMissionTranslationBundle,
   loadTermIndexes,
-} from './任务查询.js?v=mission-query-44';
+} from './任务查询.js?v=mission-query-45';
 
 const BLUEPRINT_UUID = '280f47b7-8434-410c-b854-380768fdccec';
 const STYLE_ID = 'blueprint-sample-styles';

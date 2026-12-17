@@ -1538,6 +1538,7 @@ export function createMissionLoader(message, detail, compact = false, options = 
   let finishPromise = null;
   const cancelController = new AbortController();
   const animationStartedAt = performance.now();
+  const minimumDurationMs = Math.max(0, Number(options.minimumDurationMs) || 0);
   const createRandomSpeedCurve = () => {
     const knotCount = 6;
     const sampleCount = 300;
@@ -1616,9 +1617,14 @@ export function createMissionLoader(message, detail, compact = false, options = 
     cancel,
     finish(signal) {
       if (finishPromise) return finishPromise;
-      fastCompletion = performance.now() - animationStartedAt < 3000;
+      const elapsed = performance.now() - animationStartedAt;
+      fastCompletion = minimumDurationMs > 0 || elapsed < 3000;
       finishPromise = (async () => {
-        if (fastCompletion) await wait(Math.max(0, 4000 - (performance.now() - animationStartedAt)), signal);
+        if (minimumDurationMs > 0) {
+          await wait(Math.max(0, minimumDurationMs - 1000 - elapsed), signal);
+        } else if (fastCompletion) {
+          await wait(Math.max(0, 4000 - elapsed), signal);
+        }
         if (signal?.aborted || cancelController.signal.aborted) { cancel(); return; }
         animationStopped = true;
         if (animationFrame) cancelAnimationFrame(animationFrame);

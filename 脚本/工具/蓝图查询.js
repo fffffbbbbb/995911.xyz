@@ -1,4 +1,4 @@
-import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-44';
+import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-45';
 import { isFreshBlueprintRecord, readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
 import { loadBlueprintDetail } from './蓝图接口.js?v=6';
 import { loadBlueprintManifest, loadBlueprintPage } from './蓝图分页.js?v=3';
@@ -52,28 +52,39 @@ function ensureStyles() {
   document.head.append(link);
 }
 
-// 只在缓存未命中且已发起文件请求时显示统一动画，快速响应不闪屏。
-function createNetworkFeedback(state, host, title, detail) {
+// 首次下载播放完整过场，后续下载使用短等待反馈，缓存命中直接展示。
+function createNetworkFeedback(state, host, title, detail, initial = false) {
   let timer = 0;
   let loader = null;
   let stopped = false;
+  const controller = new AbortController();
   const stop = () => {
     stopped = true;
+    controller.abort();
     clearTimeout(timer);
     loader?.cancel();
     loader?.element.remove();
     state.feedback.delete(stop);
   };
+  const show = () => {
+    timer = 0;
+    if (stopped || !host.isConnected || !stillOpen(state)) return;
+    loader = createMissionLoader(title, detail, !initial, initial ? { minimumDurationMs: 5000 } : {});
+    host.append(loader.element);
+  };
   state.feedback.add(stop);
   return {
     onNetwork() {
       if (stopped || timer || loader) return;
-      timer = setTimeout(() => {
-        timer = 0;
-        if (stopped || !host.isConnected || !stillOpen(state)) return;
-        loader = createMissionLoader(title, detail, true);
-        host.append(loader.element);
-      }, 150);
+      if (initial) show();
+      else timer = setTimeout(show, 150);
+    },
+    async finish() {
+      if (initial && loader && !stopped) {
+        loader.update('蓝图档案已就绪 · 正在整理目录', '正在完成蓝图数据扫描…');
+        await loader.finish(controller.signal);
+      }
+      stop();
     },
     stop,
   };
@@ -921,7 +932,7 @@ export async function openBlueprintTool(container) {
   container.replaceChildren(root);
   const feedbackHost = el('div', 'bp-network-feedback');
   root.append(feedbackHost, el('p', 'bp-note', '蓝图目录准备中…'));
-  const feedback = createNetworkFeedback(state, feedbackHost, '正在读取蓝图目录', '正在从本站下载第一页数据…');
+  const feedback = createNetworkFeedback(state, feedbackHost, '正在建立蓝图档案连接', '正在读取第一批蓝图数据并整理目录…', true);
   // 共用预译与术语在后台读取，目录和详情无需等待它们完成。
   const glossaryTask = loadTermIndexes().then((glossary) => {
     state.glossary = glossary;
@@ -934,6 +945,8 @@ export async function openBlueprintTool(container) {
   void Promise.allSettled([glossaryTask, bundleTask]).then(() => refreshLocalizedState(state));
   try {
     const firstPage = await loadBlueprintPage(1, getCatalog, feedback.onNetwork);
+    if (!stillOpen(state)) return;
+    await feedback.finish();
     if (!stillOpen(state)) return;
     state.firstPage = firstPage;
     renderList(state);

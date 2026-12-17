@@ -41,9 +41,14 @@ new MutationObserver(records => {
 }).observe(document.body, { childList: true, subtree: true });
 try {
   const reloaded = sessionStorage.getItem('blueprint-tested') === 'yes';
+  const started = performance.now();
   const opening = openBlueprintTool(document.getElementById('body'));
-  if (!reloaded) await until('.mission-loader');
+  if (!reloaded) {
+    const intro = await until('.mission-loader');
+    check(!intro.classList.contains('compact'), '首次打开应使用任务同款完整过场');
+  }
   await opening;
+  if (!reloaded) check(performance.now() - started >= 4900, '首次过场不足 5 秒');
   const card = await until('.bp-list-card');
   if (reloaded) {
     await wait(500);
