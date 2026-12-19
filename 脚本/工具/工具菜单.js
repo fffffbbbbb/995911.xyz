@@ -6,7 +6,7 @@ import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js?v=avif-assets-1';
 import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
-import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-release-1';
+import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-release-2';
 import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
 import { setToolMessage } from '../公共/接口请求.js?v=mission-query-47';
 

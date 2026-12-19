@@ -58,7 +58,7 @@
 .cargo-scene canvas { position:absolute; inset:0; display:block; width:100%; height:100%; touch-action:none; overscroll-behavior:none; user-select:none; cursor:grab; }
 .cargo-scene canvas:active { cursor:grabbing; }
 .cargo-scene-status,.cargo-zoom { position:absolute; border:1px solid #315462; border-radius:7px; background:#0c202ae8; color:#afd0d9; font-size:12px; }
-.cargo-scene-status { left:9px; top:9px; padding:5px 8px; max-width:82%; pointer-events:none; }
+.cargo-scene-status { right:9px; top:9px; left:auto; padding:5px 8px; max-width:min(82%,520px); text-align:right; pointer-events:none; }
 .cargo-zoom { right:9px; bottom:9px; display:flex; align-items:center; gap:6px; padding:4px; }
 .cargo-zoom button { padding:2px 8px; }
 .cargo-legend { margin-top:9px; color:#a8c3cb; font-size:12px; }

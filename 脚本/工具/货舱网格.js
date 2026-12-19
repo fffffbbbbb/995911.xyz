@@ -13,11 +13,15 @@ function loadThree(){
   });return threePromise;
 }
 export function cancelCargoTool(){if(current){current.dispose();current=null;}}
-async function fetchCargoModel(ship,signal){
+async function fetchCargoModel(ship,signal,onProgress){
   const url=new URL(ship.modelUrl,location.origin);
   if(url.origin!==location.origin||!/^\/货舱数据\/models\/[a-f0-9]{24}\.glb$/.test(decodeURIComponent(url.pathname)))throw Error('模型地址无效');
   if(ship.modelRevision)url.searchParams.set('v',ship.modelRevision);
-  const r=await fetch(url,{signal});if(!r.ok)throw Error('HTTP '+r.status);return r.arrayBuffer();
+  const r=await fetch(url,{signal});if(!r.ok)throw Error('HTTP '+r.status);
+  if(!r.body?.getReader)return r.arrayBuffer();
+  const total=Number(r.headers.get('content-length'))||0,reader=r.body.getReader(),chunks=[];let received=0;
+  while(true){const {done,value}=await reader.read();if(done)break;chunks.push(value);received+=value.byteLength;onProgress?.(received,total);}
+  const bytes=new Uint8Array(received);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.byteLength;}return bytes.buffer;
 }
 function readGlb(buffer,T){
   const v=new DataView(buffer);if(buffer.byteLength<28||v.getUint32(0,true)!==0x46546c67||v.getUint32(4,true)!==2||v.getUint32(8,true)!==buffer.byteLength)throw Error('GLB 文件无效');
@@ -123,9 +127,11 @@ function sceneView(T,canvas){
   const resize=new ResizeObserver(schedule);resize.observe(canvas);schedule();
   return {draw,view,setZoom,getZoom:()=>zoom,focus:()=>focus,
     setToggles:(showGhost,showDirections)=>{ghost.visible=showGhost;directions.visible=showDirections;schedule();},
-    setHull(g,cal){clear(hull);const group=new T.Group();group.position.set(...cal.position);group.rotation.set(...cal.rotation.map(v=>v*Math.PI/180),'XYZ');group.scale.setScalar(cal.scale);
+    async setHull(g,cal,isCurrent=()=>true,onProgress=()=>{}){clear(hull);const group=new T.Group();group.position.set(...cal.position);group.rotation.set(...cal.rotation.map(v=>v*Math.PI/180),'XYZ');group.scale.setScalar(cal.scale);
       group.add(new T.Mesh(g,new T.MeshBasicMaterial({color:0x5798af,transparent:true,opacity:.05,side:T.DoubleSide,depthWrite:false})));
-      group.add(new T.LineSegments(new T.EdgesGeometry(g,38),new T.LineBasicMaterial({color:0x78b6c9,transparent:true,opacity:.28,depthWrite:false})));hull.add(group);hull.visible=true;if(focus==='ship')view('ship',false);schedule();},
+      const edges=new T.EdgesGeometry(g,38),edgeCount=edges.getAttribute('position').count,step=Math.max(3000,Math.ceil(edgeCount/24));edges.setDrawRange(0,Math.min(step,edgeCount));
+      group.add(new T.LineSegments(edges,new T.LineBasicMaterial({color:0x78b6c9,transparent:true,opacity:.36,depthWrite:false})));hull.add(group);hull.visible=true;if(focus==='ship')view('ship',false);schedule();
+      for(let end=step;end<edgeCount;end+=step){await new Promise(resolve=>requestAnimationFrame(resolve));if(!isCurrent())return false;const drawn=Math.min(edgeCount,end+step);edges.setDrawRange(0,drawn);onProgress(Math.round(100*drawn/Math.max(1,edgeCount)));schedule();}return true;},
     showHull(on){hull.visible=on;schedule();},clearHull(){clear(hull);},
     dispose(){if(frame)cancelAnimationFrame(frame);resize.disconnect();for(const g of [grids,actual,ghost,directions,hull])clear(g);for(const t of textures.values())t.dispose();renderer.dispose();}};
 }
@@ -133,20 +139,17 @@ function validCal(c){return c&&Number.isFinite(c.scale)&&c.scale>0&&['rotation',
 
 export async function openCargoTool(body){
   cancelCargoTool();const content=body.closest('.modal-content');content?.classList.add('cargo-modal');
-  if(!document.querySelector('#cargo-grid-style')){const l=document.createElement('link');l.id='cargo-grid-style';l.rel='stylesheet';l.href='/样式/货舱网格.css?v=cargo-grid-9';document.head.append(l);}
-  const state={disposed:false,ship:null,scope:'all',scene:null,geometry:null,token:0,controller:new AbortController(),
-    dispose(){this.disposed=true;this.token++;this.controller.abort();this.loader?.cancel();this.geometry?.dispose();this.scene?.dispose();this.observer?.disconnect();content?.classList.remove('cargo-modal');}};current=state;
+  if(!document.querySelector('#cargo-grid-style')){const l=document.createElement('link');l.id='cargo-grid-style';l.rel='stylesheet';l.href='/样式/货舱网格.css?v=cargo-grid-11';document.head.append(l);}
+  const state={disposed:false,ship:null,scope:'all',scene:null,geometry:null,token:0,controller:new AbortController(),modelController:null,loadingModelId:null,
+    dispose(){this.disposed=true;this.token++;this.controller.abort();this.modelController?.abort();this.loader?.cancel();this.geometry?.dispose();this.scene?.dispose();this.observer?.disconnect();content?.classList.remove('cargo-modal');}};current=state;
   const overlay=document.querySelector('#modal-overlay');if(overlay){state.observer=new MutationObserver(()=>{if(!overlay.classList.contains('show')&&current===state)cancelCargoTool();});state.observer.observe(overlay,{attributes:true,attributeFilter:['class']});}
-  state.loader=createMissionLoader('正在建立货舱扫描连接','正在读取飞船货架与船体模型…',false,{minimumDurationMs:5000});
+  state.loader=createMissionLoader('正在建立货舱扫描连接','正在读取货架目录并规划可用网格…',false,{minDurationMs:5000,minimumDurationMs:5000});
   body.replaceChildren(state.loader.element);
   async function finishIntro(){const loader=state.loader;if(loader){await loader.finish(state.controller.signal);loader.cancel();if(state.loader===loader)state.loader=null;}return !state.disposed&&current===state;}
   let ships;try{const r=await fetch('/脚本/数据/货舱目录.json?v=cargo-grid-4',{signal:state.controller.signal});if(!r.ok)throw Error('HTTP '+r.status);ships=(await r.json()).ships.filter(s=>s.racks?.length&&s.modelUrl);}
   catch(e){if(await finishIntro())body.innerHTML='<p class="cargo-muted">货舱目录载入失败 · '+esc(e.message)+'</p>';return;}
   if(state.disposed)return;
   if(!ships.length){if(await finishIntro())body.innerHTML='<p class="cargo-muted">没有可用的货舱目录。</p>';return;}
-  const initialShip=ships.find(s=>s.id==='a2_hercules')||ships[0];
-  state.preloaded={id:initialShip.id,promise:fetchCargoModel(initialShip,state.controller.signal).catch(()=>null)};
-  await Promise.all([state.preloaded.promise,loadThree().catch(()=>null)]);
   if(!await finishIntro())return;
   const maxScu=Math.max(...ships.map(s=>s.totalScu));
   body.innerHTML=`<div class="cargo-tool"><div class="cargo-heading"><div><h3>货物网格</h3><p>飞船货舱三维预览与配载规划</p></div><span class="cargo-badge">${ships.length} 个飞船配置</span></div>
@@ -163,7 +166,7 @@ export async function openCargoTool(body){
     <div class="cargo-layout"><section class="cargo-panel"><div class="cargo-panel-head"><div><h4>飞船与货舱 3D 预览</h4><p>左键旋转 · Shift + 左键平移 · 滚轮缩放</p></div>
     <div class="cargo-actions"><button data-bay>聚焦货舱</button><button data-reset>重置视角</button></div></div>
     <div class="cargo-toggles"><button data-hull aria-pressed="true">船体</button><button data-max class="cargo-primary">最大最优占用建议</button><button data-direction aria-pressed="true">货架堆叠方向</button></div>
-    <div class="cargo-scene"><canvas aria-label="飞船货舱三维预览" draggable="false"></canvas><div class="cargo-scene-status" role="status">正在载入船体…</div>
+    <div class="cargo-scene"><canvas aria-label="飞船货舱三维预览" draggable="false"></canvas><div class="cargo-scene-status" role="status" aria-live="polite">正在准备货舱网格…</div>
     <div class="cargo-zoom"><button data-zoom-out aria-label="缩小">−</button><span data-zoom>100%</span><button data-zoom-in aria-label="放大">+</button></div></div>
     <div class="cargo-legend"><span>◌ 船体轮廓</span><span>■ 实际货箱</span><span class="cargo-suggestion-key"><i></i>待放位置</span>${[1,2,4,8,16,24,32].map(n=>`<span style="color:#${colors[n].toString(16)}">${n}</span>`).join('')}<span>SCU</span></div><p class="cargo-muted" data-review hidden></p>
     </section>
@@ -198,19 +201,25 @@ export async function openCargoTool(body){
     q('[data-specs]').innerHTML=`<div><small>货架数量</small><strong>${racks.length} 个</strong></div><div><small>总容量</small><strong>${total.toLocaleString()} SCU</strong></div><div><small>当前装载</small><strong>${loaded.toLocaleString()} SCU</strong></div><div><small>放置方式</small><strong>网格吸附</strong></div>`;
     state.scene?.draw(racks,actual,rec);state.scene?.setToggles(true,showDirection);
   }
-  async function hull(){const ship=state.ship,token=++state.token;if(!ship||!state.scene||!shown)return;
-    status.textContent='正在读取船体…';try{let g=state.geometry;if(!g){let buf;
-      if(state.preloaded?.id===ship.id){const preload=state.preloaded;state.preloaded=null;buf=await preload.promise;if(state.disposed||token!==state.token||ship!==state.ship)return;}
-      if(!buf)buf=await fetchCargoModel(ship,state.controller.signal);if(state.disposed||token!==state.token||ship!==state.ship)return;g=readGlb(buf,window.THREE);state.geometry=g;}
-      if(state.disposed||token!==state.token||!shown)return;const cal=ship.calibration;if(!validCal(cal))throw Error('缺少有效的船体坐标');
-      state.scene.setHull(g.clone(),cal);status.textContent=`${ship.nameZh||ship.name} · ${ship.modelTriangles?.toLocaleString()||''} 面 · ${cal.verified?'已校准':'配准待核对'}`;
-    }catch(e){if(!state.disposed&&token===state.token)status.textContent='船体加载失败 · '+e.message;}}
-  function choose(id){const s=ships.find(x=>x.id===id);if(!s)return;state.token++;state.geometry?.dispose();state.geometry=null;state.scene?.clearHull();state.ship=s;state.scope='all';state.boxes=maxFill(s.racks);
+  async function hull(){const ship=state.ship;if(!ship||!state.scene||!shown||state.loadingModelId===ship.id)return;const token=++state.token;
+    state.modelController?.abort();const request=new AbortController();state.modelController=request;state.loadingModelId=ship.id;
+    const isCurrent=()=>!state.disposed&&!request.signal.aborted&&token===state.token&&ship===state.ship&&shown;
+    const abortWithTool=()=>request.abort();if(state.controller.signal.aborted)request.abort();else state.controller.signal.addEventListener('abort',abortWithTool,{once:true});
+    status.textContent=`${ship.nameZh||ship.name} · 船体模型载入中`;
+    try{let g=state.geometry;if(!g){const buf=await fetchCargoModel(ship,request.signal,(received,total)=>{if(!isCurrent())return;status.textContent=total?`${ship.nameZh||ship.name} · 模型数据载入 ${Math.min(99,Math.round(received/total*100))}%`:`${ship.nameZh||ship.name} · 模型数据载入 ${(received/1048576).toFixed(1)} MB`;});
+      if(!isCurrent())return;status.textContent=`${ship.nameZh||ship.name} · 正在解析船体网格…`;g=readGlb(buf,window.THREE);state.geometry=g;}
+      if(!isCurrent())return;const cal=ship.calibration;if(!validCal(cal))throw Error('缺少有效的船体坐标');
+      const complete=await state.scene.setHull(g.clone(),cal,isCurrent,pct=>{if(isCurrent())status.textContent=`${ship.nameZh||ship.name} · 船体网格绘制 ${pct}%`;});
+      if(complete&&isCurrent())status.textContent=`${ship.nameZh||ship.name} · ${ship.modelTriangles?.toLocaleString()||''} 面 · ${cal.verified?'已校准':'配准待核对'}`;
+    }catch(e){if(isCurrent())status.textContent='船体加载失败 · '+e.message;}
+    finally{state.controller.signal.removeEventListener('abort',abortWithTool);if(state.modelController===request)state.modelController=null;if(state.loadingModelId===ship.id)state.loadingModelId=null;}}
+  function scheduleHull(){const ship=state.ship,token=state.token;if(!ship)return;requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!state.disposed&&token===state.token&&ship===state.ship)void hull();}));}
+  function choose(id){const s=ships.find(x=>x.id===id);if(!s)return;state.token++;state.modelController?.abort();state.modelController=null;state.loadingModelId=null;state.geometry?.dispose();state.geometry=null;state.scene?.clearHull();state.ship=s;state.scope='all';state.boxes=maxFill(s.racks);
     q('[data-scope]').innerHTML='<option value="all">全船货架</option>'+s.racks.map((r,i)=>`<option value="${esc(r.id)}">货架 ${i+1} · ${r.capacityScu} SCU</option>`).join('');q('[data-scope]').value='all';
     const review=q('[data-review]'),outside=s.coordinateReview?.outsideRacks||0,err=s.calibration?.assessment?.relativeError||0;
     const reasons=[];if(outside)reasons.push(`${outside} 个货架超出参考船体包围盒，可能为外置货架，需核对`);if(err>.02)reasons.push('船体表面配准误差较大，需重点核对');
     review.hidden=!reasons.length;review.textContent=reasons.join(' · ');
-    shown=true;q('[data-hull]').setAttribute('aria-pressed','true');q('[data-message]').textContent='';refresh();state.scene?.view('ship');hull();}
+    shown=true;q('[data-hull]').setAttribute('aria-pressed','true');q('[data-message]').textContent='';refresh();state.scene?.view('ship');scheduleHull();}
   search.addEventListener('input',()=>{clearTimeout(filterTimer);filterTimer=setTimeout(filter,180);});
   for(const [slider,number] of [[low,lowNumber],[high,highNumber]]){
     slider.addEventListener('input',()=>setRange(slider,+slider.value));
@@ -237,13 +246,13 @@ export async function openCargoTool(body){
       if(Object.values(plan.missing).some(Boolean)){const i=state.boxes.findIndex(b=>b.capacity===minus&&(state.scope==='all'||b.rack.id===state.scope));state.boxes=state.boxes.filter((_,j)=>i!==j);}else replaceActive(plan.boxes);
       q('[data-message]').textContent='';refresh();}
     else if(b.hasAttribute('data-max')){replaceActive(maxFill(activeRacks()));q('[data-message]').textContent='已应用最大最优占用方案';refresh();}
-    else if(b.hasAttribute('data-hull')){shown=!shown;b.setAttribute('aria-pressed',String(shown));if(!shown){state.token++;state.scene?.showHull(false);status.textContent='船体已隐藏';}else if(state.geometry&&state.scene){state.scene.showHull(true);status.textContent='船体已显示';}else hull();}
+    else if(b.hasAttribute('data-hull')){shown=!shown;b.setAttribute('aria-pressed',String(shown));if(!shown){state.token++;state.modelController?.abort();state.modelController=null;const wasLoading=!!state.loadingModelId;state.loadingModelId=null;if(wasLoading){state.geometry?.dispose();state.geometry=null;state.scene?.clearHull();}else state.scene?.showHull(false);status.textContent='船体已隐藏';}else if(state.geometry&&state.scene){state.scene.showHull(true);status.textContent='船体已显示';}else scheduleHull();}
     else if(b.hasAttribute('data-direction')){showDirection=!showDirection;b.setAttribute('aria-pressed',String(showDirection));state.scene?.setToggles(true,showDirection);}
     else if(b.hasAttribute('data-bay'))state.scene?.view('bay');else if(b.hasAttribute('data-reset'))state.scene?.view('ship');
     else if(b.hasAttribute('data-zoom-in'))state.scene?.setZoom(state.scene.getZoom()*1.15);else if(b.hasAttribute('data-zoom-out'))state.scene?.setZoom(state.scene.getZoom()/1.15);
   }
   body.addEventListener('click',click);const dispose=state.dispose.bind(state);state.dispose=()=>{clearTimeout(filterTimer);body.removeEventListener('click',click);dispose();};
   filter();
-  try{const T=await loadThree();if(state.disposed)return;state.scene=sceneView(T,q('canvas'));refresh();state.scene.view('ship');hull();}
-  catch(e){status.textContent='3D 视图不可用 · '+e.message;}
+  try{const T=await loadThree();if(state.disposed)return;state.scene=sceneView(T,q('canvas'));refresh();state.scene.view('ship');scheduleHull();}
+  catch(e){status.textContent='货舱网格引擎不可用 · '+e.message;}
 }
