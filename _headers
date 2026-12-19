@@ -1,0 +1,5 @@
+/脚本/数据/货舱目录.json
+  Cache-Control: public, max-age=86400, s-maxage=86400
+
+/货舱数据/models/*
+  Cache-Control: public, max-age=86400, s-maxage=86400

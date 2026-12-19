@@ -1,5 +1,6 @@
 import {sizes,dimensions,shapes,countBoxes,rackBox,repack,maxFill,addAndRepack} from './货舱配载算法.js?v=cargo-grid-4';
 import {createMissionLoader} from './任务查询.js?v=mission-query-47';
+import {readLocalResource,writeLocalResource} from '../公共/本地资源缓存.js?v=cargo-cache-1';
 
 const colors={1:0x54d4e9,2:0x5db7f2,4:0x7bdcb4,8:0xaf9bff,16:0xf0c879,24:0xf49a76,32:0xf379a7};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -17,11 +18,13 @@ async function fetchCargoModel(ship,signal,onProgress){
   const url=new URL(ship.modelUrl,location.origin);
   if(url.origin!==location.origin||!/^\/货舱数据\/models\/[a-f0-9]{24}\.glb$/.test(decodeURIComponent(url.pathname)))throw Error('模型地址无效');
   if(ship.modelRevision)url.searchParams.set('v',ship.modelRevision);
+  const cacheKey='model:'+url.pathname+url.search,cached=await readLocalResource(cacheKey);
+  if(cached instanceof ArrayBuffer&&cached.byteLength>=28)return {buffer:cached,cacheKey,fromLocalCache:true};
   const r=await fetch(url,{signal});if(!r.ok)throw Error('HTTP '+r.status);
-  if(!r.body?.getReader)return r.arrayBuffer();
+  if(!r.body?.getReader)return {buffer:await r.arrayBuffer(),cacheKey,fromLocalCache:false};
   const total=Number(r.headers.get('content-length'))||0,reader=r.body.getReader(),chunks=[];let received=0;
   while(true){const {done,value}=await reader.read();if(done)break;chunks.push(value);received+=value.byteLength;onProgress?.(received,total);}
-  const bytes=new Uint8Array(received);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.byteLength;}return bytes.buffer;
+  const bytes=new Uint8Array(received);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.byteLength;}return {buffer:bytes.buffer,cacheKey,fromLocalCache:false};
 }
 function readGlb(buffer,T){
   const v=new DataView(buffer);if(buffer.byteLength<28||v.getUint32(0,true)!==0x46546c67||v.getUint32(4,true)!==2||v.getUint32(8,true)!==buffer.byteLength)throw Error('GLB 文件无效');
@@ -146,8 +149,17 @@ export async function openCargoTool(body){
   state.loader=createMissionLoader('正在建立货舱扫描连接','正在读取货架目录并规划可用网格…',false,{minDurationMs:5000,minimumDurationMs:5000});
   body.replaceChildren(state.loader.element);
   async function finishIntro(){const loader=state.loader;if(loader){await loader.finish(state.controller.signal);loader.cancel();if(state.loader===loader)state.loader=null;}return !state.disposed&&current===state;}
-  let ships;try{const r=await fetch('/脚本/数据/货舱目录.json?v=cargo-grid-4',{signal:state.controller.signal});if(!r.ok)throw Error('HTTP '+r.status);ships=(await r.json()).ships.filter(s=>s.racks?.length&&s.modelUrl);}
-  catch(e){if(await finishIntro())body.innerHTML='<p class="cargo-muted">货舱目录载入失败 · '+esc(e.message)+'</p>';return;}
+  const catalogUrl='/脚本/数据/货舱目录.json?v=cargo-grid-4',catalogCacheKey='catalog:'+catalogUrl;
+  let ships;const cachedCatalog=await readLocalResource(catalogCacheKey);
+  if(state.disposed)return;
+  if(Array.isArray(cachedCatalog?.ships)){
+    const cachedShips=cachedCatalog.ships.filter(s=>s.racks?.length&&s.modelUrl);
+    if(cachedShips.length)ships=cachedShips;
+  }
+  if(!ships){
+    try{const r=await fetch(catalogUrl,{signal:state.controller.signal});if(!r.ok)throw Error('HTTP '+r.status);const catalog=await r.json();if(!Array.isArray(catalog?.ships))throw Error('货舱目录格式无效');ships=catalog.ships.filter(s=>s.racks?.length&&s.modelUrl);await writeLocalResource(catalogCacheKey,catalog);}
+    catch(e){if(await finishIntro())body.innerHTML='<p class="cargo-muted">货舱目录载入失败 · '+esc(e.message)+'</p>';return;}
+  }
   if(state.disposed)return;
   if(!ships.length){if(await finishIntro())body.innerHTML='<p class="cargo-muted">没有可用的货舱目录。</p>';return;}
   if(!await finishIntro())return;
@@ -206,8 +218,8 @@ export async function openCargoTool(body){
     const isCurrent=()=>!state.disposed&&!request.signal.aborted&&token===state.token&&ship===state.ship&&shown;
     const abortWithTool=()=>request.abort();if(state.controller.signal.aborted)request.abort();else state.controller.signal.addEventListener('abort',abortWithTool,{once:true});
     status.textContent=`${ship.nameZh||ship.name} · 船体模型载入中`;
-    try{let g=state.geometry;if(!g){const buf=await fetchCargoModel(ship,request.signal,(received,total)=>{if(!isCurrent())return;status.textContent=total?`${ship.nameZh||ship.name} · 模型数据载入 ${Math.min(99,Math.round(received/total*100))}%`:`${ship.nameZh||ship.name} · 模型数据载入 ${(received/1048576).toFixed(1)} MB`;});
-      if(!isCurrent())return;status.textContent=`${ship.nameZh||ship.name} · 正在解析船体网格…`;g=readGlb(buf,window.THREE);state.geometry=g;}
+    try{let g=state.geometry;if(!g){const model=await fetchCargoModel(ship,request.signal,(received,total)=>{if(!isCurrent())return;status.textContent=total?`${ship.nameZh||ship.name} · 模型数据载入 ${Math.min(99,Math.round(received/total*100))}%`:`${ship.nameZh||ship.name} · 模型数据载入 ${(received/1048576).toFixed(1)} MB`;});
+      if(!isCurrent())return;status.textContent=model.fromLocalCache?`${ship.nameZh||ship.name} · 正在读取本机缓存模型…`:`${ship.nameZh||ship.name} · 正在解析船体网格…`;g=readGlb(model.buffer,window.THREE);if(!model.fromLocalCache)await writeLocalResource(model.cacheKey,model.buffer);if(!isCurrent()){g.dispose();return;}state.geometry=g;}
       if(!isCurrent())return;const cal=ship.calibration;if(!validCal(cal))throw Error('缺少有效的船体坐标');
       const complete=await state.scene.setHull(g.clone(),cal,isCurrent,pct=>{if(isCurrent())status.textContent=`${ship.nameZh||ship.name} · 船体网格绘制 ${pct}%`;});
       if(complete&&isCurrent())status.textContent=`${ship.nameZh||ship.name} · ${ship.modelTriangles?.toLocaleString()||''} 面 · ${cal.verified?'已校准':'配准待核对'}`;
