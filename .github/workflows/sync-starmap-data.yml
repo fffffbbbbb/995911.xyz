@@ -1,0 +1,67 @@
+name: Sync star map data
+
+on:
+  schedule:
+    - cron: '13 10 * * 0'
+  workflow_dispatch:
+    inputs:
+      force_snapshot:
+        description: '强制拉取并重建当前 Live 星图快照'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: starmap-static-data-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      CF_PAGES_DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check Live version and update snapshot only when needed
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.force_snapshot != 'true'
+        run: node '维护工具/同步星图数据.mjs'
+
+      - name: Force rebuild current Live snapshot
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.force_snapshot == 'true'
+        run: node '维护工具/同步星图数据.mjs' --force
+
+      - name: Validate generated snapshot
+        run: node --test '测试/星图数据测试.mjs'
+
+      - name: Commit changed star map snapshot
+        id: commit
+        shell: bash
+        run: |
+          git add -- '星图数据'
+          if git diff --cached --quiet; then
+            echo 'Star map snapshot unchanged.'
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update star map snapshot'
+          git push
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Cloudflare Pages deployment hook
+        if: steps.commit.outputs.changed == 'true' && env.CF_PAGES_DEPLOY_HOOK != ''
+        run: |
+          node -e 'fetch(process.env.CF_PAGES_DEPLOY_HOOK, { method: "POST" }).then(response => { if (!response.ok) throw new Error(`Deploy hook returned HTTP ${response.status}`); }).catch(error => { console.error(error.message); process.exitCode = 1; })'

@@ -8,6 +8,7 @@ import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from
 import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
 import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-cache-2';
 import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
+import { cancelStarMapTool, openStarMapTool } from './星图.js?v=starmap-1';
 import { setToolMessage } from '../公共/接口请求.js?v=mission-query-47';
 
 const toolTitles = {
@@ -22,6 +23,7 @@ const toolTitles = {
     missions: '任务查询',
     blueprints: '蓝图查询',
     cargo: '货物网格',
+    starmap: '星际星图',
     'executive-hangar': '行政机库',
 };
 
@@ -39,12 +41,14 @@ export function initToolMenu() {
             cancelMissionTool();
             cancelExecutiveHangarTool();
             cancelCargoTool();
+            cancelStarMapTool();
             cancelBlueprintTool();
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('mission-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('executive-hangar-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-sample-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-query-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('merchant-calc-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('starmap-modal');
             const body = openToolModal(toolTitles[tool] || '工具箱', '');
             if (!body) return;
 
@@ -69,6 +73,7 @@ export function initToolMenu() {
                 return;
             }
             if (tool === 'cargo') { openCargoTool(body); return; }
+            if (tool === 'starmap') { void openStarMapTool(body); return; }
             if (tool === 'executive-hangar') {
                 openExecutiveHangarTool(body);
                 return;
@@ -81,7 +86,6 @@ export function initToolMenu() {
                 openMerchantCalculator(body);
                 return;
             }
-
             if (tool === 'wbccu') openWbccuTool(body);
             else if (tool === 'exchange') openExchangeRateTool(body);
             else if (tool === 'citizen') openCitizenTool(body);

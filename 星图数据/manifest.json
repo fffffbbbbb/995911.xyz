@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20T10:22:27.955Z",
+  "source": {
+    "name": "Star Citizen Wiki community API",
+    "attribution": "Community-maintained. Data sourced from game files, RSI website, and community contributions.",
+    "api": "https://api.star-citizen.wiki/api",
+    "gameVersion": "4.10.3-LIVE.13165946",
+    "gameRelease": "4.10.3",
+    "releasedAt": "2026-11-12T00:00:00+00:00",
+    "systemsLastModified": "Sun, 20 Dec 2026 08:22:18 GMT",
+    "positionsLastModified": "Sun, 20 Dec 2026 06:04:20 GMT",
+    "locationSizesLastModified": "Sun, 20 Dec 2026 09:26:37 GMT",
+    "versionsCheckedAt": "2026-12-20T10:22:27.956Z"
+  },
+  "counts": {
+    "systems": 3,
+    "jumpPoints": 14,
+    "coordinateConnections": 2,
+    "celestialObjects": 877,
+    "derivedRegions": 1,
+    "exactLocationRows": 1804,
+    "uniqueLocationUuids": 1198,
+    "duplicateUuidGroups": 11,
+    "duplicateUuidRows": 588,
+    "locationsMissingUuid": 18,
+    "systemShards": 3
+  },
+  "files": {
+    "galaxy": "6ecd7e740bca8ef38b47e5792b3820745b10888e545205ddddc7dc30a07a2226",
+    "locationsIndex": "816c444c9487be1a6d95edc0042ed100732e4b8907e7b4c6ddb1170c25045749",
+    "systems": {
+      "STANTON": "b861fb298f0900d65cd01e68a8d61032f85b93695f66e77da31c79659bb9da36",
+      "NYX": "8b044b295cf01ca87bcc4e69a9bdfb4da171d625426bb4e321cbd6ec575f26d9",
+      "PYRO": "c1714400a714ec7859cc838d97611b642b13b4810531bb811a7dd12ef4d7ec5a"
+    }
+  }
+}
