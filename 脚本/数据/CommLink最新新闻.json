@@ -1,31 +1,24 @@
 {
   "source": "https://robertsspaceindustries.com/en/comm-link",
-  "fetchedAt": "2026-12-21T05:30:47.434Z",
+  "fetchedAt": "2026-12-22T22:09:32.266Z",
   "entries": [
     {
-      "title": "Jump Point Now Available! - ISSUE: 14 06 - It’s Beginning to Look Like Luminalia",
-      "description": "Attention, Subscribers: The December 2026 issue of Jump Point is now available in the Subscriber section of your account.",
-      "published": "2026-12-18",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21495-Jump-Point-Now-Available",
-      "title_zh": "《跳跃点》现已上线！第 14 期第 06 号：光灯节的气氛渐浓",
-      "description_zh": "订阅者请注意：2026 年 12 月刊《跳跃点》现已发布，可在账户的订阅者专区查看。"
+      "title": "Q&A: Alpha 5.0 New Features & Content",
+      "description": "Alpha 5.0: New Horizons arrives with a range of new additions and improvements, and we went right to the teams involved to ask the questions we knew were on your mind. Touch down on Nyx I and fabricate on the move in…",
+      "published": "2026-12-22",
+      "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21483-Q-A-Alpha-50-New-Features-Content"
     },
     {
-      "title": "Introducing Telemetry & StarDeck",
-      "description": "Over the years, the Star Citizen community has built some incredible cockpit setups, from custom button boxes to full simpit rigs. We’ve long wanted to give you better tools to bring a piece of the ‘verse into your ow…",
-      "published": "2026-12-18",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck",
-      "title_zh": "Telemetry 与 StarDeck 介绍",
-      "description_zh": "多年来，星际公民社区打造了许多令人惊叹的座舱配置，从自定义按键盒到完整的模拟座舱设备。我们一直希望提供更好的工具，让你把《星际公民》的世界带进自己的……"
+      "title": "Traveler's Guide to the Galaxy: Nyx I",
+      "description": "Welcome to another edition of Traveler’s Guide to the Galaxy. These dispatches aim to provide early insights into the lore and design shaping new locations coming to the Star Citizen universe. This time, we explore Ny…",
+      "published": "2026-12-22",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21475-Travelers-Guide-To-The-Galaxy-Nyx-I"
     },
     {
-      "title": "Roadmap Roundup - December 16, 2026",
-      "description": "With the Roadmap just updated, here is a brief explanatory note to give you insight into the decision-making that led to any changes.",
-      "published": "2026-12-17",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026",
-      "title_zh": "路线图汇总 — 2026 年 12 月 16 日",
-      "description_zh": "路线图刚刚更新。这里有一段简要说明，帮助你了解促成本次调整的决策考量。"
+      "title": "Anvil HM6 Auxilia - Uphold & Outlast",
+      "description": "The Anvil HM6 Auxilia brings backup to the front line, keeping your crew armed, able, and ready for action.",
+      "published": "2026-12-22",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21306-Anvil-HM6-Auxilia"
     }
-  ],
-  "translatedAt": "2026-12-22T12:11:53.723Z"
+  ]
 }
