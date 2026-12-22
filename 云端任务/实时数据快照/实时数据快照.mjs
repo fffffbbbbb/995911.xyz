@@ -64,21 +64,6 @@ function beijingDayStart(timestamp, dayOffset = 0) {
   return fromBeijing(shifted.getUTCFullYear(), shifted.getUTCMonth(), shifted.getUTCDate(), 0, 0);
 }
 
-function hashScheduleSeed(seed) {
-  let hash = 2166136261;
-  for (let index = 0; index < seed.length; index += 1) {
-    hash ^= seed.charCodeAt(index);
-    hash = Math.imul(hash, 16777619);
-  }
-  return hash >>> 0;
-}
-
-function jitteredTime(kind, baseTime) {
-  const offsets = kind === 'status' ? [-3, -2, -1, 1, 2, 3] : [-3, -2, -1, 0, 1, 2, 3];
-  const offset = offsets[hashScheduleSeed(`${kind}:${baseTime}`) % offsets.length];
-  return baseTime + offset * MINUTE_MS;
-}
-
 export function snapshotScheduleForDay(kind, dayStart) {
   const bases = [];
   if (kind === 'status') {
@@ -86,16 +71,18 @@ export function snapshotScheduleForDay(kind, dayStart) {
   } else if (kind === 'wbccu') {
     for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
     for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 30 * MINUTE_MS);
+    bases.push(dayStart + 5 * MINUTE_MS, dayStart + 10 * MINUTE_MS);
   } else if (kind === 'funding') {
     for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 20 * MINUTE_MS);
   } else if (kind === 'rates') {
     for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS + 10 * MINUTE_MS);
   } else if (kind === 'festivals') {
-    bases.push(dayStart + 40 * MINUTE_MS);
+    bases.push(dayStart + 5 * MINUTE_MS);
+    bases.push(dayStart + 12 * 60 * MINUTE_MS + 5 * MINUTE_MS);
   } else {
     throw new Error(`未知快照类型：${kind}`);
   }
-  return kind === 'wbccu' ? bases : bases.map((base) => jitteredTime(kind, base));
+  return bases.sort((left, right) => left - right);
 }
 
 function getNearbyScheduleTimes(kind, timestamp) {
@@ -310,12 +297,9 @@ export async function scheduled(controller, env) {
   const due = states.filter((state) => state.cadenceDue && state.retryDue);
   if (!due.length) return;
 
+  const priority = { wbccu: 0, rates: 1, status: 2, festivals: 3, funding: 4 };
   due.sort((left, right) => {
-    const leftFixedWbccu = left.kind === 'wbccu' && plannedNow.has('wbccu');
-    const rightFixedWbccu = right.kind === 'wbccu' && plannedNow.has('wbccu');
-    if (leftFixedWbccu !== rightFixedWbccu) return leftFixedWbccu ? -1 : 1;
-    if (left.kind === 'wbccu' && right.kind !== 'wbccu') return -1;
-    if (right.kind === 'wbccu' && left.kind !== 'wbccu') return 1;
+    if (priority[left.kind] !== priority[right.kind]) return priority[left.kind] - priority[right.kind];
     return left.nextPlannedAt - right.nextPlannedAt;
   });
 
@@ -353,7 +337,7 @@ function responseForSnapshot(envelope, kind, cacheHit = false) {
 
 async function readSnapshot(kind, env, request) {
   const cache = globalThis.caches?.default;
-  const cacheUrl = new URL(`/.internal-live-snapshots/v2/${kind}`, request.url);
+  const cacheUrl = new URL(`/.internal-live-snapshots/v5/${kind}`, request.url);
   const cacheKey = new Request(cacheUrl.toString(), { method: 'GET' });
   if (cache) {
     try {

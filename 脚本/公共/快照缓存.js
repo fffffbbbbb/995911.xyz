@@ -2,7 +2,7 @@ const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 const HALF_HOUR_MS = 30 * 60 * 1000;
 const MINUTE_MS = 60 * 1000;
 
-export const SNAPSHOT_CACHE_VERSION = 3;
+export const SNAPSHOT_CACHE_VERSION = 5;
 
 function beijingParts(timestamp) {
     const shifted = new Date(timestamp + BEIJING_OFFSET_MS);
@@ -25,21 +25,6 @@ function beijingDayStart(timestamp, dayOffset = 0) {
     return beijingTimestamp(shifted.getUTCFullYear(), shifted.getUTCMonth(), shifted.getUTCDate(), 0, 0);
 }
 
-function hashScheduleSeed(seed) {
-    let hash = 2166136261;
-    for (let index = 0; index < seed.length; index += 1) {
-        hash ^= seed.charCodeAt(index);
-        hash = Math.imul(hash, 16777619);
-    }
-    return hash >>> 0;
-}
-
-function jitteredTime(kind, baseTime) {
-    const offsets = kind === 'status' ? [-3, -2, -1, 1, 2, 3] : [-3, -2, -1, 0, 1, 2, 3];
-    const offset = offsets[hashScheduleSeed(`${kind}:${baseTime}`) % offsets.length];
-    return baseTime + offset * MINUTE_MS;
-}
-
 export function snapshotScheduleForDay(kind, dayStart) {
     const bases = [];
     if (kind === 'status') {
@@ -47,16 +32,18 @@ export function snapshotScheduleForDay(kind, dayStart) {
     } else if (kind === 'wbccu') {
         for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
         for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + HALF_HOUR_MS);
+        bases.push(dayStart + 5 * MINUTE_MS, dayStart + 10 * MINUTE_MS);
     } else if (kind === 'funding') {
         for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 20 * MINUTE_MS);
     } else if (kind === 'rates') {
         for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS + 10 * MINUTE_MS);
     } else if (kind === 'festivals') {
-        bases.push(dayStart + 40 * MINUTE_MS);
+        bases.push(dayStart + 5 * MINUTE_MS);
+        bases.push(dayStart + 12 * 60 * MINUTE_MS + 5 * MINUTE_MS);
     } else {
         throw new Error(`未知快照类型：${kind}`);
     }
-    return kind === 'wbccu' ? bases : bases.map((base) => jitteredTime(kind, base));
+    return bases.sort((left, right) => left - right);
 }
 
 function getNearbyScheduleTimes(kind, timestamp) {
