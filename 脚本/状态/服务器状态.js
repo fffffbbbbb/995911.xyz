@@ -1,6 +1,6 @@
 // 星际公民平台、PU 和竞技指挥官状态
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { nextSnapshotRefreshAt, readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js';
+import { nextSnapshotRefreshAt, readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js?v=7';
 
 const SERVER_STATUS_CACHE_KEY = 'sc_server_status_snapshot_v2';
 

@@ -1,6 +1,6 @@
 import { shipIdToNameMap } from '../数据/舰船数据.js';
 import { fetchWithTimeout, finishToolLoading, readApiError, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js';
+import { readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js?v=7';
 
 const requestTimes = [];
 const REQUEST_LIMIT = 10;
