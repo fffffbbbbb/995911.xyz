@@ -1,5 +1,11 @@
 {
   "version": 1,
   "include": ["/api/*"],
-  "exclude": []
+  "exclude": [
+    "/api/wbccu",
+    "/api/server-status",
+    "/api/crowdfund-stats",
+    "/api/boc-rates",
+    "/api/festivals"
+  ]
 }
