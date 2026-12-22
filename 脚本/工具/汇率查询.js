@@ -1,5 +1,5 @@
 import { fetchWithTimeout, finishToolLoading, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=9';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=10';
 const exchangeCurrencies = ['美元','欧元','日元','港币','英镑','澳大利亚元','加拿大元','韩国元','新台币','澳门元'];
 const exchangeLabels = { '美元':'USD','欧元':'EUR','日元':'JPY','港币':'HKD','英镑':'GBP','澳大利亚元':'AUD','加拿大元':'CAD','韩国元':'KRW','新台币':'TWD','澳门元':'MOP' };
 const USD_CNY_HOME_CACHE_KEY = 'sc_usd_cny_home_cache_v1';
@@ -140,7 +140,7 @@ export async function openUsdCnySummary(container, { force = false, initial = fa
         try { localStorage.setItem(USD_CNY_HOME_CACHE_KEY, JSON.stringify({ ...summary, expiresAt: snapshot.expiresAt })); } catch {}
         if (loading) await finishToolLoading(container, loading, () => renderUsdCnySummary(container, summary));
         else renderUsdCnySummary(container, summary);
-        return nextSnapshotRefreshAt('rates');
+        return snapshot.stale ? { retry: true } : nextSnapshotRefreshAt('rates');
     } catch (error) {
         if (cached) {
             renderUsdCnySummary(container, { ...cached, stale: true, expired: true, updateFailed: true });
@@ -188,7 +188,7 @@ async function refreshExchangeRates(container, { initial = false, forceRefresh =
         }, response);
         if (loading) await finishToolLoading(container, loading, () => showExchangeRates(rates, container, snapshot.stale));
         else showExchangeRates(rates, container, snapshot.stale);
-        return nextSnapshotRefreshAt('rates');
+        return snapshot.stale ? { retry: true } : nextSnapshotRefreshAt('rates');
     } catch (error) {
         if (cached?.data?.rates) return { retry: true };
         setToolMessage(container, 'tool-error', '[错误] ' + error.message, loading);

@@ -1,6 +1,6 @@
 // 星际公民平台、PU 和竞技指挥官状态
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=9';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=10';
 
 const SERVER_STATUS_CACHE_KEY = 'sc_server_status_snapshot_v2';
 
@@ -67,7 +67,7 @@ function getStatusLabel(status) {
             const data = await response.json();
             const snapshot = writeLocalSnapshot(SERVER_STATUS_CACHE_KEY, 'status', data, response);
             applyServerStatus(data, snapshot.stale);
-            return nextSnapshotRefreshAt('status');
+            return snapshot.stale ? { retry: true } : nextSnapshotRefreshAt('status');
         } catch (error) {
             console.error('Server status error:', error);
             if (cached?.data?.systems) applyServerStatus(cached.data, true);

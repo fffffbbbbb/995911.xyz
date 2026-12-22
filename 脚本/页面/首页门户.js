@@ -1,7 +1,7 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { openWbccuHomeSummary, openWbccuTool } from '../工具/舰船升级查询.js?v=live-snapshot-5';
-import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-5';
-import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=9';
+import { openWbccuHomeSummary, openWbccuTool } from '../工具/舰船升级查询.js?v=live-snapshot-6';
+import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-6';
+import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=10';
 import { openToolModal } from '../工具/弹窗.js?v=4b362bf-111';
 
 const GUIDE_GROUPS = [

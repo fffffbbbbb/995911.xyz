@@ -2,6 +2,7 @@ const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 const HALF_HOUR_MS = 30 * 60 * 1000;
 const MINUTE_MS = 60 * 1000;
 const TEN_MINUTES_MS = 10 * MINUTE_MS;
+const CLIENT_RETRY_DELAYS_MS = [1, 3, 10, 30, 60].map((minutes) => minutes * MINUTE_MS);
 
 export const SNAPSHOT_CACHE_VERSION = 8;
 
@@ -148,17 +149,10 @@ export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isAc
                 || (initial && Date.now() >= initialScheduledAt);
             const result = await refresh({ initial, forceRefresh });
             if (result?.retry === true) {
-                const retryDelays = [MINUTE_MS, 3 * MINUTE_MS, 10 * MINUTE_MS];
-                targetAt = retryAttempt < retryDelays.length
-                    ? Date.now() + retryDelays[retryAttempt]
-                    : nextSnapshotRefreshAt(kind);
-                if (retryAttempt < retryDelays.length) {
-                    retryAttempt += 1;
-                    retryPending = true;
-                } else {
-                    retryAttempt = 0;
-                    retryPending = false;
-                }
+                const retryDelay = CLIENT_RETRY_DELAYS_MS[Math.min(retryAttempt, CLIENT_RETRY_DELAYS_MS.length - 1)];
+                targetAt = Math.min(Date.now() + retryDelay, nextSnapshotRefreshAt(kind));
+                retryAttempt = Math.min(retryAttempt + 1, CLIENT_RETRY_DELAYS_MS.length - 1);
+                retryPending = true;
             } else {
                 targetAt = result;
                 retryAttempt = 0;
@@ -167,17 +161,10 @@ export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isAc
             initialRun = false;
         } catch (error) {
             console.error(`${kind} snapshot refresh failed`, error);
-            const retryDelays = [MINUTE_MS, 3 * MINUTE_MS, 10 * MINUTE_MS];
-            targetAt = retryAttempt < retryDelays.length
-                ? Date.now() + retryDelays[retryAttempt]
-                : nextSnapshotRefreshAt(kind);
-            if (retryAttempt < retryDelays.length) {
-                retryAttempt += 1;
-                retryPending = true;
-            } else {
-                retryAttempt = 0;
-                retryPending = false;
-            }
+            const retryDelay = CLIENT_RETRY_DELAYS_MS[Math.min(retryAttempt, CLIENT_RETRY_DELAYS_MS.length - 1)];
+            targetAt = Math.min(Date.now() + retryDelay, nextSnapshotRefreshAt(kind));
+            retryAttempt = Math.min(retryAttempt + 1, CLIENT_RETRY_DELAYS_MS.length - 1);
+            retryPending = true;
             initialRun = false;
         }
         running = false;

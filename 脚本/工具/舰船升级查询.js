@@ -1,6 +1,6 @@
 import { shipIdToNameMap } from '../数据/舰船数据.js';
 import { fetchWithTimeout, finishToolLoading, readApiError, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=9';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=10';
 
 const requestTimes = [];
 const REQUEST_LIMIT = 10;
@@ -138,7 +138,7 @@ async function refreshWbccu(container, compact = false, { initial = false, force
         const render = () => renderWbccuSnapshot(container, compact, snapshot);
         if (loading) await finishToolLoading(container, loading, render);
         else render();
-        return nextSnapshotRefreshAt('wbccu');
+        return snapshot.stale ? { retry: true } : nextSnapshotRefreshAt('wbccu');
     } catch (error) {
         if (cached?.data) {
             renderWbccuSnapshot(container, compact, cached, { updateFailed: true });

@@ -1,6 +1,6 @@
 // 众筹金额和支持者数量更新与本地兜底
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=9';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=10';
 
 // FUNDING STATS
     // =====================================================================
@@ -56,6 +56,13 @@ import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, re
 
         const localCache = readFundingCache();
         const refreshDue = forceRefresh || isSnapshotRefreshDueNow('funding');
+        if (localCache) {
+            const cacheTitle = localCache.stale
+                ? '上游暂不可用，正在显示本机旧快照'
+                : refreshDue ? '正在检查更新，暂时显示本机快照' : '使用本机缓存，等待计划更新时间';
+            if (fundingEl) { fundingEl.textContent = localCache.funding; fundingEl.title = cacheTitle; }
+            if (backersEl) { backersEl.textContent = localCache.backers; backersEl.title = cacheTitle; }
+        }
         const localCacheFresh = localCache
             && localCache.scheduleVersion === SNAPSHOT_CACHE_VERSION
             && Date.now() < (localCache.expiresAt || nextSnapshotRefreshAt('funding', localCache.ts));
@@ -89,8 +96,8 @@ import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, re
                     if (dataIsStale) {
                         if (fundingEl) fundingEl.title = 'RSI 接口暂时不可用，当前显示缓存数据';
                         if (backersEl) backersEl.title = 'RSI 接口暂时不可用，当前显示缓存数据';
-                        writeFundingCache(fundingText, backersText, true, r);
-                        return nextSnapshotRefreshAt('funding');
+                        const snapshot = writeFundingCache(fundingText, backersText, true, r);
+                        return snapshot ? { retry: true } : nextSnapshotRefreshAt('funding');
                     } else {
                         if (fundingEl) fundingEl.removeAttribute('title');
                         if (backersEl) backersEl.removeAttribute('title');
