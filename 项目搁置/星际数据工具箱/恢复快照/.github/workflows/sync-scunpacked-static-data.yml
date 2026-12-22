@@ -1,0 +1,121 @@
+name: Sync Star Citizen static data
+
+on:
+  schedule:
+    - cron: '17 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scunpacked-static-data-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      CF_PAGES_DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check SCUnpacked source revision
+        id: upstream
+        shell: bash
+        run: |
+          source_sha="$(git ls-remote 'https://github.com/StarCitizenWiki/scunpacked-data.git' refs/heads/master | cut -f1)"
+          if [[ ! "$source_sha" =~ ^[0-9a-f]{40}$ ]]; then
+            echo 'Could not read the SCUnpacked source revision.' >&2
+            exit 1
+          fi
+          previous_sha="$(node -e "try { console.log(require('./脚本/数据/静态同步状态.json').sourceSha || '') } catch { console.log('') }")"
+          tools_sha="$(node -e "try { console.log(require('./脚本/数据/SCUnpacked工具箱/同步状态.json').sourceSha || '') } catch { console.log('') }")"
+          hauling_schema="$(node - <<'NODE'
+          try {
+            const fs = require('fs');
+            const latest = JSON.parse(fs.readFileSync('脚本/数据/静态快照/v1/任务/latest.json', 'utf8'));
+            const page = JSON.parse(fs.readFileSync(`脚本/数据/静态快照/v1/任务/snapshots/${latest.snapshotId}/page-1.json`, 'utf8'));
+            const migrated = (page.data || []).some(task => (task.hauling_orders || []).some(order => Object.prototype.hasOwnProperty.call(order, 'max_container_size')));
+            console.log(migrated ? 'true' : 'false');
+          } catch {
+            console.log('false');
+          }
+          NODE
+          )"
+          echo "sha=$source_sha" >> "$GITHUB_OUTPUT"
+          if [[ "$source_sha" == "$previous_sha" && "$source_sha" == "$tools_sha" && "$hauling_schema" == "true" ]]; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            echo "SCUnpacked is unchanged at ${source_sha:0:12}."
+          else
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+            echo "SCUnpacked data or local schema needs refresh at ${source_sha:0:12}."
+          fi
+
+      - name: Check out SCUnpacked source data
+        if: steps.upstream.outputs.changed == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: StarCitizenWiki/scunpacked-data
+          ref: ${{ steps.upstream.outputs.sha }}
+          path: .scunpacked-data
+          sparse-checkout: |
+            /contracts/**
+            /blueprints.json
+            /items.json
+            /starmap.json
+            /starmap_positions.json
+            /ships.json
+            /resources/commodities.json
+            /resources/commodity_trade_locations.json
+            /resources/resources.json
+            /resources/locations.json
+            /factions/**
+          sparse-checkout-cone-mode: false
+
+      - name: Generate static snapshots from SCUnpacked files
+        if: steps.upstream.outputs.changed == 'true'
+        run: node '维护工具/同步SCUnpacked静态数据.mjs'
+        env:
+          SCUNPACKED_SOURCE_DIR: .scunpacked-data
+          SCUNPACKED_SOURCE_SHA: ${{ steps.upstream.outputs.sha }}
+
+      - name: Generate static toolbox datasets
+        if: steps.upstream.outputs.changed == 'true'
+        run: node '维护工具/生成SCUnpacked工具箱数据.mjs'
+        env:
+          SCUNPACKED_SOURCE_DIR: .scunpacked-data
+          SCUNPACKED_SOURCE_SHA: ${{ steps.upstream.outputs.sha }}
+
+      - name: Commit generated data when changed
+        id: commit
+        shell: bash
+        run: |
+          git add -- '脚本/数据/静态快照/v1' '脚本/数据/静态同步状态.json' '脚本/数据/SCUnpacked工具箱'
+          if git diff --cached --quiet; then
+            echo 'No static data changes to commit.'
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update Star Citizen static data'
+          git push
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Cloudflare Pages deployment hook
+        if: steps.commit.outputs.changed == 'true' && env.CF_PAGES_DEPLOY_HOOK != ''
+        run: |
+          node -e 'fetch(process.env.CF_PAGES_DEPLOY_HOOK, { method: "POST" }).then(response => { if (!response.ok) throw new Error(`Deploy hook returned HTTP ${response.status}`); }).catch(error => { console.error(error.message); process.exitCode = 1; })'
+
+      - name: Note missing Cloudflare Pages deploy hook
+        if: steps.commit.outputs.changed == 'true' && env.CF_PAGES_DEPLOY_HOOK == ''
+        run: echo 'Static data was committed. Configure the CF_PAGES_DEPLOY_HOOK repository secret to guarantee a Pages deployment.'

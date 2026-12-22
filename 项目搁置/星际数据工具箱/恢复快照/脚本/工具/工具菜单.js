@@ -1,0 +1,104 @@
+import { openCitizenTool } from './公民查询.js?v=loading-animation-6';
+import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-47';
+import { cancelBlueprintTool, openBlueprintTool } from './蓝图查询.js?v=blueprint-query-28';
+import { openExchangeRateTool } from './汇率查询.js?v=loading-animation-6';
+import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
+import { openToolModal } from './弹窗.js?v=4b362bf-110';
+import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js?v=avif-assets-1';
+import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
+import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-cache-2';
+import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
+import { cancelScUnpackedToolbox, openScUnpackedToolbox, openScUnpackedTradeCalculator } from './SCUnpacked工具箱.js?v=scunpacked-tools-2';
+import { setToolMessage } from '../公共/接口请求.js?v=mission-query-47';
+
+const toolTitles = {
+    errors: '常见错误码查询',
+    websites: '常用网站查询',
+    'merchant-reports': '交易避雷表',
+    wbccu: 'WBCCU 查询',
+    exchange: '汇率查询',
+    invoice: '发票下载器',
+    'merchant-calculator': '奸商计算器',
+    'trade-calculator': '贸易计算器',
+    'scunpacked-tools': '星际数据工具',
+    citizen: '玩家查询',
+    missions: '任务查询',
+    blueprints: '蓝图查询',
+    cargo: '货物网格',
+    'executive-hangar': '行政机库',
+};
+
+const invoiceContent = '<div style="text-align:center;padding:30px 16px;">'
+    + '<div style="font-size:48px;margin-bottom:10px;">📄</div>'
+    + '<div style="color:#FFC107;font-size:18px;font-weight:bold;margin-bottom:12px;">星际公民账单发票下载器</div>'
+    + '<div style="color:rgba(255,255,255,0.7);font-size:14px;margin-bottom:20px;line-height:1.6;">点击下方按钮下载发票 PDF<br>解压密码: <strong style="color:#FFC107;">Tkz02</strong></div>'
+    + '<a href="https://wwaor.lanzout.com/iGYZt3pdsira" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#4CAF50,#45a049);color:#fff;font-size:18px;font-weight:bold;padding:14px 40px;border-radius:8px;text-decoration:none;box-shadow:0 4px 12px rgba(76,175,80,0.3);">⬇ 下载发票</a>'
+    + '<div style="color:rgba(255,255,255,0.3);font-size:11px;margin-top:14px;">文件来自蓝奏云</div></div>';
+
+export function initToolMenu() {
+    document.querySelectorAll('#right-sidebar .tool-item, .modal-tool-list .modal-tool-item').forEach((item) => {
+        item.addEventListener('click', () => {
+            const tool = item.dataset.tool;
+            cancelMissionTool();
+            cancelExecutiveHangarTool();
+            cancelCargoTool();
+            cancelBlueprintTool();
+            cancelScUnpackedToolbox();
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('mission-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('executive-hangar-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-sample-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('blueprint-query-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('merchant-calc-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('scu-tool-modal');
+            const body = openToolModal(toolTitles[tool] || '工具箱', '');
+            if (!body) return;
+
+            if (tool === 'errors') {
+                openErrorCodeLookup(body);
+                return;
+            }
+            if (tool === 'websites') {
+                openWebsiteLookup(body);
+                return;
+            }
+            if (tool === 'merchant-reports') {
+                openMerchantReportLookup(body);
+                return;
+            }
+            if (tool === 'missions') {
+                openMissionTool(body);
+                return;
+            }
+            if (tool === 'blueprints') {
+                openBlueprintTool(body);
+                return;
+            }
+            if (tool === 'cargo') { openCargoTool(body); return; }
+            if (tool === 'executive-hangar') {
+                openExecutiveHangarTool(body);
+                return;
+            }
+            if (tool === 'invoice') {
+                body.innerHTML = invoiceContent;
+                return;
+            }
+            if (tool === 'merchant-calculator') {
+                openMerchantCalculator(body);
+                return;
+            }
+            if (tool === 'trade-calculator') {
+                openScUnpackedTradeCalculator(body);
+                return;
+            }
+            if (tool === 'scunpacked-tools') {
+                openScUnpackedToolbox(body);
+                return;
+            }
+
+            if (tool === 'wbccu') openWbccuTool(body);
+            else if (tool === 'exchange') openExchangeRateTool(body);
+            else if (tool === 'citizen') openCitizenTool(body);
+            else setToolMessage(body, 'tool-error', '未找到此工具');
+        });
+    });
+}

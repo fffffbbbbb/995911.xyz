@@ -1,8 +1,7 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { openWbccuHomeSummary, openWbccuTool } from '../工具/舰船升级查询.js?v=live-snapshot-6';
-import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-6';
+import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-7';
+import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-7';
 import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=10';
-import { openToolModal } from '../工具/弹窗.js?v=4b362bf-111';
 
 const GUIDE_GROUPS = [
     {
@@ -269,23 +268,224 @@ function initPortalMenu() {
     }));
 }
 
+function initWbccuCardInteraction(card) {
+    if (!card || card.dataset.wbccuInteractionReady === 'true') return;
+    card.dataset.wbccuInteractionReady = 'true';
+    card.setAttribute('role', 'group');
+    card.setAttribute('aria-label', 'WBCCU 近期方案');
+    card.removeAttribute('title');
+    card.removeAttribute('tabindex');
+
+    const state = {
+        enabled: false,
+        expanded: false,
+        touchPinned: false,
+        pointerInside: false,
+        currentIndex: 0,
+        savedIndex: 0,
+        rowCount: 0,
+        rowStep: 0,
+        collapsedHeight: 0,
+        expandedHeight: 0,
+        viewport: null,
+        track: null,
+        timer: null,
+        transitionTimer: null,
+    };
+    const animationDuration = 680;
+    const autoplayDelay = 1500;
+
+    function clearTimers() {
+        clearTimeout(state.timer);
+        clearTimeout(state.transitionTimer);
+        state.timer = null;
+        state.transitionTimer = null;
+    }
+
+    function setTrackIndex(index) {
+        if (!state.track) return;
+        state.track.style.transform = `translateY(${-index * state.rowStep}px)`;
+    }
+
+    function startAutoplay(delay = autoplayDelay) {
+        clearTimeout(state.timer);
+        if (!state.enabled || state.expanded || state.pointerInside || state.touchPinned
+            || card.matches(':focus-visible')
+            || document.visibilityState === 'hidden'
+            || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        state.timer = setTimeout(() => {
+            if (!state.enabled || state.expanded || state.pointerInside || state.touchPinned) return;
+            if (state.currentIndex >= state.rowCount - 1) {
+                state.currentIndex = state.rowCount;
+                setTrackIndex(state.currentIndex);
+                state.transitionTimer = setTimeout(() => {
+                    if (state.expanded || !state.track) return;
+                    state.track.classList.add('is-wbccu-resetting');
+                    state.currentIndex = 0;
+                    setTrackIndex(0);
+                    void state.track.offsetHeight;
+                    state.track.classList.remove('is-wbccu-resetting');
+                    startAutoplay();
+                }, animationDuration);
+                return;
+            }
+            state.currentIndex += 1;
+            setTrackIndex(state.currentIndex);
+            startAutoplay();
+        }, delay);
+    }
+
+    function expandCard() {
+        if (!state.enabled || state.expanded) return;
+        clearTimers();
+        state.savedIndex = state.currentIndex % state.rowCount;
+        state.currentIndex = 0;
+        state.expanded = true;
+        card.classList.add('is-wbccu-expanded');
+        card.setAttribute('aria-expanded', 'true');
+        requestAnimationFrame(() => {
+            if (!state.expanded || !state.viewport || !state.track) return;
+            state.track.classList.remove('is-wbccu-resetting');
+            state.track.style.transform = 'translateY(0px)';
+            state.viewport.style.height = `${state.expandedHeight}px`;
+        });
+    }
+
+    function collapseCard() {
+        if (!state.expanded) return;
+        clearTimers();
+        state.expanded = false;
+        state.currentIndex = state.savedIndex % state.rowCount;
+        card.classList.remove('is-wbccu-expanded');
+        card.setAttribute('aria-expanded', 'false');
+        if (state.viewport && state.track) {
+            state.viewport.style.height = `${state.expandedHeight}px`;
+            requestAnimationFrame(() => {
+                if (state.expanded || !state.viewport || !state.track) return;
+                state.viewport.style.height = `${state.collapsedHeight}px`;
+                setTrackIndex(state.currentIndex);
+            });
+        }
+        state.transitionTimer = setTimeout(() => {
+            state.transitionTimer = null;
+            if (!state.expanded) startAutoplay();
+        }, animationDuration);
+    }
+
+    function configureRenderedSummary(rowCount) {
+        const wasExpanded = state.expanded;
+        const shouldRemainExpanded = wasExpanded || state.touchPinned || card.matches(':hover, :focus-visible');
+        const resumeIndex = wasExpanded ? state.savedIndex : state.currentIndex;
+        clearTimers();
+        state.expanded = false;
+        state.enabled = rowCount > 3;
+        state.rowCount = rowCount;
+        state.viewport = card.querySelector('.home-wbccu-viewport');
+        state.track = card.querySelector('.home-wbccu-list');
+
+        if (!state.enabled || !state.viewport || !state.track) {
+            state.enabled = false;
+            state.currentIndex = 0;
+            state.touchPinned = false;
+            card.classList.remove('is-wbccu-expandable', 'is-wbccu-expanded');
+            card.setAttribute('role', 'group');
+            card.removeAttribute('aria-expanded');
+            card.removeAttribute('aria-disabled');
+            card.removeAttribute('tabindex');
+            return;
+        }
+
+        const originalRows = [...state.track.querySelectorAll('.home-wbccu-row:not(.is-wbccu-clone)')];
+        const visibleRows = originalRows.slice(0, 3);
+        const firstRow = originalRows[0];
+        const secondRow = originalRows[1];
+        const thirdRow = visibleRows[2];
+        const lastRow = originalRows[originalRows.length - 1];
+        state.rowStep = secondRow.offsetTop - firstRow.offsetTop;
+        state.collapsedHeight = thirdRow.offsetTop + thirdRow.offsetHeight;
+        state.expandedHeight = lastRow.offsetTop + lastRow.offsetHeight;
+        state.currentIndex = ((resumeIndex % rowCount) + rowCount) % rowCount;
+        state.viewport.style.height = `${state.collapsedHeight}px`;
+        state.track.classList.remove('is-wbccu-resetting');
+        setTrackIndex(state.currentIndex);
+        card.classList.add('is-wbccu-expandable');
+        card.classList.remove('is-wbccu-expanded');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `${rowCount} 组 WBCCU 方案。悬停或点击查看全部`);
+        card.setAttribute('aria-expanded', 'false');
+        card.removeAttribute('aria-disabled');
+        card.tabIndex = 0;
+
+        if (shouldRemainExpanded) expandCard();
+        else startAutoplay();
+    }
+
+    card.addEventListener('wbccu:summary-rendered', (event) => configureRenderedSummary(event.detail?.rowCount || 0));
+    card.addEventListener('mouseenter', () => {
+        state.pointerInside = true;
+        expandCard();
+    });
+    card.addEventListener('mouseleave', () => {
+        state.pointerInside = false;
+        if (!state.touchPinned && !card.matches(':focus-visible')) collapseCard();
+    });
+    card.addEventListener('focusin', expandCard);
+    card.addEventListener('focusout', (event) => {
+        if (card.contains(event.relatedTarget) || state.pointerInside || state.touchPinned) return;
+        collapseCard();
+    });
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden') {
+            clearTimers();
+            if (state.currentIndex >= state.rowCount && state.track) {
+                state.track.classList.add('is-wbccu-resetting');
+                state.currentIndex = 0;
+                setTrackIndex(0);
+                void state.track.offsetHeight;
+                state.track.classList.remove('is-wbccu-resetting');
+            }
+            return;
+        }
+        startAutoplay();
+    });
+    card.addEventListener('click', () => {
+        if (!state.enabled) return;
+        if (window.matchMedia('(hover: none)').matches) {
+            state.touchPinned = !state.touchPinned;
+            if (state.touchPinned) expandCard();
+            else collapseCard();
+            return;
+        }
+        expandCard();
+    });
+    card.addEventListener('keydown', (event) => {
+        if (!state.enabled) return;
+        if (event.key === 'Escape') {
+            state.touchPinned = false;
+            collapseCard();
+            card.blur();
+            return;
+        }
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        expandCard();
+    });
+    document.addEventListener('pointerdown', (event) => {
+        if (state.touchPinned && !card.contains(event.target)) {
+            state.touchPinned = false;
+            collapseCard();
+        }
+    });
+}
+
 function initHeroData() {
     const wbccu = document.getElementById('home-wbccu-result');
     const rates = document.getElementById('home-usd-cny-result');
+    const wbccuCard = document.querySelector('.portal-wbccu-card');
+    initWbccuCardInteraction(wbccuCard);
     if (wbccu) startSnapshotRefreshLoop('wbccu', ({ initial, forceRefresh }) => openWbccuHomeSummary(wbccu, { initial, forceRefresh }));
     if (rates) startSnapshotRefreshLoop('rates', ({ initial, forceRefresh }) => openUsdCnySummary(rates, { initial, forceRefresh }));
-
-    const wbccuCard = document.querySelector('.portal-wbccu-card');
-    const openAllWbccuPlans = () => {
-        const body = openToolModal('WBCCU 价格查询 · 全部方案', '');
-        if (body) openWbccuTool(body);
-    };
-    wbccuCard?.addEventListener('click', openAllWbccuPlans);
-    wbccuCard?.addEventListener('keydown', (event) => {
-        if (event.key !== 'Enter' && event.key !== ' ') return;
-        event.preventDefault();
-        openAllWbccuPlans();
-    });
 }
 
 export function initPortalHome() {

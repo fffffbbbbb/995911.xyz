@@ -77,19 +77,35 @@ function renderWbccuSnapshot(container, compact, cached, { updateFailed = false 
 }
 
 function renderWbccuHomeSummary(container, snapshot) {
+    const rows = Array.isArray(snapshot.rows) ? snapshot.rows : [];
+    if (!rows.length) {
+        const empty = document.createElement('div');
+        empty.className = 'home-wbccu-empty';
+        empty.textContent = '暂无 WBCCU';
+        container.replaceChildren(empty);
+        container.dispatchEvent(new CustomEvent('wbccu:summary-rendered', { bubbles: true, detail: { rowCount: 0 } }));
+        return;
+    }
+
     const heading = document.createElement('div');
     heading.className = 'home-data-summary';
     const count = document.createElement('strong');
-    count.textContent = `${snapshot.rows.length} 组可用升级方案`;
+    count.textContent = `${rows.length} 组可用升级方案`;
     const freshness = document.createElement('span');
-    freshness.textContent = snapshot.updateFailed ? '本机缓存 · 更新失败' : snapshot.expired ? '本机缓存 · 后台更新中' : snapshot.stale ? '边缘缓存数据' : `更新于 ${new Date(snapshot.savedAt).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}`;
+    freshness.textContent = `更新于 ${new Date(snapshot.savedAt).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}`;
     heading.append(count, freshness);
 
+    const viewport = document.createElement('div');
+    viewport.className = 'home-wbccu-viewport';
     const list = document.createElement('div');
     list.className = 'home-wbccu-list';
-    snapshot.rows.slice(0, 3).forEach((row) => {
+    const appendRow = (row, clone = false) => {
         const item = document.createElement('div');
         item.className = 'home-wbccu-row';
+        if (clone) {
+            item.classList.add('is-wbccu-clone');
+            item.setAttribute('aria-hidden', 'true');
+        }
         const name = document.createElement('b');
         name.textContent = row.name;
         const price = document.createElement('span');
@@ -98,18 +114,16 @@ function renderWbccuHomeSummary(container, snapshot) {
         saving.textContent = `省 $${row.to - row.from}`;
         item.append(name, price, saving);
         list.appendChild(item);
-    });
-    if (!snapshot.rows.length) {
-        const empty = document.createElement('p');
-        empty.className = 'home-data-empty';
-        empty.textContent = '当前没有可显示的 WBCCU 方案';
-        list.appendChild(empty);
-    }
+    };
+    rows.forEach((row) => appendRow(row));
+    if (rows.length > 3) rows.slice(0, 3).forEach((row) => appendRow(row, true));
+    viewport.appendChild(list);
 
     const note = document.createElement('small');
     note.className = 'home-data-note';
-    note.textContent = '价格以 RSI 页面为准 · 优先显示本机缓存，联网后后台更新';
-    container.replaceChildren(heading, list, note);
+    note.textContent = '价格以 RSI 页面为准';
+    container.replaceChildren(heading, viewport, note);
+    container.dispatchEvent(new CustomEvent('wbccu:summary-rendered', { bubbles: true, detail: { rowCount: rows.length } }));
 }
 
 async function refreshWbccu(container, compact = false, { initial = false, forceRefresh = false } = {}) {

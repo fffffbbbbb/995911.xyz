@@ -87,6 +87,14 @@ function readUsdCnyHomeCache() {
 }
 
 function renderUsdCnySummary(container, cache) {
+    const summary = document.createElement('div');
+    summary.className = 'home-data-summary';
+    const source = document.createElement('strong');
+    source.textContent = '中国银行外汇牌价';
+    const freshness = document.createElement('span');
+    freshness.textContent = `更新于 ${new Date(cache.savedAt).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}`;
+    summary.append(source, freshness);
+
     const main = document.createElement('div');
     main.className = 'home-rate-main';
     const label = document.createElement('span');
@@ -94,15 +102,7 @@ function renderUsdCnySummary(container, cache) {
     const value = document.createElement('strong');
     value.textContent = `¥${(cache.rate.buy / 100).toFixed(4)}`;
     main.append(label, value);
-
-    const secondary = document.createElement('div');
-    secondary.className = 'home-rate-secondary';
-    secondary.textContent = `人民币 1 元约 $${(100 / cache.rate.buy).toFixed(4)}（按美元兑人民币反算）`;
-    const source = document.createElement('small');
-    source.className = 'home-data-note';
-    const freshness = cache.updateFailed ? '本机缓存 · 更新失败' : cache.expired ? '本机缓存 · 后台更新中' : cache.stale ? '上游暂不可用，显示缓存' : `更新于 ${new Date(cache.savedAt).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}`;
-    source.textContent = `中国银行外汇牌价 · ${freshness} · 本机缓存随 4 小时更新节奏刷新`;
-    container.replaceChildren(main, secondary, source);
+    container.replaceChildren(summary, main);
 }
 
 export async function openUsdCnySummary(container, { force = false, initial = false, forceRefresh = false } = {}) {
