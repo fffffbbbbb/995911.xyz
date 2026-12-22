@@ -4,35 +4,32 @@ const RETRY_PREFIX = 'snapshot:v1:retry:';
 const OVERDUE_RETRY_MS = 30 * 1000;
 const MINUTE_MS = 60 * 1000;
 const RETRY_DELAYS_MS = [1, 2, 5, 15, 30, 60].map((minutes) => minutes * MINUTE_MS);
+const JOB_PRIORITY = ['wbccu', 'rates', 'status', 'festivals', 'funding'];
+const JOB_PRIORITY_INDEX = new Map(JOB_PRIORITY.map((kind, index) => [kind, index]));
 
 const JOBS = {
   wbccu: {
     endpoint: '/api/wbccu',
-    freshnessMs: 75 * 60 * 1000,
     ttlSeconds: 8 * 24 * 60 * 60,
     contentType: 'application/json; charset=utf-8',
   },
   status: {
     endpoint: '/api/server-status',
-    freshnessMs: 40 * 60 * 1000,
     ttlSeconds: 2 * 24 * 60 * 60,
     contentType: 'application/json; charset=utf-8',
   },
   funding: {
     endpoint: '/api/crowdfund-stats',
-    freshnessMs: 75 * 60 * 1000,
     ttlSeconds: 8 * 24 * 60 * 60,
     contentType: 'application/json; charset=utf-8',
   },
   rates: {
     endpoint: '/api/boc-rates',
-    freshnessMs: 5 * 60 * 60 * 1000,
     ttlSeconds: 8 * 24 * 60 * 60,
     contentType: 'text/html; charset=utf-8',
   },
   festivals: {
     endpoint: '/api/festivals',
-    freshnessMs: 36 * 60 * 60 * 1000,
     ttlSeconds: 14 * 24 * 60 * 60,
     contentType: 'application/json; charset=utf-8',
   },
@@ -69,11 +66,11 @@ export function snapshotScheduleForDay(kind, dayStart) {
   if (kind === 'status') {
     for (let slot = 0; slot < 48; slot += 1) bases.push(dayStart + slot * 30 * MINUTE_MS);
   } else if (kind === 'wbccu') {
-    for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
+    for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
     for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 30 * MINUTE_MS);
     bases.push(dayStart + 5 * MINUTE_MS, dayStart + 10 * MINUTE_MS);
   } else if (kind === 'funding') {
-    for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
+    for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
   } else if (kind === 'rates') {
     for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
   } else if (kind === 'festivals') {
@@ -228,8 +225,31 @@ async function putWithRetry(env, key, value, options) {
   throw lastError || new Error('KV 写入失败');
 }
 
-async function refreshOne(kind, env) {
+function stableStringify(value) {
+  if (Array.isArray(value)) return `[${value.map(stableStringify).join(',')}]`;
+  if (value && typeof value === 'object') {
+    return `{${Object.keys(value).sort().map((key) => `${JSON.stringify(key)}:${stableStringify(value[key])}`).join(',')}}`;
+  }
+  return JSON.stringify(value);
+}
+
+function comparableSnapshot(kind, body) {
+  if (JOBS[kind].contentType.startsWith('application/json')) {
+    try { return stableStringify(JSON.parse(body)); } catch {}
+  }
+  return body.replace(/\r\n?/g, '\n').trim();
+}
+
+function snapshotChanged(kind, previousBody, nextBody) {
+  return typeof previousBody !== 'string'
+    || comparableSnapshot(kind, previousBody) !== comparableSnapshot(kind, nextBody);
+}
+
+async function refreshOne(kind, env, previousBody, previousUpdatedAt) {
   const loaded = await loadSnapshot(kind);
+  if (!snapshotChanged(kind, previousBody, loaded.body)) {
+    return { changed: false, updatedAt: previousUpdatedAt };
+  }
   const updatedAt = Date.now();
   const metadata = {
     contentType: loaded.contentType,
@@ -240,7 +260,7 @@ async function refreshOne(kind, env) {
     expirationTtl: JOBS[kind].ttlSeconds,
     metadata,
   });
-  return updatedAt;
+  return { changed: true, updatedAt };
 }
 
 function parseRetryRecord(value) {
@@ -248,7 +268,12 @@ function parseRetryRecord(value) {
     const record = JSON.parse(value || 'null');
     if (!record || !Number.isFinite(record.failedAt) || !Number.isFinite(record.nextRetryAt)
       || !Number.isInteger(record.failures) || record.failures < 1) return null;
-    return record;
+    return {
+      ...record,
+      pendingKinds: Array.isArray(record.pendingKinds)
+        ? [...new Set(record.pendingKinds.filter((kind) => Object.hasOwn(JOBS, kind)))]
+        : [],
+    };
   } catch {
     return null;
   }
@@ -258,21 +283,37 @@ function retryDelay(failures) {
   return RETRY_DELAYS_MS[Math.min(Math.max(0, failures - 1), RETRY_DELAYS_MS.length - 1)];
 }
 
-async function recordRefreshFailure(kind, env, previousRetry, previousUpdatedAt, scheduledTime) {
+async function recordRefreshFailure(kind, env, previousRetry, previousUpdatedAt, scheduledTime, pendingKinds = []) {
   const failedAt = Date.now();
   const hasPreviousFailure = previousRetry
     && (!Number.isFinite(previousUpdatedAt) || previousRetry.failedAt > previousUpdatedAt);
   const failures = hasPreviousFailure
     ? previousRetry.failures + 1
     : 1;
-  const retryBase = Math.floor(Math.max(failedAt, scheduledTime) / MINUTE_MS) * MINUTE_MS;
+  const retryBase = Math.max(failedAt, scheduledTime);
   const record = {
     failures,
     failedAt,
     nextRetryAt: retryBase + retryDelay(failures),
+    pendingKinds: [...new Set(pendingKinds)].filter((pendingKind) => pendingKind in JOBS),
   };
   await putWithRetry(env, RETRY_PREFIX + kind, JSON.stringify(record), { expirationTtl: 8 * 24 * 60 * 60 });
   return record;
+}
+
+async function persistPendingKinds(kind, env, retry, pendingKinds) {
+  const nextPendingKinds = [...new Set(pendingKinds)].filter((pendingKind) => pendingKind in JOBS);
+  if (JSON.stringify(retry.pendingKinds || []) === JSON.stringify(nextPendingKinds)) return;
+  await putWithRetry(env, RETRY_PREFIX + kind, JSON.stringify({ ...retry, pendingKinds: nextPendingKinds }), {
+    expirationTtl: 8 * 24 * 60 * 60,
+  });
+}
+
+async function clearRetryRecords(env, kinds) {
+  for (const kind of kinds) {
+    try { await env.LIVE_DATA.delete(RETRY_PREFIX + kind); }
+    catch (error) { console.warn(`snapshot retry state cleanup failed: ${kind}`, error); }
+  }
 }
 
 export async function scheduled(controller, env) {
@@ -287,41 +328,68 @@ export async function scheduled(controller, env) {
     const hasSnapshot = typeof snapshot?.value === 'string' && Number.isFinite(updatedAt);
     const retry = parseRetryRecord(retryValue);
     const retryIsCurrent = Boolean(retry && (!hasSnapshot || retry.failedAt > updatedAt));
-    const nextPlannedAt = hasSnapshot ? nextRefreshAt(kind, updatedAt) : Number.NEGATIVE_INFINITY;
-    const cadenceDue = !hasSnapshot || timestamp >= nextPlannedAt;
     const retryDue = !retryIsCurrent || timestamp >= retry.nextRetryAt || plannedNow.has(kind);
-    return { kind, snapshot, retry, updatedAt, nextPlannedAt, cadenceDue, retryDue };
+    return { kind, snapshot, retry, updatedAt, retryIsCurrent, retryDue };
   }));
 
-  const due = states.filter((state) => state.cadenceDue && state.retryDue);
-  if (!due.length) return;
+  const byKind = new Map(states.map((state) => [state.kind, state]));
+  const queueKinds = new Set(plannedNow);
+  for (const state of states) {
+    if (!state.retryIsCurrent) continue;
+    queueKinds.add(state.kind);
+    for (const pendingKind of state.retry.pendingKinds || []) queueKinds.add(pendingKind);
+  }
+  const queue = [...queueKinds].map((kind) => byKind.get(kind))
+    .filter(Boolean)
+    .sort((left, right) => JOB_PRIORITY_INDEX.get(left.kind) - JOB_PRIORITY_INDEX.get(right.kind));
+  const completedRetryKinds = new Set();
+  const obsoleteRetryKinds = new Set(states
+    .filter((state) => state.retry && !state.retryIsCurrent)
+    .map((state) => state.kind));
 
-  const priority = { wbccu: 0, rates: 1, status: 2, festivals: 3, funding: 4 };
-  due.sort((left, right) => {
-    if (priority[left.kind] !== priority[right.kind]) return priority[left.kind] - priority[right.kind];
-    return left.nextPlannedAt - right.nextPlannedAt;
-  });
-
-  const selected = due[0];
-  try {
-    const updatedAt = await refreshOne(selected.kind, env);
-    console.log(`snapshot refreshed: ${selected.kind} ${new Date(updatedAt).toISOString()}`);
-  } catch (error) {
-    console.error(`snapshot refresh failed: ${selected.kind}`, error);
+  for (let index = 0; index < queue.length; index += 1) {
+    const selected = queue[index];
+    if (selected.retryIsCurrent && !selected.retryDue) {
+      try {
+        await persistPendingKinds(selected.kind, env, selected.retry, queue.slice(index + 1).map((state) => state.kind));
+        await clearRetryRecords(env, [...completedRetryKinds, ...obsoleteRetryKinds]);
+      } catch (error) {
+        console.error(`snapshot pending queue state write failed: ${selected.kind}`, error);
+      }
+      return;
+    }
     try {
-      const retry = await recordRefreshFailure(selected.kind, env, selected.retry, selected.updatedAt, timestamp);
-      console.warn(`snapshot retry scheduled: ${selected.kind} ${new Date(retry.nextRetryAt).toISOString()} after ${retry.failures} failure(s)`);
-    } catch (retryError) {
-      console.error(`snapshot retry state write failed: ${selected.kind}`, retryError);
+      const result = await refreshOne(selected.kind, env, selected.snapshot?.value, selected.updatedAt);
+      console.log(`snapshot ${result.changed ? 'refreshed' : 'unchanged'}: ${selected.kind} ${new Date(result.updatedAt || timestamp).toISOString()}`);
+      if (selected.retryIsCurrent) completedRetryKinds.add(selected.kind);
+    } catch (error) {
+      console.error(`snapshot refresh failed: ${selected.kind}`, error);
+      try {
+        const retry = await recordRefreshFailure(
+          selected.kind,
+          env,
+          selected.retry,
+          selected.updatedAt,
+          timestamp,
+          queue.slice(index + 1).map((state) => state.kind),
+        );
+        obsoleteRetryKinds.delete(selected.kind);
+        console.warn(`snapshot retry scheduled: ${selected.kind} ${new Date(retry.nextRetryAt).toISOString()} after ${retry.failures} failure(s)`);
+        await clearRetryRecords(env, [...completedRetryKinds, ...obsoleteRetryKinds].filter((kind) => kind !== selected.kind));
+      } catch (retryError) {
+        console.error(`snapshot retry state write failed: ${selected.kind}`, retryError);
+      }
+      return;
     }
   }
+  await clearRetryRecords(env, [...completedRetryKinds, ...obsoleteRetryKinds]);
 }
 
 function responseForSnapshot(envelope, kind, cacheHit = false) {
   const now = Date.now();
-  const overdue = now >= envelope.nextRefreshAt;
-  const stale = overdue || now - envelope.updatedAt > JOBS[kind].freshnessMs;
-  const refreshAt = overdue ? now + OVERDUE_RETRY_MS : envelope.nextRefreshAt;
+  const dueNow = dueJobs(now).includes(kind);
+  const stale = envelope.retryPending || dueNow;
+  const refreshAt = stale ? now + OVERDUE_RETRY_MS : envelope.nextRefreshAt;
   const headers = new Headers({
     'Content-Type': envelope.contentType || JOBS[kind].contentType,
     'Cache-Control': 'no-store',
@@ -336,7 +404,7 @@ function responseForSnapshot(envelope, kind, cacheHit = false) {
 
 async function readSnapshot(kind, env, request) {
   const cache = globalThis.caches?.default;
-  const cacheUrl = new URL(`/.internal-live-snapshots/v6/${kind}`, request.url);
+  const cacheUrl = new URL(`/.internal-live-snapshots/v7/${kind}`, request.url);
   const cacheKey = new Request(cacheUrl.toString(), { method: 'GET' });
   if (cache) {
     try {
@@ -356,7 +424,10 @@ async function readSnapshot(kind, env, request) {
     }
   }
 
-  const snapshot = await env.LIVE_DATA.getWithMetadata(KV_PREFIX + kind);
+  const [snapshot, retryValues] = await Promise.all([
+    env.LIVE_DATA.getWithMetadata(KV_PREFIX + kind),
+    Promise.all(Object.keys(JOBS).map((retryKind) => env.LIVE_DATA.get(RETRY_PREFIX + retryKind))),
+  ]);
   if (!snapshot?.value) {
     return new Response(JSON.stringify({ error: '数据快照尚未初始化，请等待下一次定时更新' }), {
       status: 503,
@@ -370,10 +441,18 @@ async function readSnapshot(kind, env, request) {
       headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
     });
   }
+  const retryPending = retryValues.some((retryValue, index) => {
+    const retry = parseRetryRecord(retryValue);
+    if (!retry) return false;
+    const retryKind = Object.keys(JOBS)[index];
+    if (retryKind === kind) return retry.failedAt > Number(metadata.updatedAt);
+    return retry.pendingKinds.includes(kind);
+  });
   const envelope = {
     body: snapshot.value,
     ...metadata,
-    nextRefreshAt: nextRefreshAt(kind, Number(metadata.updatedAt)),
+    nextRefreshAt: nextRefreshAt(kind, Date.now()),
+    retryPending,
   };
   const response = responseForSnapshot(envelope, kind);
   if (cache) {

@@ -2,7 +2,7 @@ const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 const HALF_HOUR_MS = 30 * 60 * 1000;
 const MINUTE_MS = 60 * 1000;
 
-export const SNAPSHOT_CACHE_VERSION = 6;
+export const SNAPSHOT_CACHE_VERSION = 7;
 
 function beijingParts(timestamp) {
     const shifted = new Date(timestamp + BEIJING_OFFSET_MS);
@@ -30,11 +30,11 @@ export function snapshotScheduleForDay(kind, dayStart) {
     if (kind === 'status') {
         for (let slot = 0; slot < 48; slot += 1) bases.push(dayStart + slot * HALF_HOUR_MS);
     } else if (kind === 'wbccu') {
-        for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
+        for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
         for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + HALF_HOUR_MS);
         bases.push(dayStart + 5 * MINUTE_MS, dayStart + 10 * MINUTE_MS);
     } else if (kind === 'funding') {
-        for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
+        for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
     } else if (kind === 'rates') {
         for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
     } else if (kind === 'festivals') {
