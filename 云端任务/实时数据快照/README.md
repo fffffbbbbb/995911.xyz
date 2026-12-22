@@ -16,12 +16,17 @@ Cron 本身每天触发 144 次，Worker 根据北京时间分派任务。常规
 
 ## KV 与部署
 
-1. 在 Cloudflare 创建一个新的 KV Namespace，名称使用 `LIVE_DATA`。不要复用舰队目录或任务快照的命名空间。
-2. 将新 Namespace 的 ID 填入 `wrangler.jsonc` 的 `LIVE_DATA.id` 和 `preview_id`，替换当前的全零占位值。
-3. 在仓库根目录运行 `npx wrangler deploy --config "云端任务/实时数据快照/wrangler.jsonc"`。
-4. 部署后确认 Worker 的 Cron Trigger 为 `*/10 * * * *`，并查看首次快照是否成功写入 KV。
+生产环境的 `LIVE_DATA` 命名空间已经创建，并绑定在 `wrangler.jsonc` 中。它与舰队目录、任务快照使用独立命名空间。不要重复创建同名空间。迁移到另一个 Cloudflare 账户时，先在目标账户新建命名空间，再更新配置中的 `id` 和 `preview_id`。
 
-该 Worker 为五个 API 路径配置精确路由。首次 Cron 运行会自动补齐尚缺的快照，之后恢复各自的固定时刻。Worker 刚部署到 Cron 生效前，尚无快照的接口会返回 HTTP 503。Cron 变更可能需要一段时间传播，确认 KV 已写入五类快照后，接口才全部可用。
+已授权的本机可以在仓库根目录运行以下命令重新部署 Worker。
+
+```powershell
+npx wrangler deploy --config "云端任务/实时数据快照/wrangler.jsonc"
+```
+
+生产 Worker `995911-live-data-snapshot` 已部署，并为五个 API 路径配置精确路由。Cron Trigger 为 `*/10 * * * *`。当前 KV 已完成首次数据初始化，五个接口均已验证从 KV 返回快照，边缘重复请求返回缓存命中。
+
+新建命名空间或调整 Cron 后，Cloudflare 可能需要最多 15 分钟传播触发器。首次 Cron 运行会自动补齐缺少的快照。传播及首次初始化期间，尚无快照的接口会返回 HTTP 503。
 
 ## 缓存与故障处理
 
