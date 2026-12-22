@@ -26,13 +26,15 @@ npx wrangler deploy --config "云端任务/实时数据快照/wrangler.jsonc"
 
 生产 Worker `995911-live-data-snapshot` 已部署，并为五个 API 路径配置精确路由。Cron Trigger 为 `*/10 * * * *`。当前 KV 已完成首次数据初始化，五个接口均已验证从 KV 返回快照，边缘重复请求返回缓存命中。
 
+根目录 `_routes.json` 保留其余 `/api/*` Pages Functions，只排除上述五个快照路径，确保它们交由独立 Worker 读取 KV，避免旧 Pages Functions 抢先返回旧缓存或直接请求上游。修改快照路由后需推送 GitHub `main` 触发 Pages 部署，并确认接口响应含 `X-Snapshot-Source: kv`。
+
 新建命名空间或调整 Cron 后，Cloudflare 可能需要最多 15 分钟传播触发器。首次 Cron 运行会自动补齐缺少的快照。传播及首次初始化期间，尚无快照的接口会返回 HTTP 503。
 
 ## 缓存与故障处理
 
 - KV 中每类数据只保留一个当前快照，更新会覆盖旧值。数据原文存为 KV 值，更新时间和内容类型存为 KV 元数据，避免每次读取时重新解析整份大 JSON。
 - `caches.default` 在边缘缓存到该数据的下一个计划更新时间，减少同一边缘节点重复读取 KV。
-- 浏览器 `localStorage` 也在各自的下一个计划更新时间过期。WBCCU 首页摘要和查询工具共用一份原始数据，汇率首页卡片和汇率工具共用一份解析结果。
+- 浏览器 `localStorage` 按接口响应中的 `X-Snapshot-Refresh-At` 到期，与 Worker 给出的下次计划更新时间保持一致。仅在旧快照缺少该响应头时，客户端才使用本地备用计算。WBCCU 首页摘要和查询工具共用一份原始数据，汇率首页卡片和汇率工具共用一份解析结果。
 - 上游返回异常或校验失败时不覆盖 KV 中上次有效数据。客户端通过 `X-Data-Stale` 识别旧快照。
 - 本地预览服务器保留原有 API 路径，并以进程内缓存模拟同一刷新边界，方便离线调试页面逻辑。
 
