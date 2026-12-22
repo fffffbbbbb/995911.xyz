@@ -40,7 +40,7 @@ export function buildBlueprintTranslations(catalog, glossary, original) {
     const existing = bundle.blueprints[item.uuid] || { terms: {}, missions: {} };
     existing.terms ||= {};
     const candidates = index.get(lower(item.name)) || [];
-    let translation = BLUEPRINT_NAME_OVERRIDES.get(item.uuid) || uniqueTranslation(candidates) || existing.terms[item.name];
+    let translation = BLUEPRINT_NAME_OVERRIDES.get(item.uuid) || existing.terms[item.name] || uniqueTranslation(candidates);
     if (!translation && candidates.length) {
       const className = compact(item.className);
       const matchingKeys = candidates.filter((row) => className && (row.sourceKeys || []).some((key) => compact(key) === className));

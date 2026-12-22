@@ -16,7 +16,7 @@ const TERM_INDEX_TIMEOUT_MS = 15_000;
 const SNAPSHOT_BASE_URL = '/脚本/数据/静态快照/v1/任务';
 const SNAPSHOT_SOURCE_LABEL = 'GitHub 静态快照';
 const TERM_INDEX_URL = '/脚本/数据/任务翻译词库.json?v=terms-4';
-const MISSION_TRANSLATION_URL = '/脚本/数据/任务预翻译.json?v=mission-pretranslation-8';
+const MISSION_TRANSLATION_URL = '/脚本/数据/任务预翻译.json?v=mission-pretranslation-7';
 const RUN_STYLE_ID = 'mission-tool-styles';
 const MISSION_DETAIL_TERM_TRANSLATIONS = new Map([
   ['associate', '合作成员'],

@@ -1,11 +1,9 @@
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
-import { createHash } from 'node:crypto';
 
 const SOURCE_URL = 'https://robertsspaceindustries.com/en/comm-link';
 const OUTPUT_PATH = resolve('脚本/数据/CommLink最新新闻.json');
 const MAX_ENTRIES = 3;
-const sourceHash = (value) => createHash('sha256').update(String(value ?? ''), 'utf8').digest('hex');
 
 function decodeHtml(value) {
   return value
@@ -94,11 +92,6 @@ try {
   // The first run creates the snapshot.
 }
 
-if (previousSnapshot && JSON.stringify(previousSnapshot.entries) === JSON.stringify(entries)) {
-  console.log(`No new official Comm-Link entries. Snapshot remains unchanged at ${OUTPUT_PATH}`);
-  process.exit(0);
-}
-
 const previousByUrl = new Map((previousSnapshot?.entries || []).map((entry) => [entry.url, entry]));
 const entriesWithTranslations = entries.map((entry) => {
   const previous = previousByUrl.get(entry.url);
@@ -106,20 +99,16 @@ const entriesWithTranslations = entries.map((entry) => {
   const merged = { ...entry };
   for (const field of ['title', 'description']) {
     const translatedField = `${field}_zh`;
-    const hashField = `${field}_source_sha256`;
-    const glossaryHashField = `${field}_glossary_sha256`;
-    if (previous[hashField] === sourceHash(entry[field]) && previous[translatedField]) {
+    if (previous[field] === entry[field] && previous[translatedField]) {
       merged[translatedField] = previous[translatedField];
-      merged[hashField] = previous[hashField];
-      if (previous[glossaryHashField]) merged[glossaryHashField] = previous[glossaryHashField];
     }
   }
   return merged;
 });
+const sourceRows = (rows) => (rows || []).map(({ title, description, published, url }) => ({ title, description, published, url }));
 
-const rawEntries = (rows) => (rows || []).map(({ title, description, published, url }) => ({ title, description, published, url }));
-if (previousSnapshot && JSON.stringify(rawEntries(previousSnapshot.entries)) === JSON.stringify(rawEntries(entries))) {
-  console.log(`No new official Comm-Link source text. Snapshot remains unchanged at ${OUTPUT_PATH}`);
+if (previousSnapshot && JSON.stringify(sourceRows(previousSnapshot.entries)) === JSON.stringify(sourceRows(entries))) {
+  console.log(`No new official Comm-Link entries. Snapshot remains unchanged at ${OUTPUT_PATH}`);
   process.exit(0);
 }
 
@@ -128,5 +117,8 @@ const snapshot = {
   fetchedAt: new Date().toISOString(),
   entries: entriesWithTranslations,
 };
+if (previousSnapshot?.translatedAt && entriesWithTranslations.some((entry) => entry.title_zh || entry.description_zh)) {
+  snapshot.translatedAt = previousSnapshot.translatedAt;
+}
 await writeFile(OUTPUT_PATH, `${JSON.stringify(snapshot, null, 2)}\n`, 'utf8');
 console.log(`Saved ${entries.length} official Comm-Link entries to ${OUTPUT_PATH}`);
