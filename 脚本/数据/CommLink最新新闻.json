@@ -6,19 +6,38 @@
       "title": "Jump Point Now Available! - ISSUE: 14 06 - It’s Beginning to Look Like Luminalia",
       "description": "Attention, Subscribers: The December 2026 issue of Jump Point is now available in the Subscriber section of your account.",
       "published": "2026-12-18",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21495-Jump-Point-Now-Available"
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21495-Jump-Point-Now-Available",
+      "title_zh": "《跳跃点》现已上线！第 14 期第 06 号：光灯节的气氛渐浓",
+      "title_source_sha256": "f200ad6f826e4338663c0e93d236cd1c0f615371c4b0314960433a7d39f54acf",
+      "title_glossary_sha256": "e0c5de945bebd991d2e78dda6e284a7d63d7903d74db95f1341adf9341782a60",
+      "description_zh": "订阅者请注意：2026 年 12 月刊《跳跃点》现已发布，可在账户的订阅者专区查看。",
+      "description_source_sha256": "5397c0982d3f437d3a64237a794b8a4782de8843f677315b932126cb266f2798",
+      "description_glossary_sha256": "c7e82a31b2ffa5ea0e8e532603d91ce0a464faf3198edf509249f98dd8336ec6"
     },
     {
       "title": "Introducing Telemetry & StarDeck",
       "description": "Over the years, the Star Citizen community has built some incredible cockpit setups, from custom button boxes to full simpit rigs. We’ve long wanted to give you better tools to bring a piece of the ‘verse into your ow…",
       "published": "2026-12-18",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck"
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck",
+      "title_zh": "Telemetry 与 StarDeck 介绍",
+      "title_source_sha256": "b9b4284d9336c7866c47881537f00961299480734e2e20759a090eb572c4b9f6",
+      "title_glossary_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "description_zh": "多年来，星际公民社区打造了许多令人惊叹的座舱配置，从自定义按键盒到完整的模拟座舱设备。我们一直希望提供更好的工具，让你把《星际公民》的世界带进自己的……",
+      "description_source_sha256": "c4d207f811a79a1f5c1424be3424d1c8690da983069e0c91ada394a591e750dc",
+      "description_glossary_sha256": "959b85e21f5f6340c057186f477224b90a248d5ba5da979cf357a29fc5cb68da"
     },
     {
       "title": "Roadmap Roundup - December 16, 2026",
       "description": "With the Roadmap just updated, here is a brief explanatory note to give you insight into the decision-making that led to any changes.",
       "published": "2026-12-17",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026"
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026",
+      "title_zh": "路线图汇总 — 2026 年 12 月 16 日",
+      "title_source_sha256": "cb13f994eda4329e523431d1df99cde691c51d3be86bd19a2c0c0a0c992227a1",
+      "title_glossary_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "description_zh": "路线图刚刚更新。这里有一段简要说明，帮助你了解促成本次调整的决策考量。",
+      "description_source_sha256": "f6560561fafbaddfb9d049a71e6031b2b9bb1ba42079f595b419017a1afabfd8",
+      "description_glossary_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
-  ]
+  ],
+  "translatedAt": "2026-12-22T12:11:53.723Z"
 }

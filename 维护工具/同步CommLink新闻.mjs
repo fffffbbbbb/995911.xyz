@@ -1,9 +1,11 @@
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const SOURCE_URL = 'https://robertsspaceindustries.com/en/comm-link';
 const OUTPUT_PATH = resolve('脚本/数据/CommLink最新新闻.json');
 const MAX_ENTRIES = 3;
+const sourceHash = (value) => createHash('sha256').update(String(value ?? ''), 'utf8').digest('hex');
 
 function decodeHtml(value) {
   return value
@@ -97,10 +99,34 @@ if (previousSnapshot && JSON.stringify(previousSnapshot.entries) === JSON.string
   process.exit(0);
 }
 
+const previousByUrl = new Map((previousSnapshot?.entries || []).map((entry) => [entry.url, entry]));
+const entriesWithTranslations = entries.map((entry) => {
+  const previous = previousByUrl.get(entry.url);
+  if (!previous) return entry;
+  const merged = { ...entry };
+  for (const field of ['title', 'description']) {
+    const translatedField = `${field}_zh`;
+    const hashField = `${field}_source_sha256`;
+    const glossaryHashField = `${field}_glossary_sha256`;
+    if (previous[hashField] === sourceHash(entry[field]) && previous[translatedField]) {
+      merged[translatedField] = previous[translatedField];
+      merged[hashField] = previous[hashField];
+      if (previous[glossaryHashField]) merged[glossaryHashField] = previous[glossaryHashField];
+    }
+  }
+  return merged;
+});
+
+const rawEntries = (rows) => (rows || []).map(({ title, description, published, url }) => ({ title, description, published, url }));
+if (previousSnapshot && JSON.stringify(rawEntries(previousSnapshot.entries)) === JSON.stringify(rawEntries(entries))) {
+  console.log(`No new official Comm-Link source text. Snapshot remains unchanged at ${OUTPUT_PATH}`);
+  process.exit(0);
+}
+
 const snapshot = {
   source: SOURCE_URL,
   fetchedAt: new Date().toISOString(),
-  entries,
+  entries: entriesWithTranslations,
 };
 await writeFile(OUTPUT_PATH, `${JSON.stringify(snapshot, null, 2)}\n`, 'utf8');
 console.log(`Saved ${entries.length} official Comm-Link entries to ${OUTPUT_PATH}`);

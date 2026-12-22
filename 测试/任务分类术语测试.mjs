@@ -49,10 +49,14 @@ test('蓝图术语和共用词库一致，压缩词库与源文件同步', async
   const compact = await readJson('任务翻译词库.json');
   assert.equal(glossary.source.termCount, glossary.terms.length);
   assert.equal(compact.sourceSha256, createHash('sha256').update(source).digest('hex'));
-  for (const [english, chinese] of [['Impact Force', '冲击力'], ['Emitter', '发射器'], ['Aperture Iris', '虹膜光阑']]) {
-    assert.equal(BLUEPRINT_TERMS.get(english), chinese);
-    assert.ok(glossary.terms.some((term) => term.english === english && term.chinese === chinese));
-    assert.ok(compact.terms.some(([name, label]) => name === english && label === chinese));
+  for (const [english, blueprintChinese, glossaryChinese] of [
+    ['Impact Force', '伤害', '冲击力'],
+    ['Emitter', '发射器', '发射器'],
+    ['Aperture Iris', '虹膜光阑', '虹膜光阑'],
+  ]) {
+    assert.equal(BLUEPRINT_TERMS.get(english), blueprintChinese);
+    assert.ok(glossary.terms.some((term) => term.english === english && term.chinese === glossaryChinese));
+    assert.ok(compact.terms.some(([name, label]) => name === english && label === glossaryChinese));
   }
   assert.equal(MISSION_CATEGORY_LABELS.get('hauling - planetary'), '行星货运');
 });

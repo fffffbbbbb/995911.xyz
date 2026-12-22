@@ -13,7 +13,7 @@ const edge = process.env.EDGE_TEST_PATH || 'C:\\Program Files (x86)\\Microsoft\\
 const root = path.resolve(fileURLToPath(new URL('../', import.meta.url)));
 const runFile = promisify(execFile);
 const testPage = `<!doctype html><meta charset="utf-8"><body><script type="module">
-import { initToolModal } from '/脚本/工具/弹窗.js?v=4b362bf-110';
+import { initToolModal } from '/脚本/工具/弹窗.js?v=4b362bf-111';
 import { initToolMenu } from '/脚本/工具/工具菜单.js';
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 const check = (ok, message) => { if (!ok) throw Error(message); };

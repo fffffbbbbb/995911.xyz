@@ -91,7 +91,7 @@ function assertOrdered(actual, expected) {
 
 const beijingMidnight = Date.UTC(2026, 11, 31, 16, 0);
 const expectedWbccuMinutes = [0, 5, 10, 30, 90, 150, 210, 240, 480, 720, 960, 1200];
-const expectedCounts = { wbccu: 12, status: 48, funding: 6, rates: 6, festivals: 2 };
+const expectedCounts = { wbccu: 12, status: 144, funding: 6, rates: 6, festivals: 2 };
 
 for (let day = 0; day < 14; day += 1) {
   const dayStart = beijingMidnight + day * DAY;

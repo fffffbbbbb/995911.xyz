@@ -139,7 +139,7 @@ async function loadCommLinkNews() {
     const stamp = document.getElementById('portal-news-stamp');
     if (!host) return;
     try {
-        const response = await fetch('/脚本/数据/CommLink最新新闻.json', { cache: 'default' });
+        const response = await fetch('/脚本/数据/CommLink最新新闻.json', { cache: 'no-cache' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const snapshot = await response.json();
         if (!Array.isArray(snapshot.entries) || !snapshot.entries.length) throw new Error('新闻快照为空');
@@ -157,9 +157,11 @@ async function loadCommLinkNews() {
             link.href = entry.url;
             link.target = '_blank';
             link.rel = 'noopener noreferrer';
-            link.textContent = entry.title;
+            link.textContent = entry.title_zh || entry.title;
+            if (entry.title_zh && entry.title) link.title = `原文：${entry.title}`;
             const description = document.createElement('p');
-            description.textContent = entry.description || '打开 RSI 官方 Comm-Link 查看这条公告。';
+            description.textContent = entry.description_zh || entry.description || '打开 RSI 官方 Comm-Link 查看这条公告。';
+            if (entry.description_zh && entry.description) description.title = `原文：${entry.description}`;
             const meta = document.createElement('small');
             meta.textContent = entry.published ? `RSI Comm-Link · ${entry.published}` : 'RSI 官方 Comm-Link';
             copy.append(link, description, meta);
