@@ -1,8 +1,9 @@
 const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 const HALF_HOUR_MS = 30 * 60 * 1000;
 const MINUTE_MS = 60 * 1000;
+const TEN_MINUTES_MS = 10 * MINUTE_MS;
 
-export const SNAPSHOT_CACHE_VERSION = 7;
+export const SNAPSHOT_CACHE_VERSION = 8;
 
 function beijingParts(timestamp) {
     const shifted = new Date(timestamp + BEIJING_OFFSET_MS);
@@ -28,7 +29,7 @@ function beijingDayStart(timestamp, dayOffset = 0) {
 export function snapshotScheduleForDay(kind, dayStart) {
     const bases = [];
     if (kind === 'status') {
-        for (let slot = 0; slot < 48; slot += 1) bases.push(dayStart + slot * HALF_HOUR_MS);
+        for (let slot = 0; slot < 144; slot += 1) bases.push(dayStart + slot * TEN_MINUTES_MS);
     } else if (kind === 'wbccu') {
         for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
         for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + HALF_HOUR_MS);
@@ -86,4 +87,72 @@ export function writeLocalSnapshot(key, kind, data, response = null) {
     };
     try { localStorage.setItem(key, JSON.stringify(entry)); } catch {}
     return { ...entry, fresh: true };
+}
+
+export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isActive = () => true } = {}) {
+    let timer = null;
+    let running = false;
+    let stopped = false;
+    let nextAt = immediate ? Date.now() : nextSnapshotRefreshAt(kind);
+
+    const stop = () => {
+        if (stopped) return;
+        stopped = true;
+        if (timer !== null) clearTimeout(timer);
+        timer = null;
+        document.removeEventListener('visibilitychange', onWake);
+        window.removeEventListener('focus', onWake);
+    };
+
+    const schedule = (targetAt) => {
+        if (stopped) return;
+        if (!isActive()) { stop(); return; }
+        nextAt = Number.isFinite(targetAt) && targetAt > Date.now()
+            ? targetAt
+            : nextSnapshotRefreshAt(kind);
+        if (timer !== null) clearTimeout(timer);
+        timer = null;
+        if (document.visibilityState === 'hidden') return;
+        timer = setTimeout(() => {
+            timer = null;
+            void run();
+        }, Math.max(250, nextAt - Date.now()));
+    };
+
+    const run = async () => {
+        if (stopped || running) return;
+        if (!isActive()) { stop(); return; }
+        if (document.visibilityState === 'hidden') return;
+        running = true;
+        let targetAt;
+        try {
+            targetAt = await refresh();
+        } catch (error) {
+            console.error(`${kind} snapshot refresh failed`, error);
+            targetAt = Date.now() + MINUTE_MS;
+        }
+        running = false;
+        if (stopped) return;
+        if (!isActive()) { stop(); return; }
+        schedule(targetAt);
+    };
+
+    function onWake() {
+        if (stopped) return;
+        if (!isActive()) { stop(); return; }
+        if (document.visibilityState !== 'visible') return;
+        if (Date.now() >= nextAt) {
+            if (timer !== null) clearTimeout(timer);
+            timer = null;
+            void run();
+        } else {
+            schedule(nextAt);
+        }
+    }
+
+    document.addEventListener('visibilitychange', onWake);
+    window.addEventListener('focus', onWake);
+    if (immediate) void run();
+    else schedule(nextAt);
+    return stop;
 }

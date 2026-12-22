@@ -64,7 +64,7 @@ function beijingDayStart(timestamp, dayOffset = 0) {
 export function snapshotScheduleForDay(kind, dayStart) {
   const bases = [];
   if (kind === 'status') {
-    for (let slot = 0; slot < 48; slot += 1) bases.push(dayStart + slot * 30 * MINUTE_MS);
+    for (let slot = 0; slot < 144; slot += 1) bases.push(dayStart + slot * 10 * MINUTE_MS);
   } else if (kind === 'wbccu') {
     for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
     for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 30 * MINUTE_MS);

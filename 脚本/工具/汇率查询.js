@@ -1,9 +1,18 @@
 import { fetchWithTimeout, finishToolLoading, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { nextSnapshotRefreshAt, readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js?v=7';
+import { nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
 const exchangeCurrencies = ['美元','欧元','日元','港币','英镑','澳大利亚元','加拿大元','韩国元','新台币','澳门元'];
 const exchangeLabels = { '美元':'USD','欧元':'EUR','日元':'JPY','港币':'HKD','英镑':'GBP','澳大利亚元':'AUD','加拿大元':'CAD','韩国元':'KRW','新台币':'TWD','澳门元':'MOP' };
 const USD_CNY_HOME_CACHE_KEY = 'sc_usd_cny_home_cache_v1';
 const EXCHANGE_SNAPSHOT_CACHE_KEY = 'sc_exchange_rates_snapshot_v2';
+let stopExchangeToolRefresh = null;
+
+export function cancelExchangeRateToolRefresh() {
+    stopExchangeToolRefresh?.();
+    stopExchangeToolRefresh = null;
+}
+
+document.addEventListener('toolmodal:content-replaced', cancelExchangeRateToolRefresh);
+document.addEventListener('toolmodal:closed', cancelExchangeRateToolRefresh);
 
 function showExchangeRates(rates, resultEl, isStale = false) {
     const ccyList = Object.keys(rates);
@@ -139,19 +148,26 @@ export async function openUsdCnySummary(container, { force = false } = {}) {
 }
 
 export function openExchangeRateTool(container) {
-    refreshExchangeRates(container);
+    cancelExchangeRateToolRefresh();
+    container.dataset.snapshotTool = 'rates';
+    stopExchangeToolRefresh = startSnapshotRefreshLoop('rates', () => refreshExchangeRates(container), {
+        isActive: () => container.isConnected
+            && container.dataset.snapshotTool === 'rates'
+            && document.getElementById('modal-overlay')?.classList.contains('show')
+            && document.getElementById('modal-body') === container,
+    });
 }
 
 async function refreshExchangeRates(container) {
     const cached = readLocalSnapshot(EXCHANGE_SNAPSHOT_CACHE_KEY, 'rates');
     if (cached?.data?.rates) showExchangeRates(cached.data.rates, container, cached.stale || !cached.fresh);
-    if (cached?.fresh && cached.data?.rates) return;
+    if (cached?.fresh && cached.data?.rates) return cached.expiresAt;
     if (!window._exchangeRateLimit) window._exchangeRateLimit = [];
     const now = Date.now();
     window._exchangeRateLimit = window._exchangeRateLimit.filter((time) => now - time < 60000);
     if (window._exchangeRateLimit.length >= 60) {
-        setToolMessage(container, 'tool-error', '频率限制，请稍后再试');
-        return;
+        if (!cached?.data?.rates) setToolMessage(container, 'tool-error', '频率限制，请稍后再试');
+        return Date.now() + 60_000;
     }
     window._exchangeRateLimit.push(now);
     const loading = cached?.data?.rates ? null : setToolMessage(container, 'tool-loading', '查询中…');
@@ -166,8 +182,10 @@ async function refreshExchangeRates(container) {
         }, response);
         if (loading) await finishToolLoading(container, loading, () => showExchangeRates(rates, container, snapshot.stale));
         else showExchangeRates(rates, container, snapshot.stale);
+        return snapshot.expiresAt;
     } catch (error) {
-        if (cached?.data?.rates) return;
+        if (cached?.data?.rates) return Date.now() + 60_000;
         setToolMessage(container, 'tool-error', '[错误] ' + error.message, loading);
+        return Date.now() + 60_000;
     }
 }

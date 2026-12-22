@@ -1,6 +1,6 @@
 // 星际公民平台、PU 和竞技指挥官状态
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { nextSnapshotRefreshAt, readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js?v=7';
+import { nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
 
 const SERVER_STATUS_CACHE_KEY = 'sc_server_status_snapshot_v2';
 
@@ -74,19 +74,11 @@ function getStatusLabel(status) {
         }
     }
 
-    function scheduleServerUpdate() {
-        const run = async () => {
-            const nextAt = await updateServerStatus();
-            setTimeout(run, Math.max(250, (nextAt || nextSnapshotRefreshAt('status')) - Date.now()));
-        };
-        void run();
-    }
-
     // =====================================================================
 
 export function initServerStatus() {
     if (!document.getElementById('status-platform')
         && !document.getElementById('status-pu')
         && !document.getElementById('status-ac')) return;
-    scheduleServerUpdate();
+    startSnapshotRefreshLoop('status', updateServerStatus);
 }

@@ -1,8 +1,8 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { openWbccuHomeSummary, openWbccuTool } from '../工具/舰船升级查询.js?v=live-snapshot-3';
-import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-3';
-import { nextSnapshotRefreshAt } from '../公共/快照缓存.js?v=7';
-import { openToolModal } from '../工具/弹窗.js?v=4b362bf-110';
+import { openWbccuHomeSummary, openWbccuTool } from '../工具/舰船升级查询.js?v=live-snapshot-4';
+import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-4';
+import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=8';
+import { openToolModal } from '../工具/弹窗.js?v=4b362bf-111';
 
 const GUIDE_GROUPS = [
     {
@@ -270,27 +270,8 @@ function initPortalMenu() {
 function initHeroData() {
     const wbccu = document.getElementById('home-wbccu-result');
     const rates = document.getElementById('home-usd-cny-result');
-    if (wbccu) openWbccuHomeSummary(wbccu);
-    if (rates) openUsdCnySummary(rates);
-
-    const scheduleRefresh = (kind, element, refresh) => {
-        if (!element) return;
-        const run = async () => {
-            let nextAt;
-            try {
-                nextAt = await refresh(element);
-            } catch (error) {
-                console.error(`${kind} snapshot refresh failed`, error);
-                nextAt = Date.now() + 60_000;
-            }
-            const fallbackAt = nextSnapshotRefreshAt(kind);
-            const targetAt = Number.isFinite(nextAt) && nextAt > Date.now() ? nextAt : fallbackAt;
-            setTimeout(run, Math.max(250, targetAt - Date.now()));
-        };
-        setTimeout(run, Math.max(250, nextSnapshotRefreshAt(kind) - Date.now()));
-    };
-    scheduleRefresh('wbccu', wbccu, openWbccuHomeSummary);
-    scheduleRefresh('rates', rates, openUsdCnySummary);
+    if (wbccu) startSnapshotRefreshLoop('wbccu', () => openWbccuHomeSummary(wbccu));
+    if (rates) startSnapshotRefreshLoop('rates', () => openUsdCnySummary(rates));
 
     const wbccuCard = document.querySelector('.portal-wbccu-card');
     const openAllWbccuPlans = () => {

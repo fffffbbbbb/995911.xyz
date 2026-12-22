@@ -1,6 +1,6 @@
 // 众筹金额和支持者数量更新与本地兜底
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION } from '../公共/快照缓存.js?v=7';
+import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=8';
 
 // FUNDING STATS
     // =====================================================================
@@ -113,9 +113,5 @@ import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION } from
 
 export function initFunding() {
     if (!document.getElementById('funding-amount') && !document.getElementById('backers-count')) return;
-    const run = async () => {
-        const nextAt = await updateFundingStats();
-        setTimeout(run, Math.max(250, (nextAt || nextSnapshotRefreshAt('funding')) - Date.now()));
-    };
-    void run();
+    startSnapshotRefreshLoop('funding', updateFundingStats);
 }

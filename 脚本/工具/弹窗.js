@@ -14,6 +14,8 @@ export function initToolModal() {
 
 export function openToolModal(title, content = '') {
     if (!overlay || !bodyElement) return null;
+    document.dispatchEvent(new Event('toolmodal:content-replaced'));
+    bodyElement.removeAttribute('data-snapshot-tool');
     if (titleElement) titleElement.textContent = title;
     bodyElement.innerHTML = content;
     overlay.classList.add('show');
@@ -22,4 +24,5 @@ export function openToolModal(title, content = '') {
 
 export function closeToolModal() {
     overlay?.classList.remove('show');
+    document.dispatchEvent(new Event('toolmodal:closed'));
 }

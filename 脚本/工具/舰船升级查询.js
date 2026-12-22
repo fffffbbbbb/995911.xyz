@@ -1,11 +1,20 @@
 import { shipIdToNameMap } from '../数据/舰船数据.js';
 import { fetchWithTimeout, finishToolLoading, readApiError, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js?v=7';
+import { readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
 
 const requestTimes = [];
 const REQUEST_LIMIT = 10;
 const REQUEST_WINDOW_MS = 60000;
 const WBCCU_SNAPSHOT_CACHE_KEY = 'sc_wbccu_snapshot_v3';
+let stopWbccuToolRefresh = null;
+
+export function cancelWbccuToolRefresh() {
+    stopWbccuToolRefresh?.();
+    stopWbccuToolRefresh = null;
+}
+
+document.addEventListener('toolmodal:content-replaced', cancelWbccuToolRefresh);
+document.addEventListener('toolmodal:closed', cancelWbccuToolRefresh);
 
 function checkRequestLimit() {
     const now = Date.now();
@@ -18,7 +27,14 @@ function checkRequestLimit() {
 }
 
 export function openWbccuTool(container) {
-    return refreshWbccu(container, false);
+    cancelWbccuToolRefresh();
+    container.dataset.snapshotTool = 'wbccu';
+    stopWbccuToolRefresh = startSnapshotRefreshLoop('wbccu', () => refreshWbccu(container, false), {
+        isActive: () => container.isConnected
+            && container.dataset.snapshotTool === 'wbccu'
+            && document.getElementById('modal-overlay')?.classList.contains('show')
+            && document.getElementById('modal-body') === container,
+    });
 }
 
 export function openWbccuHomeSummary(container) {

@@ -1,7 +1,7 @@
 // 活动节日倒计时
 // FESTIVAL COUNTDOWN
     // =====================================================================
-import { nextSnapshotRefreshAt, readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js?v=7';
+import { nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
 
 const FESTIVAL_CACHE_KEY = 'sc_festival_snapshot_v2';
 
@@ -72,9 +72,5 @@ const FESTIVAL_CACHE_KEY = 'sc_festival_snapshot_v2';
 
 export function initFestivalCountdown() {
     if (!document.getElementById('festival-btn')) return;
-    const run = async () => {
-        const nextAt = await updateFestivalCountdown();
-        setTimeout(run, Math.max(250, (nextAt || nextSnapshotRefreshAt('festivals')) - Date.now()));
-    };
-    setTimeout(run, 500);
+    setTimeout(() => startSnapshotRefreshLoop('festivals', updateFestivalCountdown), 500);
 }
