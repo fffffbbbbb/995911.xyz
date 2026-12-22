@@ -1,6 +1,6 @@
 // 众筹金额和支持者数量更新与本地兜底
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { nextSnapshotRefreshAt, readLocalSnapshot } from '../公共/快照缓存.js';
+import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION } from '../公共/快照缓存.js';
 
 // FUNDING STATS
     // =====================================================================
@@ -29,6 +29,7 @@ import { nextSnapshotRefreshAt, readLocalSnapshot } from '../公共/快照缓存
                 funding: fundingText,
                 backers: backersText,
                 ts,
+                scheduleVersion: SNAPSHOT_CACHE_VERSION,
                 expiresAt: Number.isFinite(refreshAt) && refreshAt > ts ? refreshAt : nextSnapshotRefreshAt('funding', ts),
                 stale,
             };
@@ -54,7 +55,9 @@ import { nextSnapshotRefreshAt, readLocalSnapshot } from '../公共/快照缓存
         if (!fundingEl && !backersEl) return;
 
         const localCache = readFundingCache();
-        const localCacheFresh = localCache && Date.now() < (localCache.expiresAt || nextSnapshotRefreshAt('funding', localCache.ts));
+        const localCacheFresh = localCache
+            && localCache.scheduleVersion === SNAPSHOT_CACHE_VERSION
+            && Date.now() < (localCache.expiresAt || nextSnapshotRefreshAt('funding', localCache.ts));
         if (localCacheFresh) {
             const cacheTitle = localCache.stale ? 'RSI 接口暂时不可用，当前为缓存数据' : '使用本机缓存数据，等待下一次定时更新';
             if (fundingEl) { fundingEl.textContent = localCache.funding; fundingEl.title = cacheTitle; }

@@ -1,5 +1,8 @@
 const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 const HALF_HOUR_MS = 30 * 60 * 1000;
+const MINUTE_MS = 60 * 1000;
+
+export const SNAPSHOT_CACHE_VERSION = 3;
 
 function beijingParts(timestamp) {
     const shifted = new Date(timestamp + BEIJING_OFFSET_MS);
@@ -16,58 +19,68 @@ function beijingTimestamp(year, month, day, hour, minute) {
     return Date.UTC(year, month, day, hour, minute) - BEIJING_OFFSET_MS;
 }
 
-export function nextSnapshotRefreshAt(kind, now = Date.now()) {
-    if (kind === 'wbccu') {
-        const currentBeijing = now + BEIJING_OFFSET_MS;
-        let candidate = Math.floor(currentBeijing / HALF_HOUR_MS) * HALF_HOUR_MS + HALF_HOUR_MS;
-        for (let index = 0; index < 60; index += 1, candidate += HALF_HOUR_MS) {
-            const date = new Date(candidate);
-            const hour = date.getUTCHours();
-            const minute = date.getUTCMinutes();
-            if (minute === 0 || (minute === 30 && hour < 4)) {
-                return candidate - BEIJING_OFFSET_MS;
-            }
-        }
-    }
+function beijingDayStart(timestamp, dayOffset = 0) {
+    const { year, month, day } = beijingParts(timestamp);
+    const shifted = new Date(Date.UTC(year, month, day + dayOffset));
+    return beijingTimestamp(shifted.getUTCFullYear(), shifted.getUTCMonth(), shifted.getUTCDate(), 0, 0);
+}
 
-    const { year, month, day, hour, minute } = beijingParts(now);
+function hashScheduleSeed(seed) {
+    let hash = 2166136261;
+    for (let index = 0; index < seed.length; index += 1) {
+        hash ^= seed.charCodeAt(index);
+        hash = Math.imul(hash, 16777619);
+    }
+    return hash >>> 0;
+}
+
+function jitteredTime(kind, baseTime) {
+    const offsets = kind === 'status' ? [-3, -2, -1, 1, 2, 3] : [-3, -2, -1, 0, 1, 2, 3];
+    const offset = offsets[hashScheduleSeed(`${kind}:${baseTime}`) % offsets.length];
+    return baseTime + offset * MINUTE_MS;
+}
+
+export function snapshotScheduleForDay(kind, dayStart) {
+    const bases = [];
     if (kind === 'status') {
-        const nextMinute = (Math.floor(minute / 10) + 1) * 10;
-        return beijingTimestamp(year, month, day, hour, nextMinute);
+        for (let slot = 0; slot < 48; slot += 1) bases.push(dayStart + slot * HALF_HOUR_MS);
+    } else if (kind === 'wbccu') {
+        for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
+        for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + HALF_HOUR_MS);
+    } else if (kind === 'funding') {
+        for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 20 * MINUTE_MS);
+    } else if (kind === 'rates') {
+        for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS + 10 * MINUTE_MS);
+    } else if (kind === 'festivals') {
+        bases.push(dayStart + 40 * MINUTE_MS);
+    } else {
+        throw new Error(`未知快照类型：${kind}`);
     }
-    if (kind === 'rates') {
-        let candidateHour = hour;
-        let candidateMinute = 10;
-        if (minute >= candidateMinute || candidateHour % 4 !== 0) {
-            candidateHour += 4 - (candidateHour % 4 || 4);
-            if (candidateHour <= hour) candidateHour += 4;
-        }
-        if (candidateHour > 23) {
-            const nextDay = new Date(Date.UTC(year, month, day + 1));
-            return beijingTimestamp(nextDay.getUTCFullYear(), nextDay.getUTCMonth(), nextDay.getUTCDate(), 0, 10);
-        }
-        return beijingTimestamp(year, month, day, candidateHour, candidateMinute);
-    }
-    if (kind === 'funding') {
-        return beijingTimestamp(year, month, day, hour + (minute >= 20 ? 1 : 0), 20);
-    }
-    if (kind === 'festivals') {
-        const todayRefresh = beijingTimestamp(year, month, day, 0, 40);
-        return todayRefresh > now
-            ? todayRefresh
-            : beijingTimestamp(year, month, day + 1, 0, 40);
-    }
-    throw new Error(`未知快照类型：${kind}`);
+    return kind === 'wbccu' ? bases : bases.map((base) => jitteredTime(kind, base));
+}
+
+function getNearbyScheduleTimes(kind, timestamp) {
+    return [-1, 0, 1, 2].flatMap((offset) =>
+        snapshotScheduleForDay(kind, beijingDayStart(timestamp, offset)));
+}
+
+export function nextSnapshotRefreshAt(kind, now = Date.now()) {
+    const next = getNearbyScheduleTimes(kind, now)
+        .filter((plannedAt) => plannedAt > now)
+        .sort((left, right) => left - right)[0];
+    if (!Number.isFinite(next)) throw new Error(`无法计算 ${kind} 下次刷新时间`);
+    return next;
 }
 
 export function readLocalSnapshot(key, kind) {
     try {
         const entry = JSON.parse(localStorage.getItem(key) || 'null');
         if (!entry || !Number.isFinite(entry.savedAt) || !('data' in entry)) return null;
-        const expiresAt = Number.isFinite(entry.expiresAt)
+        const scheduleChanged = entry.scheduleVersion !== SNAPSHOT_CACHE_VERSION;
+        const expiresAt = !scheduleChanged && Number.isFinite(entry.expiresAt)
             ? entry.expiresAt
             : nextSnapshotRefreshAt(kind, entry.savedAt);
-        return { ...entry, expiresAt, fresh: Date.now() < expiresAt };
+        return { ...entry, expiresAt, fresh: !scheduleChanged && Date.now() < expiresAt };
     } catch {
         return null;
     }
@@ -78,6 +91,7 @@ export function writeLocalSnapshot(key, kind, data, response = null) {
     const headerRefreshAt = Number(response?.headers?.get('X-Snapshot-Refresh-At'));
     const entry = {
         data,
+        scheduleVersion: SNAPSHOT_CACHE_VERSION,
         savedAt: Number.isFinite(headerUpdatedAt) && headerUpdatedAt > 0 ? headerUpdatedAt : Date.now(),
         expiresAt: Number.isFinite(headerRefreshAt) && headerRefreshAt > Date.now()
             ? headerRefreshAt
