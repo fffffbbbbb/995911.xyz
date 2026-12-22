@@ -73,12 +73,11 @@ export function snapshotScheduleForDay(kind, dayStart) {
     for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 30 * MINUTE_MS);
     bases.push(dayStart + 5 * MINUTE_MS, dayStart + 10 * MINUTE_MS);
   } else if (kind === 'funding') {
-    for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 20 * MINUTE_MS);
+    for (let hour = 0; hour < 24; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS);
   } else if (kind === 'rates') {
-    for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS + 10 * MINUTE_MS);
+    for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
   } else if (kind === 'festivals') {
-    bases.push(dayStart + 5 * MINUTE_MS);
-    bases.push(dayStart + 12 * 60 * MINUTE_MS + 5 * MINUTE_MS);
+    bases.push(dayStart, dayStart + 12 * 60 * MINUTE_MS);
   } else {
     throw new Error(`未知快照类型：${kind}`);
   }
@@ -337,7 +336,7 @@ function responseForSnapshot(envelope, kind, cacheHit = false) {
 
 async function readSnapshot(kind, env, request) {
   const cache = globalThis.caches?.default;
-  const cacheUrl = new URL(`/.internal-live-snapshots/v5/${kind}`, request.url);
+  const cacheUrl = new URL(`/.internal-live-snapshots/v6/${kind}`, request.url);
   const cacheKey = new Request(cacheUrl.toString(), { method: 'GET' });
   if (cache) {
     try {
