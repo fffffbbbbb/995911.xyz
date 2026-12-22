@@ -1,6 +1,6 @@
 import { shipIdToNameMap } from '../数据/舰船数据.js';
 import { fetchWithTimeout, finishToolLoading, readApiError, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=9';
 
 const requestTimes = [];
 const REQUEST_LIMIT = 10;
@@ -29,7 +29,7 @@ function checkRequestLimit() {
 export function openWbccuTool(container) {
     cancelWbccuToolRefresh();
     container.dataset.snapshotTool = 'wbccu';
-    stopWbccuToolRefresh = startSnapshotRefreshLoop('wbccu', () => refreshWbccu(container, false), {
+    stopWbccuToolRefresh = startSnapshotRefreshLoop('wbccu', ({ initial, forceRefresh }) => refreshWbccu(container, false, { initial, forceRefresh }), {
         isActive: () => container.isConnected
             && container.dataset.snapshotTool === 'wbccu'
             && document.getElementById('modal-overlay')?.classList.contains('show')
@@ -37,8 +37,8 @@ export function openWbccuTool(container) {
     });
 }
 
-export function openWbccuHomeSummary(container) {
-    return refreshWbccu(container, true);
+export function openWbccuHomeSummary(container, options = {}) {
+    return refreshWbccu(container, true, options);
 }
 
 function renderWbccu(container, output) {
@@ -112,16 +112,18 @@ function renderWbccuHomeSummary(container, snapshot) {
     container.replaceChildren(heading, list, note);
 }
 
-async function refreshWbccu(container, compact = false) {
+async function refreshWbccu(container, compact = false, { initial = false, forceRefresh = false } = {}) {
     const cached = readLocalSnapshot(WBCCU_SNAPSHOT_CACHE_KEY, 'wbccu');
+    const refreshDue = forceRefresh || isSnapshotRefreshDueNow('wbccu');
     if (cached?.data) renderWbccuSnapshot(container, compact, cached);
-    if (cached?.fresh) return cached.expiresAt;
+    if (initial && cached?.data && !refreshDue) return nextSnapshotCheckAt('wbccu', cached.expiresAt);
+    if (cached?.fresh && !refreshDue) return nextSnapshotRefreshAt('wbccu');
 
     const limit = checkRequestLimit();
     if (!limit.ok) {
-        if (cached?.data) return Date.now() + 60_000;
+        if (cached?.data) return { retry: true };
         setToolMessage(container, 'tool-error', '频率限制，请 ' + limit.waitSec + ' 秒后再试');
-        return Date.now() + limit.waitSec * 1000;
+        return { retry: true };
     }
 
     const loading = cached?.data ? null : setToolMessage(container, 'tool-loading', '查询中…');
@@ -136,13 +138,13 @@ async function refreshWbccu(container, compact = false) {
         const render = () => renderWbccuSnapshot(container, compact, snapshot);
         if (loading) await finishToolLoading(container, loading, render);
         else render();
-        return snapshot.expiresAt;
+        return nextSnapshotRefreshAt('wbccu');
     } catch (error) {
         if (cached?.data) {
             renderWbccuSnapshot(container, compact, cached, { updateFailed: true });
-            return Date.now() + 60_000;
+            return { retry: true };
         }
         setToolMessage(container, 'tool-error', '[错误] ' + error.message, loading);
-        return Date.now() + 60_000;
+        return { retry: true };
     }
 }

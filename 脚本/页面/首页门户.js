@@ -1,7 +1,7 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { openWbccuHomeSummary, openWbccuTool } from '../工具/舰船升级查询.js?v=live-snapshot-4';
-import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-4';
-import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=8';
+import { openWbccuHomeSummary, openWbccuTool } from '../工具/舰船升级查询.js?v=live-snapshot-5';
+import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-5';
+import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=9';
 import { openToolModal } from '../工具/弹窗.js?v=4b362bf-111';
 
 const GUIDE_GROUPS = [
@@ -270,8 +270,8 @@ function initPortalMenu() {
 function initHeroData() {
     const wbccu = document.getElementById('home-wbccu-result');
     const rates = document.getElementById('home-usd-cny-result');
-    if (wbccu) startSnapshotRefreshLoop('wbccu', () => openWbccuHomeSummary(wbccu));
-    if (rates) startSnapshotRefreshLoop('rates', () => openUsdCnySummary(rates));
+    if (wbccu) startSnapshotRefreshLoop('wbccu', ({ initial, forceRefresh }) => openWbccuHomeSummary(wbccu, { initial, forceRefresh }));
+    if (rates) startSnapshotRefreshLoop('rates', ({ initial, forceRefresh }) => openUsdCnySummary(rates, { initial, forceRefresh }));
 
     const wbccuCard = document.querySelector('.portal-wbccu-card');
     const openAllWbccuPlans = () => {

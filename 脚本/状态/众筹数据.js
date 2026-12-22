@@ -1,6 +1,6 @@
 // 众筹金额和支持者数量更新与本地兜底
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=8';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=9';
 
 // FUNDING STATS
     // =====================================================================
@@ -49,23 +49,30 @@ import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, start
         } catch (e) { return null; }
     }
 
-    async function updateFundingStats() {
+    async function updateFundingStats({ initial = false, forceRefresh = false } = {}) {
         const fundingEl = document.getElementById('funding-amount');
         const backersEl = document.getElementById('backers-count');
         if (!fundingEl && !backersEl) return;
 
         const localCache = readFundingCache();
+        const refreshDue = forceRefresh || isSnapshotRefreshDueNow('funding');
         const localCacheFresh = localCache
             && localCache.scheduleVersion === SNAPSHOT_CACHE_VERSION
             && Date.now() < (localCache.expiresAt || nextSnapshotRefreshAt('funding', localCache.ts));
-        if (localCacheFresh) {
+        if (initial && localCache && !refreshDue) {
+            const cacheTitle = localCache.stale ? '上游暂不可用，显示本机缓存数据' : '使用本机缓存数据，等待下一次定时更新';
+            if (fundingEl) { fundingEl.textContent = localCache.funding; fundingEl.title = cacheTitle; }
+            if (backersEl) { backersEl.textContent = localCache.backers; backersEl.title = cacheTitle; }
+            return nextSnapshotCheckAt('funding', localCache.expiresAt || nextSnapshotRefreshAt('funding', localCache.ts));
+        }
+        if (localCacheFresh && !refreshDue) {
             const cacheTitle = localCache.stale ? 'RSI 接口暂时不可用，当前为缓存数据' : '使用本机缓存数据，等待下一次定时更新';
             if (fundingEl) { fundingEl.textContent = localCache.funding; fundingEl.title = cacheTitle; }
             if (backersEl) { backersEl.textContent = localCache.backers; backersEl.title = cacheTitle; }
-            return localCache.expiresAt || nextSnapshotRefreshAt('funding', localCache.ts);
+            return nextSnapshotRefreshAt('funding');
         }
 
-        if (!checkRateLimit()) return nextSnapshotRefreshAt('funding');
+        if (!checkRateLimit()) return { retry: true };
 
         try {
             if (location.protocol === 'file:') throw new Error();
@@ -82,13 +89,13 @@ import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, start
                     if (dataIsStale) {
                         if (fundingEl) fundingEl.title = 'RSI 接口暂时不可用，当前显示缓存数据';
                         if (backersEl) backersEl.title = 'RSI 接口暂时不可用，当前显示缓存数据';
-                        const snapshot = writeFundingCache(fundingText, backersText, true, r);
-                        return snapshot?.expiresAt || nextSnapshotRefreshAt('funding');
+                        writeFundingCache(fundingText, backersText, true, r);
+                        return nextSnapshotRefreshAt('funding');
                     } else {
                         if (fundingEl) fundingEl.removeAttribute('title');
                         if (backersEl) backersEl.removeAttribute('title');
-                        const snapshot = writeFundingCache(fundingText, backersText, false, r);
-                        return snapshot?.expiresAt || nextSnapshotRefreshAt('funding');
+                        writeFundingCache(fundingText, backersText, false, r);
+                        return nextSnapshotRefreshAt('funding');
                     }
                 }
             }
@@ -101,11 +108,11 @@ import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, start
             if (cached) {
                 if (fundingEl) { fundingEl.textContent = cached.funding; fundingEl.title = '接口暂时不可用，显示上次获取的数据'; }
                 if (backersEl) { backersEl.textContent = cached.backers; backersEl.title = '接口暂时不可用，显示上次获取的数据'; }
-                return Date.now() + 60_000;
+                return { retry: true };
             }
             if (fundingEl && fundingEl.textContent === '加载中...') fundingEl.textContent = '获取失败';
             if (backersEl && backersEl.textContent === '加载中...') backersEl.textContent = '获取失败';
-            return Date.now() + 60_000;
+            return { retry: true };
         }
     }
 

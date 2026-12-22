@@ -1,6 +1,6 @@
 // 星际公民平台、PU 和竞技指挥官状态
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=9';
 
 const SERVER_STATUS_CACHE_KEY = 'sc_server_status_snapshot_v2';
 
@@ -46,15 +46,19 @@ function getStatusLabel(status) {
         });
     }
 
-    async function updateServerStatus() {
+    async function updateServerStatus({ initial = false, forceRefresh = false } = {}) {
         const platformEl = document.getElementById('status-platform');
         const puEl = document.getElementById('status-pu');
         const acEl = document.getElementById('status-ac');
         if (!platformEl && !puEl && !acEl) return;
         const cached = readLocalSnapshot(SERVER_STATUS_CACHE_KEY, 'status');
+        const refreshDue = forceRefresh || isSnapshotRefreshDueNow('status');
         if (cached?.data?.systems) applyServerStatus(cached.data, cached.stale || !cached.fresh);
-        if (cached?.fresh) return cached.expiresAt;
-        if (!checkRateLimit()) return cached?.expiresAt > Date.now() ? cached.expiresAt : nextSnapshotRefreshAt('status');
+        if (initial && cached?.data?.systems && !refreshDue) {
+            return nextSnapshotCheckAt('status', cached.expiresAt);
+        }
+        if (cached?.fresh && !refreshDue) return nextSnapshotRefreshAt('status');
+        if (!checkRateLimit()) return { retry: true };
 
         try {
             if (location.protocol === 'file:') throw new Error('请部署后使用');
@@ -63,14 +67,14 @@ function getStatusLabel(status) {
             const data = await response.json();
             const snapshot = writeLocalSnapshot(SERVER_STATUS_CACHE_KEY, 'status', data, response);
             applyServerStatus(data, snapshot.stale);
-            return snapshot.expiresAt;
+            return nextSnapshotRefreshAt('status');
         } catch (error) {
             console.error('Server status error:', error);
             if (cached?.data?.systems) applyServerStatus(cached.data, true);
             else [platformEl, puEl, acEl].forEach(el => {
                 if (el) { el.style.background = '#666'; el.style.boxShadow = '0 0 6px #666'; el.className = 'ss-indicator unknown'; }
             });
-            return Date.now() + 60_000;
+            return { retry: true };
         }
     }
 

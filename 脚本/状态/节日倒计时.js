@@ -1,35 +1,39 @@
 // 活动节日倒计时
 // FESTIVAL COUNTDOWN
     // =====================================================================
-import { nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=9';
 
 const FESTIVAL_CACHE_KEY = 'sc_festival_snapshot_v2';
 
-    async function updateFestivalCountdown() {
+    async function updateFestivalCountdown({ initial = false, forceRefresh = false } = {}) {
         const el = document.getElementById('festival-btn');
         if (!el) return;
         const cached = readLocalSnapshot(FESTIVAL_CACHE_KEY, 'festivals');
+        const refreshDue = forceRefresh || isSnapshotRefreshDueNow('festivals');
         let data = cached?.data || null;
-        let nextAt = cached?.expiresAt || nextSnapshotRefreshAt('festivals');
+        let nextAt = nextSnapshotRefreshAt('festivals');
         let dataIsStale = Boolean(cached && (cached.stale || !cached.fresh));
+        let retryAfterFailure = false;
         try {
-            if (!cached?.fresh) {
+            if ((!cached?.fresh || refreshDue) && (!initial || !data || refreshDue)) {
                 try {
                     const r = await fetch('/api/festivals');
                     if (!r.ok) throw new Error('节日快照读取失败');
                     data = await r.json();
                     const snapshot = writeLocalSnapshot(FESTIVAL_CACHE_KEY, 'festivals', data, r);
                     dataIsStale = snapshot.stale;
-                    nextAt = snapshot.expiresAt;
+                    nextAt = nextSnapshotRefreshAt('festivals');
                 } catch (error) {
                     console.error(error);
                     if (!data) {
                         el.innerHTML = '🎉 暂无数据';
-                        return Date.now() + 60_000;
+                        return { retry: true };
                     }
                     dataIsStale = true;
-                    nextAt = Date.now() + 60_000;
+                    retryAfterFailure = true;
                 }
+            } else if (initial && data) {
+                nextAt = nextSnapshotCheckAt('festivals', cached?.expiresAt);
             }
             if (!data?.data?.length) { el.innerHTML = '🎉 暂无数据'; return nextAt; }
             const now = new Date();
@@ -61,12 +65,12 @@ const FESTIVAL_CACHE_KEY = 'sc_festival_snapshot_v2';
             for (const item of all) { const s = item.d <= 0 ? '今日' : item.d + '天'; tip += item.n + (item.p ? '*' : '') + ': ' + s + '\n'; }
             if (dataIsStale) tip = '数据源暂不可用，以下为缓存数据。\n' + tip;
             el.setAttribute('data-tip', tip.trim());
-            return nextAt;
+            return retryAfterFailure ? { retry: true } : nextAt;
         } catch(e) {
             console.error(e);
-            if (!data?.data?.length) return Date.now() + 60_000;
+            if (!data?.data?.length) return { retry: true };
             el.setAttribute('data-tip', '节日服务暂时不可用，正在显示本机保存的数据。');
-            return Date.now() + 60_000;
+            return { retry: true };
         }
     }
 

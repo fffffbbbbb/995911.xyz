@@ -1,5 +1,5 @@
 import { fetchWithTimeout, finishToolLoading, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=8';
+import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=9';
 const exchangeCurrencies = ['美元','欧元','日元','港币','英镑','澳大利亚元','加拿大元','韩国元','新台币','澳门元'];
 const exchangeLabels = { '美元':'USD','欧元':'EUR','日元':'JPY','港币':'HKD','英镑':'GBP','澳大利亚元':'AUD','加拿大元':'CAD','韩国元':'KRW','新台币':'TWD','澳门元':'MOP' };
 const USD_CNY_HOME_CACHE_KEY = 'sc_usd_cny_home_cache_v1';
@@ -105,20 +105,24 @@ function renderUsdCnySummary(container, cache) {
     container.replaceChildren(main, secondary, source);
 }
 
-export async function openUsdCnySummary(container, { force = false } = {}) {
+export async function openUsdCnySummary(container, { force = false, initial = false, forceRefresh = false } = {}) {
     const shared = readLocalSnapshot(EXCHANGE_SNAPSHOT_CACHE_KEY, 'rates');
+    const refreshDue = forceRefresh || isSnapshotRefreshDueNow('rates');
     const cached = shared?.data?.rates?.['美元']
-        ? { rate: shared.data.rates['美元'], savedAt: shared.savedAt, expired: !shared.fresh, stale: shared.stale }
+        ? { rate: shared.data.rates['美元'], savedAt: shared.savedAt, expiresAt: shared.expiresAt, expired: !shared.fresh, stale: shared.stale }
         : readUsdCnyHomeCache();
     if (cached) renderUsdCnySummary(container, cached);
-    if (shared?.fresh && !force) return shared.expiresAt;
+    if (initial && cached && !force && !refreshDue) {
+        return nextSnapshotCheckAt('rates', shared?.expiresAt || cached.expiresAt);
+    }
+    if (shared?.fresh && !force && !refreshDue) return nextSnapshotRefreshAt('rates');
     if (!window._exchangeRateLimit) window._exchangeRateLimit = [];
     const now = Date.now();
     window._exchangeRateLimit = window._exchangeRateLimit.filter((time) => now - time < 60000);
     if (window._exchangeRateLimit.length >= 60) {
-        if (cached) return shared?.expiresAt || nextSnapshotRefreshAt('rates');
+        if (cached) return nextSnapshotRefreshAt('rates');
         setToolMessage(container, 'tool-error', '汇率查询频率限制，请稍后再试');
-        return Date.now() + 60_000;
+        return { retry: true };
     }
     window._exchangeRateLimit.push(now);
     const loading = cached ? null : setToolMessage(container, 'tool-loading', '读取美元兑人民币牌价…');
@@ -136,21 +140,21 @@ export async function openUsdCnySummary(container, { force = false } = {}) {
         try { localStorage.setItem(USD_CNY_HOME_CACHE_KEY, JSON.stringify({ ...summary, expiresAt: snapshot.expiresAt })); } catch {}
         if (loading) await finishToolLoading(container, loading, () => renderUsdCnySummary(container, summary));
         else renderUsdCnySummary(container, summary);
-        return snapshot.expiresAt;
+        return nextSnapshotRefreshAt('rates');
     } catch (error) {
         if (cached) {
             renderUsdCnySummary(container, { ...cached, stale: true, expired: true, updateFailed: true });
-            return Date.now() + 60_000;
+            return { retry: true };
         }
         setToolMessage(container, 'tool-error', error.message || '汇率暂时无法载入', loading);
-        return Date.now() + 60_000;
+        return { retry: true };
     }
 }
 
 export function openExchangeRateTool(container) {
     cancelExchangeRateToolRefresh();
     container.dataset.snapshotTool = 'rates';
-    stopExchangeToolRefresh = startSnapshotRefreshLoop('rates', () => refreshExchangeRates(container), {
+    stopExchangeToolRefresh = startSnapshotRefreshLoop('rates', ({ initial, forceRefresh }) => refreshExchangeRates(container, { initial, forceRefresh }), {
         isActive: () => container.isConnected
             && container.dataset.snapshotTool === 'rates'
             && document.getElementById('modal-overlay')?.classList.contains('show')
@@ -158,16 +162,18 @@ export function openExchangeRateTool(container) {
     });
 }
 
-async function refreshExchangeRates(container) {
+async function refreshExchangeRates(container, { initial = false, forceRefresh = false } = {}) {
     const cached = readLocalSnapshot(EXCHANGE_SNAPSHOT_CACHE_KEY, 'rates');
+    const refreshDue = forceRefresh || isSnapshotRefreshDueNow('rates');
     if (cached?.data?.rates) showExchangeRates(cached.data.rates, container, cached.stale || !cached.fresh);
-    if (cached?.fresh && cached.data?.rates) return cached.expiresAt;
+    if (initial && cached?.data?.rates && !refreshDue) return nextSnapshotCheckAt('rates', cached.expiresAt);
+    if (cached?.fresh && cached.data?.rates && !refreshDue) return nextSnapshotRefreshAt('rates');
     if (!window._exchangeRateLimit) window._exchangeRateLimit = [];
     const now = Date.now();
     window._exchangeRateLimit = window._exchangeRateLimit.filter((time) => now - time < 60000);
     if (window._exchangeRateLimit.length >= 60) {
         if (!cached?.data?.rates) setToolMessage(container, 'tool-error', '频率限制，请稍后再试');
-        return Date.now() + 60_000;
+        return { retry: true };
     }
     window._exchangeRateLimit.push(now);
     const loading = cached?.data?.rates ? null : setToolMessage(container, 'tool-loading', '查询中…');
@@ -182,10 +188,10 @@ async function refreshExchangeRates(container) {
         }, response);
         if (loading) await finishToolLoading(container, loading, () => showExchangeRates(rates, container, snapshot.stale));
         else showExchangeRates(rates, container, snapshot.stale);
-        return snapshot.expiresAt;
+        return nextSnapshotRefreshAt('rates');
     } catch (error) {
-        if (cached?.data?.rates) return Date.now() + 60_000;
+        if (cached?.data?.rates) return { retry: true };
         setToolMessage(container, 'tool-error', '[错误] ' + error.message, loading);
-        return Date.now() + 60_000;
+        return { retry: true };
     }
 }

@@ -59,6 +59,16 @@ export function nextSnapshotRefreshAt(kind, now = Date.now()) {
     return next;
 }
 
+export function nextSnapshotCheckAt(kind, _preferredAt, now = Date.now()) {
+    // 客户端只在计划刷新时段检查边缘快照，不因本地缓存的旧过期时间提前请求。
+    return nextSnapshotRefreshAt(kind, now);
+}
+
+export function isSnapshotRefreshDueNow(kind, now = Date.now()) {
+    const currentMinute = Math.floor(now / MINUTE_MS) * MINUTE_MS;
+    return getNearbyScheduleTimes(kind, currentMinute).includes(currentMinute);
+}
+
 export function readLocalSnapshot(key, kind) {
     try {
         const entry = JSON.parse(localStorage.getItem(key) || 'null');
@@ -90,9 +100,14 @@ export function writeLocalSnapshot(key, kind, data, response = null) {
 }
 
 export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isActive = () => true } = {}) {
+    const loopStartedAt = Date.now();
+    const initialScheduledAt = nextSnapshotRefreshAt(kind, loopStartedAt);
     let timer = null;
     let running = false;
     let stopped = false;
+    let initialRun = immediate;
+    let retryAttempt = 0;
+    let retryPending = false;
     let nextAt = immediate ? Date.now() : nextSnapshotRefreshAt(kind);
 
     const stop = () => {
@@ -125,11 +140,45 @@ export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isAc
         if (document.visibilityState === 'hidden') return;
         running = true;
         let targetAt;
+        if (!retryPending) retryAttempt = 0;
         try {
-            targetAt = await refresh();
+            const initial = initialRun;
+            const forceRefresh = !initial
+                || isSnapshotRefreshDueNow(kind)
+                || (initial && Date.now() >= initialScheduledAt);
+            const result = await refresh({ initial, forceRefresh });
+            if (result?.retry === true) {
+                const retryDelays = [MINUTE_MS, 3 * MINUTE_MS, 10 * MINUTE_MS];
+                targetAt = retryAttempt < retryDelays.length
+                    ? Date.now() + retryDelays[retryAttempt]
+                    : nextSnapshotRefreshAt(kind);
+                if (retryAttempt < retryDelays.length) {
+                    retryAttempt += 1;
+                    retryPending = true;
+                } else {
+                    retryAttempt = 0;
+                    retryPending = false;
+                }
+            } else {
+                targetAt = result;
+                retryAttempt = 0;
+                retryPending = false;
+            }
+            initialRun = false;
         } catch (error) {
             console.error(`${kind} snapshot refresh failed`, error);
-            targetAt = Date.now() + MINUTE_MS;
+            const retryDelays = [MINUTE_MS, 3 * MINUTE_MS, 10 * MINUTE_MS];
+            targetAt = retryAttempt < retryDelays.length
+                ? Date.now() + retryDelays[retryAttempt]
+                : nextSnapshotRefreshAt(kind);
+            if (retryAttempt < retryDelays.length) {
+                retryAttempt += 1;
+                retryPending = true;
+            } else {
+                retryAttempt = 0;
+                retryPending = false;
+            }
+            initialRun = false;
         }
         running = false;
         if (stopped) return;
