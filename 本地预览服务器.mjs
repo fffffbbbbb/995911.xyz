@@ -9,6 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { loadMerchantRates } from './functions/api/_商家汇率.js';
+import { nextSnapshotRefreshAt } from './脚本/公共/快照缓存.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const previewCodeFingerprint = ['本地预览服务器.mjs']
@@ -17,6 +18,8 @@ const previewCodeFingerprint = ['本地预览服务器.mjs']
 const PORT = Number(process.env.TREE_LOCAL_PREVIEW_PORT || 3000);
 let merchantRateCache = null;
 let merchantRateRequest = null;
+const liveApiSnapshots = new Map();
+const liveApiPending = new Map();
 
 async function serveMerchantRates(req, res) {
   if (req.method !== 'GET') {
@@ -72,46 +75,130 @@ function serveFile(res, filePath) {
   });
 }
 
-function proxyGet(url, res, contentType) {
-  const request = https.get(url, (proxyRes) => {
+function fetchProxyGet(url, contentType) {
+  return new Promise((resolve, reject) => {
+    const request = https.get(url, (proxyRes) => {
     const chunks = [];
     let totalBytes = 0;
     proxyRes.on('data', chunk => {
       totalBytes += chunk.byteLength;
       if (totalBytes > 1_500_000) {
-        request.destroy(new Error('Upstream response too large'));
+          request.destroy(new Error('Upstream response too large'));
         return;
       }
       chunks.push(chunk);
     });
     proxyRes.on('end', () => {
       clearTimeout(timeout);
-      res.writeHead(proxyRes.statusCode, { 'Content-Type': contentType || 'application/json', 'Access-Control-Allow-Origin': '*' });
-      res.end(Buffer.concat(chunks));
+        resolve({ status: proxyRes.statusCode, body: Buffer.concat(chunks), contentType: contentType || 'application/json' });
     });
   });
-  const timeout = setTimeout(() => request.destroy(new Error('Upstream request timed out')), 8000);
-  request.on('error', error => {
-    clearTimeout(timeout);
-    if (res.headersSent) { res.destroy(); return; }
-    res.writeHead(502, { 'Content-Type': 'application/json; charset=utf-8' });
-    res.end(JSON.stringify({ error: error.message }));
+    const timeout = setTimeout(() => request.destroy(new Error('Upstream request timed out')), 8000);
+    request.on('error', error => {
+      clearTimeout(timeout);
+      reject(error);
+    });
   });
 }
 
-function proxyPost(host, pathname, body, headers, res) {
-  const opts = { hostname: host, port: 443, path: pathname, method: 'POST', headers: { 'Content-Type': 'application/json', ...headers } };
-  const req = https.request(opts, (proxyRes) => {
-    let data = '';
-    proxyRes.on('data', chunk => data += chunk);
-    proxyRes.on('end', () => {
-      res.writeHead(proxyRes.statusCode, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-      res.end(data);
+function fetchProxyPost(host, pathname, body, headers = {}) {
+  return new Promise((resolve, reject) => {
+    const opts = { hostname: host, port: 443, path: pathname, method: 'POST', headers: { 'Content-Type': 'application/json', ...headers } };
+    const req = https.request(opts, (proxyRes) => {
+      const chunks = [];
+      let totalBytes = 0;
+      proxyRes.on('data', chunk => {
+        totalBytes += chunk.byteLength;
+        if (totalBytes > 1_500_000) {
+          req.destroy(new Error('Upstream response too large'));
+          return;
+        }
+        chunks.push(chunk);
+      });
+      proxyRes.on('end', () => resolve({ status: proxyRes.statusCode, body: Buffer.concat(chunks), contentType: 'application/json' }));
     });
+    req.setTimeout(12000, () => req.destroy(new Error('Upstream request timed out')));
+    req.on('error', reject);
+    if (body) req.write(body);
+    req.end();
   });
-  req.on('error', e => { res.writeHead(500); res.end(JSON.stringify({ error: e.message })); });
-  if (body) req.write(body);
-  req.end();
+}
+
+function sendProxyResult(res, result, extraHeaders = {}) {
+  if (res.headersSent) return;
+  res.writeHead(result.status || 200, {
+    'Content-Type': result.contentType || 'application/json',
+    'Access-Control-Allow-Origin': '*',
+    ...extraHeaders,
+  });
+  res.end(result.body);
+}
+
+function serveLocalSnapshot(kind, loader, res) {
+  const now = Date.now();
+  const cached = liveApiSnapshots.get(kind);
+  if (cached && now < cached.refreshAt) {
+    sendProxyResult(res, cached, {
+      'Cache-Control': 'no-store',
+      'X-Snapshot-Updated-At': String(cached.updatedAt),
+      'X-Snapshot-Refresh-At': String(cached.refreshAt),
+      'X-Snapshot-Source': 'local-memory',
+      'X-Data-Stale': '0',
+    });
+    return;
+  }
+
+  let pending = liveApiPending.get(kind);
+  if (!pending) {
+    pending = Promise.resolve().then(loader).then((result) => {
+      if (result.status >= 200 && result.status < 300) {
+        const updatedAt = Date.now();
+        const snapshot = { ...result, updatedAt, refreshAt: nextSnapshotRefreshAt(kind, updatedAt) };
+        liveApiSnapshots.set(kind, snapshot);
+        return snapshot;
+      }
+      throw new Error(`上游 HTTP ${result.status}`);
+    }).finally(() => liveApiPending.delete(kind));
+    liveApiPending.set(kind, pending);
+  }
+
+  pending.then((snapshot) => sendProxyResult(res, snapshot, {
+    'Cache-Control': 'no-store',
+    'X-Snapshot-Updated-At': String(snapshot.updatedAt),
+    'X-Snapshot-Refresh-At': String(snapshot.refreshAt),
+    'X-Snapshot-Source': 'local-memory',
+    'X-Data-Stale': '0',
+  })).catch((error) => {
+    const fallback = liveApiSnapshots.get(kind);
+    if (fallback) {
+      const retryAt = Date.now() + 30_000;
+      sendProxyResult(res, fallback, {
+        'Cache-Control': 'no-store',
+        'X-Snapshot-Updated-At': String(fallback.updatedAt),
+        'X-Snapshot-Refresh-At': String(retryAt),
+        'X-Snapshot-Source': 'local-memory-stale',
+        'X-Data-Stale': '1',
+      });
+      return;
+    }
+    sendProxyResult(res, { status: 502, body: Buffer.from(JSON.stringify({ error: error.message })), contentType: 'application/json; charset=utf-8' });
+  });
+}
+
+function proxyGet(url, res, contentType, cacheKind = null) {
+  const loader = () => fetchProxyGet(url, contentType);
+  if (cacheKind) return serveLocalSnapshot(cacheKind, loader, res);
+  loader().then((result) => sendProxyResult(res, result)).catch((error) => {
+    sendProxyResult(res, { status: 502, body: Buffer.from(JSON.stringify({ error: error.message })), contentType: 'application/json; charset=utf-8' });
+  });
+}
+
+function proxyPost(host, pathname, body, headers, res, cacheKind = null) {
+  const loader = () => fetchProxyPost(host, pathname, body, headers);
+  if (cacheKind) return serveLocalSnapshot(cacheKind, loader, res);
+  loader().then((result) => sendProxyResult(res, result)).catch((error) => {
+    sendProxyResult(res, { status: 502, body: Buffer.from(JSON.stringify({ error: error.message })), contentType: 'application/json; charset=utf-8' });
+  });
 }
 
 const MISSION_UPSTREAM = 'https://api.star-citizen.wiki/api/missions';
@@ -265,15 +352,15 @@ http.createServer((req, res) => {
   }
 
   if (url.pathname === '/api/server-status') {
-    return proxyGet('https://status.robertsspaceindustries.com/index.json', res);
+    return proxyGet('https://status.robertsspaceindustries.com/index.json', res, undefined, 'status');
   }
 
   if (url.pathname === '/api/festivals') {
-    return proxyGet('https://eahi.org/api/eventsTracker/zh/', res);
+    return proxyGet('https://eahi.org/api/eventsTracker/zh/', res, undefined, 'festivals');
   }
 
   if (url.pathname === '/api/boc-rates') {
-    return proxyGet('https://www.boc.cn/sourcedb/whpj/', res, 'text/html; charset=utf-8');
+    return proxyGet('https://www.boc.cn/sourcedb/whpj/', res, 'text/html; charset=utf-8', 'rates');
   }
 
   if (url.pathname === '/api/merchant-rates') {
@@ -283,7 +370,7 @@ http.createServer((req, res) => {
 
   if (url.pathname === '/api/crowdfund-stats') {
     return proxyPost('robertsspaceindustries.com', '/api/stats/getCrowdfundStats',
-      JSON.stringify({ chart: 'day', fans: true, funds: true, alpha_slots: true, fleet: true }), {}, res);
+      JSON.stringify({ chart: 'day', fans: true, funds: true, alpha_slots: true, fleet: true }), {}, res, 'funding');
   }
 
   if (url.pathname === '/api/fleets') {
@@ -291,26 +378,20 @@ http.createServer((req, res) => {
   }
 
   if (url.pathname === '/api/wbccu') {
-    // Step 1: 获取令牌
-    const tokenOpts = { hostname: 'robertsspaceindustries.com', port: 443, path: '/api/account/v2/setAuthToken', method: 'POST', headers: { 'Content-Type': 'application/json' } };
-    const tokenReq = https.request(tokenOpts, (tokenRes) => {
-      let tdata = '';
-      tokenRes.on('data', c => tdata += c);
-      tokenRes.on('end', () => {
-        let token;
-        try { token = JSON.parse(tdata).data; } catch(e) { res.writeHead(500); res.end(JSON.stringify({ error: 'Token parse failed' })); return; }
-        if (!token) { res.writeHead(500); res.end(JSON.stringify({ error: 'No token' })); return; }
-        // Step 2: GraphQL
-        proxyPost('robertsspaceindustries.com', '/pledge-store/api/upgrade/graphql',
-          JSON.stringify([{ operationName: 'filterShips', variables: { fromFilters: [], toFilters: [] },
-            query: 'query filterShips($fromId: Int, $toId: Int, $fromFilters: [FilterConstraintValues], $toFilters: [FilterConstraintValues]) { from(to: $toId, filters: $fromFilters) { ships { id } } to(from: $fromId, filters: $toFilters) { featured { reason style tagLabel tagStyle footNotes shipId } ships { id skus { id price upgradePrice unlimitedStock showStock available availableStock } } } }'
-          }]),
-          { 'Cookie': 'Rsi-Account-Auth=' + token }, res);
-      });
-    });
-    tokenReq.on('error', e => { res.writeHead(500); res.end(JSON.stringify({ error: e.message })); });
-    tokenReq.end();
-    return;
+    return serveLocalSnapshot('wbccu', async () => {
+      const tokenResult = await fetchProxyPost('robertsspaceindustries.com', '/api/account/v2/setAuthToken', null, {});
+      if (tokenResult.status < 200 || tokenResult.status >= 300) throw new Error(`RSI token HTTP ${tokenResult.status}`);
+      let token;
+      try { token = JSON.parse(tokenResult.body.toString('utf8')).data; } catch { throw new Error('RSI token 响应无法解析'); }
+      if (!token) throw new Error('RSI token 缺失');
+      return fetchProxyPost('robertsspaceindustries.com', '/pledge-store/api/upgrade/graphql',
+        JSON.stringify([{
+          operationName: 'filterShips',
+          variables: { fromFilters: [], toFilters: [] },
+          query: 'query filterShips($fromId: Int, $toId: Int, $fromFilters: [FilterConstraintValues], $toFilters: [FilterConstraintValues]) { from(to: $toId, filters: $fromFilters) { ships { id } } to(from: $fromId, filters: $toFilters) { featured { reason style tagLabel tagStyle footNotes shipId } ships { id skus { id price upgradePrice unlimitedStock showStock available availableStock } } } }',
+        }]),
+        { 'Cookie': 'Rsi-Account-Auth=' + token });
+    }, res);
   }
 
   if (url.pathname === '/api/citizen') {

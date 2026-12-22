@@ -1,20 +1,37 @@
 // 活动节日倒计时
 // FESTIVAL COUNTDOWN
     // =====================================================================
+import { nextSnapshotRefreshAt, readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js';
+
+const FESTIVAL_CACHE_KEY = 'sc_festival_snapshot_v2';
+
     async function updateFestivalCountdown() {
         const el = document.getElementById('festival-btn');
         if (!el) return;
+        const cached = readLocalSnapshot(FESTIVAL_CACHE_KEY, 'festivals');
+        let data = cached?.data || null;
+        let nextAt = cached?.expiresAt || nextSnapshotRefreshAt('festivals');
+        let dataIsStale = Boolean(cached && (cached.stale || !cached.fresh));
         try {
-            let data = null;
-            let dataIsStale = false;
-            try {
-                const r = await fetch('/api/festivals');
-                if (r.ok) {
-                    dataIsStale = r.headers.get('X-Data-Stale') === '1';
+            if (!cached?.fresh) {
+                try {
+                    const r = await fetch('/api/festivals');
+                    if (!r.ok) throw new Error('节日快照读取失败');
                     data = await r.json();
+                    const snapshot = writeLocalSnapshot(FESTIVAL_CACHE_KEY, 'festivals', data, r);
+                    dataIsStale = snapshot.stale;
+                    nextAt = snapshot.expiresAt;
+                } catch (error) {
+                    console.error(error);
+                    if (!data) {
+                        el.innerHTML = '🎉 暂无数据';
+                        return Date.now() + 60_000;
+                    }
+                    dataIsStale = true;
+                    nextAt = Date.now() + 60_000;
                 }
-            } catch(e) {}
-            if (!data?.data?.length) { el.innerHTML = '🎉 暂无数据'; return; }
+            }
+            if (!data?.data?.length) { el.innerHTML = '🎉 暂无数据'; return nextAt; }
             const now = new Date();
             const festivalMap = {
                 'Red Festival': '火红节', 'Coramor': '科拉爱人节', 'Stella Fortuna': '幸运星节',
@@ -37,16 +54,27 @@
                 all.push({ n: ev.name, d: Math.ceil((nd - now) / 86400000), p: true });
             });
             all.sort((a, b) => a.d - b.d);
-            if (!all.length) { el.innerHTML = '🎉 暂无数据'; return; }
+            if (!all.length) { el.innerHTML = '🎉 暂无数据'; return nextAt; }
             const t = all[0];
             el.innerHTML = '🎉 ' + t.n + ': ' + (t.d <= 0 ? '今日' : t.d + '天');
             let tip = '';
             for (const item of all) { const s = item.d <= 0 ? '今日' : item.d + '天'; tip += item.n + (item.p ? '*' : '') + ': ' + s + '\n'; }
             if (dataIsStale) tip = '数据源暂不可用，以下为缓存数据。\n' + tip;
             el.setAttribute('data-tip', tip.trim());
-        } catch(e) { console.error(e); }
+            return nextAt;
+        } catch(e) {
+            console.error(e);
+            if (!data?.data?.length) return Date.now() + 60_000;
+            el.setAttribute('data-tip', '节日服务暂时不可用，正在显示本机保存的数据。');
+            return Date.now() + 60_000;
+        }
     }
 
 export function initFestivalCountdown() {
-    setTimeout(updateFestivalCountdown, 500);
+    if (!document.getElementById('festival-btn')) return;
+    const run = async () => {
+        const nextAt = await updateFestivalCountdown();
+        setTimeout(run, Math.max(250, (nextAt || nextSnapshotRefreshAt('festivals')) - Date.now()));
+    };
+    setTimeout(run, 500);
 }

@@ -1,0 +1,57 @@
+name: Sync official Comm-Link news snapshot
+
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: official-comm-link-news-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      CF_PAGES_DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch the latest official Comm-Link entries
+        run: node '维护工具/同步CommLink新闻.mjs'
+
+      - name: Commit snapshot when changed
+        id: commit
+        shell: bash
+        run: |
+          git add -- '脚本/数据/CommLink最新新闻.json'
+          if git diff --cached --quiet; then
+            echo 'No Comm-Link changes.'
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh official Comm-Link news'
+          git push
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Cloudflare Pages deployment
+        if: steps.commit.outputs.changed == 'true' && env.CF_PAGES_DEPLOY_HOOK != ''
+        run: |
+          node -e 'fetch(process.env.CF_PAGES_DEPLOY_HOOK, { method: "POST" }).then(response => { if (!response.ok) throw new Error(`Deploy hook returned HTTP ${response.status}`); }).catch(error => { console.error(error.message); process.exitCode = 1; })'
+
+      - name: Note missing Cloudflare Pages deploy hook
+        if: steps.commit.outputs.changed == 'true' && env.CF_PAGES_DEPLOY_HOOK == ''
+        run: echo 'The snapshot was committed. Configure CF_PAGES_DEPLOY_HOOK to deploy it immediately.'

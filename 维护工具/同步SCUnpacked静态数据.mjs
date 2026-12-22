@@ -64,6 +64,11 @@ function asNumber(value) {
   return Number.isFinite(value) ? value : null;
 }
 
+function asPositiveNumber(value) {
+  const number = asNumber(value);
+  return number !== null && number > 0 ? number : null;
+}
+
 function uniqueText(values) {
   return [...new Set(values.map(asText).filter(Boolean))];
 }
@@ -173,10 +178,11 @@ function normalizeHaulingOrders(value) {
     return {
       kind: asText(order.Kind || order.Type),
       items,
-      min_amount: asNumber(order.MinAmount),
-      max_amount: asNumber(order.MaxAmount),
-      min_scu: asNumber(order.MinScu || order.MinSCU),
-      max_scu: asNumber(order.MaxScu || order.MaxSCU),
+      min_amount: asPositiveNumber(order.MinAmount),
+      max_amount: asPositiveNumber(order.MaxAmount),
+      min_scu: asPositiveNumber(order.MinScu ?? order.MinSCU),
+      max_scu: asPositiveNumber(order.MaxScu ?? order.MaxSCU),
+      max_container_size: asPositiveNumber(order.MaxContainerSize ?? order.ContainerSize ?? order.MaxBoxSize),
       tags: uniqueText((order.Tags || order.RequiredTags || []).map?.((tag) => tag?.Name || tag) || []),
       description: asText(order.Description || order.Summary),
     };

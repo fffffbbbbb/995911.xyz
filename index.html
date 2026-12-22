@@ -4,12 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="keywords" content="星际公民, 萌新入门, 游戏指南, 新手教程, Star Citizen, 新手攻略, 中文, 萌新, 新手,noob,">
-    <meta name="description" content="星际公民中文教学站是由Tkz02打造的星际公民和42中队的综合游玩教程教学网站，特别声明：本站为非官方个人教学网站">
+    <meta name="description" content="星际公民 讨口子神教（教堂），由 Tkz02 打造的《星际公民》与 42 中队综合游玩教程和实用工具站。本站为非官方个人项目。">
     <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="shortcut icon" type="image/png" href="/favicon-96x96.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="星际公民中文教学站" />
+    <meta name="apple-mobile-web-app-title" content="星际公民 讨口子神教（教堂）" />
     <link rel="manifest" href="/网站清单.webmanifest" />
     <meta name="theme-color" content="#0a0e1a">
     
@@ -17,8 +16,8 @@
     <link rel="canonical" href="https://995911.xyz/">
     
     <!-- Open Graph 标签 (社交媒体优化) -->
-    <meta property="og:title" content="星际公民中文教学站">
-    <meta property="og:description" content="星际公民中文教学站是由Tkz02打造的星际公民和42中队的综合游玩教程教学网站，特别声明：本站为非官方个人教学网站">
+    <meta property="og:title" content="星际公民 讨口子神教（教堂）">
+    <meta property="og:description" content="星际公民 讨口子神教（教堂），由 Tkz02 打造的《星际公民》与 42 中队综合游玩教程和实用工具站。本站为非官方个人项目。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://995911.xyz/">
     <meta property="og:image" content="https://995911.xyz/og-image.jpg">
@@ -26,20 +25,20 @@
     
     <!-- Twitter Card 标签 -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="星际公民中文教学站">
-    <meta name="twitter:description" content="星际公民中文教学站是由Tkz02打造的星际公民和42中队的综合游玩教程教学网站，特别声明：本站为非官方个人教学网站">
+    <meta name="twitter:title" content="星际公民 讨口子神教（教堂）">
+    <meta name="twitter:description" content="星际公民 讨口子神教（教堂），由 Tkz02 打造的《星际公民》与 42 中队综合游玩教程和实用工具站。本站为非官方个人项目。">
     <meta name="twitter:image" content="https://995911.xyz/twitter-image.jpg">
     
-    <title>星际公民中文教学站</title>
+    <title>星际公民 讨口子神教（教堂）</title>
     
     <!-- 结构化数据 (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "星际公民中文教学站",
+      "name": "星际公民 讨口子神教（教堂）",
       "url": "https://995911.xyz/",
-      "description": "星际公民中文教学站是由Tkz02打造的星际公民和42中队的综合游玩教程教学网站，特别声明：本站为非官方个人教学网站",
+      "description": "星际公民 讨口子神教（教堂），由 Tkz02 打造的《星际公民》与 42 中队综合游玩教程和实用工具站。本站为非官方个人项目。",
       "inLanguage": "zh-CN",
       "about": {
         "@type": "Thing",
@@ -52,10 +51,16 @@
       }
     }
     </script>
-    <link rel="stylesheet" href="/样式/全站样式.css?v=avif-assets-1">
+    <link rel="stylesheet" href="/样式/全站样式.css?v=portal-home-2">
+    <link rel="stylesheet" href="/样式/首页门户.css?v=portal-home-2">
 </head>
 <body>
-    <h1 class="sr-only">星际公民中文教学站</h1>
+    <script>
+        const isTutorialPage = new URLSearchParams(location.search).has('task');
+        document.documentElement.classList.add(isTutorialPage ? 'tutorial-page-document' : 'portal-home-document');
+        document.body.classList.add(isTutorialPage ? 'tutorial-page-view' : 'portal-home-view');
+    </script>
+    <h1 class="sr-only">星际公民 讨口子神教（教堂）</h1>
     <!-- 背景层 -->
     <div id="scroll-hider"></div>
     
@@ -84,7 +89,6 @@
         </div>
         <div class="center-group">
             <div id="search-container">
-                <span id="music-control" title="点击播放/静音">🎵</span>
                 <input type="text" id="search-input" placeholder="快速定位搜索内容..." autocomplete="off">
                 <button id="search-btn" title="搜索">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -98,6 +102,97 @@
             <div id="festival-btn">🎉 节日: 加载中...</div>
         </div>
     </div>
+
+    <!-- 方案 B 正式首页。教程正文仍由现有教程树和卡片模块提供。 -->
+    <main id="portal-home">
+        <header class="portal-header">
+            <a class="portal-brand" href="/" aria-label="返回首页">
+                <img src="/favicon-96x96.png" alt="">
+                <span><b>星际公民 讨口子神教（教堂）</b><small>教程 · 游戏资料 · 实用工具</small></span>
+            </a>
+            <button id="portal-menu-toggle" class="portal-menu-toggle" type="button" aria-expanded="false" aria-controls="portal-nav" aria-label="展开导航">☰</button>
+            <nav id="portal-nav" class="portal-nav" aria-label="主导航">
+                <a class="is-active" href="/">首页</a>
+                <a href="#guide-preparation">前置准备指南</a>
+                <a href="#guide-community">社区指南</a>
+                <a href="#guide-star-citizen">星际公民操作指南</a>
+                <a href="#guide-squadron-42">42中队操作指南</a>
+                <a href="#portal-tools">常用游戏工具</a>
+                <a href="#portal-comm-link">官方 Comm-Link</a>
+            </nav>
+        </header>
+
+        <div class="portal-content">
+            <section class="portal-hero" id="portal-home-top">
+                <div class="portal-hero-copy">
+                    <span class="portal-eyebrow">STAR CITIZEN · FLIGHT GUIDE</span>
+                    <h2>你的下一次出发，<br>从这里开始。</h2>
+                    <p>前置准备、社区指南、《星际公民》与 42 中队操作内容，以及玩家常用工具，都从这里进入。</p>
+                    <form id="portal-search-form" class="portal-search-form" role="search">
+                        <span aria-hidden="true">⌕</span>
+                        <input id="portal-search-input" type="search" placeholder="搜索教程名称或游戏术语" autocomplete="off" aria-label="搜索教程名称或游戏术语">
+                        <button type="submit">搜索</button>
+                    </form>
+                    <div id="portal-search-results" class="portal-search-results" aria-live="polite"></div>
+                    <div class="portal-category-jumps" aria-label="教程分类快捷入口">
+                        <span>教程分类</span>
+                        <a href="#guide-preparation">前置准备</a>
+                        <a href="#guide-community">社区</a>
+                        <a href="#guide-star-citizen">星际公民</a>
+                        <a href="#guide-squadron-42">42中队</a>
+                    </div>
+                </div>
+
+                <aside class="portal-data-board" aria-label="WBCCU 与美元人民币牌价">
+                    <section class="portal-data-card portal-wbccu-card" role="button" tabindex="0" aria-label="打开 WBCCU 全部方案" title="点击查看全部 WBCCU 方案">
+                        <div class="portal-data-heading">
+                            <div><span>SHIP UPGRADES</span><h3>WBCCU 近期方案</h3></div>
+                            <span class="portal-data-mark">WB</span>
+                        </div>
+                        <div id="home-wbccu-result" class="portal-data-result" aria-live="polite"><span class="portal-data-loading">正在读取 WBCCU 方案…</span></div>
+                    </section>
+                    <section class="portal-data-card portal-rate-card">
+                        <div class="portal-data-heading">
+                            <div><span>FOREIGN EXCHANGE</span><h3>美元 · 人民币</h3></div>
+                            <span class="portal-data-mark">USD / CNY</span>
+                        </div>
+                        <div id="home-usd-cny-result" class="portal-data-result" aria-live="polite"><span class="portal-data-loading">正在读取中国银行牌价…</span></div>
+                    </section>
+                </aside>
+            </section>
+
+            <section id="portal-tools" class="portal-section portal-tools-section">
+                <div class="portal-section-heading">
+                    <div><span class="portal-eyebrow">TOOLS FOR THE VERSE</span><h2>常用游戏工具</h2><p>常用查询、规划和账户服务集中在这里。</p></div>
+                    <span class="portal-section-count">常用工具入口</span>
+                </div>
+                <div id="portal-tool-grid" class="portal-tool-grid" aria-label="常用游戏工具列表"></div>
+            </section>
+
+            <div class="portal-lower-grid">
+                <section id="portal-guides" class="portal-section portal-guides-section">
+                    <div class="portal-section-heading">
+                        <div><span class="portal-eyebrow">GUIDES & TUTORIALS</span><h2>教程指南</h2><p>根据现有教程内容分为四类，点击具体条目进入教程页。</p></div>
+                        <span class="portal-section-count">4 类指南</span>
+                    </div>
+                    <div id="portal-guide-grid" class="portal-guide-grid"></div>
+                </section>
+
+                <section id="portal-comm-link" class="portal-section portal-news-section">
+                    <div class="portal-section-heading">
+                        <div><span class="portal-eyebrow">OFFICIAL UPDATES</span><h2>最近的官方 Comm-Link 新闻</h2><p>来自 RSI 官方通讯链接，点击标题查看原文。</p></div>
+                    </div>
+                    <div id="portal-news-list" class="portal-news-list"><span class="portal-data-loading">正在读取官方新闻快照…</span></div>
+                    <div class="portal-news-footer">
+                        <small id="portal-news-stamp">新闻快照由 GitHub 定时更新</small>
+                        <a href="https://robertsspaceindustries.com/en/comm-link" target="_blank" rel="noopener noreferrer">查看全部 Comm-Link ↗</a>
+                    </div>
+                </section>
+            </div>
+
+            <div id="portal-footer" class="portal-footer-host"></div>
+        </div>
+    </main>
 
     <!-- ===== 3-COLUMN LAYOUT ===== -->
     <div id="app-layout">
@@ -115,16 +210,7 @@
         <!-- RIGHT SIDEBAR: Toolbox -->
         <div id="right-sidebar">
             <div class="sidebar-title">🧰 工具宝箱</div>
-            <div class="tool-item" data-tool="wbccu">
-                <div class="tool-icon">
-                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <div>
-                    <div class="tool-name">WBCCU 查询</div>
-                    <div class="tool-desc">Warbond折扣CCU方案</div>
-                </div>
-                <div class="tool-arrow">&#8250;</div>
-            </div>
+
             <div class="tool-item" data-tool="exchange">
                 <div class="tool-icon">
                     <svg viewBox="0 0 24 24"><path d="M5.121 17.804A8 8 0 1 1 18.88 6.197" stroke="currentColor" fill="none"/><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill="currentColor"/><circle cx="17" cy="5" r="2" fill="#4CAF50"/></svg>
@@ -257,11 +343,7 @@
             <div id="modal-body">
                 <!-- Tool list inside modal -->
                 <div class="modal-tool-list">
-                    <div class="modal-tool-item" data-tool="wbccu">
-                        <div class="mt-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-                        <div class="mt-info"><div class="mt-name">WBCCU 价格查询</div><div class="mt-desc">查询所有含有 Warbond 折扣的 CCU 升级方案，按价格排序</div></div>
-                        <div class="mt-arrow">&#8250;</div>
-                    </div>
+
                     <div class="modal-tool-item" data-tool="exchange">
                         <div class="mt-icon"><svg viewBox="0 0 24 24"><path d="M5.121 17.804A8 8 0 1 1 18.88 6.197" stroke="currentColor" fill="none"/><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" fill="currentColor"/><circle cx="17" cy="5" r="2" fill="#4CAF50"/></svg></div>
                         <div class="mt-info"><div class="mt-name">汇率查询</div><div class="mt-desc">查询中国银行外汇牌价（美元/欧元/日元/港币等）</div></div>
@@ -352,6 +434,6 @@
     <div id="floating-tip"></div>
 
     <!-- 页面模块入口；其他功能由启动模块按依赖关系导入。 -->
-    <script type="module" src="/脚本/页面/启动.js?v=starmap-1"></script>
+    <script type="module" src="/脚本/页面/启动.js?v=live-snapshot-2"></script>
 </body>
 </html>

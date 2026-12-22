@@ -456,6 +456,7 @@ function createSectionOverviewCards(slide) {
         fleetDirectoryQueue.forEach(mountFleetDirectory);
 
         appendSiteFooter(mainContent);
+        appendSiteFooter(document.getElementById('portal-footer'));
     }
 
     // =====================================================================

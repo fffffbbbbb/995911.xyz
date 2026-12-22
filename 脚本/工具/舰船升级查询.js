@@ -1,9 +1,11 @@
 import { shipIdToNameMap } from '../数据/舰船数据.js';
 import { fetchWithTimeout, finishToolLoading, readApiError, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
+import { readLocalSnapshot, writeLocalSnapshot } from '../公共/快照缓存.js';
 
 const requestTimes = [];
 const REQUEST_LIMIT = 10;
 const REQUEST_WINDOW_MS = 60000;
+const WBCCU_SNAPSHOT_CACHE_KEY = 'sc_wbccu_snapshot_v3';
 
 function checkRequestLimit() {
     const now = Date.now();
@@ -16,7 +18,11 @@ function checkRequestLimit() {
 }
 
 export function openWbccuTool(container) {
-    refreshWbccu(container);
+    return refreshWbccu(container, false);
+}
+
+export function openWbccuHomeSummary(container) {
+    return refreshWbccu(container, true);
 }
 
 function renderWbccu(container, output) {
@@ -24,37 +30,103 @@ function renderWbccu(container, output) {
     container.querySelector('pre').textContent = output.join('\n');
 }
 
-async function refreshWbccu(container) {
-    const limit = checkRequestLimit();
-    if (!limit.ok) {
-        setToolMessage(container, 'tool-error', '频率限制，请 ' + limit.waitSec + ' 秒后再试');
+function getWbccuRows(payload) {
+    const ships = payload?.[0]?.data?.to?.ships || payload?.data?.to?.ships || payload?.ships;
+    if (!Array.isArray(ships)) return null;
+    return ships.filter((ship) => new Set((ship.skus || []).map((sku) => sku.price)).size >= 2)
+        .map((ship) => {
+            const prices = [...new Set(ship.skus.map((sku) => Math.floor(sku.price / 100)))];
+            return { name: shipIdToNameMap[ship.id] || 'ID-' + ship.id, from: prices[0] || 0, to: prices[1] || 0 };
+        }).sort((a, b) => a.to - b.to);
+}
+
+function renderWbccuSnapshot(container, compact, cached, { updateFailed = false } = {}) {
+    const rows = Array.isArray(cached.data?.rows) ? cached.data.rows : [];
+    if (compact) {
+        renderWbccuHomeSummary(container, {
+            rows,
+            stale: cached.stale,
+            savedAt: cached.savedAt,
+            expired: !cached.fresh,
+            updateFailed,
+        });
         return;
     }
+    const output = ['======= WBCCU 价格查询结果 =======', ''];
+    if (cached.stale || !cached.fresh) output.push('注意：以下为最近一次成功获取的快照数据。', '');
+    if (!rows.length) output.push('当前没有 WBCCU 数据');
+    else rows.forEach((row) => output.push(row.name + '  >  $' + row.to + ' -> $' + row.from + '  省 $' + (row.to - row.from)));
+    output.push('', '共 ' + rows.length + ' 条 WBCCU 方案', '数据来源: RSI API 快照');
+    renderWbccu(container, output);
+}
 
-    const loading = setToolMessage(container, 'tool-loading', '查询中…');
+function renderWbccuHomeSummary(container, snapshot) {
+    const heading = document.createElement('div');
+    heading.className = 'home-data-summary';
+    const count = document.createElement('strong');
+    count.textContent = `${snapshot.rows.length} 组可用升级方案`;
+    const freshness = document.createElement('span');
+    freshness.textContent = snapshot.updateFailed ? '本机缓存 · 更新失败' : snapshot.expired ? '本机缓存 · 后台更新中' : snapshot.stale ? '边缘缓存数据' : `更新于 ${new Date(snapshot.savedAt).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}`;
+    heading.append(count, freshness);
+
+    const list = document.createElement('div');
+    list.className = 'home-wbccu-list';
+    snapshot.rows.slice(0, 3).forEach((row) => {
+        const item = document.createElement('div');
+        item.className = 'home-wbccu-row';
+        const name = document.createElement('b');
+        name.textContent = row.name;
+        const price = document.createElement('span');
+        price.textContent = `$${row.to} → $${row.from}`;
+        const saving = document.createElement('strong');
+        saving.textContent = `省 $${row.to - row.from}`;
+        item.append(name, price, saving);
+        list.appendChild(item);
+    });
+    if (!snapshot.rows.length) {
+        const empty = document.createElement('p');
+        empty.className = 'home-data-empty';
+        empty.textContent = '当前没有可显示的 WBCCU 方案';
+        list.appendChild(empty);
+    }
+
+    const note = document.createElement('small');
+    note.className = 'home-data-note';
+    note.textContent = '价格以 RSI 页面为准 · 优先显示本机缓存，联网后后台更新';
+    container.replaceChildren(heading, list, note);
+}
+
+async function refreshWbccu(container, compact = false) {
+    const cached = readLocalSnapshot(WBCCU_SNAPSHOT_CACHE_KEY, 'wbccu');
+    if (cached?.data) renderWbccuSnapshot(container, compact, cached);
+    if (cached?.fresh) return cached.expiresAt;
+
+    const limit = checkRequestLimit();
+    if (!limit.ok) {
+        if (cached?.data) return Date.now() + 60_000;
+        setToolMessage(container, 'tool-error', '频率限制，请 ' + limit.waitSec + ' 秒后再试');
+        return Date.now() + limit.waitSec * 1000;
+    }
+
+    const loading = cached?.data ? null : setToolMessage(container, 'tool-loading', '查询中…');
     try {
         const response = await fetchWithTimeout('/api/wbccu', { method: 'POST' }, 25000);
         if (!response.ok) throw new Error(await readApiError(response, 'RSI 服务器暂时不可用'));
         const payload = await response.json();
         if (payload?.error) throw new Error(payload.error);
-        const dataIsStale = response.headers.get('X-Data-Stale') === '1';
-        const ships = payload?.[0]?.data?.to?.ships || payload?.data?.to?.ships || payload?.ships;
-        if (!Array.isArray(ships)) throw new Error('RSI 查询失败');
-
-        const candidates = ships.filter((ship) => new Set(ship.skus.map((sku) => sku.price)).size >= 2);
-        const rows = candidates.map((ship) => {
-            const prices = [...new Set(ship.skus.map((sku) => Math.floor(sku.price / 100)))];
-            return { name: shipIdToNameMap[ship.id] || 'ID-' + ship.id, from: prices[0] || 0, to: prices[1] || 0 };
-        }).sort((a, b) => a.to - b.to);
-
-        const output = ['======= WBCCU 价格查询结果 =======', ''];
-        if (dataIsStale) output.push('注意：RSI 数据源暂时不可用，以下为边缘缓存的旧数据。', '');
-        if (!rows.length) output.push('当前没有 WBCCU 数据');
-        else rows.forEach((row) => output.push(row.name + '  >  $' + row.to + ' -> $' + row.from + '  省 $' + (row.to - row.from)));
-        output.push('', '共 ' + rows.length + ' 条 WBCCU 方案', '数据来源: RSI API');
-
-        await finishToolLoading(container, loading, () => renderWbccu(container, output));
+        const rows = getWbccuRows(payload);
+        if (!rows) throw new Error('RSI 查询失败');
+        const snapshot = writeLocalSnapshot(WBCCU_SNAPSHOT_CACHE_KEY, 'wbccu', { rows }, response);
+        const render = () => renderWbccuSnapshot(container, compact, snapshot);
+        if (loading) await finishToolLoading(container, loading, render);
+        else render();
+        return snapshot.expiresAt;
     } catch (error) {
+        if (cached?.data) {
+            renderWbccuSnapshot(container, compact, cached, { updateFailed: true });
+            return Date.now() + 60_000;
+        }
         setToolMessage(container, 'tool-error', '[错误] ' + error.message, loading);
+        return Date.now() + 60_000;
     }
 }

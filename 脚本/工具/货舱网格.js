@@ -187,7 +187,8 @@ export async function openCargoTool(body){
     <p class="cargo-muted">货架位置来自资料目录。船体使用参考模型配准，仍需游戏内核对。</p></div>`;
   const q=s=>body.querySelector(s),select=q('[data-select]'),search=q('[data-search]'),low=q('[data-low]'),high=q('[data-high]'),
     lowNumber=q('[data-low-number]'),highNumber=q('[data-high-number]'),track=q('[data-track]'),status=q('.cargo-scene-status');
-  let shown=true,showDirection=true,selected=ships.find(s=>s.id==='a2_hercules')?.id||ships[0].id,filterTimer,trackDrag=null,noMatches=false;
+  let requestedShip='';try{requestedShip=sessionStorage.getItem('995911-cargo-preselect-ship')||'';sessionStorage.removeItem('995911-cargo-preselect-ship');}catch{}
+  let shown=true,showDirection=true,selected=(ships.find(s=>s.id===requestedShip||[s.name,s.nameZh,s.id].some(v=>v&&requestedShip&&(v.toLowerCase()===requestedShip.toLowerCase()||v.toLowerCase().endsWith(requestedShip.toLowerCase()))))||ships.find(s=>s.id==='a2_hercules')||ships[0]).id,filterTimer,trackDrag=null,noMatches=false;
   function syncRange(skip){const a=+low.value,b=+high.value;
     if(skip!==lowNumber)lowNumber.value=a;if(skip!==highNumber)highNumber.value=b;
     const rail=q('.cargo-range-rail');rail.style.setProperty('--start',(maxScu?a/maxScu*100:0)+'%');rail.style.setProperty('--end',(maxScu?b/maxScu*100:100)+'%');

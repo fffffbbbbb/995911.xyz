@@ -38,13 +38,25 @@ jobs:
             exit 1
           fi
           previous_sha="$(node -e "try { console.log(require('./脚本/数据/静态同步状态.json').sourceSha || '') } catch { console.log('') }")"
+          hauling_schema="$(node - <<'NODE'
+          try {
+            const fs = require('fs');
+            const latest = JSON.parse(fs.readFileSync('脚本/数据/静态快照/v1/任务/latest.json', 'utf8'));
+            const page = JSON.parse(fs.readFileSync(`脚本/数据/静态快照/v1/任务/snapshots/${latest.snapshotId}/page-1.json`, 'utf8'));
+            const migrated = (page.data || []).some(task => (task.hauling_orders || []).some(order => Object.prototype.hasOwnProperty.call(order, 'max_container_size')));
+            console.log(migrated ? 'true' : 'false');
+          } catch {
+            console.log('false');
+          }
+          NODE
+          )"
           echo "sha=$source_sha" >> "$GITHUB_OUTPUT"
-          if [[ "$source_sha" == "$previous_sha" ]]; then
+          if [[ "$source_sha" == "$previous_sha" && "$hauling_schema" == "true" ]]; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
             echo "SCUnpacked is unchanged at ${source_sha:0:12}."
           else
             echo 'changed=true' >> "$GITHUB_OUTPUT"
-            echo "SCUnpacked updated to ${source_sha:0:12}."
+            echo "SCUnpacked data or local schema needs refresh at ${source_sha:0:12}."
           fi
 
       - name: Check out SCUnpacked source data

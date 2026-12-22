@@ -93,11 +93,6 @@
         #search-btn:hover { color: var(--accent-cyan); }
         #search-btn svg { width: 16px; height: 16px; }
 
-        #music-control { font-size: 20px; cursor: pointer; user-select: none; opacity: 0.7; transition: opacity 0.3s, text-shadow 0.3s; }
-        #music-control:hover { opacity: 1; text-shadow: 0 0 10px rgba(255,255,255,0.2); }
-        @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-        .rotating { animation: rotate 2s linear infinite; }
-
         /* Status update time */
         /* Status update time — removed, no longer displayed */
 

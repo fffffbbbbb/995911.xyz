@@ -1,8 +1,7 @@
 import { openCitizenTool } from './公民查询.js?v=loading-animation-6';
 import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-47';
 import { cancelBlueprintTool, openBlueprintTool } from './蓝图查询.js?v=blueprint-query-28';
-import { openExchangeRateTool } from './汇率查询.js?v=loading-animation-6';
-import { openWbccuTool } from './舰船升级查询.js?v=loading-animation-6';
+import { openExchangeRateTool } from './汇率查询.js?v=live-snapshot-2';
 import { openToolModal } from './弹窗.js?v=4b362bf-110';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js?v=avif-assets-1';
 import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
@@ -15,7 +14,6 @@ const toolTitles = {
     errors: '常见错误码查询',
     websites: '常用网站查询',
     'merchant-reports': '交易避雷表',
-    wbccu: 'WBCCU 查询',
     exchange: '汇率查询',
     invoice: '发票下载器',
     'merchant-calculator': '奸商计算器',
@@ -35,7 +33,7 @@ const invoiceContent = '<div style="text-align:center;padding:30px 16px;">'
     + '<div style="color:rgba(255,255,255,0.3);font-size:11px;margin-top:14px;">文件来自蓝奏云</div></div>';
 
 export function initToolMenu() {
-    document.querySelectorAll('#right-sidebar .tool-item, .modal-tool-list .modal-tool-item').forEach((item) => {
+    document.querySelectorAll('#right-sidebar .tool-item, .modal-tool-list .modal-tool-item, .portal-tool-card[data-tool]').forEach((item) => {
         item.addEventListener('click', () => {
             const tool = item.dataset.tool;
             cancelMissionTool();
@@ -86,8 +84,7 @@ export function initToolMenu() {
                 openMerchantCalculator(body);
                 return;
             }
-            if (tool === 'wbccu') openWbccuTool(body);
-            else if (tool === 'exchange') openExchangeRateTool(body);
+            if (tool === 'exchange') openExchangeRateTool(body);
             else if (tool === 'citizen') openCitizenTool(body);
             else setToolMessage(body, 'tool-error', '未找到此工具');
         });
