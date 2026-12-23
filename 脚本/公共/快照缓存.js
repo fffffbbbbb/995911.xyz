@@ -103,6 +103,8 @@ export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isAc
         timer = null;
         document.removeEventListener('visibilitychange', onWake);
         window.removeEventListener('focus', onWake);
+        window.removeEventListener('online', onWake);
+        window.removeEventListener('pageshow', onWake);
     };
 
     const schedule = (targetAt) => {
@@ -171,6 +173,8 @@ export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isAc
 
     document.addEventListener('visibilitychange', onWake);
     window.addEventListener('focus', onWake);
+    window.addEventListener('online', onWake);
+    window.addEventListener('pageshow', onWake);
     if (immediate) void run();
     else schedule(nextAt);
     return stop;

@@ -10,6 +10,7 @@ import {
   nextSnapshotRefreshAt,
   readLocalSnapshot,
   SNAPSHOT_CACHE_VERSION,
+  startSnapshotRefreshLoop,
   writeLocalSnapshot,
 } from '../脚本/公共/快照缓存.js';
 
@@ -17,6 +18,10 @@ const MINUTE = 60_000;
 const originalFetch = globalThis.fetch;
 const originalNow = Date.now;
 const originalLocalStorage = globalThis.localStorage;
+const originalDocument = globalThis.document;
+const originalWindow = globalThis.window;
+const originalSetTimeout = globalThis.setTimeout;
+const originalClearTimeout = globalThis.clearTimeout;
 
 function makeKv(initial = {}) {
   const values = new Map(Object.entries(initial));
@@ -282,10 +287,88 @@ try {
   assert.equal(local.contentUpdatedAt, now - MINUTE);
   assert.match(formatSnapshotTime(now), /^2026-12-23 \d{2}:\d{2}$/);
 
-  console.log('按需快照测试通过：首次按需获取、TTL 复用、内容不变不写 KV、年月日时间、并发合并、故障保留旧值和自动重试。');
+  const documentListeners = new Map();
+  const windowListeners = new Map();
+  const fakeDocument = {
+    visibilityState: 'visible',
+    addEventListener(name, listener) {
+      const listeners = documentListeners.get(name) || new Set();
+      listeners.add(listener);
+      documentListeners.set(name, listeners);
+    },
+    removeEventListener(name, listener) { documentListeners.get(name)?.delete(listener); },
+  };
+  const fakeWindow = {
+    addEventListener(name, listener) {
+      const listeners = windowListeners.get(name) || new Set();
+      listeners.add(listener);
+      windowListeners.set(name, listeners);
+    },
+    removeEventListener(name, listener) { windowListeners.get(name)?.delete(listener); },
+  };
+  const timers = new Map();
+  let timerId = 0;
+  globalThis.document = fakeDocument;
+  globalThis.window = fakeWindow;
+  globalThis.setTimeout = (callback, delay) => {
+    const id = ++timerId;
+    timers.set(id, { callback, at: now + delay });
+    return id;
+  };
+  globalThis.clearTimeout = (id) => timers.delete(id);
+  const loopCalls = [];
+  const stopLoop = startSnapshotRefreshLoop('status', async (options) => {
+    loopCalls.push(options);
+    return now + snapshotMaxAgeMs('status');
+  });
+  const flushLoop = () => new Promise((resolve) => setImmediate(resolve));
+  await flushLoop();
+  assert.deepEqual(loopCalls[0], { initial: true, forceRefresh: false });
+  assert.equal(timers.size, 1, 'an active page schedules a refresh at snapshot expiry');
+
+  let [scheduledId, scheduledTimer] = [...timers.entries()][0];
+  now = scheduledTimer.at;
+  timers.delete(scheduledId);
+  scheduledTimer.callback();
+  await flushLoop();
+  assert.deepEqual(loopCalls[1], { initial: false, forceRefresh: true },
+    'a long-open page checks for new data when the cache expires');
+
+  [scheduledId, scheduledTimer] = [...timers.entries()][0];
+  now = scheduledTimer.at;
+  fakeDocument.visibilityState = 'hidden';
+  timers.delete(scheduledId);
+  scheduledTimer.callback();
+  await flushLoop();
+  assert.equal(loopCalls.length, 2, 'a suspended background tab avoids unnecessary refresh calls');
+  fakeDocument.visibilityState = 'visible';
+  for (const listener of windowListeners.get('pageshow') || []) listener();
+  await flushLoop();
+  assert.equal(loopCalls.length, 3, 'returning from browser sleep immediately catches up');
+  assert.ok(windowListeners.has('online'), 'network recovery wakes the refresh loop');
+  [scheduledId, scheduledTimer] = [...timers.entries()][0];
+  now = scheduledTimer.at;
+  fakeDocument.visibilityState = 'hidden';
+  timers.delete(scheduledId);
+  scheduledTimer.callback();
+  fakeDocument.visibilityState = 'visible';
+  for (const listener of windowListeners.get('online') || []) listener();
+  await flushLoop();
+  assert.equal(loopCalls.length, 4, 'restored network immediately retries an overdue refresh');
+  stopLoop();
+  assert.equal(timers.size, 0, 'stopping a refresh loop clears its timer');
+  assert.equal((windowListeners.get('pageshow') || new Set()).size, 0);
+
+  console.log('按需快照测试通过：按需刷新、长时间停留、休眠与网络恢复补查、内容不变不写 KV、时间格式、并发合并和故障重试。');
 } finally {
   globalThis.fetch = originalFetch;
   Date.now = originalNow;
+  globalThis.setTimeout = originalSetTimeout;
+  globalThis.clearTimeout = originalClearTimeout;
+  if (originalDocument === undefined) delete globalThis.document;
+  else globalThis.document = originalDocument;
+  if (originalWindow === undefined) delete globalThis.window;
+  else globalThis.window = originalWindow;
   if (originalLocalStorage === undefined) delete globalThis.localStorage;
   else globalThis.localStorage = originalLocalStorage;
 }

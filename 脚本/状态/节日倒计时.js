@@ -1,7 +1,7 @@
 // 活动节日倒计时
 // FESTIVAL COUNTDOWN
     // =====================================================================
-import { formatSnapshotTime, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=11';
+import { formatSnapshotTime, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=12';
 
 const FESTIVAL_CACHE_KEY = 'sc_festival_snapshot_v2';
 
