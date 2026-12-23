@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { loadMerchantRates } from './functions/api/_商家汇率.js';
-import { nextSnapshotRefreshAt } from './脚本/公共/快照缓存.js';
+import { snapshotMaxAgeMs } from './脚本/公共/快照缓存.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const previewCodeFingerprint = ['本地预览服务器.mjs']
@@ -141,6 +141,7 @@ function serveLocalSnapshot(kind, loader, res) {
     sendProxyResult(res, cached, {
       'Cache-Control': 'no-store',
       'X-Snapshot-Updated-At': String(cached.updatedAt),
+      'X-Snapshot-Checked-At': String(cached.checkedAt),
       'X-Snapshot-Refresh-At': String(cached.refreshAt),
       'X-Snapshot-Source': 'local-memory',
       'X-Data-Stale': '0',
@@ -152,8 +153,12 @@ function serveLocalSnapshot(kind, loader, res) {
   if (!pending) {
     pending = Promise.resolve().then(loader).then((result) => {
       if (result.status >= 200 && result.status < 300) {
-        const updatedAt = Date.now();
-        const snapshot = { ...result, updatedAt, refreshAt: nextSnapshotRefreshAt(kind, updatedAt) };
+        const checkedAt = Date.now();
+        const previousBody = cached?.body ? Buffer.from(cached.body) : null;
+        const nextBody = Buffer.from(result.body);
+        const contentChanged = !previousBody || !previousBody.equals(nextBody);
+        const updatedAt = contentChanged ? checkedAt : cached.updatedAt;
+        const snapshot = { ...result, updatedAt, checkedAt, refreshAt: checkedAt + snapshotMaxAgeMs(kind) };
         liveApiSnapshots.set(kind, snapshot);
         return snapshot;
       }
@@ -165,6 +170,7 @@ function serveLocalSnapshot(kind, loader, res) {
   pending.then((snapshot) => sendProxyResult(res, snapshot, {
     'Cache-Control': 'no-store',
     'X-Snapshot-Updated-At': String(snapshot.updatedAt),
+    'X-Snapshot-Checked-At': String(snapshot.checkedAt),
     'X-Snapshot-Refresh-At': String(snapshot.refreshAt),
     'X-Snapshot-Source': 'local-memory',
     'X-Data-Stale': '0',
@@ -175,6 +181,7 @@ function serveLocalSnapshot(kind, loader, res) {
       sendProxyResult(res, fallback, {
         'Cache-Control': 'no-store',
         'X-Snapshot-Updated-At': String(fallback.updatedAt),
+        'X-Snapshot-Checked-At': String(fallback.checkedAt),
         'X-Snapshot-Refresh-At': String(retryAt),
         'X-Snapshot-Source': 'local-memory-stale',
         'X-Data-Stale': '1',

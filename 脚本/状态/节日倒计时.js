@@ -1,11 +1,11 @@
 // 活动节日倒计时
 // FESTIVAL COUNTDOWN
     // =====================================================================
-import { isSnapshotRefreshDueNow, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=10';
+import { formatSnapshotTime, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=11';
 
 const FESTIVAL_CACHE_KEY = 'sc_festival_snapshot_v2';
 
-function renderFestivalCountdown(el, data, dataIsStale) {
+function renderFestivalCountdown(el, data, dataIsStale, checkedAt = 0, contentUpdatedAt = 0) {
     if (!data?.data?.length) {
         el.innerHTML = '🎉 暂无数据';
         return;
@@ -44,6 +44,9 @@ function renderFestivalCountdown(el, data, dataIsStale) {
         const days = item.d <= 0 ? '今日' : item.d + '天';
         tip += item.n + (item.p ? '*' : '') + ': ' + days + '\n';
     }
+    const freshness = checkedAt ? '最近检查于 ' + formatSnapshotTime(checkedAt) : '';
+    const changed = contentUpdatedAt ? '数据变更于 ' + formatSnapshotTime(contentUpdatedAt) : '';
+    if (freshness || changed) tip = [freshness, changed, tip].filter(Boolean).join('\n');
     if (dataIsStale) tip = '数据源暂不可用，以下为缓存数据。\n' + tip;
     el.setAttribute('data-tip', tip.trim());
 }
@@ -52,13 +55,12 @@ async function updateFestivalCountdown({ initial = false, forceRefresh = false }
     const el = document.getElementById('festival-btn');
     if (!el) return;
     const cached = readLocalSnapshot(FESTIVAL_CACHE_KEY, 'festivals');
-    const refreshDue = forceRefresh || isSnapshotRefreshDueNow('festivals');
     let data = cached?.data || null;
-    let nextAt = nextSnapshotRefreshAt('festivals');
+    let nextAt = cached?.expiresAt || nextSnapshotRefreshAt('festivals');
     let dataIsStale = Boolean(cached && (cached.stale || !cached.fresh));
-    if (data) renderFestivalCountdown(el, data, dataIsStale);
+    if (data) renderFestivalCountdown(el, data, dataIsStale, cached.checkedAt, cached.contentUpdatedAt);
 
-    const shouldFetch = (!cached?.fresh || refreshDue) && (!initial || !data || refreshDue);
+    const shouldFetch = !cached?.fresh || forceRefresh;
     if (!shouldFetch) return nextAt;
     try {
         const response = await fetch('/api/festivals');
@@ -66,15 +68,15 @@ async function updateFestivalCountdown({ initial = false, forceRefresh = false }
         data = await response.json();
         const snapshot = writeLocalSnapshot(FESTIVAL_CACHE_KEY, 'festivals', data, response);
         dataIsStale = snapshot.stale;
-        renderFestivalCountdown(el, data, dataIsStale);
-        return snapshot.stale ? { retry: true } : nextSnapshotRefreshAt('festivals');
+        renderFestivalCountdown(el, data, dataIsStale, snapshot.checkedAt, snapshot.contentUpdatedAt);
+        return snapshot.stale ? { retry: true } : snapshot.expiresAt;
     } catch (error) {
         console.error(error);
         if (!data) {
             el.innerHTML = '🎉 暂无数据';
             return { retry: true };
         }
-        renderFestivalCountdown(el, data, true);
+        renderFestivalCountdown(el, data, true, cached?.checkedAt, cached?.contentUpdatedAt);
         el.setAttribute('data-tip', '节日服务暂时不可用，正在显示本机保存的数据。');
         return { retry: true };
     }

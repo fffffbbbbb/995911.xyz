@@ -1,6 +1,6 @@
 import { shipIdToNameMap } from '../数据/舰船数据.js';
 import { fetchWithTimeout, finishToolLoading, readApiError, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
-import { isSnapshotRefreshDueNow, nextSnapshotCheckAt, nextSnapshotRefreshAt, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=10';
+import { formatSnapshotTime, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=11';
 
 const requestTimes = [];
 const REQUEST_LIMIT = 10;
@@ -62,7 +62,8 @@ function renderWbccuSnapshot(container, compact, cached, { updateFailed = false 
         renderWbccuHomeSummary(container, {
             rows,
             stale: cached.stale,
-            savedAt: cached.savedAt,
+            checkedAt: cached.checkedAt,
+            contentUpdatedAt: cached.contentUpdatedAt,
             expired: !cached.fresh,
             updateFailed,
         });
@@ -72,7 +73,10 @@ function renderWbccuSnapshot(container, compact, cached, { updateFailed = false 
     if (cached.stale || !cached.fresh) output.push('注意：以下为最近一次成功获取的快照数据。', '');
     if (!rows.length) output.push('当前没有 WBCCU 数据');
     else rows.forEach((row) => output.push(row.name + '  >  $' + row.to + ' -> $' + row.from + '  省 $' + (row.to - row.from)));
-    output.push('', '共 ' + rows.length + ' 条 WBCCU 方案', '数据来源: RSI API 快照');
+    output.push('', '共 ' + rows.length + ' 条 WBCCU 方案',
+        '最近检查于 ' + formatSnapshotTime(cached.checkedAt),
+        '数据变更于 ' + formatSnapshotTime(cached.contentUpdatedAt),
+        '数据来源：RSI API 快照');
     renderWbccu(container, output);
 }
 
@@ -82,6 +86,7 @@ function renderWbccuHomeSummary(container, snapshot) {
         const empty = document.createElement('div');
         empty.className = 'home-wbccu-empty';
         empty.textContent = '暂无 WBCCU';
+        empty.title = `最近检查于 ${formatSnapshotTime(snapshot.checkedAt)}；数据变更于 ${formatSnapshotTime(snapshot.contentUpdatedAt)}`;
         container.replaceChildren(empty);
         container.dispatchEvent(new CustomEvent('wbccu:summary-rendered', { bubbles: true, detail: { rowCount: 0 } }));
         return;
@@ -92,7 +97,8 @@ function renderWbccuHomeSummary(container, snapshot) {
     const count = document.createElement('strong');
     count.textContent = `${rows.length} 组可用升级方案`;
     const freshness = document.createElement('span');
-    freshness.textContent = `更新于 ${new Date(snapshot.savedAt).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}`;
+    freshness.textContent = `检查于 ${formatSnapshotTime(snapshot.checkedAt)}`;
+    freshness.title = `数据内容最后变更于 ${formatSnapshotTime(snapshot.contentUpdatedAt)}`;
     heading.append(count, freshness);
 
     const viewport = document.createElement('div');
@@ -128,10 +134,8 @@ function renderWbccuHomeSummary(container, snapshot) {
 
 async function refreshWbccu(container, compact = false, { initial = false, forceRefresh = false } = {}) {
     const cached = readLocalSnapshot(WBCCU_SNAPSHOT_CACHE_KEY, 'wbccu');
-    const refreshDue = forceRefresh || isSnapshotRefreshDueNow('wbccu');
     if (cached?.data) renderWbccuSnapshot(container, compact, cached);
-    if (initial && cached?.data && !refreshDue) return nextSnapshotCheckAt('wbccu', cached.expiresAt);
-    if (cached?.fresh && !refreshDue) return nextSnapshotRefreshAt('wbccu');
+    if (cached?.fresh && !forceRefresh) return cached.expiresAt;
 
     const limit = checkRequestLimit();
     if (!limit.ok) {
@@ -152,7 +156,7 @@ async function refreshWbccu(container, compact = false, { initial = false, force
         const render = () => renderWbccuSnapshot(container, compact, snapshot);
         if (loading) await finishToolLoading(container, loading, render);
         else render();
-        return snapshot.stale ? { retry: true } : nextSnapshotRefreshAt('wbccu');
+        return snapshot.stale ? { retry: true } : snapshot.expiresAt;
     } catch (error) {
         if (cached?.data) {
             renderWbccuSnapshot(container, compact, cached, { updateFailed: true });

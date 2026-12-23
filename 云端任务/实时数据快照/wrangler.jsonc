@@ -25,16 +25,27 @@
       "zone_name": "995911.xyz"
     }
   ],
-  "triggers": {
-    "crons": [
-      "* * * * *"
-    ]
-  },
   "kv_namespaces": [
     {
       "binding": "LIVE_DATA",
       "id": "5d611e3f187b480dbef3adf08c84618c",
       "preview_id": "5d611e3f187b480dbef3adf08c84618c"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "SNAPSHOT_COORDINATOR",
+        "class_name": "SnapshotCoordinator"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "SnapshotCoordinator"
+      ]
     }
   ]
 }

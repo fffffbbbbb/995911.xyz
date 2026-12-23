@@ -1,108 +1,93 @@
-const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
-const HALF_HOUR_MS = 30 * 60 * 1000;
-const MINUTE_MS = 60 * 1000;
-const TEN_MINUTES_MS = 10 * MINUTE_MS;
-const CLIENT_RETRY_DELAYS_MS = [1, 3, 10, 30, 60].map((minutes) => minutes * MINUTE_MS);
 
-export const SNAPSHOT_CACHE_VERSION = 8;
+const CLIENT_RETRY_DELAYS_MS = [1, 3, 10, 30, 60].map((minutes) => minutes * 60 * 1000);
 
-function beijingParts(timestamp) {
-    const shifted = new Date(timestamp + BEIJING_OFFSET_MS);
-    return {
-        year: shifted.getUTCFullYear(),
-        month: shifted.getUTCMonth(),
-        day: shifted.getUTCDate(),
-        hour: shifted.getUTCHours(),
-        minute: shifted.getUTCMinutes(),
-    };
-}
+export const SNAPSHOT_CACHE_VERSION = 9;
 
-function beijingTimestamp(year, month, day, hour, minute) {
-    return Date.UTC(year, month, day, hour, minute) - BEIJING_OFFSET_MS;
-}
+const SNAPSHOT_MAX_AGE_MS = {
+    wbccu: 4 * 60 * 60 * 1000,
+    status: 10 * 60 * 1000,
+    funding: 4 * 60 * 60 * 1000,
+    rates: 4 * 60 * 60 * 1000,
+    festivals: 12 * 60 * 60 * 1000,
+};
 
-function beijingDayStart(timestamp, dayOffset = 0) {
-    const { year, month, day } = beijingParts(timestamp);
-    const shifted = new Date(Date.UTC(year, month, day + dayOffset));
-    return beijingTimestamp(shifted.getUTCFullYear(), shifted.getUTCMonth(), shifted.getUTCDate(), 0, 0);
-}
-
-export function snapshotScheduleForDay(kind, dayStart) {
-    const bases = [];
-    if (kind === 'status') {
-        for (let slot = 0; slot < 144; slot += 1) bases.push(dayStart + slot * TEN_MINUTES_MS);
-    } else if (kind === 'wbccu') {
-        for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
-        for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + HALF_HOUR_MS);
-        bases.push(dayStart + 5 * MINUTE_MS, dayStart + 10 * MINUTE_MS);
-    } else if (kind === 'funding') {
-        for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
-    } else if (kind === 'rates') {
-        for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
-    } else if (kind === 'festivals') {
-        bases.push(dayStart, dayStart + 12 * 60 * MINUTE_MS);
-    } else {
-        throw new Error(`未知快照类型：${kind}`);
-    }
-    return bases.sort((left, right) => left - right);
-}
-
-function getNearbyScheduleTimes(kind, timestamp) {
-    return [-1, 0, 1, 2].flatMap((offset) =>
-        snapshotScheduleForDay(kind, beijingDayStart(timestamp, offset)));
+export function snapshotMaxAgeMs(kind) {
+    const maxAge = SNAPSHOT_MAX_AGE_MS[kind];
+    if (!Number.isFinite(maxAge)) throw new Error('未知快照类型：' + kind);
+    return maxAge;
 }
 
 export function nextSnapshotRefreshAt(kind, now = Date.now()) {
-    const next = getNearbyScheduleTimes(kind, now)
-        .filter((plannedAt) => plannedAt > now)
-        .sort((left, right) => left - right)[0];
-    if (!Number.isFinite(next)) throw new Error(`无法计算 ${kind} 下次刷新时间`);
-    return next;
+    return now + snapshotMaxAgeMs(kind);
 }
 
-export function nextSnapshotCheckAt(kind, _preferredAt, now = Date.now()) {
-    // 客户端只在计划刷新时段检查边缘快照，不因本地缓存的旧过期时间提前请求。
-    return nextSnapshotRefreshAt(kind, now);
-}
-
-export function isSnapshotRefreshDueNow(kind, now = Date.now()) {
-    const currentMinute = Math.floor(now / MINUTE_MS) * MINUTE_MS;
-    return getNearbyScheduleTimes(kind, currentMinute).includes(currentMinute);
+export function formatSnapshotTime(timestamp) {
+    const value = Number(timestamp);
+    if (!Number.isFinite(value) || value <= 0) return '未知';
+    const parts = new Intl.DateTimeFormat('zh-CN', {
+        timeZone: 'Asia/Shanghai',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23',
+    }).formatToParts(new Date(value));
+    const fields = Object.fromEntries(parts.map((part) => [part.type, part.value]));
+    return fields.year + '-' + fields.month + '-' + fields.day + ' ' + fields.hour + ':' + fields.minute;
 }
 
 export function readLocalSnapshot(key, kind) {
     try {
         const entry = JSON.parse(localStorage.getItem(key) || 'null');
-        if (!entry || !Number.isFinite(entry.savedAt) || !('data' in entry)) return null;
-        const scheduleChanged = entry.scheduleVersion !== SNAPSHOT_CACHE_VERSION;
-        const expiresAt = !scheduleChanged && Number.isFinite(entry.expiresAt)
-            ? entry.expiresAt
-            : nextSnapshotRefreshAt(kind, entry.savedAt);
-        return { ...entry, expiresAt, fresh: !scheduleChanged && Date.now() < expiresAt };
+        if (!entry || !('data' in entry)) return null;
+
+        const version = entry.cacheVersion ?? entry.scheduleVersion;
+        const checkedAt = Number(entry.checkedAt) || Number(entry.savedAt) || 0;
+        const contentUpdatedAt = Number(entry.contentUpdatedAt) || Number(entry.updatedAt) || Number(entry.savedAt) || 0;
+        const versionValid = version === SNAPSHOT_CACHE_VERSION;
+        const expiresAt = versionValid && Number.isFinite(Number(entry.expiresAt))
+            ? Number(entry.expiresAt)
+            : 0;
+        const fresh = versionValid && expiresAt > Date.now() && entry.stale !== true;
+
+        return {
+            ...entry,
+            cacheVersion: SNAPSHOT_CACHE_VERSION,
+            checkedAt,
+            contentUpdatedAt,
+            savedAt: checkedAt,
+            expiresAt,
+            fresh,
+            stale: entry.stale === true || !fresh,
+        };
     } catch {
         return null;
     }
 }
 
 export function writeLocalSnapshot(key, kind, data, response = null) {
+    const now = Date.now();
     const headerUpdatedAt = Number(response?.headers?.get('X-Snapshot-Updated-At'));
+    const headerCheckedAt = Number(response?.headers?.get('X-Snapshot-Checked-At'));
     const headerRefreshAt = Number(response?.headers?.get('X-Snapshot-Refresh-At'));
+    const stale = response?.headers?.get('X-Data-Stale') === '1';
     const entry = {
         data,
-        scheduleVersion: SNAPSHOT_CACHE_VERSION,
-        savedAt: Number.isFinite(headerUpdatedAt) && headerUpdatedAt > 0 ? headerUpdatedAt : Date.now(),
-        expiresAt: Number.isFinite(headerRefreshAt) && headerRefreshAt > Date.now()
+        cacheVersion: SNAPSHOT_CACHE_VERSION,
+        contentUpdatedAt: Number.isFinite(headerUpdatedAt) && headerUpdatedAt > 0 ? headerUpdatedAt : now,
+        checkedAt: Number.isFinite(headerCheckedAt) && headerCheckedAt > 0 ? headerCheckedAt : now,
+        expiresAt: Number.isFinite(headerRefreshAt) && headerRefreshAt > now
             ? headerRefreshAt
-            : nextSnapshotRefreshAt(kind),
-        stale: response?.headers?.get('X-Data-Stale') === '1',
+            : now + snapshotMaxAgeMs(kind),
+        stale,
     };
+    entry.savedAt = entry.checkedAt;
     try { localStorage.setItem(key, JSON.stringify(entry)); } catch {}
-    return { ...entry, fresh: true };
+    return { ...entry, fresh: !stale && entry.expiresAt > now };
 }
 
 export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isActive = () => true } = {}) {
-    const loopStartedAt = Date.now();
-    const initialScheduledAt = nextSnapshotRefreshAt(kind, loopStartedAt);
     let timer = null;
     let running = false;
     let stopped = false;
@@ -144,25 +129,23 @@ export function startSnapshotRefreshLoop(kind, refresh, { immediate = true, isAc
         if (!retryPending) retryAttempt = 0;
         try {
             const initial = initialRun;
-            const forceRefresh = !initial
-                || isSnapshotRefreshDueNow(kind)
-                || (initial && Date.now() >= initialScheduledAt);
+            const forceRefresh = !initial;
             const result = await refresh({ initial, forceRefresh });
             if (result?.retry === true) {
-                const retryDelay = CLIENT_RETRY_DELAYS_MS[Math.min(retryAttempt, CLIENT_RETRY_DELAYS_MS.length - 1)];
-                targetAt = Math.min(Date.now() + retryDelay, nextSnapshotRefreshAt(kind));
+                const delay = CLIENT_RETRY_DELAYS_MS[Math.min(retryAttempt, CLIENT_RETRY_DELAYS_MS.length - 1)];
+                targetAt = Date.now() + delay;
                 retryAttempt = Math.min(retryAttempt + 1, CLIENT_RETRY_DELAYS_MS.length - 1);
                 retryPending = true;
             } else {
-                targetAt = result;
+                targetAt = Number.isFinite(result) ? result : nextSnapshotRefreshAt(kind);
                 retryAttempt = 0;
                 retryPending = false;
             }
             initialRun = false;
         } catch (error) {
-            console.error(`${kind} snapshot refresh failed`, error);
-            const retryDelay = CLIENT_RETRY_DELAYS_MS[Math.min(retryAttempt, CLIENT_RETRY_DELAYS_MS.length - 1)];
-            targetAt = Math.min(Date.now() + retryDelay, nextSnapshotRefreshAt(kind));
+            console.error(kind + ' snapshot refresh failed', error);
+            const delay = CLIENT_RETRY_DELAYS_MS[Math.min(retryAttempt, CLIENT_RETRY_DELAYS_MS.length - 1)];
+            targetAt = Date.now() + delay;
             retryAttempt = Math.min(retryAttempt + 1, CLIENT_RETRY_DELAYS_MS.length - 1);
             retryPending = true;
             initialRun = false;

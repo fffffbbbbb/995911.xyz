@@ -1,36 +1,37 @@
-const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 const KV_PREFIX = 'snapshot:v1:';
-const RETRY_PREFIX = 'snapshot:v1:retry:';
-const OVERDUE_RETRY_MS = 30 * 1000;
-const MINUTE_MS = 60 * 1000;
-const RETRY_DELAYS_MS = [1, 2, 5, 15, 30, 60].map((minutes) => minutes * MINUTE_MS);
-const JOB_PRIORITY = ['wbccu', 'rates', 'status', 'festivals', 'funding'];
-const JOB_PRIORITY_INDEX = new Map(JOB_PRIORITY.map((kind, index) => [kind, index]));
+const DO_STORAGE_PREFIX = 'snapshot:';
+const RETRY_DELAYS_MS = [1, 2, 5, 15, 30, 60].map((minutes) => minutes * 60 * 1000);
+const STALE_EDGE_TTL_SECONDS = 30;
 
 const JOBS = {
   wbccu: {
     endpoint: '/api/wbccu',
     ttlSeconds: 8 * 24 * 60 * 60,
+    maxAgeMs: 4 * 60 * 60 * 1000,
     contentType: 'application/json; charset=utf-8',
   },
   status: {
     endpoint: '/api/server-status',
     ttlSeconds: 2 * 24 * 60 * 60,
+    maxAgeMs: 10 * 60 * 1000,
     contentType: 'application/json; charset=utf-8',
   },
   funding: {
     endpoint: '/api/crowdfund-stats',
     ttlSeconds: 8 * 24 * 60 * 60,
+    maxAgeMs: 4 * 60 * 60 * 1000,
     contentType: 'application/json; charset=utf-8',
   },
   rates: {
     endpoint: '/api/boc-rates',
     ttlSeconds: 8 * 24 * 60 * 60,
+    maxAgeMs: 4 * 60 * 60 * 1000,
     contentType: 'text/html; charset=utf-8',
   },
   festivals: {
     endpoint: '/api/festivals',
     ttlSeconds: 14 * 24 * 60 * 60,
+    maxAgeMs: 12 * 60 * 60 * 1000,
     contentType: 'application/json; charset=utf-8',
   },
 };
@@ -43,60 +44,9 @@ const WBCCU_QUERY = `query filterShips($fromId: Int, $toId: Int, $fromFilters: [
   }
 }`;
 
-function getBeijingParts(timestamp) {
-  const date = new Date(timestamp + BEIJING_OFFSET_MS);
-  return {
-    year: date.getUTCFullYear(), month: date.getUTCMonth(), day: date.getUTCDate(),
-    hour: date.getUTCHours(), minute: date.getUTCMinutes(),
-  };
-}
-
-function fromBeijing(year, month, day, hour, minute) {
-  return Date.UTC(year, month, day, hour, minute) - BEIJING_OFFSET_MS;
-}
-
-function beijingDayStart(timestamp, dayOffset = 0) {
-  const { year, month, day } = getBeijingParts(timestamp);
-  const shifted = new Date(Date.UTC(year, month, day + dayOffset));
-  return fromBeijing(shifted.getUTCFullYear(), shifted.getUTCMonth(), shifted.getUTCDate(), 0, 0);
-}
-
-export function snapshotScheduleForDay(kind, dayStart) {
-  const bases = [];
-  if (kind === 'status') {
-    for (let slot = 0; slot < 144; slot += 1) bases.push(dayStart + slot * 10 * MINUTE_MS);
-  } else if (kind === 'wbccu') {
-    for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
-    for (let hour = 0; hour < 4; hour += 1) bases.push(dayStart + hour * 60 * MINUTE_MS + 30 * MINUTE_MS);
-    bases.push(dayStart + 5 * MINUTE_MS, dayStart + 10 * MINUTE_MS);
-  } else if (kind === 'funding') {
-    for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
-  } else if (kind === 'rates') {
-    for (let hour = 0; hour < 24; hour += 4) bases.push(dayStart + hour * 60 * MINUTE_MS);
-  } else if (kind === 'festivals') {
-    bases.push(dayStart, dayStart + 12 * 60 * MINUTE_MS);
-  } else {
-    throw new Error(`未知快照类型：${kind}`);
-  }
-  return bases.sort((left, right) => left - right);
-}
-
-function getNearbyScheduleTimes(kind, timestamp) {
-  return [-1, 0, 1, 2].flatMap((offset) =>
-    snapshotScheduleForDay(kind, beijingDayStart(timestamp, offset)));
-}
-
-export function nextRefreshAt(kind, timestamp) {
-  const next = getNearbyScheduleTimes(kind, timestamp)
-    .filter((plannedAt) => plannedAt > timestamp)
-    .sort((left, right) => left - right)[0];
-  if (!Number.isFinite(next)) throw new Error(`无法计算 ${kind} 下次刷新时间`);
-  return next;
-}
-
-export function dueJobs(timestamp) {
-  const minute = Math.floor(timestamp / MINUTE_MS) * MINUTE_MS;
-  return Object.keys(JOBS).filter((kind) => getNearbyScheduleTimes(kind, timestamp).includes(minute));
+export function snapshotMaxAgeMs(kind) {
+  if (!Object.hasOwn(JOBS, kind)) throw new Error(`未知快照：${kind}`);
+  return JOBS[kind].maxAgeMs;
 }
 
 function validJson(text, predicate) {
@@ -245,167 +195,212 @@ function snapshotChanged(kind, previousBody, nextBody) {
     || comparableSnapshot(kind, previousBody) !== comparableSnapshot(kind, nextBody);
 }
 
-async function refreshOne(kind, env, previousBody, previousUpdatedAt) {
-  const loaded = await loadSnapshot(kind);
-  if (!snapshotChanged(kind, previousBody, loaded.body)) {
-    return { changed: false, updatedAt: previousUpdatedAt };
-  }
-  const updatedAt = Date.now();
-  const metadata = {
-    contentType: loaded.contentType,
-    updatedAt,
-    nextRefreshAt: nextRefreshAt(kind, updatedAt),
-  };
-  await putWithRetry(env, KV_PREFIX + kind, loaded.body, {
-    expirationTtl: JOBS[kind].ttlSeconds,
-    metadata,
-  });
-  return { changed: true, updatedAt };
+function validStoredRecord(value) {
+  return Boolean(value && typeof value.body === 'string'
+    && Number.isFinite(value.updatedAt) && Number.isFinite(value.checkedAt)
+    && Number.isFinite(value.nextRefreshAt));
 }
 
-function parseRetryRecord(value) {
-  try {
-    const record = JSON.parse(value || 'null');
-    if (!record || !Number.isFinite(record.failedAt) || !Number.isFinite(record.nextRetryAt)
-      || !Number.isInteger(record.failures) || record.failures < 1) return null;
-    return {
-      ...record,
-      pendingKinds: Array.isArray(record.pendingKinds)
-        ? [...new Set(record.pendingKinds.filter((kind) => Object.hasOwn(JOBS, kind)))]
-        : [],
-    };
-  } catch {
-    return null;
-  }
+function hasSnapshot(record) {
+  return Boolean(record && typeof record.body === 'string' && record.body.length > 0);
 }
 
-function retryDelay(failures) {
-  return RETRY_DELAYS_MS[Math.min(Math.max(0, failures - 1), RETRY_DELAYS_MS.length - 1)];
-}
-
-async function recordRefreshFailure(kind, env, previousRetry, previousUpdatedAt, scheduledTime, pendingKinds = []) {
-  const failedAt = Date.now();
-  const hasPreviousFailure = previousRetry
-    && (!Number.isFinite(previousUpdatedAt) || previousRetry.failedAt > previousUpdatedAt);
-  const failures = hasPreviousFailure
-    ? previousRetry.failures + 1
-    : 1;
-  const retryBase = Math.max(failedAt, scheduledTime);
-  const record = {
-    failures,
-    failedAt,
-    nextRetryAt: retryBase + retryDelay(failures),
-    pendingKinds: [...new Set(pendingKinds)].filter((pendingKind) => pendingKind in JOBS),
-  };
-  await putWithRetry(env, RETRY_PREFIX + kind, JSON.stringify(record), { expirationTtl: 8 * 24 * 60 * 60 });
-  return record;
-}
-
-async function persistPendingKinds(kind, env, retry, pendingKinds) {
-  const nextPendingKinds = [...new Set(pendingKinds)].filter((pendingKind) => pendingKind in JOBS);
-  if (JSON.stringify(retry.pendingKinds || []) === JSON.stringify(nextPendingKinds)) return;
-  await putWithRetry(env, RETRY_PREFIX + kind, JSON.stringify({ ...retry, pendingKinds: nextPendingKinds }), {
-    expirationTtl: 8 * 24 * 60 * 60,
-  });
-}
-
-async function clearRetryRecords(env, kinds) {
-  for (const kind of kinds) {
-    try { await env.LIVE_DATA.delete(RETRY_PREFIX + kind); }
-    catch (error) { console.warn(`snapshot retry state cleanup failed: ${kind}`, error); }
-  }
-}
-
-export async function scheduled(controller, env) {
-  const timestamp = Number(controller.scheduledTime) || Date.now();
-  const plannedNow = new Set(dueJobs(timestamp));
-  const states = await Promise.all(Object.keys(JOBS).map(async (kind) => {
-    const [snapshot, retryValue] = await Promise.all([
-      env.LIVE_DATA.getWithMetadata(KV_PREFIX + kind),
-      env.LIVE_DATA.get(RETRY_PREFIX + kind),
-    ]);
-    const updatedAt = Number(snapshot?.metadata?.updatedAt);
-    const hasSnapshot = typeof snapshot?.value === 'string' && Number.isFinite(updatedAt);
-    const retry = parseRetryRecord(retryValue);
-    const retryIsCurrent = Boolean(retry && (!hasSnapshot || retry.failedAt > updatedAt));
-    const retryDue = !retryIsCurrent || timestamp >= retry.nextRetryAt || plannedNow.has(kind);
-    return { kind, snapshot, retry, updatedAt, retryIsCurrent, retryDue };
-  }));
-
-  const byKind = new Map(states.map((state) => [state.kind, state]));
-  const queueKinds = new Set(plannedNow);
-  for (const state of states) {
-    if (!state.retryIsCurrent) continue;
-    queueKinds.add(state.kind);
-    for (const pendingKind of state.retry.pendingKinds || []) queueKinds.add(pendingKind);
-  }
-  const queue = [...queueKinds].map((kind) => byKind.get(kind))
-    .filter(Boolean)
-    .sort((left, right) => JOB_PRIORITY_INDEX.get(left.kind) - JOB_PRIORITY_INDEX.get(right.kind));
-  const completedRetryKinds = new Set();
-  const obsoleteRetryKinds = new Set(states
-    .filter((state) => state.retry && !state.retryIsCurrent)
-    .map((state) => state.kind));
-
-  for (let index = 0; index < queue.length; index += 1) {
-    const selected = queue[index];
-    if (selected.retryIsCurrent && !selected.retryDue) {
-      try {
-        await persistPendingKinds(selected.kind, env, selected.retry, queue.slice(index + 1).map((state) => state.kind));
-        await clearRetryRecords(env, [...completedRetryKinds, ...obsoleteRetryKinds]);
-      } catch (error) {
-        console.error(`snapshot pending queue state write failed: ${selected.kind}`, error);
-      }
-      return;
-    }
-    try {
-      const result = await refreshOne(selected.kind, env, selected.snapshot?.value, selected.updatedAt);
-      console.log(`snapshot ${result.changed ? 'refreshed' : 'unchanged'}: ${selected.kind} ${new Date(result.updatedAt || timestamp).toISOString()}`);
-      if (selected.retryIsCurrent) completedRetryKinds.add(selected.kind);
-    } catch (error) {
-      console.error(`snapshot refresh failed: ${selected.kind}`, error);
-      try {
-        const retry = await recordRefreshFailure(
-          selected.kind,
-          env,
-          selected.retry,
-          selected.updatedAt,
-          timestamp,
-          queue.slice(index + 1).map((state) => state.kind),
-        );
-        obsoleteRetryKinds.delete(selected.kind);
-        console.warn(`snapshot retry scheduled: ${selected.kind} ${new Date(retry.nextRetryAt).toISOString()} after ${retry.failures} failure(s)`);
-        await clearRetryRecords(env, [...completedRetryKinds, ...obsoleteRetryKinds].filter((kind) => kind !== selected.kind));
-      } catch (retryError) {
-        console.error(`snapshot retry state write failed: ${selected.kind}`, retryError);
-      }
-      return;
-    }
-  }
-  await clearRetryRecords(env, [...completedRetryKinds, ...obsoleteRetryKinds]);
-}
-
-function responseForSnapshot(envelope, kind, cacheHit = false) {
-  const now = Date.now();
-  const dueNow = dueJobs(now).includes(kind);
-  const stale = envelope.retryPending || dueNow;
-  const refreshAt = stale ? now + OVERDUE_RETRY_MS : envelope.nextRefreshAt;
+function responseForSnapshot(record, kind, { edgeCache = 'MISS' } = {}) {
+  const retryAt = Number(record.retryAt) || 0;
+  const refreshAt = record.stale ? (retryAt || Date.now() + 60_000) : record.nextRefreshAt;
   const headers = new Headers({
-    'Content-Type': envelope.contentType || JOBS[kind].contentType,
+    'Content-Type': record.contentType || JOBS[kind].contentType,
     'Cache-Control': 'no-store',
-    'X-Snapshot-Updated-At': String(envelope.updatedAt),
+    'X-Snapshot-Updated-At': String(record.updatedAt || 0),
+    'X-Snapshot-Checked-At': String(record.checkedAt || 0),
     'X-Snapshot-Refresh-At': String(refreshAt),
-    'X-Snapshot-Source': 'kv',
-    'X-Snapshot-Edge-Cache': cacheHit ? 'HIT' : 'MISS',
-    'X-Data-Stale': stale ? '1' : '0',
+    'X-Snapshot-Source': 'durable-object',
+    'X-Snapshot-Edge-Cache': edgeCache,
+    'X-Data-Stale': record.stale ? '1' : '0',
   });
-  return new Response(envelope.body, { status: 200, headers });
+  if (record.stale && record.lastError) headers.set('X-Snapshot-Refresh-Error', '1');
+  return new Response(record.body, { status: 200, headers });
+}
+
+function emptySnapshotResponse(kind, retryAt, error) {
+  const retrySeconds = Math.max(1, Math.ceil((retryAt - Date.now()) / 1000));
+  return new Response(JSON.stringify({ error: error || '数据暂不可用，稍后会自动重试' }), {
+    status: 503,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store',
+      'Retry-After': String(retrySeconds),
+      'X-Snapshot-Source': 'none',
+      'X-Snapshot-Checked-At': '0',
+      'X-Snapshot-Updated-At': '0',
+      'X-Snapshot-Refresh-At': String(retryAt),
+      'X-Data-Stale': '1',
+      'X-Snapshot-Kind': kind,
+    },
+  });
+}
+
+export class SnapshotCoordinator {
+  constructor(state, env) {
+    this.state = state;
+    this.env = env;
+    this.inflight = null;
+  }
+
+  async fetch(request) {
+    const url = new URL(request.url);
+    const kind = url.searchParams.get('kind');
+    if (!Object.hasOwn(JOBS, kind)) return new Response('Not found', { status: 404 });
+    if (this.inflight) return this.inflight;
+
+    const pending = this.serveKind(kind);
+    this.inflight = pending;
+    try {
+      return await pending;
+    } finally {
+      if (this.inflight === pending) this.inflight = null;
+    }
+  }
+
+  async alarm() {
+    if (this.inflight) return this.inflight;
+    const pending = this.runAlarm();
+    this.inflight = pending;
+    try {
+      await pending;
+    } finally {
+      if (this.inflight === pending) this.inflight = null;
+    }
+  }
+
+  async readRecord(kind) {
+    const key = DO_STORAGE_PREFIX + kind;
+    const saved = await this.state.storage.get(key);
+    if (validStoredRecord(saved)) return saved;
+
+    const legacy = await this.env.LIVE_DATA.getWithMetadata(KV_PREFIX + kind);
+    if (!legacy || typeof legacy.value !== 'string') return null;
+    const metadata = legacy.metadata || {};
+    const updatedAt = Number(metadata.updatedAt) || 0;
+    const migrated = {
+      body: legacy.value,
+      contentType: metadata.contentType || JOBS[kind].contentType,
+      updatedAt,
+      checkedAt: Number(metadata.checkedAt) || updatedAt,
+      nextRefreshAt: 0,
+      stale: true,
+      retryAt: 0,
+      failures: 0,
+      lastError: '',
+    };
+    await this.state.storage.put(key, migrated);
+    return migrated;
+  }
+
+  async serveKind(kind) {
+    const savedKind = await this.state.storage.get('kind');
+    if (savedKind && savedKind !== kind) return new Response('Coordinator key mismatch', { status: 409 });
+    if (!savedKind) await this.state.storage.put('kind', kind);
+
+    let record;
+    try {
+      record = await this.readRecord(kind);
+    } catch (error) {
+      console.error('snapshot storage read failed: ' + kind, error);
+      return emptySnapshotResponse(kind, Date.now() + 60_000, '快照读取失败，稍后会重试');
+    }
+
+    const now = Date.now();
+    if (record && !record.stale && record.nextRefreshAt > now) return responseForSnapshot(record, kind);
+    if (record && record.stale && record.retryAt > now) {
+      return hasSnapshot(record)
+        ? responseForSnapshot(record, kind)
+        : emptySnapshotResponse(kind, record.retryAt, '上游暂不可用，稍后会自动重试');
+    }
+    return this.refreshKind(kind, record);
+  }
+
+  async runAlarm() {
+    const kind = await this.state.storage.get('kind');
+    if (!Object.hasOwn(JOBS, kind)) return new Response(null, { status: 204 });
+    await this.retryKind(kind);
+    const record = await this.readRecord(kind);
+    if (hasSnapshot(record)) return responseForSnapshot(record, kind);
+    return emptySnapshotResponse(kind, Number(record?.retryAt) || Date.now() + 60_000, '上游暂不可用，稍后会自动重试');
+  }
+
+  async retryKind(kind) {
+    const record = await this.readRecord(kind);
+    if (!record || !record.stale) return;
+    if (record.retryAt > Date.now()) {
+      await this.state.storage.setAlarm(record.retryAt);
+      return;
+    }
+    await this.refreshKind(kind, record);
+  }
+
+  async refreshKind(kind, previous) {
+    try {
+      const loaded = await loadSnapshot(kind);
+      const changed = snapshotChanged(kind, previous && previous.body, loaded.body);
+      const checkedAt = Date.now();
+      const updatedAt = changed ? checkedAt : previous.updatedAt;
+      const record = {
+        body: loaded.body,
+        contentType: loaded.contentType,
+        updatedAt: updatedAt,
+        checkedAt: checkedAt,
+        nextRefreshAt: checkedAt + JOBS[kind].maxAgeMs,
+        stale: false,
+        retryAt: 0,
+        failures: 0,
+        lastError: '',
+      };
+
+      if (changed) {
+        await putWithRetry(this.env, KV_PREFIX + kind, loaded.body, {
+          expirationTtl: JOBS[kind].ttlSeconds,
+          metadata: { contentType: loaded.contentType, updatedAt: updatedAt, checkedAt: checkedAt },
+        });
+      }
+      await this.state.storage.put(DO_STORAGE_PREFIX + kind, record);
+      try { await this.state.storage.deleteAlarm(); } catch {}
+      console.log('snapshot ' + (changed ? 'changed' : 'checked unchanged') + ': ' + kind + ' ' + new Date(checkedAt).toISOString());
+      return responseForSnapshot(record, kind);
+    } catch (error) {
+      const failures = ((previous && previous.failures) || 0) + 1;
+      const failedAt = Date.now();
+      const retryAt = failedAt + RETRY_DELAYS_MS[Math.min(failures - 1, RETRY_DELAYS_MS.length - 1)];
+      const record = {
+        ...(previous || {
+          body: '',
+          contentType: JOBS[kind].contentType,
+          updatedAt: 0,
+          checkedAt: 0,
+          nextRefreshAt: 0,
+        }),
+        stale: true,
+        retryAt: retryAt,
+        failures: failures,
+        lastError: String((error && error.message) || error).slice(0, 240),
+      };
+      await this.state.storage.put(DO_STORAGE_PREFIX + kind, record);
+      await this.state.storage.setAlarm(retryAt);
+      console.error('snapshot refresh failed: ' + kind + '; retry at ' + new Date(retryAt).toISOString(), error);
+      if (hasSnapshot(record)) return responseForSnapshot(record, kind);
+      return emptySnapshotResponse(kind, retryAt, '上游暂不可用，稍后会自动重试');
+    }
+  }
+}
+
+function edgeCacheKey(request, kind) {
+  const url = new URL('/.internal-live-snapshots/v8-demand/' + kind, request.url);
+  return new Request(url.toString(), { method: 'GET' });
 }
 
 async function readSnapshot(kind, env, request) {
-  const cache = globalThis.caches?.default;
-  const cacheUrl = new URL(`/.internal-live-snapshots/v7/${kind}`, request.url);
-  const cacheKey = new Request(cacheUrl.toString(), { method: 'GET' });
+  const cache = globalThis.caches && globalThis.caches.default;
+  const cacheKey = edgeCacheKey(request, kind);
   if (cache) {
     try {
       const cached = await cache.match(cacheKey);
@@ -416,7 +411,7 @@ async function readSnapshot(kind, env, request) {
         if (Number(headers.get('X-Snapshot-Refresh-At')) <= Date.now()) {
           try { await cache.delete(cacheKey); } catch (error) { console.warn('edge cache expiry skipped', error); }
         } else {
-          return new Response(cached.body, { status: cached.status, headers });
+          return new Response(cached.body, { status: cached.status, headers: headers });
         }
       }
     } catch (error) {
@@ -424,46 +419,39 @@ async function readSnapshot(kind, env, request) {
     }
   }
 
-  const [snapshot, retryValues] = await Promise.all([
-    env.LIVE_DATA.getWithMetadata(KV_PREFIX + kind),
-    Promise.all(Object.keys(JOBS).map((retryKind) => env.LIVE_DATA.get(RETRY_PREFIX + retryKind))),
-  ]);
-  if (!snapshot?.value) {
-    return new Response(JSON.stringify({ error: '数据快照尚未初始化，请等待下一次定时更新' }), {
+  try {
+    const objectId = env.SNAPSHOT_COORDINATOR.idFromName(kind);
+    const coordinator = env.SNAPSHOT_COORDINATOR.get(objectId);
+    const internalUrl = new URL('https://snapshot-coordinator.internal/refresh');
+    internalUrl.searchParams.set('kind', kind);
+    const response = await coordinator.fetch(new Request(internalUrl.toString()));
+    const headers = new Headers(response.headers);
+    headers.set('X-Snapshot-Edge-Cache', 'MISS');
+    headers.set('Cache-Control', 'no-store');
+    const result = new Response(response.body, { status: response.status, headers: headers });
+
+    if (cache && result.status === 200) {
+      try {
+        const refreshAt = Number(result.headers.get('X-Snapshot-Refresh-At'));
+        const secondsLeft = Math.max(1, Math.ceil((refreshAt - Date.now()) / 1000));
+        const maxAge = result.headers.get('X-Data-Stale') === '1'
+          ? Math.min(STALE_EDGE_TTL_SECONDS, secondsLeft)
+          : secondsLeft;
+        const edgeHeaders = new Headers(result.headers);
+        edgeHeaders.set('Cache-Control', 'public, max-age=' + maxAge);
+        await cache.put(cacheKey, new Response(result.clone().body, { status: result.status, headers: edgeHeaders }));
+      } catch (error) {
+        console.warn('edge cache write skipped', error);
+      }
+    }
+    return result;
+  } catch (error) {
+    console.error('snapshot coordinator unavailable: ' + kind, error);
+    return new Response(JSON.stringify({ error: '快照服务暂不可用，请稍后重试' }), {
       status: 503,
-      headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
+      headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'Retry-After': '30' },
     });
   }
-  const metadata = snapshot.metadata;
-  if (!metadata || !Number.isFinite(metadata.updatedAt)) {
-    return new Response(JSON.stringify({ error: '数据快照格式异常' }), {
-      status: 502,
-      headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
-    });
-  }
-  const retryPending = retryValues.some((retryValue, index) => {
-    const retry = parseRetryRecord(retryValue);
-    if (!retry) return false;
-    const retryKind = Object.keys(JOBS)[index];
-    if (retryKind === kind) return retry.failedAt > Number(metadata.updatedAt);
-    return retry.pendingKinds.includes(kind);
-  });
-  const envelope = {
-    body: snapshot.value,
-    ...metadata,
-    nextRefreshAt: nextRefreshAt(kind, Date.now()),
-    retryPending,
-  };
-  const response = responseForSnapshot(envelope, kind);
-  if (cache) {
-    try {
-      const edgeHeaders = new Headers(response.headers);
-      const edgeTtlSeconds = Math.max(1, Math.ceil((Number(response.headers.get('X-Snapshot-Refresh-At')) - Date.now()) / 1000));
-      edgeHeaders.set('Cache-Control', `public, max-age=${edgeTtlSeconds}`);
-      await cache.put(cacheKey, new Response(response.clone().body, { status: response.status, headers: edgeHeaders }));
-    } catch (error) { console.warn('edge cache write skipped', error); }
-  }
-  return response;
 }
 
 export async function handleFetch(request, env) {
@@ -482,6 +470,6 @@ export async function handleFetch(request, env) {
   return readSnapshot(kind, env, request);
 }
 
-export const __test = { JOBS, getBeijingParts, isWbccuPayload, isStatusPayload, isFundingPayload, isFestivalPayload };
+export const __test = { JOBS, snapshotMaxAgeMs, isWbccuPayload, isStatusPayload, isFundingPayload, isFestivalPayload };
 export { handleFetch as fetch };
-export default { fetch: handleFetch, scheduled };
+export default { fetch: handleFetch };
