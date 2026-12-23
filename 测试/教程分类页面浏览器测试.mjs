@@ -48,6 +48,16 @@ const browserCheck = String.raw`
       entry?.click();
       await waitFor(() => !document.body.classList.contains('guide-directory-open')
         && [...document.querySelectorAll('#main-content .article-card')].some(article => article.dataset.task === entry?.dataset.taskId && getComputedStyle(article).display !== 'none'), '手机端目录选中教程');
+      const main = document.getElementById('main-content');
+      await waitFor(() => main.scrollHeight > main.clientHeight + 20, '手机端正文可纵向滚动');
+      main.scrollTop = 140;
+      await waitFor(() => main.scrollTop > 0, '手机端正文响应纵向滚动');
+      document.querySelector('.guide-reader-catalog').click();
+      const sidebar = document.getElementById('left-sidebar');
+      await waitFor(() => sidebar.scrollHeight > sidebar.clientHeight + 20, '手机端目录可纵向滚动');
+      sidebar.scrollTop = 140;
+      await waitFor(() => sidebar.scrollTop > 0, '手机端目录响应纵向滚动');
+      document.querySelector('.guide-directory-backdrop').click();
       await send({ ok: true, route: 'mobile', viewport: { width: innerWidth, documentWidth: document.documentElement.scrollWidth } });
     } catch (error) { await send({ ok: false, error: String(error), route: 'mobile' }); }
     return;
@@ -206,7 +216,7 @@ test('六类教程目录、深链接、分类概览和移动端抽屉正常', {
 
     mobileProfile = await mkdtemp(path.join(tempRoot, 'guide-mobile-test-'));
     const mobileResult = new Promise(resolve => { complete = resolve; });
-    mobileBrowser = spawn(edge, ['--headless=new', '--disable-gpu', '--disable-background-networking', '--force-prefers-reduced-motion=no-preference', '--no-first-run', '--window-size=390,844',
+    mobileBrowser = spawn(edge, ['--headless=new', '--disable-gpu', '--disable-background-networking', '--force-prefers-reduced-motion=no-preference', '--no-first-run', '--window-size=390,420',
       '--user-data-dir=' + mobileProfile, '--remote-debugging-port=0', `http://127.0.0.1:${server.address().port}/index.html?guide=guide-getting-started&mobile-test=1`],
     { windowsHide: true, stdio: 'ignore' });
     const mobileOutcome = await Promise.race([mobileResult, timeout]);
