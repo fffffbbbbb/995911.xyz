@@ -294,6 +294,7 @@ function initWbccuCardInteraction(card) {
     };
     const animationDuration = 680;
     const autoplayDelay = 1500;
+    const supportsHover = window.matchMedia('(hover: hover)').matches;
 
     function clearTimers() {
         clearTimeout(state.timer);
@@ -310,7 +311,6 @@ function initWbccuCardInteraction(card) {
     function startAutoplay(delay = autoplayDelay) {
         clearTimeout(state.timer);
         if (!state.enabled || state.expanded || state.pointerInside || state.touchPinned
-            || card.matches(':focus-visible')
             || document.visibilityState === 'hidden'
             || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
@@ -375,7 +375,7 @@ function initWbccuCardInteraction(card) {
 
     function configureRenderedSummary(rowCount) {
         const wasExpanded = state.expanded;
-        const shouldRemainExpanded = wasExpanded || state.touchPinned || card.matches(':hover, :focus-visible');
+        const shouldRemainExpanded = wasExpanded || state.touchPinned || state.pointerInside;
         const resumeIndex = wasExpanded ? state.savedIndex : state.currentIndex;
         clearTimers();
         state.expanded = false;
@@ -422,14 +422,16 @@ function initWbccuCardInteraction(card) {
     }
 
     card.addEventListener('wbccu:summary-rendered', (event) => configureRenderedSummary(event.detail?.rowCount || 0));
-    card.addEventListener('mouseenter', () => {
-        state.pointerInside = true;
-        expandCard();
-    });
-    card.addEventListener('mouseleave', () => {
-        state.pointerInside = false;
-        if (!state.touchPinned && !card.matches(':focus-visible')) collapseCard();
-    });
+    if (supportsHover) {
+        card.addEventListener('mouseenter', () => {
+            state.pointerInside = true;
+            expandCard();
+        });
+        card.addEventListener('mouseleave', () => {
+            state.pointerInside = false;
+            if (!state.touchPinned) collapseCard();
+        });
+    }
     card.addEventListener('focusin', expandCard);
     card.addEventListener('focusout', (event) => {
         if (card.contains(event.relatedTarget) || state.pointerInside || state.touchPinned) return;
@@ -452,6 +454,8 @@ function initWbccuCardInteraction(card) {
     card.addEventListener('click', () => {
         if (!state.enabled) return;
         if (window.matchMedia('(hover: none)').matches) {
+            // Mobile browsers may synthesize mouse hover after a tap and never send mouseleave.
+            state.pointerInside = false;
             state.touchPinned = !state.touchPinned;
             if (state.touchPinned) expandCard();
             else collapseCard();
