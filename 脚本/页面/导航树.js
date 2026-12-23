@@ -45,11 +45,17 @@ function updateTreeConnectors(container) {
             wrapper.className = 'tree-node';
 
             const content = document.createElement('div');
-            content.className = 'tree-node-content';
+            const hasChildren = node.children && node.children.length > 0;
+            wrapper.classList.toggle('has-children', Boolean(hasChildren));
+            content.className = 'tree-node-content' + (hasChildren ? ' is-parent' : ' is-leaf');
             content.dataset.taskId = node.id;
             content.dataset.path = (parentPath ? parentPath + ' > ' : '') + node.name;
+            if (hasChildren) {
+                content.setAttribute('role', 'button');
+                content.setAttribute('tabindex', '0');
+                content.setAttribute('aria-expanded', 'false');
+            }
 
-            const hasChildren = node.children && node.children.length > 0;
             const toggle = document.createElement('span');
             toggle.className = 'toggle' + (hasChildren ? '' : '');
             toggle.textContent = hasChildren ? '▶' : '';
@@ -113,7 +119,9 @@ function updateTreeConnectors(container) {
                     if (childContainer) {
                         childContainer.classList.toggle('open');
                         toggle.classList.toggle('expanded');
-                        toggle.textContent = childContainer.classList.contains('open') ? '▾' : '▶';
+                        const isOpen = childContainer.classList.contains('open');
+                        toggle.textContent = isOpen ? '▾' : '▶';
+                        content.setAttribute('aria-expanded', String(isOpen));
                     }
                 }
                 updateTreeConnectors(rootContainer);
@@ -128,12 +136,20 @@ function updateTreeConnectors(container) {
             }
 
             container.appendChild(wrapper);
+
+            if (hasChildren) {
+                content.addEventListener('keydown', (event) => {
+                    if (event.key !== 'Enter' && event.key !== ' ') return;
+                    event.preventDefault();
+                    content.click();
+                });
+            }
         });
     }
 
     // =====================================================================
 
-export function initTree(onNodeSelect) {
+export function initTree(onNodeSelect, nodes = treeData) {
     const container = document.getElementById('tree-container');
     if (container) {
         container.querySelector('.tree-connector-layer')?.remove();
@@ -141,7 +157,7 @@ export function initTree(onNodeSelect) {
         layer.classList.add('tree-connector-layer');
         layer.setAttribute('aria-hidden', 'true');
         container.appendChild(layer);
-        buildTree(container, treeData, '', onNodeSelect);
+        buildTree(container, nodes, '', onNodeSelect, container);
         updateTreeConnectors(container);
     }
 }
@@ -167,6 +183,7 @@ export function navigateToTask(taskId) {
         if (parentToggle) {
             parentToggle.classList.add('expanded');
             parentToggle.textContent = '▾';
+            parentContent.setAttribute('aria-expanded', 'true');
         }
         nodeWrapper = parentNode;
     }
@@ -181,6 +198,7 @@ export function navigateToTask(taskId) {
         targetBranch.classList.add('open');
         targetToggle?.classList.add('expanded');
         if (targetToggle) targetToggle.textContent = '▾';
+        target.setAttribute('aria-expanded', 'true');
     }
 
     updateTreeConnectors(container);

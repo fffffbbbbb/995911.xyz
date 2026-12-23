@@ -52,13 +52,16 @@
     }
     </script>
     <link rel="stylesheet" href="/样式/全站样式.css?v=portal-home-2">
-    <link rel="stylesheet" href="/样式/首页门户.css?v=portal-home-3">
+    <link rel="stylesheet" href="/样式/首页门户.css?v=portal-home-10">
 </head>
 <body>
     <script>
-        const isTutorialPage = new URLSearchParams(location.search).has('task');
-        document.documentElement.classList.add(isTutorialPage ? 'tutorial-page-document' : 'portal-home-document');
-        document.body.classList.add(isTutorialPage ? 'tutorial-page-view' : 'portal-home-view');
+        const pageParams = new URLSearchParams(location.search);
+        const isGuideCategoryPage = pageParams.has('guide');
+        const isTutorialPage = !isGuideCategoryPage && pageParams.has('task');
+        const pageMode = isGuideCategoryPage ? 'guide-category' : isTutorialPage ? 'tutorial-page' : 'portal-home';
+        document.documentElement.classList.add(`${pageMode}-document`);
+        document.body.classList.add(`${pageMode}-view`);
     </script>
     <h1 class="sr-only">星际公民 讨口子神教（教堂）</h1>
     <!-- 背景层 -->
@@ -172,7 +175,7 @@
             <div class="portal-lower-grid">
                 <section id="portal-guides" class="portal-section portal-guides-section">
                     <div class="portal-section-heading">
-                        <div><span class="portal-eyebrow">GUIDES & TUTORIALS</span><h2>教程指南</h2><p>根据现有教程内容分为四类，点击具体条目进入教程页。</p></div>
+                        <div><span class="portal-eyebrow">GUIDES & TUTORIALS</span><h2>教程指南</h2><p>根据现有教程内容分为四类，点击分类入口浏览对应目录与正文。</p></div>
                         <span class="portal-section-count">4 类指南</span>
                     </div>
                     <div id="portal-guide-grid" class="portal-guide-grid"></div>
@@ -193,6 +196,8 @@
             <div id="portal-footer" class="portal-footer-host"></div>
         </div>
     </main>
+
+    <header id="guide-page-header" class="guide-page-header" hidden></header>
 
     <!-- ===== 3-COLUMN LAYOUT ===== -->
     <div id="app-layout">
@@ -434,6 +439,6 @@
     <div id="floating-tip"></div>
 
     <!-- 页面模块入口；其他功能由启动模块按依赖关系导入。 -->
-    <script type="module" src="/脚本/页面/启动.js?v=live-snapshot-11"></script>
+    <script type="module" src="/脚本/页面/启动.js?v=live-snapshot-21"></script>
 </body>
 </html>

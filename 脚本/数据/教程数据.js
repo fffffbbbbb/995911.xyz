@@ -291,10 +291,10 @@ export const taskContent = {
             title: '星际公民',
             intro: '深入了解游戏本身的内容和玩法。',
             slides: [
-                { text: '观看游戏宣传片和开发者直播（Round the Verse）。' },
-                { text: '阅读游戏手册（Starmap, Jump Point 杂志）。' },
-                { text: '了解游戏核心玩法：飞船战斗、贸易、探索、挖矿等。' },
-                { text: '熟悉游戏内货币（UEC, REC）和经济系统。' }
+                { text: '<h3 id="guide-sc-overview">游戏与宇宙</h3><p>了解星际公民的游戏定位、宇宙背景与持续开发形式。</p>' },
+                { text: '<h3 id="guide-sc-official">官方资料</h3><p>观看游戏宣传片和开发者直播（Round the Verse），阅读游戏手册（Starmap、Jump Point 杂志）。</p>' },
+                { text: '<h3 id="guide-sc-gameplay">核心玩法</h3><p>了解游戏核心玩法，包括飞船战斗、贸易、探索与采矿等内容。</p>' },
+                { text: '<h3 id="guide-sc-currency">游戏货币</h3><p>熟悉游戏内货币（UEC、REC）和经济系统。</p>' }
             ],
             warnings: ['游戏内容庞大，需要时间学习。']
         },
@@ -302,9 +302,9 @@ export const taskContent = {
             title: '42中队',
             intro: '了解42中队的定位和进展。',
             slides: [
-                { image: '42中队.avif', text: '42中队是CIG真正的开发目标，星际公民是为42中队筹集资金的项目。' },
-                { text: '42中队已经基本完成，进入打磨优化阶段，预计26年发售。' },
-                { text: '观看 <a href="https://www.bilibili.com/video/BV1dSyeYkE4w/" target="_blank">42中队实机演示（点击查看）</a>' }
+                { image: '42中队.avif', text: '<h3 id="guide-s42-overview">项目介绍</h3><p>42中队是 CIG 开发的单人剧情游戏，与《星际公民》共享同一宇宙背景。</p>' },
+                { text: '<h3 id="guide-s42-progress">开发进展</h3><p>42中队已经基本完成，进入打磨优化阶段，预计26年发售。</p>' },
+                { text: '<h3 id="guide-s42-preview">实机演示</h3><p>观看 <a href="https://www.bilibili.com/video/BV1dSyeYkE4w/" target="_blank" rel="noopener noreferrer">42中队实机演示（点击查看）</a></p>' }
             ]
         },
         '官网功能': {

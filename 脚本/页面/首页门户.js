@@ -1,30 +1,8 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
+import { GUIDE_GROUPS, findGuideForTask, getGuideTaskIds, guidePageUrl } from './教程分类.js?v=guide-categories-3';
 import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-10';
 import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-10';
 import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=12';
-
-const GUIDE_GROUPS = [
-    {
-        id: 'guide-preparation', number: '01', kicker: 'GETTING STARTED', title: '前置准备指南',
-        description: '从注册账号、购买资格包与安装启动器，到完成游戏汉化和官网账户设置。',
-        tasks: ['注册账号', '购买资格包', '准备启动器', '认识启动器', '汉化', '官网', '官网购买', '购物车入库', '官网退款', '官网功能', '官网个人', '个人主页', '个人账号', '账号设置', '消费账单', '个人机库']
-    },
-    {
-        id: 'guide-community', number: '02', kicker: 'COMMUNITY', title: '社区指南',
-        description: '社区交流、市场与礼物、玩家约定和舰队入口。',
-        tasks: ['社区', '市场', '商品介绍', '礼物发送', '礼物领取', '村规', '舰队']
-    },
-    {
-        id: 'guide-star-citizen', number: '03', kicker: 'STAR CITIZEN', title: '星际公民操作指南',
-        description: '浏览游戏介绍、官方手册、核心玩法及 UEC 与 REC。',
-        tasks: ['星际公民']
-    },
-    {
-        id: 'guide-squadron-42', number: '04', kicker: 'SQUADRON 42', title: '42中队操作指南',
-        description: '查看 42 中队项目介绍、开发进展与实机演示。',
-        tasks: ['42中队']
-    }
-];
 
 const TOOL_SEARCH_TERMS = {
     missions: ['任务', '合同', '奖励', '任务名', 'mission', 'contract'],
@@ -50,18 +28,18 @@ function collectTree(nodes, rows = []) {
 }
 
 function tutorialUrl(taskId) {
-    return `/index.html?task=${encodeURIComponent(taskId)}`;
+    const group = findGuideForTask(taskId);
+    return group ? guidePageUrl(group.id, taskId) : `/index.html?task=${encodeURIComponent(taskId)}`;
 }
 
 function createGuideCards() {
     const host = document.getElementById('portal-guide-grid');
     if (!host) return;
-    const availableIds = new Set(collectTree(treeData).map((row) => row.id));
-
     GUIDE_GROUPS.forEach((group) => {
-        const card = document.createElement('section');
+        const card = document.createElement('a');
         card.className = 'portal-guide-card';
         card.id = group.id;
+        card.href = guidePageUrl(group.id);
 
         const kicker = document.createElement('span');
         kicker.className = 'portal-guide-kicker';
@@ -70,25 +48,16 @@ function createGuideCards() {
         title.textContent = group.title;
         const description = document.createElement('p');
         description.textContent = group.description;
-        const links = document.createElement('div');
-        links.className = 'portal-guide-links';
-
-        group.tasks.filter((taskId) => availableIds.has(taskId)).forEach((taskId) => {
-            const entry = taskContent[taskId];
-            const link = document.createElement('a');
-            link.href = tutorialUrl(taskId);
-            link.textContent = entry?.title || taskId;
-            link.title = entry?.intro || entry?.title || taskId;
-            links.appendChild(link);
-        });
-
-        card.append(kicker, title, description, links);
-        if (group.tasks.length === 1) {
-            const note = document.createElement('small');
-            note.className = 'portal-guide-count';
-            note.textContent = '当前对应 1 篇教程';
-            card.appendChild(note);
-        }
+        const footer = document.createElement('span');
+        footer.className = 'portal-guide-card-footer';
+        const count = document.createElement('small');
+        count.className = 'portal-guide-count';
+        count.textContent = `${getGuideTaskIds(group).length} 篇教程`;
+        const action = document.createElement('span');
+        action.className = 'portal-guide-action';
+        action.textContent = '进入指南 →';
+        footer.append(count, action);
+        card.append(kicker, title, description, footer);
         host.appendChild(card);
     });
 }

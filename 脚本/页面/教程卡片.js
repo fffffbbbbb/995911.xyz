@@ -1,5 +1,5 @@
-import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { navigateToTask } from './导航树.js?v=avif-assets-1';
+import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-2';
+import { navigateToTask } from './导航树.js?v=tutorial-reader-3';
 import { appendSiteFooter } from './页脚.js?v=avif-assets-1';
 import { createSimPlayer } from '../模拟/播放器.js';
 import { registerFlow } from '../模拟/注册流程.js';
@@ -211,7 +211,7 @@ function createWebsiteGroup(slide) {
     return group;
 }
 
-function createSectionOverviewCards(slide) {
+export function createSectionOverviewCards(slide) {
     const grid = document.createElement('div');
     grid.className = 'section-overview-grid';
 
@@ -231,6 +231,8 @@ function createSectionOverviewCards(slide) {
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'section-overview-card';
+        card.dataset.taskId = item.taskId;
+        if (item.anchorId) card.dataset.anchorId = item.anchorId;
         card.setAttribute('aria-label', `${item.title}：${item.description}`);
 
         const icon = document.createElement('span');
@@ -255,7 +257,17 @@ function createSectionOverviewCards(slide) {
 
         card.append(icon, copy, arrow);
         card.addEventListener('click', () => {
-            navigateToTask(item.taskId);
+            const navigation = new CustomEvent('tutorial-navigate-request', {
+                cancelable: true,
+                detail: { taskId: item.taskId },
+            });
+            if (!window.dispatchEvent(navigation)) return;
+            const didNavigate = navigateToTask(item.taskId);
+            if (didNavigate && item.anchorId) {
+                window.setTimeout(() => {
+                    document.getElementById(item.anchorId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 80);
+            }
         });
         grid.appendChild(card);
     });
@@ -265,7 +277,7 @@ function createSectionOverviewCards(slide) {
 
 // GENERATE ARTICLES
     // =====================================================================
-    export function generateArticles(openFullscreenViewer) {
+    export function generateArticles(openFullscreenViewer, { taskIds = null, includeFooter = true } = {}) {
         const mainContent = document.getElementById('main-content');
         const simQueue = [];   // 待初始化的教学模拟播放器
         const productCatalogQueue = [];   // 待初始化的商品类型卡片目录
@@ -285,6 +297,7 @@ function createSectionOverviewCards(slide) {
         collectIds(treeData);
 
         taskOrder.forEach(taskId => {
+            if (taskIds && !taskIds.has(taskId)) return;
             const data = taskContent[taskId];
             if (!data) return;
 
@@ -455,8 +468,10 @@ function createSectionOverviewCards(slide) {
         giftSendGuideQueue.forEach(mountGiftSendGuide);
         fleetDirectoryQueue.forEach(mountFleetDirectory);
 
-        appendSiteFooter(mainContent);
-        appendSiteFooter(document.getElementById('portal-footer'));
+        if (includeFooter) {
+            appendSiteFooter(mainContent);
+            appendSiteFooter(document.getElementById('portal-footer'));
+        }
     }
 
     // =====================================================================
