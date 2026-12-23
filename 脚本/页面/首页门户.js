@@ -262,7 +262,7 @@ function initWbccuCardInteraction(card) {
         transitionTimer: null,
     };
     const animationDuration = 680;
-    const autoplayDelay = 1500;
+    const autoplayDelay = 2000;
     const supportsHover = window.matchMedia('(hover: hover)').matches;
 
     function clearTimers() {
@@ -280,8 +280,7 @@ function initWbccuCardInteraction(card) {
     function startAutoplay(delay = autoplayDelay) {
         clearTimeout(state.timer);
         if (!state.enabled || state.expanded || state.pointerInside || state.touchPinned
-            || document.visibilityState === 'hidden'
-            || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            || document.visibilityState === 'hidden') return;
 
         state.timer = setTimeout(() => {
             if (!state.enabled || state.expanded || state.pointerInside || state.touchPinned) return;

@@ -63,6 +63,19 @@ const browserCheck = String.raw`
   }
   if (!routeId) {
     try {
+      const wbccuCard = document.querySelector('.portal-wbccu-card');
+      await waitFor(() => wbccuCard?.classList.contains('is-wbccu-expandable')
+        && document.querySelectorAll('.home-wbccu-row').length === 9, 'WBCCU 轮播数据');
+      const wbccuTrack = document.querySelector('.home-wbccu-list');
+      const firstPosition = wbccuTrack.style.transform;
+      const rotationStartedAt = performance.now();
+      await waitFor(() => wbccuTrack.style.transform !== firstPosition, 'WBCCU 自动轮播');
+      const rotationElapsed = performance.now() - rotationStartedAt;
+      const transition = getComputedStyle(wbccuTrack).transitionDuration.split(',')[0].trim();
+      const transitionSeconds = transition.endsWith('ms') ? Number.parseFloat(transition) / 1000 : Number.parseFloat(transition);
+      if (rotationElapsed < 1700 || rotationElapsed > 4500) throw new Error('WBCCU 轮播间隔应为 2 秒，实际 ' + Math.round(rotationElapsed) + ' 毫秒');
+      if (transitionSeconds < 0.5) throw new Error('WBCCU 滑动动画没有恢复：' + transition);
+
       await waitFor(() => document.querySelectorAll('#portal-guide-grid a.portal-guide-card').length === 6, '六个指南入口');
       const cards = [...document.querySelectorAll('#portal-guide-grid a.portal-guide-card')];
       if (cards.some((card, index) => !card.href.includes('guide=' + routes[index].id))) throw new Error('六类入口顺序或链接不正确');
@@ -153,7 +166,12 @@ test('六类教程目录、深链接、分类概览和移动端抽屉正常', {
     try {
       let body = await readFile(filePath);
       if (path.basename(filePath) === 'index.html') {
-        body = Buffer.from(body.toString('utf8').replace('</body>', `<script>${browserCheck}</script></body>`));
+        const seededRows = Array.from({ length: 6 }, (_, index) => ({ name: `测试蓝图 ${index + 1}`, from: 100 + index * 10, to: 300 + index * 10 }));
+        const seed = { data: { rows: seededRows }, cacheVersion: 9, checkedAt: Date.now(), contentUpdatedAt: Date.now(), expiresAt: Date.now() + 60 * 60 * 1000, stale: false };
+        const html = body.toString('utf8')
+          .replace('</head>', `<script>localStorage.setItem('sc_wbccu_snapshot_v3', ${JSON.stringify(JSON.stringify(seed))})</script></head>`)
+          .replace('</body>', `<script>${browserCheck}</script></body>`);
+        body = Buffer.from(html);
       }
       const extension = path.extname(filePath).toLowerCase();
       const mime = extension === '.html' ? 'text/html; charset=utf-8'
@@ -177,7 +195,7 @@ test('六类教程目录、深链接、分类概览和移动端抽屉正常', {
   let timer;
   try {
     await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
-    browser = spawn(edge, ['--headless=new', '--disable-gpu', '--disable-background-networking', '--no-first-run', `--window-size=${process.env.GUIDE_TEST_WINDOW || '1440,900'}`,
+    browser = spawn(edge, ['--headless=new', '--disable-gpu', '--disable-background-networking', '--force-prefers-reduced-motion=no-preference', '--no-first-run', `--window-size=${process.env.GUIDE_TEST_WINDOW || '1440,900'}`,
       '--user-data-dir=' + profile, '--remote-debugging-port=0', `http://127.0.0.1:${server.address().port}/?guide-test=1`],
     { windowsHide: true, stdio: 'ignore' });
     const timeout = new Promise((_, reject) => { timer = setTimeout(() => reject(Error('Edge 教程目录测试超时')), 70000); });
@@ -188,7 +206,7 @@ test('六类教程目录、深链接、分类概览和移动端抽屉正常', {
 
     mobileProfile = await mkdtemp(path.join(tempRoot, 'guide-mobile-test-'));
     const mobileResult = new Promise(resolve => { complete = resolve; });
-    mobileBrowser = spawn(edge, ['--headless=new', '--disable-gpu', '--disable-background-networking', '--no-first-run', '--window-size=390,844',
+    mobileBrowser = spawn(edge, ['--headless=new', '--disable-gpu', '--disable-background-networking', '--force-prefers-reduced-motion=no-preference', '--no-first-run', '--window-size=390,844',
       '--user-data-dir=' + mobileProfile, '--remote-debugging-port=0', `http://127.0.0.1:${server.address().port}/index.html?guide=guide-getting-started&mobile-test=1`],
     { windowsHide: true, stdio: 'ignore' });
     const mobileOutcome = await Promise.race([mobileResult, timeout]);

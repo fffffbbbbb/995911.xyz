@@ -474,5 +474,5 @@ body.guide-category-view .guide-directory-section .section-overview-description 
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .portal-wbccu-card, .home-wbccu-viewport, .home-wbccu-list { transition-duration: .01ms !important; }
+    .portal-wbccu-card { transition-duration: .01ms !important; }
 }

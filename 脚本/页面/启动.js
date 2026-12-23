@@ -1,7 +1,7 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-2';
 import { initTree, navigateToTask } from './导航树.js?v=tutorial-reader-4';
 import { createSectionOverviewCards, generateArticles } from './教程卡片.js?v=product-images-7';
-import { initPortalHome } from './首页门户.js?v=live-snapshot-13';
+import { initPortalHome } from './首页门户.js?v=live-snapshot-16';
 import { initScrollSpy } from './滚动联动.js';
 import { initSearch } from './搜索.js?v=avif-assets-1';
 import { initImageViewer } from './图片查看器.js?v=avif-preview-2';
