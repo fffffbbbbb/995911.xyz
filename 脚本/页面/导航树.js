@@ -49,12 +49,12 @@ function updateTreeConnectors(container) {
             wrapper.classList.toggle('has-children', Boolean(hasChildren));
             content.className = 'tree-node-content' + (hasChildren ? ' is-parent' : ' is-leaf');
             content.dataset.taskId = node.id;
+            content.dataset.nodeType = node.type || 'task';
+            if (node.anchorId) content.dataset.anchorId = node.anchorId;
             content.dataset.path = (parentPath ? parentPath + ' > ' : '') + node.name;
-            if (hasChildren) {
-                content.setAttribute('role', 'button');
-                content.setAttribute('tabindex', '0');
-                content.setAttribute('aria-expanded', 'false');
-            }
+            content.setAttribute('role', 'button');
+            content.setAttribute('tabindex', '0');
+            if (hasChildren) content.setAttribute('aria-expanded', 'false');
 
             const toggle = document.createElement('span');
             toggle.className = 'toggle' + (hasChildren ? '' : '');
@@ -102,16 +102,20 @@ function updateTreeConnectors(container) {
                     content.classList.add('active');
                 }
 
-                // --- SINGLE BRANCH DISPLAY ---
-                // Show only this node's OWN article, not its descendants
-                // （模拟演示由可见性驱动：划出可视区域自动暂停，切回来从当前步接着播）
-                document.querySelectorAll('.article-card').forEach(card => {
-                    card.style.display = card.dataset.task === node.id ? '' : 'none';
-                });
-                window.dispatchEvent(new CustomEvent('tutorial-task-selected', { detail: { taskId: node.id } }));
-                // Scroll to this section
-                const section = document.getElementById('section-' + node.id);
-                if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                if (node.type !== 'category') {
+                    // Show only the selected article. Multiple directory entries may point
+                    // to different anchors within the same article.
+                    document.querySelectorAll('.article-card').forEach(card => {
+                        card.style.display = card.dataset.task === node.id ? '' : 'none';
+                    });
+                    window.dispatchEvent(new CustomEvent('tutorial-task-selected', {
+                        detail: { taskId: node.id, anchorId: node.anchorId || '' }
+                    }));
+                    const section = node.anchorId
+                        ? document.getElementById(node.anchorId)
+                        : document.getElementById('section-' + node.id);
+                    if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
 
                 // Toggle expand/collapse
                 if (hasChildren) {
@@ -137,13 +141,11 @@ function updateTreeConnectors(container) {
 
             container.appendChild(wrapper);
 
-            if (hasChildren) {
-                content.addEventListener('keydown', (event) => {
-                    if (event.key !== 'Enter' && event.key !== ' ') return;
-                    event.preventDefault();
-                    content.click();
-                });
-            }
+            content.addEventListener('keydown', (event) => {
+                if (event.key !== 'Enter' && event.key !== ' ') return;
+                event.preventDefault();
+                content.click();
+            });
         });
     }
 
@@ -162,12 +164,15 @@ export function initTree(onNodeSelect, nodes = treeData) {
     }
 }
 
-export function navigateToTask(taskId) {
+export function navigateToTask(taskId, anchorId = '') {
     const container = document.getElementById('tree-container');
     if (!container) return false;
 
-    const target = Array.from(container.querySelectorAll('.tree-node-content'))
-        .find((node) => node.dataset.taskId === taskId);
+    const candidates = Array.from(container.querySelectorAll('.tree-node-content'))
+        .filter((node) => node.dataset.taskId === taskId && node.dataset.nodeType !== 'category');
+    const target = anchorId
+        ? candidates.find((node) => node.dataset.anchorId === anchorId)
+        : candidates.find((node) => !node.dataset.anchorId) || candidates[0];
     if (!target) return false;
 
     let nodeWrapper = target.closest('.tree-node');

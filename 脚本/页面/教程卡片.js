@@ -1,5 +1,5 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-2';
-import { navigateToTask } from './导航树.js?v=tutorial-reader-3';
+import { navigateToTask } from './导航树.js?v=tutorial-reader-4';
 import { appendSiteFooter } from './页脚.js?v=avif-assets-1';
 import { createSimPlayer } from '../模拟/播放器.js';
 import { registerFlow } from '../模拟/注册流程.js';
@@ -259,10 +259,10 @@ export function createSectionOverviewCards(slide) {
         card.addEventListener('click', () => {
             const navigation = new CustomEvent('tutorial-navigate-request', {
                 cancelable: true,
-                detail: { taskId: item.taskId },
+                detail: { taskId: item.taskId, anchorId: item.anchorId || '' },
             });
             if (!window.dispatchEvent(navigation)) return;
-            const didNavigate = navigateToTask(item.taskId);
+            const didNavigate = navigateToTask(item.taskId, item.anchorId || '');
             if (didNavigate && item.anchorId) {
                 window.setTimeout(() => {
                     document.getElementById(item.anchorId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });

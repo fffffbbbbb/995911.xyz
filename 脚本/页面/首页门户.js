@@ -1,5 +1,5 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { GUIDE_GROUPS, findGuideForTask, getGuideTaskIds, guidePageUrl } from './教程分类.js?v=guide-categories-3';
+import { GUIDE_GROUPS, findGuideForTask, getGuideEntryCount, guidePageUrl } from './教程分类.js?v=guide-categories-7';
 import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-10';
 import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-10';
 import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=12';
@@ -52,7 +52,7 @@ function createGuideCards() {
         footer.className = 'portal-guide-card-footer';
         const count = document.createElement('small');
         count.className = 'portal-guide-count';
-        count.textContent = `${getGuideTaskIds(group).length} 篇教程`;
+        count.textContent = `${getGuideEntryCount(group)} 个入口`;
         const action = document.createElement('span');
         action.className = 'portal-guide-action';
         action.textContent = '进入指南 →';
