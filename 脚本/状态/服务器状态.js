@@ -1,6 +1,6 @@
 // 星际公民平台、PU 和竞技指挥官状态
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { formatSnapshotTime, readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=12';
+import { readLocalSnapshot, startSnapshotRefreshLoop, writeLocalSnapshot } from '../公共/快照缓存.js?v=12';
 
 const SERVER_STATUS_CACHE_KEY = 'sc_server_status_snapshot_v2';
 
@@ -9,7 +9,7 @@ function getStatusLabel(status) {
         return labels[status] || status;
     }
 
-    function applyServerStatus(data, dataIsStale = false, checkedAt = 0, contentUpdatedAt = 0) {
+    function applyServerStatus(data, dataIsStale = false) {
         const platformEl = document.getElementById('status-platform');
         const puEl = document.getElementById('status-pu');
         const acEl = document.getElementById('status-ac');
@@ -42,9 +42,7 @@ function getStatusLabel(status) {
             }
             const label = getStatusLabel(sys.status);
             const statusItem = el.closest('.ss-status-item') || el.parentElement;
-            const freshness = checkedAt ? ' · 最近检查于 ' + formatSnapshotTime(checkedAt) : '';
-            const changed = contentUpdatedAt ? ' · 数据变更于 ' + formatSnapshotTime(contentUpdatedAt) : '';
-            statusItem.setAttribute('data-tooltip', sys.name + ': ' + label + (dataIsStale ? '（缓存数据）' : '') + freshness + changed);
+            statusItem.setAttribute('data-tooltip', sys.name + ': ' + label + (dataIsStale ? '（缓存数据）' : ''));
         });
     }
 
@@ -54,7 +52,7 @@ function getStatusLabel(status) {
         const acEl = document.getElementById('status-ac');
         if (!platformEl && !puEl && !acEl) return;
         const cached = readLocalSnapshot(SERVER_STATUS_CACHE_KEY, 'status');
-        if (cached?.data?.systems) applyServerStatus(cached.data, cached.stale || !cached.fresh, cached.checkedAt, cached.contentUpdatedAt);
+        if (cached?.data?.systems) applyServerStatus(cached.data, cached.stale || !cached.fresh);
         if (cached?.fresh && !forceRefresh) return cached.expiresAt;
         if (!checkRateLimit()) return { retry: true };
 
@@ -64,11 +62,11 @@ function getStatusLabel(status) {
             if (!response.ok) throw new Error('获取失败');
             const data = await response.json();
             const snapshot = writeLocalSnapshot(SERVER_STATUS_CACHE_KEY, 'status', data, response);
-            applyServerStatus(data, snapshot.stale, snapshot.checkedAt, snapshot.contentUpdatedAt);
+            applyServerStatus(data, snapshot.stale);
             return snapshot.stale ? { retry: true } : snapshot.expiresAt;
         } catch (error) {
             console.error('Server status error:', error);
-            if (cached?.data?.systems) applyServerStatus(cached.data, true, cached.checkedAt, cached.contentUpdatedAt);
+            if (cached?.data?.systems) applyServerStatus(cached.data, true);
             else [platformEl, puEl, acEl].forEach(el => {
                 if (el) { el.style.background = '#666'; el.style.boxShadow = '0 0 6px #666'; el.className = 'ss-indicator unknown'; }
             });

@@ -1,16 +1,16 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
 import { initTree, navigateToTask } from './导航树.js?v=avif-assets-1';
 import { generateArticles } from './教程卡片.js?v=product-images-2';
-import { initPortalHome } from './首页门户.js?v=live-snapshot-10';
+import { initPortalHome } from './首页门户.js?v=live-snapshot-11';
 import { initScrollSpy } from './滚动联动.js';
 import { initSearch } from './搜索.js?v=avif-assets-1';
 import { initImageViewer } from './图片查看器.js?v=avif-preview-2';
 import { initTooltips } from './提示框.js';
 import { initToolModal } from '../工具/弹窗.js?v=4b362bf-111';
-import { initToolMenu } from '../工具/工具菜单.js?v=live-snapshot-9';
-import { initServerStatus } from '../状态/服务器状态.js?v=live-snapshot-9';
-import { initFunding } from '../状态/众筹数据.js?v=live-snapshot-9';
-import { initFestivalCountdown } from '../状态/节日倒计时.js?v=live-snapshot-9';
+import { initToolMenu } from '../工具/工具菜单.js?v=live-snapshot-10';
+import { initServerStatus } from '../状态/服务器状态.js?v=live-snapshot-10';
+import { initFunding } from '../状态/众筹数据.js?v=live-snapshot-10';
+import { initFestivalCountdown } from '../状态/节日倒计时.js?v=live-snapshot-10';
 import { initStars } from '../效果/星空.js';
 import { initMeteors } from '../效果/流星.js';
 

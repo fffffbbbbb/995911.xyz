@@ -75,7 +75,6 @@ function renderWbccuSnapshot(container, compact, cached, { updateFailed = false 
     else rows.forEach((row) => output.push(row.name + '  >  $' + row.to + ' -> $' + row.from + '  省 $' + (row.to - row.from)));
     output.push('', '共 ' + rows.length + ' 条 WBCCU 方案',
         '最近检查于 ' + formatSnapshotTime(cached.checkedAt),
-        '数据变更于 ' + formatSnapshotTime(cached.contentUpdatedAt),
         '数据来源：RSI API 快照');
     renderWbccu(container, output);
 }
@@ -86,7 +85,7 @@ function renderWbccuHomeSummary(container, snapshot) {
         const empty = document.createElement('div');
         empty.className = 'home-wbccu-empty';
         empty.textContent = '暂无 WBCCU';
-        empty.title = `最近检查于 ${formatSnapshotTime(snapshot.checkedAt)}；数据变更于 ${formatSnapshotTime(snapshot.contentUpdatedAt)}`;
+        empty.title = `最近检查于 ${formatSnapshotTime(snapshot.checkedAt)}`;
         container.replaceChildren(empty);
         container.dispatchEvent(new CustomEvent('wbccu:summary-rendered', { bubbles: true, detail: { rowCount: 0 } }));
         return;
@@ -98,7 +97,6 @@ function renderWbccuHomeSummary(container, snapshot) {
     count.textContent = `${rows.length} 组可用升级方案`;
     const freshness = document.createElement('span');
     freshness.textContent = `检查于 ${formatSnapshotTime(snapshot.checkedAt)}`;
-    freshness.title = `数据内容最后变更于 ${formatSnapshotTime(snapshot.contentUpdatedAt)}`;
     heading.append(count, freshness);
 
     const viewport = document.createElement('div');

@@ -1,6 +1,6 @@
 // 众筹金额和支持者数量更新与本地兜底
 import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
-import { formatSnapshotTime, nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=12';
+import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=12';
 
 // FUNDING STATS
     // =====================================================================
@@ -63,7 +63,7 @@ import { formatSnapshotTime, nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_
         if (localCache) {
             const cacheTitle = localCache.stale
                 ? '上游暂不可用，正在显示本机旧快照'
-                : refreshDue ? '正在检查更新，暂时显示本机快照' : '本机缓存 · 最近检查于 ' + formatSnapshotTime(localCache.checkedAt || localCache.ts);
+                : refreshDue ? '正在检查更新，暂时显示本机快照' : '本机缓存';
             if (fundingEl) { fundingEl.textContent = localCache.funding; fundingEl.title = cacheTitle; }
             if (backersEl) { backersEl.textContent = localCache.backers; backersEl.title = cacheTitle; }
         }
@@ -71,7 +71,7 @@ import { formatSnapshotTime, nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_
             && (localCache.cacheVersion ?? localCache.scheduleVersion) === SNAPSHOT_CACHE_VERSION
             && Date.now() < (localCache.expiresAt || nextSnapshotRefreshAt('funding', localCache.ts));
         if (localCacheFresh && !refreshDue) {
-            const cacheTitle = localCache.stale ? 'RSI 接口暂时不可用，当前为缓存数据' : '本机缓存 · 最近检查于 ' + formatSnapshotTime(localCache.checkedAt || localCache.ts);
+            const cacheTitle = localCache.stale ? 'RSI 接口暂时不可用，当前为缓存数据' : '本机缓存';
             if (fundingEl) { fundingEl.textContent = localCache.funding; fundingEl.title = cacheTitle; }
             if (backersEl) { backersEl.textContent = localCache.backers; backersEl.title = cacheTitle; }
             return localCache.expiresAt;
@@ -93,13 +93,13 @@ import { formatSnapshotTime, nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_
                     if (backersEl) backersEl.textContent = backersText;
                     if (dataIsStale) {
                         const snapshot = writeFundingCache(fundingText, backersText, true, r);
-                        const title = 'RSI 接口暂时不可用，当前显示缓存数据 · 最近检查于 ' + formatSnapshotTime(snapshot?.checkedAt) + ' · 数据变更于 ' + formatSnapshotTime(snapshot?.contentUpdatedAt);
+                        const title = 'RSI 接口暂时不可用，当前显示缓存数据';
                         if (fundingEl) fundingEl.title = title;
                         if (backersEl) backersEl.title = title;
                         return snapshot ? { retry: true } : nextSnapshotRefreshAt('funding');
                     } else {
                         const snapshot = writeFundingCache(fundingText, backersText, false, r);
-                        const title = '最近检查于 ' + formatSnapshotTime(snapshot?.checkedAt) + ' · 数据变更于 ' + formatSnapshotTime(snapshot?.contentUpdatedAt);
+                        const title = 'RSI 众筹数据已更新';
                         if (fundingEl) fundingEl.title = title;
                         if (backersEl) backersEl.title = title;
                         return snapshot?.expiresAt || nextSnapshotRefreshAt('funding');

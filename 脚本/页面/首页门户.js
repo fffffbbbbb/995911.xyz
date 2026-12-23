@@ -1,6 +1,6 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-9';
-import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-9';
+import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-10';
+import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-10';
 import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=12';
 
 const GUIDE_GROUPS = [

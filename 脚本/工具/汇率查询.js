@@ -41,7 +41,6 @@ function showExchangeRates(rates, resultEl, isStale = false, timestamps = null) 
     html += '</div><div class="er-note">按现汇买入价计算，仅供参考' + (isStale ? '；上游暂时不可用，当前显示缓存数据' : '') + '</div>';
     html += '<div class="er-source">数据来源：中国银行';
     if (timestamps?.checkedAt) html += ' · 最近检查于 ' + formatSnapshotTime(timestamps.checkedAt);
-    if (timestamps?.contentUpdatedAt) html += ' · 数据变更于 ' + formatSnapshotTime(timestamps.contentUpdatedAt);
     html += '</div></div>';
     html += '</div>';
     resultEl.innerHTML = html;
@@ -97,7 +96,6 @@ function renderUsdCnySummary(container, cache) {
     source.textContent = '中国银行外汇牌价';
     const freshness = document.createElement('span');
     freshness.textContent = `检查于 ${formatSnapshotTime(cache.checkedAt || cache.savedAt)}`;
-    freshness.title = `数据内容最后变更于 ${formatSnapshotTime(cache.contentUpdatedAt || cache.savedAt)}`;
     summary.append(source, freshness);
 
     const main = document.createElement('div');

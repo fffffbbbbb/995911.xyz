@@ -1,7 +1,7 @@
 import { openCitizenTool } from './公民查询.js?v=loading-animation-6';
 import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-47';
 import { cancelBlueprintTool, openBlueprintTool } from './蓝图查询.js?v=blueprint-query-28';
-import { openExchangeRateTool } from './汇率查询.js?v=live-snapshot-9';
+import { openExchangeRateTool } from './汇率查询.js?v=live-snapshot-10';
 import { openToolModal } from './弹窗.js?v=4b362bf-111';
 import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from './内容查询.js?v=avif-assets-1';
 import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
