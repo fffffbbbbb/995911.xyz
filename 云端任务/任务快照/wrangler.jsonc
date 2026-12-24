@@ -16,6 +16,9 @@
     }
   ],
   "workers_dev": false,
+  "triggers": {
+    "crons": ["0,5,10 16 * * *"]
+  },
   "routes": [
     {
       "pattern": "995911.xyz/missions/v1/*",
