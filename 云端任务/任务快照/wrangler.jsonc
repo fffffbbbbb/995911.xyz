@@ -17,7 +17,7 @@
   ],
   "workers_dev": false,
   "triggers": {
-    "crons": ["0,5,10 16 * * *"]
+    "crons": []
   },
   "routes": [
     {
