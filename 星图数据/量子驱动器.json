@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "sourceVersion": "4.10.3",
+  "source": "https://citizen-starter-guide.com/star-citizen-fuel-and-jump-range-tracker/",
+  "sourceNote": "耗油率为 SCU/Gm，依据 4.10.3 游戏数据整理。",
+  "drives": [
+    {
+      "name": "Atlas",
+      "manufacturer": "Roberts Space Industries",
+      "size": 1,
+      "grade": 1,
+      "fuelScuPerGm": 0.00755,
+      "nameZh": "擎天之神"
+    },
+    {
+      "name": "Beacon",
+      "manufacturer": "Wei-Tek",
+      "size": 1,
+      "grade": 3,
+      "fuelScuPerGm": 0.01862,
+      "nameZh": "信标"
+    },
+    {
+      "name": "Burst",
+      "manufacturer": "ArcCorp",
+      "size": 1,
+      "grade": 2,
+      "fuelScuPerGm": 0.01137,
+      "nameZh": "爆发"
+    },
+    {
+      "name": "Colossus",
+      "manufacturer": "Juno Starwerk",
+      "size": 1,
+      "grade": 2,
+      "fuelScuPerGm": 0.00549,
+      "nameZh": "巨像"
+    },
+    {
+      "name": "Drift",
+      "manufacturer": "RAMP Corporation",
+      "size": 1,
+      "grade": 3,
+      "fuelScuPerGm": 0.01666,
+      "nameZh": "漂泊"
+    },
+    {
+      "name": "Eos",
+      "manufacturer": "Roberts Space Industries",
+      "size": 1,
+      "grade": 3,
+      "fuelScuPerGm": 0.00911,
+      "nameZh": "黎明女神"
+    },
+    {
+      "name": "Expedition",
+      "manufacturer": "Tarsus",
+      "size": 1,
+      "grade": 3,
+      "fuelScuPerGm": 0.0098,
+      "nameZh": "远征"
+    },
+    {
+      "name": "Flood",
+      "manufacturer": "ArcCorp",
+      "size": 1,
+      "grade": 4,
+      "fuelScuPerGm": 0.01009,
+      "nameZh": "溢流"
+    },
+    {
+      "name": "FoxFire",
+      "manufacturer": "Ace Astrogation",
+      "size": 1,
+      "grade": 2,
+      "fuelScuPerGm": 0.00588,
+      "nameZh": "狐火"
+    },
+    {
+      "name": "Goliath",
+      "manufacturer": "Juno Starwerk",
+      "size": 1,
+      "grade": 3,
+      "fuelScuPerGm": 0.0058,
+      "nameZh": "哥利亚"
+    },
+    {
+      "name": "Hyperion",
+      "manufacturer": "Roberts Space Industries",
+      "size": 1,
+      "grade": 2,
+      "fuelScuPerGm": 0.00823,
+      "nameZh": "光之神"
+    },
+    {
+      "name": "LightFire",
+      "manufacturer": "Ace Astrogation",
+      "size": 1,
+      "grade": 3,
+      "fuelScuPerGm": 0.0049,
+      "nameZh": "光火"
+    },
+    {
+      "name": "Rush",
+      "manufacturer": "ArcCorp",
+      "size": 1,
+      "grade": 3,
+      "fuelScuPerGm": 0.01068,
+      "nameZh": "突进"
+    },
+    {
+      "name": "Siren",
+      "manufacturer": "Wei-Tek",
+      "size": 1,
+      "grade": 2,
+      "fuelScuPerGm": 0.02058,
+      "nameZh": "警笛"
+    },
+    {
+      "name": "Spectre",
+      "manufacturer": "RAMP Corporation",
+      "size": 1,
+      "grade": 1,
+      "fuelScuPerGm": 0.01862,
+      "nameZh": "幽魂"
+    },
+    {
+      "name": "VK-00",
+      "manufacturer": "Wei-Tek",
+      "size": 1,
+      "grade": 1,
+      "fuelScuPerGm": 0.02156,
+      "nameZh": "VK-00"
+    },
+    {
+      "name": "Voyage",
+      "manufacturer": "Tarsus",
+      "size": 1,
+      "grade": 2,
+      "fuelScuPerGm": 0.00911,
+      "nameZh": "航程"
+    },
+    {
+      "name": "Vulcan",
+      "manufacturer": "Juno Starwerk",
+      "size": 1,
+      "grade": 4,
+      "fuelScuPerGm": 0.00608,
+      "nameZh": "伏尔甘"
+    },
+    {
+      "name": "Wayfare",
+      "manufacturer": "Tarsus",
+      "size": 1,
+      "grade": 4,
+      "fuelScuPerGm": 0.01009,
+      "nameZh": "旅行"
+    },
+    {
+      "name": "Zephyr",
+      "manufacturer": "RAMP Corporation",
+      "size": 1,
+      "grade": 2,
+      "fuelScuPerGm": 0.01764,
+      "nameZh": "和风"
+    },
+    {
+      "name": "Aither",
+      "manufacturer": "Roberts Space Industries",
+      "size": 2,
+      "grade": 2,
+      "fuelScuPerGm": 0.00916,
+      "nameZh": "以太"
+    },
+    {
+      "name": "Bolon",
+      "manufacturer": "Juno Starwerk",
+      "size": 2,
+      "grade": 3,
+      "fuelScuPerGm": 0.00654,
+      "nameZh": "伯龙"
+    },
+    {
+      "name": "Bolt",
+      "manufacturer": "RAMP Corporation",
+      "size": 2,
+      "grade": 2,
+      "fuelScuPerGm": 0.01962,
+      "nameZh": "雷电"
+    },
+    {
+      "name": "Cascade",
+      "manufacturer": "ArcCorp",
+      "size": 2,
+      "grade": 4,
+      "fuelScuPerGm": 0.01123,
+      "nameZh": "喷流"
+    },
+    {
+      "name": "Crossfield",
+      "manufacturer": "Wei-Tek",
+      "size": 2,
+      "grade": 3,
+      "fuelScuPerGm": 0.02071,
+      "nameZh": "克罗斯菲尔德"
+    },
+    {
+      "name": "Flash",
+      "manufacturer": "ArcCorp",
+      "size": 2,
+      "grade": 2,
+      "fuelScuPerGm": 0.01264,
+      "nameZh": "闪电"
+    },
+    {
+      "name": "Hemera",
+      "manufacturer": "Roberts Space Industries",
+      "size": 2,
+      "grade": 1,
+      "fuelScuPerGm": 0.00839,
+      "nameZh": "白昼女神"
+    },
+    {
+      "name": "Huracan",
+      "manufacturer": "Juno Starwerk",
+      "size": 2,
+      "grade": 2,
+      "fuelScuPerGm": 0.0061,
+      "nameZh": "乌拉坎"
+    },
+    {
+      "name": "Khaos",
+      "manufacturer": "Roberts Space Industries",
+      "size": 2,
+      "grade": 3,
+      "fuelScuPerGm": 0.01014,
+      "nameZh": "混沌"
+    },
+    {
+      "name": "Nova",
+      "manufacturer": "RAMP Corporation",
+      "size": 2,
+      "grade": 3,
+      "fuelScuPerGm": 0.01853,
+      "nameZh": "新星"
+    },
+    {
+      "name": "Odyssey",
+      "manufacturer": "Tarsus",
+      "size": 2,
+      "grade": 3,
+      "fuelScuPerGm": 0.0109,
+      "nameZh": "奥德赛"
+    },
+    {
+      "name": "Quest",
+      "manufacturer": "Tarsus",
+      "size": 2,
+      "grade": 4,
+      "fuelScuPerGm": 0.01123,
+      "nameZh": "追逐"
+    },
+    {
+      "name": "Sojourn",
+      "manufacturer": "Tarsus",
+      "size": 2,
+      "grade": 2,
+      "fuelScuPerGm": 0.01035,
+      "nameZh": "旅居"
+    },
+    {
+      "name": "SparkFire",
+      "manufacturer": "Ace Astrogation",
+      "size": 2,
+      "grade": 3,
+      "fuelScuPerGm": 0.00545,
+      "nameZh": "火花"
+    },
+    {
+      "name": "Spicule",
+      "manufacturer": "RAMP Corporation",
+      "size": 2,
+      "grade": 1,
+      "fuelScuPerGm": 0.02071,
+      "nameZh": "刺针"
+    },
+    {
+      "name": "SunFire",
+      "manufacturer": "Ace Astrogation",
+      "size": 2,
+      "grade": 2,
+      "fuelScuPerGm": 0.00654,
+      "nameZh": "阳炎"
+    },
+    {
+      "name": "Torrent",
+      "manufacturer": "ArcCorp",
+      "size": 2,
+      "grade": 3,
+      "fuelScuPerGm": 0.01188,
+      "nameZh": "激流"
+    },
+    {
+      "name": "XL-1",
+      "manufacturer": "Wei-Tek",
+      "size": 2,
+      "grade": 1,
+      "fuelScuPerGm": 0.02398,
+      "nameZh": "XL-1"
+    },
+    {
+      "name": "Yaluk",
+      "manufacturer": "Juno Starwerk",
+      "size": 2,
+      "grade": 4,
+      "fuelScuPerGm": 0.00676,
+      "nameZh": "亚鲁克"
+    },
+    {
+      "name": "Yeager",
+      "manufacturer": "Wei-Tek",
+      "size": 2,
+      "grade": 2,
+      "fuelScuPerGm": 0.02289,
+      "nameZh": "猎人"
+    },
+    {
+      "name": "Agni",
+      "manufacturer": "Juno Starwerk",
+      "size": 3,
+      "grade": 2,
+      "fuelScuPerGm": 0.03606,
+      "nameZh": "阿格尼"
+    },
+    {
+      "name": "Balandin",
+      "manufacturer": "Wei-Tek",
+      "size": 3,
+      "grade": 2,
+      "fuelScuPerGm": 0.13524,
+      "nameZh": "巴兰丁"
+    },
+    {
+      "name": "Drifter",
+      "manufacturer": "Tarsus",
+      "size": 3,
+      "grade": 4,
+      "fuelScuPerGm": 0.06633,
+      "nameZh": "漂流者"
+    },
+    {
+      "name": "Echo",
+      "manufacturer": "ArcCorp",
+      "size": 3,
+      "grade": 4,
+      "fuelScuPerGm": 0.04959,
+      "nameZh": "回声"
+    },
+    {
+      "name": "Erebos",
+      "manufacturer": "Roberts Space Industries",
+      "size": 3,
+      "grade": 1,
+      "fuelScuPerGm": 0.04959,
+      "nameZh": "黑暗之神"
+    },
+    {
+      "name": "Fissure",
+      "manufacturer": "ArcCorp",
+      "size": 3,
+      "grade": 3,
+      "fuelScuPerGm": 0.0702,
+      "nameZh": "裂缝"
+    },
+    {
+      "name": "Impulse",
+      "manufacturer": "ArcCorp",
+      "size": 3,
+      "grade": 2,
+      "fuelScuPerGm": 0.0747,
+      "nameZh": "脉冲"
+    },
+    {
+      "name": "Kama",
+      "manufacturer": "Juno Starwerk",
+      "size": 3,
+      "grade": 3,
+      "fuelScuPerGm": 0.03864,
+      "nameZh": "卡玛"
+    },
+    {
+      "name": "Metis",
+      "manufacturer": "Roberts Space Industries",
+      "size": 3,
+      "grade": 3,
+      "fuelScuPerGm": 0.05989,
+      "nameZh": "智谋女神"
+    },
+    {
+      "name": "Pontes",
+      "manufacturer": "Wei-Tek",
+      "size": 3,
+      "grade": 3,
+      "fuelScuPerGm": 0.12236,
+      "nameZh": "庞特斯"
+    },
+    {
+      "name": "Ranger",
+      "manufacturer": "Tarsus",
+      "size": 3,
+      "grade": 2,
+      "fuelScuPerGm": 0.06118,
+      "nameZh": "游骑兵"
+    },
+    {
+      "name": "TS-2",
+      "manufacturer": "Wei-Tek",
+      "size": 3,
+      "grade": 1,
+      "fuelScuPerGm": 0.14168,
+      "nameZh": "TS-2"
+    },
+    {
+      "name": "Tyche",
+      "manufacturer": "Roberts Space Industries",
+      "size": 3,
+      "grade": 2,
+      "fuelScuPerGm": 0.0541,
+      "nameZh": "命运女神"
+    },
+    {
+      "name": "Vesta",
+      "manufacturer": "Juno Starwerk",
+      "size": 3,
+      "grade": 4,
+      "fuelScuPerGm": 0.03993,
+      "nameZh": "维斯塔"
+    },
+    {
+      "name": "Wanderer",
+      "manufacturer": "Tarsus",
+      "size": 3,
+      "grade": 3,
+      "fuelScuPerGm": 0.0644,
+      "nameZh": "漫游者"
+    },
+    {
+      "name": "Allegro",
+      "manufacturer": null,
+      "size": 4,
+      "grade": 1,
+      "fuelScuPerGm": 0.0613,
+      "nameZh": "极速"
+    },
+    {
+      "name": "Frontline",
+      "manufacturer": null,
+      "size": 4,
+      "grade": 1,
+      "fuelScuPerGm": 0.0613,
+      "nameZh": "前线"
+    },
+    {
+      "name": "Mauler Quantum Drive",
+      "manufacturer": null,
+      "size": 4,
+      "grade": 1,
+      "fuelScuPerGm": 0.0613,
+      "nameZh": "重拳 量子驱动器"
+    }
+  ],
+  "translationSource": "脚本/数据/游戏术语表.json",
+  "translationNote": "名称按英文精确匹配游戏术语表；同名词条优先采用舰船配件分类译名，没有该分类时采用唯一匹配项。未新增词条。"
+}

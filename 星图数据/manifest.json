@@ -1,23 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:22:27.955Z",
+  "updatedAt": "2026-12-24T11:30:04.486Z",
   "source": {
-    "name": "Star Citizen Wiki community API",
-    "attribution": "Community-maintained. Data sourced from game files, RSI website, and community contributions.",
-    "api": "https://api.star-citizen.wiki/api",
+    "name": "StarCitizenWiki/scunpacked-data",
+    "repository": "https://github.com/StarCitizenWiki/scunpacked-data",
+    "branch": "master",
+    "revision": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+    "sourceFiles": [
+      "starmap.json",
+      "starmap_positions.json"
+    ],
+    "sourceFilesSha256": {
+      "starmap": "32aa6644af7e099cb7ef91b2ba4357aaad79eb3ebe191f870a86195ad208393d",
+      "positions": "8abd31eefbcb36a8006a27d8fdd94a3d6ff642fbc37085216cde7b424e4f9a1e"
+    },
+    "sourceCommitUrl": "https://github.com/StarCitizenWiki/scunpacked-data/commit/997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+    "attribution": "Star map data from SCUnpacked, extracted from Star Citizen game data and maintained by the community.",
     "gameVersion": "4.10.3-LIVE.13165946",
     "gameRelease": "4.10.3",
-    "releasedAt": "2026-11-12T00:00:00+00:00",
-    "systemsLastModified": "Sun, 20 Dec 2026 08:22:18 GMT",
-    "positionsLastModified": "Sun, 20 Dec 2026 06:04:20 GMT",
-    "locationSizesLastModified": "Sun, 20 Dec 2026 09:26:37 GMT",
-    "versionsCheckedAt": "2026-12-20T10:22:27.956Z"
+    "systemLayout": "Existing project display coordinates retained because SCUnpacked does not publish galaxy-scale system coordinates."
   },
   "counts": {
     "systems": 3,
-    "jumpPoints": 14,
+    "jumpPoints": 2,
     "coordinateConnections": 2,
-    "celestialObjects": 877,
+    "celestialObjects": 123,
     "derivedRegions": 1,
     "exactLocationRows": 1804,
     "uniqueLocationUuids": 1198,
@@ -27,12 +34,12 @@
     "systemShards": 3
   },
   "files": {
-    "galaxy": "6ecd7e740bca8ef38b47e5792b3820745b10888e545205ddddc7dc30a07a2226",
-    "locationsIndex": "816c444c9487be1a6d95edc0042ed100732e4b8907e7b4c6ddb1170c25045749",
+    "galaxy": "badc26fe22f8aa84cde0635d4e00007c476e2b5703f889842fb9df3390fa99f9",
+    "locationsIndex": "c7d0e1f31318c34d7ec0f98ef217516f77fd35e9d586d8f3e69102d3ff235e93",
     "systems": {
-      "STANTON": "b861fb298f0900d65cd01e68a8d61032f85b93695f66e77da31c79659bb9da36",
-      "NYX": "8b044b295cf01ca87bcc4e69a9bdfb4da171d625426bb4e321cbd6ec575f26d9",
-      "PYRO": "c1714400a714ec7859cc838d97611b642b13b4810531bb811a7dd12ef4d7ec5a"
+      "STANTON": "de2987ace606c6883f697f2d9d8268848e9002f578a3b8a9dacac1363174545e",
+      "PYRO": "902d3a01cce6052746753f86bcd9984687c6444e7daf61a0fd1d7ca61346bba1",
+      "NYX": "30cdf543ffb80a4bd686aa480f2b454664b6c327eaca1c39ea22d930305a1840"
     }
   }
 }

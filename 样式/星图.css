@@ -62,22 +62,50 @@
 .starmap-search input::placeholder { color: #78909d; }
 .starmap-search button { width: 25px; height: 25px; padding: 0; border: 0; background: transparent; font-size: 22px; color: var(--sm-muted); }
 .starmap-routebar {
-  display: flex; align-items: center; gap: 9px; min-height: 48px; padding: 7px 10px;
+  position: relative; z-index: 6; display: flex; align-items: center; flex-wrap: wrap; gap: 9px; min-height: 48px; padding: 9px 10px;
   border: 1px solid var(--sm-line); border-radius: 12px; background: linear-gradient(90deg, rgba(14, 39, 55, .8), rgba(10, 25, 39, .74));
 }
 .starmap-routebar > strong { color: #c6e4ed; font-size: 13px; margin: 0 5px 0 2px; white-space: nowrap; }
 .starmap-routebar label { display: flex; align-items: center; gap: 7px; color: var(--sm-muted); font-size: 12px; }
 .starmap-routebar select,
 .starmap-filter-row select { max-width: 190px; padding: 7px 25px 7px 9px; color: #e0edf1; border: 1px solid var(--sm-line); border-radius: 8px; outline: 0; background: #102231; }
+.starmap-routebar input { box-sizing: border-box; min-width: 0; max-width: none; padding: 7px 9px; color: #e0edf1; border: 1px solid var(--sm-line); border-radius: 8px; outline: 0; background: #102231; }
+.starmap-routebar .starmap-route-picker { position: relative; flex: 1 1 230px; min-width: 0; }
+.starmap-routebar .starmap-route-picker:focus-within { z-index: 15; }
+.starmap-routebar .starmap-route-point,
+.starmap-routebar .starmap-route-drive { display: flex; align-items: center; gap: 7px; width: 100%; min-width: 0; }
+.starmap-routebar .starmap-route-input-wrap { position: relative; display: flex; flex: 1 1 auto; min-width: 0; }
+.starmap-routebar .starmap-route-input-wrap input { width: 100%; min-width: 0; padding-right: 31px; }
+.starmap-route-field-clear { position: absolute; top: 50%; right: 3px; display: grid; width: 24px; height: 24px; place-items: center; padding: 0; transform: translateY(-50%); color: #7896a5 !important; border: 0 !important; background: transparent !important; font-size: 19px !important; line-height: 1; }
+.starmap-route-field-clear:hover:not(:disabled) { color: #e7fbff !important; background: rgba(103, 215, 235, .12) !important; }
+.starmap-route-field-clear:active:not(:disabled) { transform: translateY(-50%); }
+.starmap-route-field-clear:disabled { opacity: .3; }
+.starmap-routebar .starmap-route-picker-drive { flex: 0 1 310px; }
+.starmap-route-options { position: absolute; z-index: 30; top: calc(100% + 5px); right: 0; left: 0; max-height: min(360px, 45vh); overflow: auto; overscroll-behavior: contain; padding: 5px; border: 1px solid rgba(103, 215, 235, .3); border-radius: 10px; background: rgba(7, 20, 32, .98); box-shadow: 0 14px 30px rgba(0, 0, 0, .48); scrollbar-color: rgba(103, 215, 235, .34) transparent; scrollbar-width: thin; }
+.starmap-route-options[hidden] { display: none; }
+.starmap-route-option { width: 100%; display: flex; align-items: center; padding: 8px 10px; border: 1px solid transparent !important; border-radius: 7px !important; background: transparent !important; text-align: left; }
+.starmap-route-option:hover,
+.starmap-route-option[aria-selected="true"] { border-color: rgba(103, 215, 235, .25) !important; background: rgba(45, 118, 139, .24) !important; }
+.starmap-route-option > span { display: flex; min-width: 0; flex-direction: column; gap: 3px; }
+.starmap-route-option strong { color: #e7f5f9; font-size: 13px; font-weight: 650; }
+.starmap-route-option strong small { color: #9bbac5; font-size: 11px; font-weight: 500; }
+.starmap-route-option > span > small { color: #829eab; font-size: 11px; line-height: 1.4; overflow-wrap: anywhere; }
+.starmap-route-options-count,
+.starmap-route-options-empty { padding: 7px 9px; color: #7f9ba8; font-size: 11px; line-height: 1.45; }
+.starmap-routebar .starmap-route-fuel { display: flex; flex: 0 0 auto; align-items: center; gap: 5px; white-space: nowrap; }
+.starmap-routebar .starmap-route-fuel .starmap-route-input-wrap { flex: 0 0 96px; width: 96px; }
+.starmap-routebar .starmap-route-fuel input { width: 100%; text-align: right; }
+.starmap-routebar .starmap-route-fuel > span:last-child { color: #7896a5; font-size: 11px; }
 .starmap-routebar select option,
 .starmap-filter-row select option { color: #e5f2f6; background: #102231; }
 .starmap-route-arrow { color: var(--sm-cyan); font-size: 18px; }
 .starmap-routebar > button { flex: 0 0 auto; padding: 8px 12px; color: #9bf2ff; border-color: rgba(103, 215, 235, .35); background: rgba(32, 117, 138, .18); font-size: 12px; }
-.starmap-route-result { display: flex; align-items: center; gap: 7px; min-width: 0; margin-left: auto; color: #88a5b4; font-size: 12px; }
+.starmap-routebar > .starmap-route-clear-all { color: #a9bdc5; border-color: rgba(99, 179, 202, .18); background: rgba(15, 34, 47, .72); }
+.starmap-routebar > .starmap-route-clear-all:hover { color: #e5f2f6; border-color: rgba(103, 215, 235, .38); }
+.starmap-route-result { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: 4px 14px; width: 100%; min-width: 0; padding: 8px 10px; color: #88a5b4; border: 1px solid rgba(99, 179, 202, .12); border-radius: 8px; background: rgba(3, 13, 22, .35); font-size: 12px; }
 .starmap-route-result strong { color: #8cebc9; white-space: nowrap; }
-.starmap-route-result span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #c3dce4; }
-.starmap-route-result i { color: var(--sm-cyan); font-style: normal; }
-.starmap-route-result small { display: none; }
+.starmap-route-result span { min-width: 0; color: #c3dce4; overflow-wrap: anywhere; white-space: normal; }
+.starmap-route-result small { grid-column: 1 / -1; color: #7896a5; font-size: 11px; line-height: 1.45; }
 .starmap-main { display: grid; grid-template-columns: minmax(220px, 270px) minmax(0, 1fr) minmax(235px, 295px); gap: 10px; flex: 1; min-height: 0; }
 .starmap-list-panel,
 .starmap-scene-wrap,
@@ -101,8 +129,8 @@
 .starmap-result-item[style*="--starmap-depth: 1"] .starmap-result-glyph,
 .starmap-result-item[style*="--starmap-depth: 2"] .starmap-result-glyph { color: #b6a6ff; }
 .starmap-result-copy { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 3px; }
-.starmap-result-copy strong { overflow: hidden; color: #dcebf0; font-size: 12px; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
-.starmap-result-copy small { overflow: hidden; color: #7f9aa8; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.starmap-result-copy strong { color: #dcebf0; font-size: 12px; font-weight: 650; overflow-wrap: anywhere; white-space: normal; }
+.starmap-result-copy small { color: #7f9aa8; font-size: 10px; overflow-wrap: anywhere; white-space: normal; }
 .starmap-result-arrow { color: #638293; font-size: 18px; }
 .starmap-empty-list { padding: 22px 15px; color: var(--sm-muted); font-size: 12px; line-height: 1.7; text-align: center; }
 .starmap-list-foot { min-height: 32px; padding: 8px 12px; color: #72909f; border-top: 1px solid rgba(99, 179, 202, .12); font-size: 10px; line-height: 1.5; }
@@ -110,17 +138,30 @@
 .starmap-scene-head { min-height: 54px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 12px; border-bottom: 1px solid rgba(99, 179, 202, .13); }
 .starmap-scene-head > div:first-child { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .starmap-scene-head span { color: #6cbdd0; font-size: 9px; letter-spacing: .17em; }
-.starmap-scene-head strong { overflow: hidden; color: #e6f3f7; font-size: 15px; text-overflow: ellipsis; white-space: nowrap; }
+.starmap-scene-head strong { color: #e6f3f7; font-size: 15px; overflow-wrap: anywhere; white-space: normal; }
 .starmap-scene-actions { display: flex; gap: 6px; flex: 0 0 auto; }
 .starmap-scene-actions button { padding: 6px 8px; color: #a6c2cc; font-size: 10px; }
+.starmap-scene-actions [data-back-level] { color: #86ddea; border-color: rgba(103, 215, 235, .25); background: rgba(30, 93, 110, .22); white-space: nowrap; }
 .starmap-scene { position: relative; flex: 1; min-height: 260px; overflow: hidden; background: radial-gradient(ellipse at center, rgba(19, 51, 70, .42), rgba(3, 12, 22, .12) 70%); }
 .starmap-scene canvas { display: block; width: 100%; height: 100%; touch-action: none; outline: 0; cursor: grab; }
 .starmap-scene canvas:active { cursor: grabbing; }
 .starmap-name-layer { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; transition: opacity .12s ease; }
-.starmap-name-tag { position: absolute; display: block; width: max-content; overflow: hidden; padding: 2px 7px; transform: translate(-50%, -100%); color: #e5f4f7; border: 1px solid rgba(103, 179, 202, .2); border-radius: 5px; background: rgba(6, 19, 30, .9); font-weight: 600; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+.starmap-name-tag { position: absolute; display: block; box-sizing: border-box; width: max-content; padding: 2px 7px; transform: translate(-50%, -100%); color: #e5f4f7; border: 1px solid rgba(103, 179, 202, .2); border-radius: 5px; background: rgba(6, 19, 30, .9); font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; text-align: center; white-space: normal; }
+.starmap-name-tag[data-placement="below"] { transform: translate(-50%, 0); }
+.starmap-name-tag[data-placement="right"] { transform: translate(0, -50%); }
+.starmap-name-tag[data-placement="left"] { transform: translate(-100%, -50%); }
+.starmap-name-tag[data-interactive="true"] { pointer-events: auto; cursor: pointer; }
+.starmap-name-tag[data-primary="true"] { color: #f2fbff; border-color: rgba(104, 217, 237, .62); background: rgba(5, 18, 30, .97); box-shadow: 0 2px 12px rgba(0, 0, 0, .4); font-weight: 750; }
+.starmap-name-tag[data-interactive="true"]:hover,
+.starmap-name-tag[data-interactive="true"]:focus-visible { outline: 2px solid rgba(104, 217, 237, .9); outline-offset: 1px; }
 .starmap-name-tag[hidden] { display: none !important; }
 .starmap-name-tag[data-kind="system"] { color: #dff8ff; border-color: rgba(103, 215, 235, .35); background: rgba(6, 19, 30, .94); }
 .starmap-name-tag[data-kind="location"] { color: #ccebf2; background: rgba(6, 19, 30, .84); }
+.starmap-name-tag[data-code-label="true"] { white-space: nowrap; overflow-wrap: normal; word-break: keep-all; }
+.starmap-no-data { position: absolute; z-index: 3; top: 50%; left: 50%; display: grid; gap: 7px; width: min(440px, calc(100% - 32px)); padding: 16px 19px; transform: translate(-50%, -50%); border: 1px solid rgba(103, 179, 202, .3); border-radius: 12px; background: rgba(6, 19, 30, .88); color: #a8c0c9; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, .2); pointer-events: none; }
+.starmap-no-data strong { color: #d8ebf0; font-size: 15px; }
+.starmap-no-data span { font-size: 13px; line-height: 1.55; }
+.starmap-no-data[hidden] { display: none !important; }
 .starmap-scene.is-layer-transition > [data-canvas],
 .starmap-scene.is-layer-transition > [data-name-layer] { opacity: .08; }
 .starmap-scene > [data-canvas] { transition: opacity .12s ease; }
@@ -140,6 +181,7 @@
 .starmap-legend i.star { background: #ffd477; }
 .starmap-legend i.planet { background: #68d9ed; }
 .starmap-legend i.moon { background: #b19bff; }
+.starmap-legend i.model { width: 9px; height: 9px; border-radius: 2px; background: #f1c66d; transform: rotate(30deg); }
 .starmap-controls-hint { position: absolute; right: 12px; bottom: 14px; color: #7994a2; font-size: 10px; pointer-events: none; }
 .starmap-zoom-controls { position: absolute; top: 12px; right: 12px; display: flex; gap: 5px; }
 .starmap-zoom-controls button { width: 30px; height: 30px; padding: 0; color: #b9d5df; background: rgba(7, 20, 31, .78); font-size: 16px; }
@@ -195,15 +237,31 @@
   .starmap-topbar { grid-template-columns: 1fr; gap: 8px; }
   .starmap-brand-mark { width: 34px; height: 34px; font-size: 20px; }
   .starmap-brand h3 { font-size: 17px; }
-  .starmap-brand p { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; }
+  .starmap-brand p { max-width: none; overflow: visible; font-size: 10px; white-space: normal; }
   .starmap-search { grid-column: 1 / -1; height: 38px; }
-  .starmap-routebar { flex-wrap: wrap; gap: 6px; }
+  .starmap-routebar { align-items: center; gap: 7px; padding: 8px; }
   .starmap-routebar > strong { width: 100%; }
-  .starmap-routebar label { flex: 1; justify-content: space-between; gap: 4px; font-size: 10px; }
-  .starmap-routebar select { width: min(34vw, 140px); min-width: 0; padding: 6px 19px 6px 6px; font-size: 10px; }
-  .starmap-route-arrow { font-size: 14px; }
-  .starmap-routebar > button { padding: 7px 8px; font-size: 10px; }
-  .starmap-route-result { width: 100%; margin: 2px 0 0; font-size: 10px; }
+  .starmap-routebar label { gap: 5px; font-size: 10px; }
+  .starmap-routebar .starmap-route-picker { flex: 1 1 calc(50% - 15px); }
+  .starmap-routebar .starmap-route-point,
+  .starmap-routebar .starmap-route-drive { flex-direction: column; align-items: stretch; gap: 4px; }
+  .starmap-routebar .starmap-route-input-wrap { width: 100%; }
+  .starmap-routebar .starmap-route-point input,
+  .starmap-routebar .starmap-route-drive input { width: 100%; max-width: none; padding: 7px 30px 7px 7px; font-size: 11px; }
+  .starmap-route-arrow { display: none; }
+  .starmap-routebar .starmap-route-picker-drive { flex: 1 1 100%; }
+  .starmap-route-options { max-height: 36dvh; }
+  .starmap-route-option { padding: 8px; }
+  .starmap-route-option strong { font-size: 12px; }
+  .starmap-route-option strong small,
+  .starmap-route-option > span > small { font-size: 10px; }
+  .starmap-routebar .starmap-route-fuel { flex: 1 1 auto; flex-wrap: wrap; }
+  .starmap-routebar .starmap-route-fuel .starmap-route-input-wrap { flex: 0 1 96px; width: 96px; }
+  .starmap-routebar .starmap-route-fuel input { width: 100%; font-size: 11px; }
+  .starmap-routebar > button { padding: 7px 9px; font-size: 10px; }
+  .starmap-route-result { grid-template-columns: 1fr; gap: 3px; width: 100%; margin: 0; font-size: 10px; }
+  .starmap-route-result strong { white-space: normal; }
+  .starmap-route-result small { grid-column: 1; font-size: 9px; }
   .starmap-main { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 7px; }
   .starmap-scene-wrap { grid-row: 1; min-height: 270px; }
   .starmap-list-panel { grid-row: 2; max-height: 185px; }

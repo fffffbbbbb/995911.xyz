@@ -1,4 +1,4 @@
-name: Sync star map data
+name: Sync star map data from SCUnpacked
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       force_snapshot:
-        description: '强制拉取并重建当前 Live 星图快照'
+        description: '强制重新读取并重建当前 SCUnpacked 星图快照'
         required: false
         type: boolean
         default: false
@@ -34,13 +34,44 @@ jobs:
         with:
           node-version: 22
 
-      - name: Check Live version and update snapshot only when needed
-        if: github.event_name != 'workflow_dispatch' || github.event.inputs.force_snapshot != 'true'
-        run: node '维护工具/同步星图数据.mjs'
+      - name: Check SCUnpacked source revision
+        id: upstream
+        shell: bash
+        run: |
+          source_sha="$(git ls-remote 'https://github.com/StarCitizenWiki/scunpacked-data.git' refs/heads/master | cut -f1)"
+          if [[ ! "$source_sha" =~ ^[0-9a-f]{40}$ ]]; then
+            echo 'Could not read the SCUnpacked source revision.' >&2
+            exit 1
+          fi
+          previous_sha="$(node -e "try { console.log(require('./星图数据/manifest.json').source.revision || '') } catch { console.log('') }")"
+          echo "sha=$source_sha" >> "$GITHUB_OUTPUT"
+          if [[ "${{ github.event_name == 'workflow_dispatch' && github.event.inputs.force_snapshot == 'true' }}" == 'true' || "$source_sha" != "$previous_sha" ]]; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+            echo "SCUnpacked star map source changed or a forced refresh was requested: ${source_sha:0:12}."
+          else
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            echo "SCUnpacked star map source is unchanged at ${source_sha:0:12}."
+          fi
 
-      - name: Force rebuild current Live snapshot
-        if: github.event_name == 'workflow_dispatch' && github.event.inputs.force_snapshot == 'true'
-        run: node '维护工具/同步星图数据.mjs' --force
+      - name: Check out SCUnpacked star map files
+        if: steps.upstream.outputs.changed == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: StarCitizenWiki/scunpacked-data
+          ref: ${{ steps.upstream.outputs.sha }}
+          path: .scunpacked-data
+          sparse-checkout: |
+            /starmap.json
+            /starmap_positions.json
+          sparse-checkout-cone-mode: false
+
+      - name: Rebuild star map static snapshot
+        if: steps.upstream.outputs.changed == 'true'
+        run: node '维护工具/同步星图数据.mjs'
+        env:
+          SCUNPACKED_SOURCE_DIR: .scunpacked-data
+          SCUNPACKED_SOURCE_SHA: ${{ steps.upstream.outputs.sha }}
+          STAR_MAP_FORCE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.force_snapshot == 'true' }}
 
       - name: Validate generated snapshot
         run: node --test '测试/星图数据测试.mjs'

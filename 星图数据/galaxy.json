@@ -7,8 +7,8 @@
       "code": "STANTON",
       "name": "Stanton",
       "nameZh": "斯坦顿星系",
-      "statusCode": "P",
-      "type": "SINGLE_STAR",
+      "statusCode": null,
+      "type": "SolarSystem",
       "position": {
         "x": 49.53,
         "y": -2.63,
@@ -17,245 +17,77 @@
       "affiliation": [
         "UEE"
       ],
-      "celestialObjectCount": 29,
-      "exactLocationCount": 806,
-      "sourceUrl": "https://api.star-citizen.wiki/starmap/systems/STANTON"
+      "description": "尽管地球联合帝国（UEE）仍掌握整个星系的权利，政府已将四颗行星出售给四家巨型企业，使其成为帝国中仅有的私人拥有世界。这里仍受 UEE 共同法律和标准刑法约束，但治安由各行星的私人安保团队负责。",
+      "sourceUrl": "https://github.com/StarCitizenWiki/scunpacked-data/blob/997c6a2e221c432ab8dfd43cbbca640b4e2e8494/starmap.json",
+      "coordinateQuality": "exact",
+      "celestialObjectCount": 52,
+      "exactLocationCount": 806
     },
     {
       "id": 315,
       "code": "NYX",
       "name": "Nyx",
       "nameZh": "尼克斯星系",
-      "statusCode": "P",
-      "type": "SINGLE_STAR",
+      "statusCode": null,
+      "type": "SolarSystem",
       "position": {
         "x": 26.54,
         "y": 27.07,
         "z": -14.52
       },
       "affiliation": [
-        "Unclaimed"
+        "Ungoverned"
       ],
-      "celestialObjectCount": 14,
-      "exactLocationCount": 705,
-      "sourceUrl": "https://api.star-citizen.wiki/starmap/systems/NYX"
+      "description": "尼克斯星系于 SEY 2582 年被发现。UEE 认定其三颗行星都不适合地球化，因此没有将其纳入领土。2655 年，一群政治活动人士和难民逃离梅瑟政权，迁入德拉玛。这颗大型小行星位于星系深处的小行星带，内部有一座废弃矿业设施。",
+      "sourceUrl": "https://github.com/StarCitizenWiki/scunpacked-data/blob/997c6a2e221c432ab8dfd43cbbca640b4e2e8494/starmap.json",
+      "coordinateQuality": "exact",
+      "celestialObjectCount": 25,
+      "exactLocationCount": 705
     },
     {
       "id": 318,
       "code": "PYRO",
       "name": "Pyro",
       "nameZh": "派罗星系",
-      "statusCode": "P",
-      "type": "SINGLE_STAR",
+      "statusCode": null,
+      "type": "SolarSystem",
       "position": {
         "x": 40.13,
         "y": 8.41,
         "z": -17.22
       },
       "affiliation": [
-        "Unclaimed"
+        "Ungoverned"
       ],
-      "celestialObjectCount": 23,
-      "exactLocationCount": 293,
-      "sourceUrl": "https://api.star-citizen.wiki/starmap/systems/PYRO"
+      "description": "派罗星系的六颗行星会因中心耀变星不规律的耀斑而遭遇酷热与危险辐射。2493 年被发现后，当地有价值的矿产很快便被开采。派罗合并公司曾建造一座轨道平台作为业务中心，但只短暂使用便将其废弃。此后，这里成为黑市商人与交战海盗帮派的避难所，并被称为废墟空间站。",
+      "sourceUrl": "https://github.com/StarCitizenWiki/scunpacked-data/blob/997c6a2e221c432ab8dfd43cbbca640b4e2e8494/starmap.json",
+      "coordinateQuality": "exact",
+      "celestialObjectCount": 46,
+      "exactLocationCount": 293
     }
   ],
   "jumpPoints": [
     {
-      "id": 1190,
-      "size": "L",
-      "direction": "B",
-      "from": "STANTON",
-      "to": "TERRA",
-      "fromCode": "STANTON.JUMPPOINTS.TERRA",
-      "toCode": "TERRA.JUMPPOINTS.STANTON",
-      "fromName": "Stanton - Terra",
-      "toName": "Terra - Stanton",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1188,
-      "size": "M",
-      "direction": "B",
-      "from": "STANTON",
-      "to": "PYRO",
-      "fromCode": "STANTON.JUMPPOINTS.PYRO",
-      "toCode": "PYRO.JUMPPOINTS.STANTON",
-      "fromName": "Stanton - Pyro",
-      "toName": "Pyro - Stanton",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1403,
-      "size": "L",
-      "direction": "B",
-      "from": "STANTON",
-      "to": "NYX",
-      "fromCode": "STANTON.JUMPPOINTS.NYX",
-      "toCode": "NYX.JUMPPOINTS.STANTON",
-      "fromName": "Stanton - Nyx",
-      "toName": "Nyx - Stanton",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1189,
-      "size": "L",
-      "direction": "B",
-      "from": "STANTON",
-      "to": "MAGNUS",
-      "fromCode": "STANTON.JUMPPOINTS.MAGNUS",
-      "toCode": "MAGNUS.JUMPPOINTS.STANTON",
-      "fromName": "Stanton - Magnus",
-      "toName": "Magnus - Stanton",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1193,
-      "size": "L",
-      "direction": "B",
-      "from": "NYX",
-      "to": "BREMEN",
-      "fromCode": "NYX.JUMPPOINTS.BREMEN",
-      "toCode": "BREMEN.JUMPPOINTS.NYX",
-      "fromName": "Nyx - Bremen",
-      "toName": "Bremen - Nyx",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1192,
-      "size": "L",
-      "direction": "B",
-      "from": "NYX",
-      "to": "CASTRA",
-      "fromCode": "NYX.JUMPPOINTS.CASTRA",
-      "toCode": "CASTRA.JUMPPOINTS.NYX",
-      "fromName": "Nyx - Castra",
-      "toName": "Castra - Nyx",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1194,
-      "size": "M",
-      "direction": "B",
+      "id": "63105afc-38df-48cc-b570-8eba703a57d7:80bac534-3e84-4a2d-97c2-3edefa2d5bef",
       "from": "NYX",
       "to": "PYRO",
-      "fromCode": "NYX.JUMPPOINTS.PYRO",
-      "toCode": "PYRO.JUMPPOINTS.NYX",
-      "fromName": "Nyx - Pyro",
-      "toName": "Pyro - Nyx",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
+      "fromCode": "NYX",
+      "toCode": "PYRO",
+      "entryUuid": "63105afc-38df-48cc-b570-8eba703a57d7",
+      "exitUuid": "80bac534-3e84-4a2d-97c2-3edefa2d5bef",
+      "fuelCost": 0.24,
+      "source": "scunpacked-data/starmap_positions.json"
     },
     {
-      "id": 1195,
-      "size": "M",
-      "direction": "B",
-      "from": "NYX",
-      "to": "VIRGIL",
-      "fromCode": "NYX.JUMPPOINTS.VIRGIL",
-      "toCode": "VIRGIL.JUMPPOINTS.NYX",
-      "fromName": "Nyx - Virgil",
-      "toName": "Virgil - Nyx",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1197,
-      "size": "L",
-      "direction": "B",
-      "from": "NYX",
-      "to": "ODIN",
-      "fromCode": "NYX.JUMPPOINTS.ODIN",
-      "toCode": "ODIN.JUMPPOINTS.NYX",
-      "fromName": "Nyx - Odin",
-      "toName": "Odin - Nyx",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1196,
-      "size": "L",
-      "direction": "B",
-      "from": "NYX",
-      "to": "TOHIL",
-      "fromCode": "NYX.JUMPPOINTS.TOHIL",
-      "toCode": "TOHIL.JUMPPOINTS.NYX",
-      "fromName": "Nyx - Tohil",
-      "toName": "Tohil - Nyx",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1210,
-      "size": "S",
-      "direction": "B",
+      "id": "5de4be76-7d6c-47e3-ab7b-9d344d27f506:f497eb74-7875-42e6-9694-632cb4a76f8c",
       "from": "PYRO",
-      "to": "OSO",
-      "fromCode": "PYRO.JUMPPOINTS.OSO",
-      "toCode": "OSO.JUMPPOINTS.PYRO",
-      "fromName": "Pyro - Oso",
-      "toName": "Oso - Pyro",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1211,
-      "size": "L",
-      "direction": "B",
-      "from": "PYRO",
-      "to": "CASTRA",
-      "fromCode": "PYRO.JUMPPOINTS.CASTRA",
-      "toCode": "CASTRA.JUMPPOINTS.PYRO",
-      "fromName": "Pyro - Castra",
-      "toName": "Castra - Pyro",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1393,
-      "size": "S",
-      "direction": "B",
-      "from": "PYRO",
-      "to": "CANO",
-      "fromCode": "PYRO.JUMPPOINTS.CANO",
-      "toCode": "CANO.JUMPPOINTS.PYRO",
-      "fromName": "Pyro - Cano",
-      "toName": "Cano - Pyro",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
-    },
-    {
-      "id": 1209,
-      "size": "S",
-      "direction": "B",
-      "from": "PYRO",
-      "to": "HADRIAN",
-      "fromCode": "PYRO.JUMPPOINTS.HADRIAN",
-      "toCode": "HADRIAN.JUMPPOINTS.PYRO",
-      "fromName": "Pyro - Hadrian",
-      "toName": "Hadrian - Pyro",
-      "fromStatus": "P",
-      "toStatus": "P",
-      "source": "starsystems.jumppoints"
+      "to": "STANTON",
+      "fromCode": "PYRO",
+      "toCode": "STANTON",
+      "entryUuid": "5de4be76-7d6c-47e3-ab7b-9d344d27f506",
+      "exitUuid": "f497eb74-7875-42e6-9694-632cb4a76f8c",
+      "fuelCost": 0.24,
+      "source": "scunpacked-data/starmap_positions.json"
     }
   ],
   "coordinateConnections": [
@@ -265,7 +97,7 @@
       "from": "NYX",
       "to": "PYRO",
       "fuelCost": 0.24,
-      "source": "locations/positions.connections"
+      "source": "scunpacked-data/starmap_positions.json"
     },
     {
       "entryUuid": "5de4be76-7d6c-47e3-ab7b-9d344d27f506",
@@ -273,7 +105,7 @@
       "from": "PYRO",
       "to": "STANTON",
       "fuelCost": 0.24,
-      "source": "locations/positions.connections"
+      "source": "scunpacked-data/starmap_positions.json"
     }
   ]
 }

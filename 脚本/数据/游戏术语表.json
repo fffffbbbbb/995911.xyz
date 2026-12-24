@@ -10,7 +10,7 @@
     "bytes": 10228176,
     "englishBytes": 10608804,
     "matchedKeys": 91358,
-    "termCount": 14141,
+    "termCount": 14142,
     "indexedSourceKeys": 15283,
     "syncedAt": "2026-12-11T09:08:23.615Z",
     "notes": "另含任务分类与蓝图制造界面的人工补译。完整候选表来自两份公开 global.ini 的同资源键配对；同一英文的不同中文译文均保留并标记复核。覆盖物品、舰船、配件、护甲、武器、货币、地点、制造商、商店、阵营声望和游戏机制等类。 另补充 19 条任务声望等级名称，译法采用简译；Not Eligible 统一为“不符合资格”。"
@@ -156802,7 +156802,7 @@
     },
     {
       "english": "ARC-L1 Wide Forest Station",
-      "chinese": "弧-L1 广袤森林站",
+      "chinese": "ARC-L1 广袤森林站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156816,7 +156816,7 @@
     },
     {
       "english": "ARC-L1 Wide Forest Clinic",
-      "chinese": "弧-L1 广袤森林诊所",
+      "chinese": "ARC-L1 广袤森林诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156830,7 +156830,7 @@
     },
     {
       "english": "ARC-L2 Lively Pathway Station",
-      "chinese": "弧-L2 活力小径站",
+      "chinese": "ARC-L2 活力小径站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156844,7 +156844,7 @@
     },
     {
       "english": "ARC-L2 Lively Pathway Clinic",
-      "chinese": "弧-L2 活力小径诊所",
+      "chinese": "ARC-L2 活力小径诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156858,7 +156858,7 @@
     },
     {
       "english": "ARC-L3 Modern Express Station",
-      "chinese": "弧-L3 摩登快车站",
+      "chinese": "ARC-L3 摩登快车站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156872,7 +156872,7 @@
     },
     {
       "english": "ARC-L4 Faint Glen Station",
-      "chinese": "弧-L4 黯淡幽谷站",
+      "chinese": "ARC-L4 黯淡幽谷站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156886,7 +156886,7 @@
     },
     {
       "english": "ARC-L4 Faint Glen Clinic",
-      "chinese": "弧-L4 黯淡幽谷诊所",
+      "chinese": "ARC-L4 黯淡幽谷诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156900,7 +156900,7 @@
     },
     {
       "english": "ARC-L5 Yellow Core Station",
-      "chinese": "弧-L5 黄色核心站",
+      "chinese": "ARC-L5 黄色核心站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156914,7 +156914,7 @@
     },
     {
       "english": "ARC-L5 Yellow Core Clinic",
-      "chinese": "弧-L5 黄色核心诊所",
+      "chinese": "ARC-L5 黄色核心诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156928,7 +156928,7 @@
     },
     {
       "english": "CRU-L1 Ambitious Dream Station",
-      "chinese": "十-L1 雄心伟梦站",
+      "chinese": "CRU-L1 雄心伟梦站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156942,7 +156942,7 @@
     },
     {
       "english": "CRU-L1 Ambitious Dream Clinic",
-      "chinese": "十-L1 雄心伟梦诊所",
+      "chinese": "CRU-L1 雄心伟梦诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156956,7 +156956,7 @@
     },
     {
       "english": "CRU-L4 Shallow Fields Station",
-      "chinese": "十-L4 轻浅田野站",
+      "chinese": "CRU-L4 轻浅田野站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156970,7 +156970,7 @@
     },
     {
       "english": "CRU-L4 Shallow Fields Clinic",
-      "chinese": "十-L4 轻浅田野诊所",
+      "chinese": "CRU-L4 轻浅田野诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156984,7 +156984,7 @@
     },
     {
       "english": "CRU-L5 Beautiful Glen Station",
-      "chinese": "十-L5 美丽峡谷站",
+      "chinese": "CRU-L5 美丽峡谷站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -156998,7 +156998,7 @@
     },
     {
       "english": "CRU-L5 Beautiful Glen Clinic",
-      "chinese": "十-L5 美丽峡谷诊所",
+      "chinese": "CRU-L5 美丽峡谷诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157012,7 +157012,7 @@
     },
     {
       "english": "HUR-L1 Green Glade Station",
-      "chinese": "赫-L1 绿色林地站",
+      "chinese": "HUR-L1 绿色林地站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157026,7 +157026,7 @@
     },
     {
       "english": "HUR-L1 Green Glade Clinic",
-      "chinese": "赫-L1 绿色林地诊所",
+      "chinese": "HUR-L1 绿色林地诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157040,7 +157040,7 @@
     },
     {
       "english": "HUR-L2 Faithful Dream Station",
-      "chinese": "赫-L2 坚贞梦想站",
+      "chinese": "HUR-L2 坚贞梦想站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157054,7 +157054,7 @@
     },
     {
       "english": "HUR-L2 Faithful Dream Clinic",
-      "chinese": "赫-L2 坚贞梦想诊所",
+      "chinese": "HUR-L2 坚贞梦想诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157068,7 +157068,7 @@
     },
     {
       "english": "HUR-L3 Thundering Express Station",
-      "chinese": "赫-L3 雷霆快车站",
+      "chinese": "HUR-L3 雷霆快车站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157082,7 +157082,7 @@
     },
     {
       "english": "HUR-L3 Thundering Express Clinic",
-      "chinese": "赫-L3 雷霆快车诊所",
+      "chinese": "HUR-L3 雷霆快车诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157096,7 +157096,7 @@
     },
     {
       "english": "HUR-L4 Melodic Fields Station",
-      "chinese": "赫-L4 旋律领域站",
+      "chinese": "HUR-L4 旋律领域站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157110,7 +157110,7 @@
     },
     {
       "english": "HUR-L4 Melodic Fields Clinic",
-      "chinese": "赫-L4 旋律领域诊所",
+      "chinese": "HUR-L4 旋律领域诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157124,7 +157124,7 @@
     },
     {
       "english": "HUR-L5 High Course Station",
-      "chinese": "赫-L5 高速路线站",
+      "chinese": "HUR-L5 高速路线站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157138,7 +157138,7 @@
     },
     {
       "english": "HUR-L5 High Course Clinic",
-      "chinese": "赫-L5 高速路线诊所",
+      "chinese": "HUR-L5 高速路线诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157152,7 +157152,7 @@
     },
     {
       "english": "MIC-L1 Shallow Frontier Station",
-      "chinese": "微-L1 浅边站",
+      "chinese": "MIC-L1 浅边站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157166,7 +157166,7 @@
     },
     {
       "english": "MIC-L1 Shallow Frontier Clinic",
-      "chinese": "微-L1 浅边诊所",
+      "chinese": "MIC-L1 浅边诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157180,7 +157180,7 @@
     },
     {
       "english": "MIC-L2 Long Forest Station",
-      "chinese": "微-L2 长林站",
+      "chinese": "MIC-L2 长林站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157194,7 +157194,7 @@
     },
     {
       "english": "MIC-L2 Long Forest Clinic",
-      "chinese": "微-L2 长林诊所",
+      "chinese": "MIC-L2 长林诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157208,7 +157208,7 @@
     },
     {
       "english": "MIC-L3 Endless Odyssey Station",
-      "chinese": "微-L3 无尽漫游站",
+      "chinese": "MIC-L3 无尽漫游站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157222,7 +157222,7 @@
     },
     {
       "english": "MIC-L3 Endless Odyssey Clinic",
-      "chinese": "微-L3 无尽漫游诊所",
+      "chinese": "MIC-L3 无尽漫游诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157236,7 +157236,7 @@
     },
     {
       "english": "MIC-L4 Red Crossroads Station",
-      "chinese": "微-L4 红色十字路口站",
+      "chinese": "MIC-L4 红色十字路口站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157250,7 +157250,7 @@
     },
     {
       "english": "MIC-L4 Red Crossroads Clinic",
-      "chinese": "微-L4 红色十字路口诊所",
+      "chinese": "MIC-L4 红色十字路口诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157264,7 +157264,7 @@
     },
     {
       "english": "MIC-L5 Modern Icarus Station",
-      "chinese": "微-L5 现代伊卡洛斯站",
+      "chinese": "MIC-L5 现代伊卡洛斯站",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -157278,7 +157278,7 @@
     },
     {
       "english": "MIC-L5 Modern Icarus Clinic",
-      "chinese": "微-L5 现代伊卡洛斯诊所",
+      "chinese": "MIC-L5 现代伊卡洛斯诊所",
       "aliases": [],
       "category": "星系与地点",
       "sourceKeys": [
@@ -161998,6 +161998,18 @@
       ],
       "reviewStatus": "中英 INI 同键配对（星图名称）",
       "notes": "英文与简体中文取自同一 global.ini 资源键，供星图、任务、蓝图共用。 星图地点名称已由中英 global.ini 同资源键配对核对。"
+    },
+    {
+      "english": "RMB",
+      "chinese": "焰火联合远程采矿基地",
+      "aliases": [
+        "Remote Mining Base",
+        "Pyrotechnic Amalgamated remote mining base"
+      ],
+      "category": "星系与地点",
+      "sourceKeys": [],
+      "reviewStatus": "SCUnpacked 地点说明补充",
+      "notes": "SCUnpacked 将 RMB-XXXX 描述为 Pyrotechnic Amalgamated remote mining base，且记录为已停运。星图中文名解释其类型，保留末尾编号区分地点。"
     }
   ]
 }

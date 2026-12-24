@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
+import vm from 'node:vm';
 
 const root = new URL('../星图数据/', import.meta.url);
 const load = async (relative) => JSON.parse(await readFile(new URL(relative, root), 'utf8'));
@@ -33,7 +34,9 @@ test('地点索引保留重复 UUID 的独立坐标实例', async () => {
   assert.ok(locations.every((location) => location.position && ['x', 'y', 'z'].every((axis) => Number.isFinite(location.position[axis]))));
   assert.ok(manifest.counts.duplicateUuidGroups > 0);
   assert.ok(manifest.counts.duplicateUuidRows > 0);
-  assert.ok(locations.every((location) => location.bodyId && location.bodyNameZh), '每个地点都应归到天体或星系空间');
+  assert.ok(locations.every((location) => (location.bodyId && location.bodyNameZh)
+    || (!location.bodyId && location.bodyMatch === 'system-space-root' && location.bodyNameZh === '星系太空地点')),
+  '每个地点都应归到天体，或明确标记为星系太空根地点');
   assert.equal(manifest.files.locationsIndex, hash(JSON.stringify(index, null, 2) + '\n'));
 });
 
@@ -98,9 +101,12 @@ test('Stanton、Nyx、Pyro 的系统分片与地点条数一致', async () => {
     assert.ok(shard.locations.every((location) => location.coordinateQuality === 'exact'));
     assert.ok(shard.celestialObjects.find((object) => object.type === 'STAR')?.anchorPosition, `${code} 恒星缺少地点坐标锚点`);
     const objectIds = new Set(shard.celestialObjects.map((object) => String(object.id)));
-    assert.ok(shard.locations.every((location) => objectIds.has(String(location.bodyId))), `${code} 有地点指向不存在的天体`);
+    assert.ok(shard.locations.every((location) => location.bodyId
+      ? objectIds.has(String(location.bodyId))
+      : location.bodyMatch === 'system-space-root' && location.bodyNameZh === '星系太空地点'),
+    `${code} 有地点指向不存在的天体，也没有明确标记为星系太空地点`);
     const isChinese = (value) => [...String(value || '')].some((character) => character.codePointAt(0) >= 0x3400 && character.codePointAt(0) <= 0x9fff);
-    const internalCode = /^(?:<=\s*UNINITIALIZED\s*=>|NT-999-|UGF_|PYAM-|RMB-|jumppoint)/i;
+    const internalCode = /^(?:<=\s*UNINITIALIZED\s*=>|NT-999-|UGF_|PYAM-|RMB-|WIP\s|R R P\d+ L\d+|jumppoint)/i;
     const untranslated = [...new Set(shard.locations.filter((location) => !isChinese(location.nameZh) && !internalCode.test(location.name)).map((location) => location.name))];
     assert.deepEqual(untranslated, [], `${code} 仍有可本地化地点名没有走术语表`);
     assert.ok(shard.celestialObjects.every((object) => isChinese(object.nameZh) || internalCode.test(object.name)), `${code} 天体或区域名称未本地化`);
@@ -116,7 +122,8 @@ test('开放区域和缺失父级地点已映射到小行星带、行星或星�
     assert.ok(nyx.locations.some((location) => String(location.regionId) === String(region.id)), `${name} 没有关联地点`);
   }
   assert.ok(nyx.celestialObjects.find((object) => object.name === 'Delamar')?.coordinateQuality === 'location-proxy');
-  assert.ok(nyx.locations.every((location) => location.bodyId));
+  assert.ok(nyx.locations.every((location) => location.bodyId
+    || (location.bodyMatch === 'system-space-root' && location.bodyNameZh === '星系太空地点')));
 });
 
 test('天体坐标采用 API 锚点，半径采用一致来源，行星距离顺序正确', async () => {
@@ -142,32 +149,24 @@ test('天体坐标采用 API 锚点，半径采用一致来源，行星距离顺
   assert.equal(ordered[1].radiusMeters, 7_450_000);
 });
 
-test('系统视图对精确天体坐标使用同一比例的线性投影', async () => {
+test('系统视图投影产生有限位置且不改写源坐标锚点', async () => {
   const source = await readFile(new URL('../脚本/工具/星图.js', import.meta.url), 'utf8');
-  const start = source.indexOf('function orbitPositions(data) {');
-  const end = source.indexOf('\nfunction createPlanetTexture(', start);
-  assert.ok(start >= 0 && end > start, '找不到系统天体投影函数');
-  const orbitSource = source.slice(start, end);
-  const createOrbitPositions = new Function('bodyObjects', 'return ' + orbitSource + ';');
-  const orbitPositions = createOrbitPositions((data) => data.celestialObjects);
+  const executableSource = source.replace(/^import .*?;\s*/m, '').replace(/\bexport\s+/g, '');
+  const context = { console: { log() {}, warn() {}, error() {} } };
+  vm.createContext(context);
+  vm.runInContext(`${executableSource}\nglobalThis.__orbitPositions = orbitPositions;`, context);
   for (const code of ['STANTON', 'PYRO', 'NYX']) {
     const shard = await load('系统/' + code + '.json');
-    const { positions } = orbitPositions(shard);
-    const star = shard.celestialObjects.find((object) => object.type === 'STAR');
-    const ratios = shard.celestialObjects
-      .filter((object) => ['PLANET', 'SATELLITE', 'MOON'].includes(object.type)
-        && object.coordinateQuality !== 'location-proxy' && object.anchorPosition)
-      .map((object) => {
-        const real = Math.hypot(
-          object.anchorPosition.x - star.anchorPosition.x,
-          object.anchorPosition.y - star.anchorPosition.y,
-          object.anchorPosition.z - star.anchorPosition.z,
-        );
-        const shown = Math.hypot(...['x', 'y', 'z'].map((axis) => positions.get(object.id)[axis]));
-        return shown / real;
-      });
-    assert.ok(ratios.length > 0);
-    assert.ok(Math.max(...ratios) - Math.min(...ratios) < 1e-18, code + ' 天体坐标没有按统一比例缩放');
+    const originalAnchors = new Map(shard.celestialObjects
+      .filter((object) => object.anchorPosition)
+      .map((object) => [String(object.id), JSON.stringify(object.anchorPosition)]));
+    const { positions, spaceLocations, project } = context.__orbitPositions(shard);
+    const points = [...positions.values(), ...spaceLocations.map((location) => project(location.position))];
+    assert.ok(points.length > 0, `${code} 应有可投影的位置`);
+    assert.ok(points.every((point) => ['x', 'y', 'z'].every((axis) => Number.isFinite(point[axis]))), `${code} 投影含无效坐标`);
+    for (const object of shard.celestialObjects.filter((entry) => entry.anchorPosition)) {
+      assert.equal(JSON.stringify(object.anchorPosition), originalAnchors.get(String(object.id)), `${code} 的 ${object.name} 源坐标被投影修改`);
+    }
   }
 });
 

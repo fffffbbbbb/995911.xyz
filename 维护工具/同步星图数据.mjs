@@ -6,10 +6,20 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, '星图数据');
 const SYSTEM_DIR = path.join(DATA_DIR, '系统');
-const API = 'https://api.star-citizen.wiki/api';
+const SOURCE_REPO = 'StarCitizenWiki/scunpacked-data';
+const SOURCE_URL = `https://github.com/${SOURCE_REPO}`;
+const SOURCE_DIR = path.resolve(process.env.SCUNPACKED_SOURCE_DIR || path.join(ROOT, '.scunpacked-data'));
+const STATIC_STATE_PATH = path.join(ROOT, '脚本', '数据', '静态同步状态.json');
 const GLOSSARY_PATH = path.join(ROOT, '脚本', '数据', '游戏术语表.json');
 const FORCE = process.argv.includes('--force') || process.env.STAR_MAP_FORCE === 'true';
 const OPEN_SYSTEM_CODES = new Set(['STANTON', 'PYRO', 'NYX']);
+const SYSTEM_NAMES_BY_CODE = new Map([
+  ['STANTON', 'Stanton'],
+  ['PYRO', 'Pyro'],
+  ['NYX', 'Nyx'],
+]);
+const SYSTEM_CODES_BY_NAME = new Map([...SYSTEM_NAMES_BY_CODE].map(([code, name]) => [name.toLocaleLowerCase('en-US'), code]));
+const ASTRONOMICAL_UNIT_METERS = 149_597_870_700;
 const LOCALE_SYSTEM_NAMES = {
   STANTON: '斯坦顿星系',
   PYRO: '派罗星系',
@@ -20,7 +30,6 @@ const LOCALE_SYSTEM_DESCRIPTIONS = {
   PYRO: '派罗星系的六颗行星会因中心耀变星不规律的耀斑而遭遇酷热与危险辐射。2493 年被发现后，当地有价值的矿产很快便被开采。派罗合并公司曾建造一座轨道平台作为业务中心，但只短暂使用便将其废弃。此后，这里成为黑市商人与交战海盗帮派的避难所，并被称为废墟空间站。',
   NYX: '尼克斯星系于 SEY 2582 年被发现。UEE 认定其三颗行星都不适合地球化，因此没有将其纳入领土。2655 年，一群政治活动人士和难民逃离梅瑟政权，迁入德拉玛。这颗大型小行星位于星系深处的小行星带，内部有一座废弃矿业设施。',
 };
-const SYSTEM_CODE_ALIASES = { AILKA: "AYR'KA" };
 // 少量核心天体在现有 INI 术语表中尚无独立条目，使用项目同一术语表补齐。
 const CELESTIAL_NAME_TRANSLATIONS = {
   Stanton: '斯坦顿',
@@ -140,21 +149,37 @@ function makeTranslationIndex(glossary) {
   return index;
 }
 
-function translate(value, index, overrides = {}) {
+function translate(value, index, overrides = {}, preferOverride = false) {
   if (typeof value !== 'string' || !value.trim()) return '';
   const text = value.trim();
   const override = Object.entries(overrides).find(([source]) => source.toLocaleUpperCase('en-US') === text.toLocaleUpperCase('en-US'))?.[1];
-  if (override) return override;
-  if (CELESTIAL_NAME_TRANSLATIONS[text]) return CELESTIAL_NAME_TRANSLATIONS[text];
+  if (preferOverride && override) return override;
+  const lagrangeCode = text.match(/^((?:ARC|CRU|HUR|MIC)-L[1-5])\b\s*/i);
+  if (lagrangeCode) {
+    const exactLagrange = index.get(text.toLocaleLowerCase('en-US'));
+    if (exactLagrange) return exactLagrange;
+    const suffix = text.slice(lagrangeCode[0].length);
+    const translatedSuffix = translate(suffix, index, overrides, preferOverride);
+    return `${lagrangeCode[1]}${translatedSuffix ? ` ${translatedSuffix}` : ''}`;
+  }
   const exact = index.get(text.toLocaleLowerCase('en-US'));
   if (exact) return exact;
+  if (override) return override;
+  if (CELESTIAL_NAME_TRANSLATIONS[text]) return CELESTIAL_NAME_TRANSLATIONS[text];
   // 用项目已有地点词条翻译复合名称，保留编号和字母代码。
   let output = text;
+  const protectedCodes = [];
+  output = output.replace(/\b(?:ARC|CRU|HUR|MIC)-L[1-5]\b/gi, (code) => {
+    const token = `\uE000${protectedCodes.length}\uE001`;
+    protectedCodes.push([token, code]);
+    return token;
+  });
   for (const [source, target] of index.phrases || []) {
     if (source.length < 3) continue;
     const escaped = source.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     output = output.replace(new RegExp(`(^|[^A-Za-z0-9])${escaped}(?=$|[^A-Za-z0-9])`, 'ig'), (_match, prefix) => `${prefix}${target}`);
   }
+  for (const [token, code] of protectedCodes) output = output.replace(token, code);
   return output;
 }
 
@@ -169,42 +194,34 @@ function translateCelestialName(value, systemName, systemNameZh, translationInde
     || translate(text, translationIndex, { ...CELESTIAL_NAME_TRANSLATIONS, ...LOCATION_NAME_TRANSLATIONS });
 }
 
-async function fetchJson(url) {
-  const headers = { accept: 'application/json', 'user-agent': '995911.xyz-starmap-data-sync/1.0' };
-  const response = await fetch(url, { headers, signal: AbortSignal.timeout(45_000) });
-  if (!response.ok) throw new Error(`上游请求失败 ${response.status} ${url}`);
-  const data = await response.json();
-  return { lastModified: response.headers.get('last-modified'), data };
-}
-
-async function fetchLocationSizes(version) {
-  const sizes = new Map();
-  let expectedPages = 1;
-  let expectedTotal = null;
-  let fetched = 0;
-  let lastModified = null;
-  for (let page = 1; page <= expectedPages; page += 1) {
-    const url = API + '/locations?page%5Bsize%5D=200&page%5Bnumber%5D=' + page + '&version=' + encodeURIComponent(version);
-    const response = await fetchJson(url);
-    const payload = response.data;
-    if (!Array.isArray(payload?.data)) throw new Error('地点尺寸接口第 ' + page + ' 页数据格式异常');
-    if (page === 1) {
-      expectedPages = Math.max(1, Number(payload.meta?.last_page) || 1);
-      expectedTotal = Number(payload.meta?.total);
-      lastModified = response.lastModified;
-      if (expectedPages > 30) throw new Error('地点尺寸分页数量异常：' + expectedPages);
-    }
-    if (!payload.data.length && page <= expectedPages) throw new Error('地点尺寸接口第 ' + page + ' 页为空');
-    fetched += payload.data.length;
-    for (const location of payload.data) {
-      const size = Number(location.size);
-      if (location.uuid && Number.isFinite(size) && size > 0) sizes.set(location.uuid, size);
-    }
+async function loadScunpackedSource() {
+  const starmapPath = path.join(SOURCE_DIR, 'starmap.json');
+  const positionsPath = path.join(SOURCE_DIR, 'starmap_positions.json');
+  let starmapText;
+  let positionsText;
+  try {
+    [starmapText, positionsText] = await Promise.all([
+      readFile(starmapPath, 'utf8'),
+      readFile(positionsPath, 'utf8'),
+    ]);
+  } catch (error) {
+    throw new Error(`读取 SCUnpacked 星图源失败。请将 ${SOURCE_REPO} 的 starmap.json 与 starmap_positions.json 放入 ${SOURCE_DIR}。\n${error.message}`);
   }
-  if (Number.isFinite(expectedTotal) && fetched !== expectedTotal) {
-    throw new Error('地点尺寸分页不完整：读取 ' + fetched + ' / ' + expectedTotal);
+  let starmap;
+  let positions;
+  try {
+    [starmap, positions] = [JSON.parse(starmapText), JSON.parse(positionsText)];
+  } catch (error) {
+    throw new Error(`SCUnpacked 星图源 JSON 无法解析：${error.message}`);
   }
-  return { sizes, lastModified, fetched };
+  if (!Array.isArray(starmap) || starmap.length < 1000 || !Array.isArray(positions?.entities) || positions.entities.length < 500) {
+    throw new Error(`SCUnpacked 星图源结构或记录数异常（实体 ${Array.isArray(starmap) ? starmap.length : '无效'}，坐标 ${Array.isArray(positions?.entities) ? positions.entities.length : '无效'}），已停止写入。`);
+  }
+  const sourceSha = String(process.env.SCUNPACKED_SOURCE_SHA || '').trim();
+  const revision = /^[\da-f]{40}$/i.test(sourceSha)
+    ? sourceSha.toLowerCase()
+    : `content-${sha256(`${starmapText}\n${positionsText}`)}`;
+  return { starmap, positions, starmapText, positionsText, revision };
 }
 
 async function relocalizeExistingSnapshot() {
@@ -222,16 +239,16 @@ async function relocalizeExistingSnapshot() {
     if (!shard?.system || !Array.isArray(shard.locations) || !Array.isArray(shard.celestialObjects)) {
       throw new Error(`本地星图分片不完整：${code}`);
     }
-    const systemNameZh = translate(shard.system.name, translationIndex, LOCALE_SYSTEM_NAMES);
+    const systemNameZh = translate(shard.system.name, translationIndex, LOCALE_SYSTEM_NAMES, true);
     shard.system.nameZh = systemNameZh;
     shard.system.description = LOCALE_SYSTEM_DESCRIPTIONS[code] || shard.system.description || null;
 
     for (const object of shard.celestialObjects) {
       object.nameZh = translateCelestialName(object.name, shard.system.name, systemNameZh, translationIndex);
       object.subTypeZh = object.subType ? translate(object.subType, translationIndex, LOCATION_NAME_TRANSLATIONS) : null;
-      if (object.name === 'Delamar' && !object.anchorUuid) {
+      if (object.name === 'Delamar') {
         const levski = shard.locations.find((location) => location.name.toLocaleLowerCase('en-US') === 'levski');
-        if (levski?.uuid) {
+        if (levski?.uuid && (!object.anchorUuid || String(object.anchorUuid) === String(levski.uuid))) {
           object.anchorUuid = levski.uuid;
           object.anchorSourceName = 'Levski';
           object.anchorPosition = levski.position;
@@ -260,7 +277,7 @@ async function relocalizeExistingSnapshot() {
 
   galaxy.systems = galaxy.systems.filter((system) => OPEN_SYSTEM_CODES.has(system.code));
   for (const system of galaxy.systems) {
-    system.nameZh = translate(system.name, translationIndex, LOCALE_SYSTEM_NAMES);
+    system.nameZh = translate(system.name, translationIndex, LOCALE_SYSTEM_NAMES, true);
     const shard = details.get(system.code);
     if (shard) system.exactLocationCount = shard.locations.length;
   }
@@ -308,36 +325,46 @@ function finiteVector(value) {
   return value && [value.x, value.y, value.z].every(Number.isFinite);
 }
 
-function systemCodeFromEndpoint(endpoint, fallback = '') {
-  const url = endpoint?.system_api_url || '';
-  let code = url.split('/').filter(Boolean).at(-1);
-  try { code = decodeURIComponent(code || ''); } catch {}
-  const candidate = code || String(fallback).split('.')[0];
-  if (!candidate || !/^[A-Z0-9'_-]+$/i.test(candidate)) return '';
-  const normalized = candidate.toUpperCase();
-  return SYSTEM_CODE_ALIASES[normalized] || normalized;
+function sourceCelestialType(entry) {
+  const type = String(entry?.Type?.Name || '').toLowerCase();
+  const name = String(entry?.Name || '');
+  if (type === 'star') return 'STAR';
+  if (type === 'planet') return 'PLANET';
+  if (type === 'moon') return 'SATELLITE';
+  if (type === 'jumppoint' || (type === 'anomaly' && (/^jump\s*point\b/i.test(name) || /\bjump\s*point$/i.test(name)) && !/wreck\s*site/i.test(name))) return 'JUMPPOINT';
+  if (/^manmade/.test(type) && ['station', 'landingzone'].includes(String(entry.NavIcon || '').toLowerCase())) return 'MANMADE';
+  if (/^asteroid/.test(type) && /\b(?:ring|belt|halo)\b/i.test(name)) return 'ASTEROID_BELT';
+  if (/^asteroid/.test(type) && /^Akiro Cluster$/i.test(name)) return 'ASTEROID_FIELD';
+  return '';
 }
 
-function normalizeJumpPoint(point) {
-  return {
-    id: point.id,
-    size: point.size || null,
-    direction: point.direction || null,
-    from: systemCodeFromEndpoint(point.entry, point.entry?.code),
-    to: systemCodeFromEndpoint(point.exit, point.exit?.code),
-    fromCode: point.entry?.code || null,
-    toCode: point.exit?.code || null,
-    fromName: point.entry?.designation || point.entry?.code || null,
-    toName: point.exit?.designation || point.exit?.code || null,
-    fromStatus: point.entry?.status || null,
-    toStatus: point.exit?.status || null,
-    source: 'starsystems.jumppoints',
-  };
+function sourceCelestialName(entry, type) {
+  const name = String(entry?.Name || entry?.UUID || 'Unknown object');
+  return type === 'JUMPPOINT' ? name.replace(/\s+Jump\s*Point$/i, '').replace(/\s*-\s*/g, ' - ').trim() : name;
 }
 
-function normalizeCelestialObject(object, translationIndex, systemName, systemNameZh, locations, locationSizesByUuid) {
-  const englishName = object.name || object.designation || object.code || 'Object ' + object.id;
-  const kind = String(object.type || '').toUpperCase();
+function comparableCatalogName(value) {
+  return String(value || '')
+    .toLocaleLowerCase('en-US')
+    .replace(/\b(?:jump\s*point|space\s*station|station|shipping|service|hub|landing\s*zone)\b/g, ' ')
+    .replace(/[^a-z0-9]+/g, '')
+    .trim();
+}
+
+function matchesCatalogName(left, right) {
+  const a = comparableCatalogName(left);
+  const b = comparableCatalogName(right);
+  return Boolean(a && b && (a === b || (Math.min(a.length, b.length) >= 7 && (a.includes(b) || b.includes(a)))));
+}
+
+function normalizeSourceCelestialObject(entry, translationIndex, systemName, systemNameZh, locationsByUuid, legacyByUuid, idByUuid) {
+  const sourceType = sourceCelestialType(entry);
+  const sourceName = sourceCelestialName(entry, sourceType);
+  const legacy = legacyByUuid.get(String(entry.UUID || '').toLowerCase())
+    || [...legacyByUuid.values()].find((item) => item.name?.toLocaleLowerCase('en-US') === sourceName.toLocaleLowerCase('en-US'))
+    || {};
+  const type = legacy.type || sourceType;
+  const englishName = legacy.name || sourceName;
   const localLabel = translateCelestialName(englishName, systemName, systemNameZh, translationIndex);
   let nameZh = localLabel === englishName ? englishName : localLabel;
   const prefix = systemName + ' - ';
@@ -345,49 +372,73 @@ function normalizeCelestialObject(object, translationIndex, systemName, systemNa
   if (nameZh === englishName && systemNameZh !== systemName && englishName.startsWith(prefix)) {
     nameZh = localizedPrefix + englishName.slice(prefix.length);
   }
-  const anchorLocation = ['STAR', 'PLANET', 'SATELLITE', 'MOON'].includes(kind)
-    ? (locations.find((location) => location.name.toLocaleLowerCase('en-US') === englishName.toLocaleLowerCase('en-US')
-      && (kind === 'STAR' ? location.type === 'Star'
-        : kind === 'PLANET' ? location.type === 'Planet'
-          : location.type === 'Moon')) || null)
-    : null;
-  const proxyLocation = !anchorLocation && englishName === 'Delamar'
-    ? locations.find((location) => location.name === 'Levski') || null
-    : null;
-  const anchor = anchorLocation || proxyLocation;
-  const locationRadiusMeters = anchorLocation ? locationSizesByUuid.get(anchorLocation.uuid) ?? null : null;
-  // Stellar celestial sizes are published in kilometres. Planet and moon sizes
-  // in that feed mix incompatible units, so use the versioned location size in metres.
-  const radiusMeters = kind === 'STAR'
-    ? (Number(object.size) > 5 ? Number(object.size) * 1000 : locationRadiusMeters)
-    : locationRadiusMeters;
-  const radiusSource = kind === 'STAR' && Number(object.size) > 5
-    ? 'celestial-km'
-    : Number.isFinite(radiusMeters) ? 'location-m' : null;
+  const anchor = locationsByUuid.get(String(entry.UUID || '').toLowerCase()) || null;
+  const sourceSize = Number(entry.Size);
+  const size = Number.isFinite(sourceSize) && sourceSize > 0 ? sourceSize : Number(legacy.size);
+  const sourceRadius = Number.isFinite(size) && size > 0 ? size : Number(legacy.radiusMeters);
+  const radiusMeters = Number.isFinite(sourceRadius) && sourceRadius > 0 ? sourceRadius : null;
+  const parentUuid = entry.ParentUUID ? String(entry.ParentUUID).toLowerCase() : '';
+  const parentLocation = locationsByUuid.get(parentUuid);
+  const distanceMeters = anchor && parentLocation ? vectorDistance(anchor.position, parentLocation.position) : null;
+  const isLevskiProxy = englishName === 'Delamar' && String(anchor?.name || '').toLocaleLowerCase('en-US') === 'levski';
+  const affiliation = entry.Affiliation
+    ? (Array.isArray(entry.Affiliation) ? entry.Affiliation : [entry.Affiliation])
+      .map((item) => typeof item === 'string' ? item : item?.Name || item?.name)
+      .filter(Boolean)
+    : entry.Jurisdiction?.Name ? [entry.Jurisdiction.Name] : legacy.affiliation || [];
   return {
-    id: object.id,
-    code: object.code || null,
+    id: idByUuid.get(String(entry.UUID || '').toLowerCase()) || null,
+    code: entry.UUID || null,
+    sourceUuid: entry.UUID || null,
     name: englishName,
     nameZh,
-    type: object.type || 'UNKNOWN',
-    subType: object.sub_type?.name || null,
-    subTypeZh: translate(object.sub_type?.name, translationIndex) || null,
-    parentId: object.parent_id ?? null,
-    designation: object.designation || null,
-    distance: Number.isFinite(object.distance) ? object.distance : null,
-    latitude: Number.isFinite(object.latitude) ? object.latitude : null,
-    longitude: Number.isFinite(object.longitude) ? object.longitude : null,
-    orbitPeriod: Number.isFinite(object.orbit_period) ? object.orbit_period : null,
-    size: Number.isFinite(object.size) ? object.size : null,
+    type,
+    subType: legacy.subType || entry.Type?.Classification || entry.Type?.Name || null,
+    subTypeZh: legacy.subTypeZh || translate(entry.Type?.Classification || entry.Type?.Name, translationIndex) || null,
+    parentId: idByUuid.get(parentUuid) ?? null,
+    designation: legacy.designation || null,
+    distance: Number.isFinite(distanceMeters) ? distanceMeters / ASTRONOMICAL_UNIT_METERS : legacy.distance ?? null,
+    latitude: legacy.latitude ?? null,
+    longitude: legacy.longitude ?? null,
+    orbitPeriod: legacy.orbitPeriod ?? null,
+    size: Number.isFinite(size) ? size : null,
     radiusMeters: Number.isFinite(radiusMeters) && radiusMeters > 0 ? radiusMeters : null,
-    radiusSource,
-    habitable: typeof object.habitable === 'boolean' ? object.habitable : null,
-    appearance: object.appearance || null,
-    affiliation: (object.affiliation || []).map((item) => typeof item === 'string' ? item : item?.name).filter(Boolean),
+    radiusSource: radiusMeters ? (sourceSize > 0 ? 'location-m' : legacy.radiusSource || null) : null,
+    habitable: typeof legacy.habitable === 'boolean' ? legacy.habitable : null,
+    appearance: legacy.appearance || null,
+    affiliation,
     anchorUuid: anchor?.uuid || null,
-    anchorSourceName: proxyLocation ? 'Levski' : englishName,
+    anchorSourceName: isLevskiProxy ? anchor.name : englishName,
     anchorPosition: null,
-    coordinateQuality: proxyLocation ? 'location-proxy' : finiteVector(object.position) ? 'exact' : 'schematic',
+    coordinateQuality: anchor ? (isLevskiProxy ? 'location-proxy' : 'exact') : 'schematic',
+  };
+}
+
+function normalizeSourceJumpPoint(entry, fromCode, idByUuid, sourceSystemNames, connectionByUuid) {
+  const id = idByUuid.get(String(entry.UUID || '').toLowerCase()) || null;
+  const name = sourceCelestialName(entry, 'JUMPPOINT');
+  const connection = connectionByUuid.get(String(entry.UUID || '').toLowerCase());
+  const fromName = SYSTEM_NAMES_BY_CODE.get(fromCode) || fromCode;
+  const withoutFrom = name.replace(new RegExp(`^${fromName}\\s*[-–]\\s*`, 'i'), '').trim();
+  const targetName = withoutFrom || name;
+  const targetKey = targetName.toLocaleLowerCase('en-US').replace(/\s+system$/i, '');
+  const toCode = connection?.to
+    || sourceSystemNames.get(targetKey)
+    || (targetKey && /^[a-z0-9_-]+$/i.test(targetKey) ? targetKey.toUpperCase() : null);
+  return {
+    id,
+    size: Number.isFinite(Number(entry.Size)) ? Number(entry.Size) : null,
+    direction: null,
+    from: connection?.from || fromCode,
+    to: toCode,
+    fromCode: connection?.from || fromCode,
+    toCode,
+    fromName: SYSTEM_NAMES_BY_CODE.get(fromCode) || fromCode,
+    toName: targetName || null,
+    fromStatus: null,
+    toStatus: null,
+    source: 'scunpacked-data.starmap.json',
+    sourceUuid: entry.UUID || null,
   };
 }
 
@@ -427,13 +478,45 @@ function vectorDistance(a, b) {
 function linkLocationsAndRegions(system, celestialObjects, locations, translationIndex) {
   const locationByUuid = new Map(locations.filter((location) => location.uuid).map((location) => [location.uuid, location]));
   const objectById = new Map(celestialObjects.map((object) => [String(object.id), object]));
+  const star = celestialObjects.find((object) => String(object.type).toUpperCase() === 'STAR');
+  const objectByName = new Map(celestialObjects.map((object) => [String(object.name || '').toLocaleLowerCase('en-US'), object]));
+
+  // 星图树把 Lagrange 站点挂在恒星下；在地点导航中改挂到名称对应的行星。
+  // 其他直接挂恒星的设施改为星系太空根节点，保留原始坐标，不制造恒星父子连线。
+  const lagrangePlanets = { ARC: 'ArcCorp', CRU: 'Crusader', HUR: 'Hurston', MIC: 'microTech' };
+  const stationByAnchorUuid = new Map();
+  for (const object of celestialObjects) {
+    const kind = String(object.type).toUpperCase();
+    const lagrange = kind === 'MANMADE' && String(object.name).match(/^(ARC|CRU|HUR|MIC)-L[1-5]\b/i);
+    if (lagrange) {
+      const planetName = lagrangePlanets[lagrange[1].toUpperCase()];
+      const planet = objectByName.get(planetName.toLocaleLowerCase('en-US'));
+      if (planet) {
+        object.parentId = planet.id;
+        if (object.anchorUuid) stationByAnchorUuid.set(object.anchorUuid, planet.anchorUuid);
+      }
+    } else if (['MANMADE', 'JUMPPOINT'].includes(kind) && String(object.parentId) === String(star?.id)) {
+      object.parentId = null;
+    }
+  }
+  for (const location of locations) {
+    const semanticParentUuid = stationByAnchorUuid.get(location.uuid);
+    if (semanticParentUuid) {
+      location.parentUuid = semanticParentUuid;
+    } else if (star?.anchorUuid && location.parentUuid === star.anchorUuid && location.uuid !== star.anchorUuid) {
+      location.parentUuid = null;
+    }
+  }
+
   const bodyObjectByUuid = new Map();
   for (const object of celestialObjects) {
     const anchor = locationByUuid.get(object.anchorUuid);
     if (!anchor) continue;
     object.anchorPosition = anchor.position;
     object.coordinateQuality = object.anchorSourceName && object.anchorSourceName !== object.name ? 'location-proxy' : 'exact';
-    bodyObjectByUuid.set(anchor.uuid, object);
+    if (['STAR', 'PLANET', 'SATELLITE', 'MOON', 'ASTEROID', 'ASTEROID_BELT', 'ASTEROID_FIELD'].includes(String(object.type).toUpperCase())) {
+      bodyObjectByUuid.set(anchor.uuid, object);
+    }
   }
 
   const locationByParent = new Map(locations.filter((location) => location.uuid).map((location) => [location.uuid, location.parentUuid]));
@@ -475,18 +558,8 @@ function linkLocationsAndRegions(system, celestialObjects, locations, translatio
   }
 
   const physicalBodies = celestialObjects.filter((object) => ['PLANET', 'SATELLITE', 'MOON'].includes(String(object.type).toUpperCase()) && object.anchorPosition);
-  const star = celestialObjects.find((object) => String(object.type).toUpperCase() === 'STAR');
   for (const location of locations) {
     if (location.bodyId) continue;
-    if (/^jumppoint/i.test(location.name) && star?.anchorUuid) {
-      location.bodyUuid = star.anchorUuid;
-      location.bodyId = star.id;
-      location.bodyNameZh = star.nameZh;
-      location.regionNameZh = '跳跃点周边空间';
-      location.regionType = 'JUMP_POINT_SPACE';
-      location.regionMatch = 'location-kind';
-      continue;
-    }
     const nearest = physicalBodies.map((body) => ({
       body,
       distance: vectorDistance(location.position, body.anchorPosition),
@@ -496,11 +569,16 @@ function linkLocationsAndRegions(system, celestialObjects, locations, translatio
       location.bodyId = nearest.body.id;
       location.bodyNameZh = nearest.body.nameZh;
       location.bodyMatch = 'coordinate-nearest';
-    } else if (star?.anchorUuid) {
-      location.bodyUuid = star.anchorUuid;
-      location.bodyId = star.id;
-      location.bodyNameZh = star.nameZh;
-      location.bodyMatch = 'system-space-fallback';
+    } else {
+      location.bodyUuid = null;
+      location.bodyId = null;
+      location.bodyNameZh = '星系太空地点';
+      location.bodyMatch = 'system-space-root';
+      if (/jumppoint|jump point/i.test(location.type + ' ' + location.name)) {
+        location.regionNameZh = '星系太空跳跃点';
+        location.regionType = 'JUMP_POINT_SPACE';
+        location.regionMatch = 'location-kind';
+      }
     }
   }
 
@@ -527,7 +605,7 @@ function linkLocationsAndRegions(system, celestialObjects, locations, translatio
     region.coordinateQuality = directRadii.length >= 3 ? 'location-cluster-exact' : region.regionRadiusMeters ? 'orbit-derived' : 'unknown';
   }
 
-  // QV 采矿站的一组精确坐标形成独立星区。该区域由 API 地点坐标归纳，不伪装成上游天体。
+  // QV 采矿站的一组精确坐标形成独立星区。该区域由 SCUnpacked 地点坐标归纳，不伪装成上游天体。
   const qvExtractionLocations = locations.filter((location) => /^QV Extraction Station$/i.test(location.name));
   const qvRadii = qvExtractionLocations.map((location) => vectorDistance(location.position, starAnchor)).filter(Number.isFinite);
   if (qvExtractionLocations.length >= 5 && Number.isFinite(median(qvRadii))) {
@@ -564,7 +642,7 @@ function linkLocationsAndRegions(system, celestialObjects, locations, translatio
 
   const anchoredRegions = regions.filter((region) => finiteVector(region.regionCenterPosition) && Number.isFinite(region.regionRadiusMeters));
   for (const location of locations) {
-    if (!star || location.bodyId !== star.id) continue;
+    if (!star || (location.bodyId && location.bodyId !== star.id)) continue;
     const radiusFromStar = vectorDistance(location.position, starAnchor);
     const namedRegion = anchoredRegions.find((region) => {
       if (region.derivedRegion === 'QV_EXTRACTION') return /^QV Extraction Station$/i.test(location.name);
@@ -585,9 +663,8 @@ function linkLocationsAndRegions(system, celestialObjects, locations, translatio
   }
 }
 
-function makeSystemShard(system, exactLocations, translationIndex, locationSizesByUuid) {
-  const systemNameZh = translate(system.name, translationIndex, LOCALE_SYSTEM_NAMES);
-  const jumpPoints = (system.jumppoints || []).map(normalizeJumpPoint);
+function makeSystemShard(system, exactLocations, sourceCelestials, jumpPoints, translationIndex, legacyByUuid, idByUuid, previousLocations = [], previousObjects = []) {
+  const systemNameZh = translate(system.name, translationIndex, LOCALE_SYSTEM_NAMES, true);
   const locationCounts = new Map();
   const locations = exactLocations.map((raw) => {
     const key = `${raw.uuid || ''}|${raw.x}|${raw.y}|${raw.z}`;
@@ -595,8 +672,42 @@ function makeSystemShard(system, exactLocations, translationIndex, locationSizes
     locationCounts.set(key, occurrence + 1);
     return normalizeLocation(raw, translationIndex, occurrence);
   });
-  const celestialObjects = (system.celestial_objects || []).map((object) => normalizeCelestialObject(object, translationIndex, system.name, systemNameZh, locations, locationSizesByUuid));
+  const locationsByUuid = new Map(locations.filter((location) => location.uuid).map((location) => [location.uuid.toLowerCase(), location]));
+  for (const entry of sourceCelestials) {
+    const uuid = String(entry.UUID || '').toLowerCase();
+    const exactNameLocation = locations.find((location) => location.uuid?.toLowerCase() === uuid
+      && location.name.toLocaleLowerCase('en-US') === String(entry.Name || '').toLocaleLowerCase('en-US'));
+    if (exactNameLocation) locationsByUuid.set(uuid, exactNameLocation);
+  }
+  const celestialObjects = sourceCelestials.map((entry) => normalizeSourceCelestialObject(
+    entry,
+    translationIndex,
+    system.name,
+    systemNameZh,
+    locationsByUuid,
+    legacyByUuid,
+    idByUuid,
+  ));
   linkLocationsAndRegions(system, celestialObjects, locations, translationIndex);
+  const previousObjectOrder = new Map();
+  previousObjects.forEach((object, index) => {
+    for (const key of [object.anchorUuid, object.sourceUuid].filter(Boolean).map((value) => String(value).toLowerCase())) {
+      previousObjectOrder.set(`uuid:${key}`, index);
+    }
+    const nameKey = comparableCatalogName(object.name);
+    if (nameKey) previousObjectOrder.set(`name:${nameKey}`, index);
+  });
+  celestialObjects.sort((a, b) => {
+    const orderOf = (object) => [
+      ...[object.anchorUuid, object.sourceUuid].filter(Boolean).map((value) => previousObjectOrder.get(`uuid:${String(value).toLowerCase()}`)),
+      previousObjectOrder.get(`name:${comparableCatalogName(object.name)}`),
+    ].filter(Number.isFinite).sort((left, right) => left - right)[0] ?? Number.MAX_SAFE_INTEGER;
+    return orderOf(a) - orderOf(b)
+      || comparableCatalogName(a.name).localeCompare(comparableCatalogName(b.name));
+  });
+  const previousOrder = new Map(previousLocations.map((location, index) => [location.instanceId, index]));
+  locations.sort((a, b) => (previousOrder.get(a.instanceId) ?? Number.MAX_SAFE_INTEGER) - (previousOrder.get(b.instanceId) ?? Number.MAX_SAFE_INTEGER)
+    || a.instanceId.localeCompare(b.instanceId));
   return {
     schemaVersion: 1,
     system: {
@@ -624,84 +735,247 @@ async function main() {
     return;
   }
   const oldManifest = await readJson(path.join(DATA_DIR, 'manifest.json'));
-  const versionsResponse = await fetchJson(`${API}/game-versions`);
-  const versions = versionsResponse.data?.data || [];
-  const current = versions.find((item) => item.is_default && String(item.channel).toLowerCase() === 'live')
-    || versions.find((item) => item.is_default)
-    || versions[0];
-  if (!current?.code) throw new Error('版本接口没有返回当前 Live 版本');
-
-  const gameRelease = releaseFromVersion(current.code);
-  const savedRelease = oldManifest?.source?.gameRelease || releaseFromVersion(oldManifest?.source?.gameVersion);
-  if (!FORCE && savedRelease === gameRelease) {
-    console.log(`::notice::星图快照仍对应 Live 发布版本 ${gameRelease}，本次仅查询版本元数据，不拉取地图文件。`);
+  const source = await loadScunpackedSource();
+  const previousRevision = oldManifest?.source?.revision || '';
+  if (!FORCE && previousRevision === source.revision) {
+    console.log(`::notice::SCUnpacked 星图源未变化（${source.revision.slice(0, 12)}），保留现有静态快照。`);
     return;
   }
 
-  const version = encodeURIComponent(current.code);
-  const systemUrl = `${API}/starsystems?include=celestialObjects,jumppoints,affiliation&page[size]=200&version=${version}`;
-  const systemsResponse = await fetchJson(systemUrl);
-  const positionsResponse = await fetchJson(`${API}/locations/positions`);
-  const locationMetadata = await fetchLocationSizes(version);
-  const upstreamSystems = systemsResponse.data?.data;
-  const upstreamPositions = positionsResponse.data;
-  if (!Array.isArray(upstreamSystems) || !Array.isArray(upstreamPositions?.data)) {
-    throw new Error('API 返回未修改，但本地缺少可用的星图基础快照');
+  const staticState = await readJson(STATIC_STATE_PATH, {});
+  const gameVersion = staticState.gameVersion || oldManifest?.source?.gameVersion || 'unknown';
+  const gameRelease = releaseFromVersion(gameVersion);
+  const sourceEntries = source.starmap.filter((entry) => /^[\da-f-]{36}$/i.test(String(entry?.UUID || '')));
+  const sourceByUuid = new Map(sourceEntries.map((entry) => [String(entry.UUID).toLowerCase(), entry]));
+  const positionsByUuid = new Map();
+  for (const entity of source.positions.entities) {
+    if (!finiteVector({ x: entity.x, y: entity.y, z: entity.z })) {
+      throw new Error('SCUnpacked 地点坐标包含无效的三维值，已取消写入');
+    }
+    const uuid = String(entity.uuid || '').toLowerCase();
+    if (!uuid) continue;
+    const matches = positionsByUuid.get(uuid) || [];
+    matches.push(entity);
+    positionsByUuid.set(uuid, matches);
   }
-  if (upstreamSystems.length < 50) throw new Error(`星系记录异常，仅收到 ${upstreamSystems.length} 条`);
-  if (upstreamPositions.data.some((item) => !finiteVector({ x: item.x, y: item.y, z: item.z }))) {
-    throw new Error('地点坐标包含无效的三维值，已取消写入');
-  }
-
   const glossary = await readJson(GLOSSARY_PATH, { terms: [] });
   const translationIndex = makeTranslationIndex(glossary);
+  const oldGalaxy = await readJson(path.join(DATA_DIR, 'galaxy.json'), { systems: [] });
+  const oldLocationIndex = await readJson(path.join(DATA_DIR, 'locations-index.json'), { locations: [] });
+  const oldSystemOrder = (oldGalaxy.systems || []).map((item) => String(item.code || '').toUpperCase());
+  const oldSystemLayouts = new Map((oldGalaxy.systems || []).map((item) => [String(item.code || '').toUpperCase(), item.position || null]));
+  const legacyByUuid = new Map();
+  const legacyByName = new Map();
+  const previousShards = new Map();
+  for (const code of OPEN_SYSTEM_CODES) {
+    const previous = await readJson(path.join(SYSTEM_DIR, `${code}.json`));
+    if (previous) previousShards.set(code, previous);
+    for (const item of previous?.celestialObjects || []) {
+      for (const uuid of [item.anchorUuid, item.sourceUuid]) {
+        if (uuid) legacyByUuid.set(String(uuid).toLowerCase(), item);
+      }
+      const nameKey = comparableCatalogName(item.name);
+      if (nameKey && !legacyByName.has(nameKey)) legacyByName.set(nameKey, item);
+    }
+  }
+
+  // 沿用现有对象的数字 ID；新增对象再使用 UUID 派生 ID，避免源切换后内部引用整体重排。
+  const idByUuid = new Map();
+  const usedIds = new Map();
+  const reserveLegacyId = (uuid, legacy) => {
+    const key = String(uuid || '').toLowerCase();
+    const id = Number(legacy?.id);
+    if (!key || !Number.isSafeInteger(id) || id < 1) return false;
+    const owner = usedIds.get(id);
+    if (owner && owner !== key) return false;
+    idByUuid.set(key, id);
+    usedIds.set(id, key);
+    return true;
+  };
+  for (const entry of sourceEntries) {
+    const uuid = String(entry.UUID).toLowerCase();
+    const sourceName = sourceCelestialName(entry, sourceCelestialType(entry));
+    const legacy = legacyByUuid.get(uuid) || legacyByName.get(comparableCatalogName(sourceName));
+    if (legacy) {
+      legacyByUuid.set(uuid, legacy);
+      reserveLegacyId(uuid, legacy);
+    }
+  }
+  for (const entry of sourceEntries.filter((item) => item.Type?.Name === 'SolarSystem')) {
+    const name = String(entry.Name || '').replace(/\s+System$/i, '').trim();
+    const code = SYSTEM_CODES_BY_NAME.get(name.toLocaleLowerCase('en-US'));
+    const oldSystem = (oldGalaxy.systems || []).find((item) => String(item.code || '').toUpperCase() === code);
+    if (oldSystem) reserveLegacyId(entry.UUID, oldSystem);
+  }
+  for (const uuid of [...sourceByUuid.keys()].sort()) {
+    if (idByUuid.has(uuid)) continue;
+    let id = Number.parseInt(uuid.replaceAll('-', '').slice(0, 8), 16) || 1;
+    while (usedIds.has(id) && usedIds.get(id) !== uuid) id = id >= 0xffff_ffff ? 1 : id + 1;
+    usedIds.set(id, uuid);
+    idByUuid.set(uuid, id);
+  }
+
+  const sourceSystemNames = new Map(SYSTEM_CODES_BY_NAME);
+  const sourceSystems = sourceEntries.filter((entry) => entry.Type?.Name === 'SolarSystem');
+  for (const system of sourceSystems) {
+    const name = String(system.Name || '').replace(/\s+System$/i, '').trim();
+    if (name) sourceSystemNames.set(name.toLocaleLowerCase('en-US'), SYSTEM_CODES_BY_NAME.get(name.toLocaleLowerCase('en-US')) || name.toUpperCase());
+  }
+  const starCodeByUuid = new Map(sourceEntries
+    .filter((entry) => entry.Type?.Name === 'Star')
+    .map((entry) => [String(entry.UUID).toLowerCase(), SYSTEM_CODES_BY_NAME.get(String(entry.Name || '').toLocaleLowerCase('en-US')) || '']));
+  const sourceSystemCodeForEntry = (entry) => {
+    let current = entry;
+    const visited = new Set();
+    while (current && !visited.has(String(current.UUID).toLowerCase())) {
+      const uuid = String(current.UUID || '').toLowerCase();
+      visited.add(uuid);
+      const positioned = (positionsByUuid.get(uuid) || []).find((item) => item.system);
+      if (positioned?.system) return String(positioned.system).toUpperCase();
+      const starCode = starCodeByUuid.get(uuid);
+      if (starCode) return starCode;
+      const parentUuid = String(current.ParentUUID || '').toLowerCase();
+      current = sourceByUuid.get(parentUuid) || null;
+    }
+    return '';
+  };
+
   const locationsBySystem = new Map();
-  for (const location of upstreamPositions.data) {
+  for (const location of source.positions.entities) {
     const code = String(location.system || '').toUpperCase();
-    if (!code) continue;
+    if (!OPEN_SYSTEM_CODES.has(code)) continue;
     const list = locationsBySystem.get(code) || [];
     list.push(location);
     locationsBySystem.set(code, list);
   }
 
-  const systems = upstreamSystems.filter((system) => OPEN_SYSTEM_CODES.has(systemCodeFromEndpoint({ system_api_url: system.web_url }, system.code).toUpperCase())).map((system) => {
-    const nameZh = translate(system.name, translationIndex, LOCALE_SYSTEM_NAMES);
-    return {
-      id: system.id,
-      code: system.code,
-      name: system.name,
-      nameZh,
-      statusCode: system.status || null,
-      type: system.type || null,
-      position: finiteVector(system.position) ? system.position : null,
-      affiliation: (system.affiliation || []).map((item) => typeof item === 'string' ? item : item?.name).filter(Boolean),
-      celestialObjectCount: (system.celestial_objects || []).length,
-      exactLocationCount: (locationsBySystem.get(system.code.toUpperCase()) || []).length,
-      sourceUrl: system.web_url || null,
-    };
-  });
-  const knownCodes = new Set(systems.map((system) => system.code.toUpperCase()));
-  const details = new Map();
-  for (const system of upstreamSystems.filter((item) => knownCodes.has(item.code.toUpperCase()))) {
-    details.set(system.code.toUpperCase(), makeSystemShard(system, locationsBySystem.get(system.code.toUpperCase()) || [], translationIndex, locationMetadata.sizes));
+  const activeLocations = source.positions.entities.filter((item) => OPEN_SYSTEM_CODES.has(String(item.system || '').toUpperCase()));
+  if (!activeLocations.length) throw new Error('SCUnpacked 坐标文件没有 Stanton、Pyro、Nyx 的地点记录');
+  const sourceEntriesBySystem = new Map();
+  for (const entry of sourceEntries) {
+    const code = sourceSystemCodeForEntry(entry);
+    const type = sourceCelestialType(entry);
+    const uuid = String(entry.UUID || '').toLowerCase();
+    const hasPosition = (positionsByUuid.get(uuid) || []).some((item) => String(item.system || '').toUpperCase() === code);
+    if (!OPEN_SYSTEM_CODES.has(code) || !type || (entry.HideInStarmap === true && type !== 'JUMPPOINT')) continue;
+    if (['STAR', 'PLANET', 'SATELLITE'].includes(type) && !hasPosition) continue;
+    const list = sourceEntriesBySystem.get(code) || [];
+    list.push(entry);
+    sourceEntriesBySystem.set(code, list);
+  }
+  const solarSystemsByCode = new Map();
+  for (const system of sourceSystems) {
+    const name = String(system.Name || '').replace(/\s+System$/i, '').trim();
+    const code = SYSTEM_CODES_BY_NAME.get(name.toLocaleLowerCase('en-US'));
+    if (code) solarSystemsByCode.set(code, system);
+  }
+  const starByCode = new Map(sourceEntries
+    .filter((entry) => entry.Type?.Name === 'Star')
+    .map((entry) => [SYSTEM_CODES_BY_NAME.get(String(entry.Name || '').toLocaleLowerCase('en-US')), entry])
+    .filter(([code]) => code));
+  if ([...OPEN_SYSTEM_CODES].some((code) => !solarSystemsByCode.has(code) || !starByCode.has(code))) {
+    throw new Error('SCUnpacked 星图源缺少 Stanton、Pyro、Nyx 的系统或恒星记录');
+  }
+  const knownCodes = new Set(solarSystemsByCode.keys());
+
+  const connections = (source.positions.connections || [])
+    .map((connection) => ({
+      entryUuid: connection.entry_uuid || null,
+      exitUuid: connection.exit_uuid || null,
+      from: String(connection.entry_system || '').toUpperCase(),
+      to: String(connection.exit_system || '').toUpperCase(),
+      fuelCost: Number.isFinite(Number(connection.fuel_cost)) ? Number(connection.fuel_cost) : null,
+      source: 'scunpacked-data/starmap_positions.json',
+    }))
+    .filter((connection) => OPEN_SYSTEM_CODES.has(connection.from) && OPEN_SYSTEM_CODES.has(connection.to) && connection.from !== connection.to);
+  const connectionByUuid = new Map();
+  for (const connection of connections) {
+    if (connection.entryUuid) connectionByUuid.set(connection.entryUuid.toLowerCase(), { from: connection.from, to: connection.to });
+    if (connection.exitUuid) connectionByUuid.set(connection.exitUuid.toLowerCase(), { from: connection.to, to: connection.from });
   }
 
-  if (systems.length !== OPEN_SYSTEM_CODES.size || [...OPEN_SYSTEM_CODES].some((code) => !knownCodes.has(code))) {
+  const details = new Map();
+  const codeOrder = [...new Set([...oldSystemOrder.filter((code) => knownCodes.has(code)), ...knownCodes])];
+  for (const code of codeOrder) {
+    const solarSystem = solarSystemsByCode.get(code);
+    const star = starByCode.get(code);
+    const previous = previousShards.get(code);
+    const previousByUuid = new Map((previous?.celestialObjects || [])
+      .filter((item) => item.anchorUuid)
+      .map((item) => [String(item.anchorUuid).toLowerCase(), item]));
+    const previousByName = new Map((previous?.celestialObjects || [])
+      .map((item) => [String(item.name || '').toLocaleLowerCase('en-US'), item]));
+    for (const [uuid, item] of previousByName) if (!legacyByUuid.has(`name:${uuid}`)) legacyByUuid.set(`name:${uuid}`, item);
+    for (const [uuid, item] of previousByUuid) legacyByUuid.set(uuid, item);
+    const systemName = SYSTEM_NAMES_BY_CODE.get(code);
+    const sourceUrl = `${SOURCE_URL}/blob/${source.revision}/${'starmap.json'}`;
+    const system = {
+      id: idByUuid.get(String(solarSystem.UUID).toLowerCase()),
+      code,
+      name: systemName,
+      status: null,
+      type: solarSystem.Type?.Name || 'SolarSystem',
+      position: oldSystemLayouts.get(code),
+      affiliation: star.Affiliation
+        ? (Array.isArray(star.Affiliation) ? star.Affiliation : [star.Affiliation]).map((item) => typeof item === 'string' ? item : item?.Name || item?.name).filter(Boolean)
+        : star.Jurisdiction?.Name ? [star.Jurisdiction.Name] : [],
+      description: LOCALE_SYSTEM_DESCRIPTIONS[code] || solarSystem.Description || null,
+      web_url: sourceUrl,
+    };
+    const rawLocations = locationsBySystem.get(code) || [];
+    const locationsByUuid = new Map();
+    for (const raw of rawLocations) {
+      if (!raw.uuid) continue;
+      const uuid = String(raw.uuid).toLowerCase();
+      const existing = locationsByUuid.get(uuid);
+      const sourceEntry = sourceByUuid.get(uuid);
+      if (!existing || (sourceEntry && String(raw.name || '').toLocaleLowerCase('en-US') === String(sourceEntry.Name || '').toLocaleLowerCase('en-US'))) {
+        locationsByUuid.set(uuid, raw);
+      }
+    }
+    const sourceCelestials = sourceEntriesBySystem.get(code) || [];
+    const jumpPoints = sourceCelestials
+      .filter((entry) => sourceCelestialType(entry) === 'JUMPPOINT')
+      .map((entry) => normalizeSourceJumpPoint(entry, code, idByUuid, sourceSystemNames, connectionByUuid));
+    const shard = makeSystemShard(
+      system,
+      rawLocations,
+      sourceCelestials,
+      jumpPoints,
+      translationIndex,
+      legacyByUuid,
+      idByUuid,
+      previous?.locations || [],
+      previous?.celestialObjects || [],
+    );
+    details.set(code, shard);
+  }
+
+  if (details.size !== OPEN_SYSTEM_CODES.size || [...OPEN_SYSTEM_CODES].some((code) => !knownCodes.has(code))) {
     throw new Error('星图快照缺少 Stanton、Pyro、Nyx 中的开放星系记录');
   }
-  const activeLocations = upstreamPositions.data.filter((item) => OPEN_SYSTEM_CODES.has(String(item.system || '').toUpperCase()));
-  const jumpPoints = upstreamSystems.filter((system) => knownCodes.has(system.code.toUpperCase())).flatMap((system) => (system.jumppoints || []).map(normalizeJumpPoint));
-  const connections = (upstreamPositions.connections || []).filter((connection) => OPEN_SYSTEM_CODES.has(String(connection.entry_system || '').toUpperCase()) && OPEN_SYSTEM_CODES.has(String(connection.exit_system || '').toUpperCase())).map((connection) => ({
-    entryUuid: connection.entry_uuid || null,
-    exitUuid: connection.exit_uuid || null,
-    from: String(connection.entry_system || '').toUpperCase(),
-    to: String(connection.exit_system || '').toUpperCase(),
-    fuelCost: Number.isFinite(connection.fuel_cost) ? connection.fuel_cost : null,
-    source: 'locations/positions.connections',
+  const systems = codeOrder.map((code) => {
+    const shard = details.get(code);
+    return {
+      ...shard.system,
+      celestialObjectCount: shard.celestialObjects.length,
+      exactLocationCount: shard.locations.length,
+    };
+  });
+  const jumpPoints = connections.map((connection) => ({
+    id: `${connection.entryUuid || connection.from}:${connection.exitUuid || connection.to}`,
+    from: connection.from,
+    to: connection.to,
+    fromCode: connection.from,
+    toCode: connection.to,
+    entryUuid: connection.entryUuid,
+    exitUuid: connection.exitUuid,
+    fuelCost: connection.fuelCost,
+    source: connection.source,
   }));
   const galaxy = {
     schemaVersion: 1,
-    sourceVersion: current.code,
+    sourceVersion: gameVersion,
     systems,
     jumpPoints,
     coordinateConnections: connections,
@@ -721,6 +995,7 @@ async function main() {
     if (filename.endsWith('.json') && !shardNames.has(filename)) await rm(path.join(SYSTEM_DIR, filename), { force: true });
   }
 
+  const oldLocationOrder = new Map((oldLocationIndex.locations || []).map((location, index) => [location.instanceId, index]));
   const searchIndex = [...details.values()].flatMap((shard) => shard.locations.map((location) => ({
     instanceId: location.instanceId,
     uuid: location.uuid,
@@ -741,8 +1016,10 @@ async function main() {
     hidden: location.hidden,
     qtValid: location.qtValid,
     position: location.position,
-  })));
-  const indexDocument = { schemaVersion: 1, sourceVersion: current.code, locations: searchIndex };
+  }))).sort((a, b) => (oldLocationOrder.get(a.instanceId) ?? Number.MAX_SAFE_INTEGER)
+    - (oldLocationOrder.get(b.instanceId) ?? Number.MAX_SAFE_INTEGER)
+    || a.instanceId.localeCompare(b.instanceId));
+  const indexDocument = { schemaVersion: 1, sourceVersion: gameVersion, locations: searchIndex };
   const indexContent = jsonText(indexDocument);
   const uuidCounts = new Map();
   for (const location of activeLocations) {
@@ -752,22 +1029,26 @@ async function main() {
     schemaVersion: 1,
     updatedAt: new Date().toISOString(),
     source: {
-      name: 'Star Citizen Wiki community API',
-      attribution: 'Community-maintained. Data sourced from game files, RSI website, and community contributions.',
-      api: API,
-      gameVersion: current.code,
+      name: 'StarCitizenWiki/scunpacked-data',
+      repository: SOURCE_URL,
+      branch: 'master',
+      revision: source.revision,
+      sourceFiles: ['starmap.json', 'starmap_positions.json'],
+      sourceFilesSha256: {
+        starmap: sha256(source.starmapText),
+        positions: sha256(source.positionsText),
+      },
+      sourceCommitUrl: /^[\da-f]{40}$/i.test(source.revision) ? `${SOURCE_URL}/commit/${source.revision}` : null,
+      attribution: 'Star map data from SCUnpacked, extracted from Star Citizen game data and maintained by the community.',
+      gameVersion,
       gameRelease,
-      releasedAt: current.released_at || null,
-      systemsLastModified: systemsResponse.lastModified || null,
-      positionsLastModified: positionsResponse.lastModified || null,
-      locationSizesLastModified: locationMetadata.lastModified || null,
-      versionsCheckedAt: new Date().toISOString(),
+      systemLayout: 'Existing project display coordinates retained because SCUnpacked does not publish galaxy-scale system coordinates.',
     },
     counts: {
       systems: systems.length,
       jumpPoints: jumpPoints.length,
       coordinateConnections: connections.length,
-      celestialObjects: upstreamSystems.reduce((sum, system) => sum + (system.celestial_objects || []).length, 0),
+      celestialObjects: systems.reduce((sum, system) => sum + system.celestialObjectCount, 0),
       derivedRegions: [...details.values()].reduce((sum, shard) => sum + shard.celestialObjects.filter((object) => object.derivedRegion).length, 0),
       exactLocationRows: activeLocations.length,
       uniqueLocationUuids: new Set(activeLocations.map((item) => item.uuid).filter(Boolean)).size,
@@ -785,7 +1066,7 @@ async function main() {
   await writeFile(path.join(DATA_DIR, 'galaxy.json'), jsonText(galaxy), 'utf8');
   await writeFile(path.join(DATA_DIR, 'locations-index.json'), indexContent, 'utf8');
   await writeFile(path.join(DATA_DIR, 'manifest.json'), jsonText(manifest), 'utf8');
-  console.log(`::notice::星图快照已更新到 ${current.code}，仅保留 3 个开放星系、${jumpPoints.length} 个跳跃点、${activeLocations.length} 条地点记录。`);
+  console.log(`::notice::星图快照已从 ${SOURCE_REPO}@${source.revision.slice(0, 12)} 重建，保留 ${systems.length} 个开放星系、${jumpPoints.length} 条可用星系连接、${activeLocations.length} 条地点记录。`);
 }
 
 main().catch((error) => {
