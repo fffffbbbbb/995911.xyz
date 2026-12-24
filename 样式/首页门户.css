@@ -143,7 +143,6 @@ body.portal-home-view #scroll-hider { position: fixed; }
 .portal-tool-card .tool-name { color: #e2eef0; font-size: 16px; font-weight: 700; }
 .portal-tool-card .tool-desc { color: #78949f; font-size: 13px; line-height: 1.45; }
 .portal-tool-card .tool-arrow { margin-left: auto; color: #539eae; font-size: 24px; }
-.portal-fleet-tool-card { border-style: dashed; }
 
 .portal-lower-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr); align-items: start; gap: 28px; padding: 26px 0 42px; border-top: 1px solid rgba(106, 167, 183, .14); }
 .portal-guide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(205px, auto); gap: 12px; }

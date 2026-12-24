@@ -1,5 +1,5 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
-import { GUIDE_GROUPS, findGuideForTask, getGuideEntryCount, guidePageUrl } from './教程分类.js?v=guide-categories-7';
+import { GUIDE_GROUPS, getGuideEntryCount, guidePageUrl } from './教程分类.js?v=guide-categories-7';
 import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-12';
 import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-10';
 import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=14';
@@ -25,11 +25,6 @@ function collectTree(nodes, rows = []) {
         if (node.children) collectTree(node.children, rows);
     }
     return rows;
-}
-
-function tutorialUrl(taskId) {
-    const group = findGuideForTask(taskId);
-    return group ? guidePageUrl(group.id, taskId) : `/index.html?task=${encodeURIComponent(taskId)}`;
 }
 
 function createGuideCards() {
@@ -85,11 +80,6 @@ function createToolCards() {
         host.appendChild(card);
     });
 
-    const fleet = document.createElement('a');
-    fleet.className = 'portal-tool-card portal-fleet-tool-card';
-    fleet.href = tutorialUrl('舰队');
-    fleet.innerHTML = '<span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="m7 7.5 3 3m4 0 3-3m-10 9 3-3m4 0 3 3"/></svg></span><span class="tool-copy"><b class="tool-name">舰队目录</b><span class="tool-desc">浏览 RSI 中文舰队目录与招募信息</span></span><span class="tool-arrow">›</span>';
-    host.appendChild(fleet);
 }
 
 function createNewsFallback(host) {
