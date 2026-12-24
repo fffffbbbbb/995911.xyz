@@ -1,7 +1,7 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-2';
 import { initTree, navigateToTask } from './导航树.js?v=tutorial-reader-4';
 import { createSectionOverviewCards, generateArticles } from './教程卡片.js?v=product-images-7';
-import { initPortalHome } from './首页门户.js?v=live-snapshot-16';
+import { initPortalHome } from './首页门户.js?v=live-snapshot-18';
 import { initScrollSpy } from './滚动联动.js';
 import { initSearch } from './搜索.js?v=avif-assets-1';
 import { initImageViewer } from './图片查看器.js?v=avif-preview-2';
@@ -10,7 +10,7 @@ import { initToolModal } from '../工具/弹窗.js?v=4b362bf-111';
 import { initToolMenu } from '../工具/工具菜单.js?v=live-snapshot-10';
 import { initServerStatus } from '../状态/服务器状态.js?v=live-snapshot-10';
 import { initFunding } from '../状态/众筹数据.js?v=live-snapshot-10';
-import { initFestivalCountdown } from '../状态/节日倒计时.js?v=live-snapshot-10';
+import { initFestivalCountdown } from '../状态/节日倒计时.js?v=live-snapshot-12';
 import { initStars } from '../效果/星空.js';
 import { initMeteors } from '../效果/流星.js';
 import { findGuideForTask, getGuideEntryCount, getGuideGroup, getGuideTaskIds, guidePageUrl, guideTreeForGroup } from './教程分类.js?v=guide-categories-7';

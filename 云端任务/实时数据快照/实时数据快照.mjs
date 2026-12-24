@@ -2,6 +2,10 @@ const KV_PREFIX = 'snapshot:v1:';
 const DO_STORAGE_PREFIX = 'snapshot:';
 const RETRY_DELAYS_MS = [1, 2, 5, 15, 30, 60].map((minutes) => minutes * 60 * 1000);
 const STALE_EDGE_TTL_SECONDS = 30;
+const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
+const SCHEDULED_INVALIDATION_KINDS = new Set(['wbccu', 'festivals']);
+// Beijing minute offsets at which caches expire; these do not poll the upstream.
+const WBCCU_INVALIDATION_MINUTES = [0, 3, 10, 30, 60, 120, 180, 240];
 
 const JOBS = {
   wbccu: {
@@ -47,6 +51,46 @@ const WBCCU_QUERY = `query filterShips($fromId: Int, $toId: Int, $fromFilters: [
 export function snapshotMaxAgeMs(kind) {
   if (!Object.hasOwn(JOBS, kind)) throw new Error(`未知快照：${kind}`);
   return JOBS[kind].maxAgeMs;
+}
+
+function nextBeijingMidnight(timestamp = Date.now()) {
+  const beijingNow = new Date(timestamp + BEIJING_OFFSET_MS);
+  return Date.UTC(
+    beijingNow.getUTCFullYear(),
+    beijingNow.getUTCMonth(),
+    beijingNow.getUTCDate() + 1,
+  ) - BEIJING_OFFSET_MS;
+}
+
+function nextWbccuInvalidationAt(timestamp = Date.now()) {
+  const beijingNow = new Date(timestamp + BEIJING_OFFSET_MS);
+  const dayStart = Date.UTC(
+    beijingNow.getUTCFullYear(),
+    beijingNow.getUTCMonth(),
+    beijingNow.getUTCDate(),
+  ) - BEIJING_OFFSET_MS;
+  for (const minute of WBCCU_INVALIDATION_MINUTES) {
+    const scheduledAt = dayStart + minute * 60_000;
+    if (scheduledAt > timestamp) return scheduledAt;
+  }
+  return dayStart + 24 * 60 * 60 * 1000;
+}
+
+function snapshotRefreshAt(kind, checkedAt) {
+  const normalRefreshAt = checkedAt + JOBS[kind].maxAgeMs;
+  if (kind === 'wbccu') return Math.min(normalRefreshAt, nextWbccuInvalidationAt(checkedAt));
+  return kind === 'festivals'
+    ? Math.min(normalRefreshAt, nextBeijingMidnight(checkedAt))
+    : normalRefreshAt;
+}
+
+function recordRefreshAt(kind, record) {
+  const retryAt = Number(record.retryAt) || 0;
+  if (record.stale) return retryAt || Date.now() + 60_000;
+  if (kind === 'wbccu') return Math.min(record.nextRefreshAt, nextWbccuInvalidationAt(record.checkedAt));
+  return kind === 'festivals'
+    ? Math.min(record.nextRefreshAt, nextBeijingMidnight(record.checkedAt))
+    : record.nextRefreshAt;
 }
 
 function validJson(text, predicate) {
@@ -206,8 +250,7 @@ function hasSnapshot(record) {
 }
 
 function responseForSnapshot(record, kind, { edgeCache = 'MISS' } = {}) {
-  const retryAt = Number(record.retryAt) || 0;
-  const refreshAt = record.stale ? (retryAt || Date.now() + 60_000) : record.nextRefreshAt;
+  const refreshAt = recordRefreshAt(kind, record);
   const headers = new Headers({
     'Content-Type': record.contentType || JOBS[kind].contentType,
     'Cache-Control': 'no-store',
@@ -245,20 +288,44 @@ export class SnapshotCoordinator {
     this.state = state;
     this.env = env;
     this.inflight = null;
+    this.inflightAction = '';
   }
 
   async fetch(request) {
     const url = new URL(request.url);
     const kind = url.searchParams.get('kind');
     if (!Object.hasOwn(JOBS, kind)) return new Response('Not found', { status: 404 });
-    if (this.inflight) return this.inflight;
+    const invalidateAt = Number(url.searchParams.get('invalidateAt')) || 0;
+    if (this.inflight) {
+      if (!invalidateAt && this.inflightAction !== 'invalidate') return this.inflight;
+      const previous = this.inflight;
+      const action = invalidateAt ? 'invalidate' : 'fetch';
+      const pending = previous.catch(() => null).then(() => invalidateAt
+        ? this.invalidateKind(kind, invalidateAt)
+        : this.serveKind(kind));
+      this.inflight = pending;
+      this.inflightAction = action;
+      try {
+        return await pending;
+      } finally {
+        if (this.inflight === pending) {
+          this.inflight = null;
+          this.inflightAction = '';
+        }
+      }
+    }
 
-    const pending = this.serveKind(kind);
+    const action = invalidateAt ? 'invalidate' : 'fetch';
+    const pending = invalidateAt ? this.invalidateKind(kind, invalidateAt) : this.serveKind(kind);
     this.inflight = pending;
+    this.inflightAction = action;
     try {
       return await pending;
     } finally {
-      if (this.inflight === pending) this.inflight = null;
+      if (this.inflight === pending) {
+        this.inflight = null;
+        this.inflightAction = '';
+      }
     }
   }
 
@@ -311,13 +378,34 @@ export class SnapshotCoordinator {
     }
 
     const now = Date.now();
-    if (record && !record.stale && record.nextRefreshAt > now) return responseForSnapshot(record, kind);
+    if (record && !record.stale && recordRefreshAt(kind, record) > now) return responseForSnapshot(record, kind);
     if (record && record.stale && record.retryAt > now) {
       return hasSnapshot(record)
         ? responseForSnapshot(record, kind)
         : emptySnapshotResponse(kind, record.retryAt, '上游暂不可用，稍后会自动重试');
     }
     return this.refreshKind(kind, record);
+  }
+
+  async invalidateKind(kind, scheduledAt) {
+    if (!SCHEDULED_INVALIDATION_KINDS.has(kind)) return new Response('Invalidation not allowed', { status: 400 });
+    const savedKind = await this.state.storage.get('kind');
+    if (savedKind && savedKind !== kind) return new Response('Coordinator key mismatch', { status: 409 });
+    if (!savedKind) await this.state.storage.put('kind', kind);
+    const previous = await this.readRecord(kind);
+    if (!previous) return new Response(null, { status: 204 });
+    if (!previous.stale && previous.checkedAt >= scheduledAt) return new Response(null, { status: 204 });
+
+    const record = {
+      ...previous,
+      stale: true,
+      retryAt: previous.stale ? previous.retryAt : 0,
+      nextRefreshAt: scheduledAt,
+      lastError: '快照已到失效时间，等待下次访问刷新',
+    };
+    await this.state.storage.put(DO_STORAGE_PREFIX + kind, record);
+    console.log('snapshot invalidated without upstream fetch: ' + kind + ' at ' + new Date(scheduledAt).toISOString());
+    return new Response(null, { status: 204 });
   }
 
   async runAlarm() {
@@ -339,6 +427,30 @@ export class SnapshotCoordinator {
     await this.refreshKind(kind, record);
   }
 
+  async recordRefreshFailure(kind, previous, error) {
+    const failures = ((previous && previous.failures) || 0) + 1;
+    const failedAt = Date.now();
+    const retryAt = failedAt + RETRY_DELAYS_MS[Math.min(failures - 1, RETRY_DELAYS_MS.length - 1)];
+    const record = {
+      ...(previous || {
+        body: '',
+        contentType: JOBS[kind].contentType,
+        updatedAt: 0,
+        checkedAt: 0,
+        nextRefreshAt: 0,
+      }),
+      stale: true,
+      retryAt,
+      failures,
+      lastError: String((error && error.message) || error).slice(0, 240),
+    };
+    await this.state.storage.put(DO_STORAGE_PREFIX + kind, record);
+    await this.state.storage.setAlarm(retryAt);
+    console.error('snapshot refresh failed: ' + kind + '; retry at ' + new Date(retryAt).toISOString(), error);
+    if (hasSnapshot(record)) return responseForSnapshot(record, kind);
+    return emptySnapshotResponse(kind, retryAt, '上游暂不可用，稍后会自动重试');
+  }
+
   async refreshKind(kind, previous) {
     try {
       const loaded = await loadSnapshot(kind);
@@ -350,7 +462,7 @@ export class SnapshotCoordinator {
         contentType: loaded.contentType,
         updatedAt: updatedAt,
         checkedAt: checkedAt,
-        nextRefreshAt: checkedAt + JOBS[kind].maxAgeMs,
+        nextRefreshAt: snapshotRefreshAt(kind, checkedAt),
         stale: false,
         retryAt: 0,
         failures: 0,
@@ -368,33 +480,15 @@ export class SnapshotCoordinator {
       console.log('snapshot ' + (changed ? 'changed' : 'checked unchanged') + ': ' + kind + ' ' + new Date(checkedAt).toISOString());
       return responseForSnapshot(record, kind);
     } catch (error) {
-      const failures = ((previous && previous.failures) || 0) + 1;
-      const failedAt = Date.now();
-      const retryAt = failedAt + RETRY_DELAYS_MS[Math.min(failures - 1, RETRY_DELAYS_MS.length - 1)];
-      const record = {
-        ...(previous || {
-          body: '',
-          contentType: JOBS[kind].contentType,
-          updatedAt: 0,
-          checkedAt: 0,
-          nextRefreshAt: 0,
-        }),
-        stale: true,
-        retryAt: retryAt,
-        failures: failures,
-        lastError: String((error && error.message) || error).slice(0, 240),
-      };
-      await this.state.storage.put(DO_STORAGE_PREFIX + kind, record);
-      await this.state.storage.setAlarm(retryAt);
-      console.error('snapshot refresh failed: ' + kind + '; retry at ' + new Date(retryAt).toISOString(), error);
-      if (hasSnapshot(record)) return responseForSnapshot(record, kind);
-      return emptySnapshotResponse(kind, retryAt, '上游暂不可用，稍后会自动重试');
+      return this.recordRefreshFailure(kind, previous, error);
     }
   }
 }
 
 function edgeCacheKey(request, kind) {
-  const url = new URL('/.internal-live-snapshots/v8-demand/' + kind, request.url);
+  const version = kind === 'wbccu' ? 'v10-scheduled' : kind === 'festivals' ? 'v9-midnight' : 'v8-demand';
+  const scheduleSlot = kind === 'wbccu' ? '/' + nextWbccuInvalidationAt(Date.now()) : '';
+  const url = new URL('/.internal-live-snapshots/' + version + '/' + kind + scheduleSlot, request.url);
   return new Request(url.toString(), { method: 'GET' });
 }
 
@@ -470,6 +564,37 @@ export async function handleFetch(request, env) {
   return readSnapshot(kind, env, request);
 }
 
-export const __test = { JOBS, snapshotMaxAgeMs, isWbccuPayload, isStatusPayload, isFundingPayload, isFestivalPayload };
+export async function handleScheduled(controller, env, context) {
+  const scheduledAt = Number(controller?.scheduledTime) || Date.now();
+  const beijingNow = new Date(scheduledAt + BEIJING_OFFSET_MS);
+  const hour = beijingNow.getUTCHours();
+  const minute = beijingNow.getUTCMinutes();
+  const minuteOfDay = hour * 60 + minute;
+  const isWbccuInvalidation = WBCCU_INVALIDATION_MINUTES.includes(minuteOfDay);
+  if (!isWbccuInvalidation) return;
+
+  const kinds = minuteOfDay === 0 ? ['wbccu', 'festivals'] : ['wbccu'];
+  const invalidateScheduledSnapshots = async () => {
+    for (const kind of kinds) {
+      try {
+        const id = env.SNAPSHOT_COORDINATOR.idFromName(kind);
+        const coordinator = env.SNAPSHOT_COORDINATOR.get(id);
+        const url = new URL('https://snapshot-coordinator.internal/invalidate');
+        url.searchParams.set('kind', kind);
+        url.searchParams.set('invalidateAt', String(scheduledAt));
+        const response = await coordinator.fetch(new Request(url, { method: 'POST' }));
+        if (!response.ok) throw new Error(`缓存失效返回 HTTP ${response.status}`);
+        console.log('scheduled cache invalidation complete: ' + kind + ' at ' + new Date(scheduledAt).toISOString());
+      } catch (error) {
+        console.error('scheduled cache invalidation failed: ' + kind + ' at ' + new Date(scheduledAt).toISOString(), error);
+      }
+    }
+  };
+  const task = invalidateScheduledSnapshots();
+  if (typeof context?.waitUntil === 'function') context.waitUntil(task);
+  else await task;
+}
+
+export const __test = { JOBS, snapshotMaxAgeMs, nextBeijingMidnight, nextWbccuInvalidationAt, snapshotRefreshAt, isWbccuPayload, isStatusPayload, isFundingPayload, isFestivalPayload };
 export { handleFetch as fetch };
-export default { fetch: handleFetch };
+export default { fetch: handleFetch, scheduled: handleScheduled };

@@ -1,8 +1,8 @@
 import { treeData, taskContent } from '../数据/教程数据.js?v=avif-assets-1';
 import { GUIDE_GROUPS, findGuideForTask, getGuideEntryCount, guidePageUrl } from './教程分类.js?v=guide-categories-7';
-import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-10';
+import { openWbccuHomeSummary } from '../工具/舰船升级查询.js?v=live-snapshot-12';
 import { openUsdCnySummary } from '../工具/汇率查询.js?v=live-snapshot-10';
-import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=12';
+import { startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=14';
 
 const TOOL_SEARCH_TERMS = {
     missions: ['任务', '合同', '奖励', '任务名', 'mission', 'contract'],

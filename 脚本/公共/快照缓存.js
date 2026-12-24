@@ -2,6 +2,9 @@
 const CLIENT_RETRY_DELAYS_MS = [1, 3, 10, 30, 60].map((minutes) => minutes * 60 * 1000);
 
 export const SNAPSHOT_CACHE_VERSION = 9;
+const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
+const MIDNIGHT_REFRESH_KINDS = new Set(['wbccu', 'festivals']);
+const WBCCU_INVALIDATION_MINUTES = [0, 3, 10, 30, 60, 120, 180, 240];
 
 const SNAPSHOT_MAX_AGE_MS = {
     wbccu: 4 * 60 * 60 * 1000,
@@ -17,8 +20,33 @@ export function snapshotMaxAgeMs(kind) {
     return maxAge;
 }
 
+function nextBeijingMidnight(timestamp = Date.now()) {
+    const beijingNow = new Date(timestamp + BEIJING_OFFSET_MS);
+    return Date.UTC(
+        beijingNow.getUTCFullYear(),
+        beijingNow.getUTCMonth(),
+        beijingNow.getUTCDate() + 1,
+    ) - BEIJING_OFFSET_MS;
+}
+
+function nextWbccuInvalidationAt(timestamp = Date.now()) {
+    const beijingNow = new Date(timestamp + BEIJING_OFFSET_MS);
+    const dayStart = Date.UTC(
+        beijingNow.getUTCFullYear(),
+        beijingNow.getUTCMonth(),
+        beijingNow.getUTCDate(),
+    ) - BEIJING_OFFSET_MS;
+    for (const minute of WBCCU_INVALIDATION_MINUTES) {
+        const scheduledAt = dayStart + minute * 60_000;
+        if (scheduledAt > timestamp) return scheduledAt;
+    }
+    return dayStart + 24 * 60 * 60 * 1000;
+}
+
 export function nextSnapshotRefreshAt(kind, now = Date.now()) {
-    return now + snapshotMaxAgeMs(kind);
+    const maxAgeAt = now + snapshotMaxAgeMs(kind);
+    if (kind === 'wbccu') return Math.min(maxAgeAt, nextWbccuInvalidationAt(now));
+    return kind === 'festivals' ? Math.min(maxAgeAt, nextBeijingMidnight(now)) : maxAgeAt;
 }
 
 export function formatSnapshotTime(timestamp) {
@@ -46,9 +74,15 @@ export function readLocalSnapshot(key, kind) {
         const checkedAt = Number(entry.checkedAt) || Number(entry.savedAt) || 0;
         const contentUpdatedAt = Number(entry.contentUpdatedAt) || Number(entry.updatedAt) || Number(entry.savedAt) || 0;
         const versionValid = version === SNAPSHOT_CACHE_VERSION;
-        const expiresAt = versionValid && Number.isFinite(Number(entry.expiresAt))
+        let expiresAt = versionValid && Number.isFinite(Number(entry.expiresAt))
             ? Number(entry.expiresAt)
             : 0;
+        if (versionValid && MIDNIGHT_REFRESH_KINDS.has(kind) && checkedAt > 0) {
+            const scheduledExpiry = kind === 'wbccu'
+                ? nextWbccuInvalidationAt(checkedAt)
+                : nextBeijingMidnight(checkedAt);
+            expiresAt = Math.min(expiresAt, scheduledExpiry);
+        }
         const fresh = versionValid && expiresAt > Date.now() && entry.stale !== true;
 
         return {
@@ -72,14 +106,23 @@ export function writeLocalSnapshot(key, kind, data, response = null) {
     const headerCheckedAt = Number(response?.headers?.get('X-Snapshot-Checked-At'));
     const headerRefreshAt = Number(response?.headers?.get('X-Snapshot-Refresh-At'));
     const stale = response?.headers?.get('X-Data-Stale') === '1';
+    const checkedAt = Number.isFinite(headerCheckedAt) && headerCheckedAt > 0 ? headerCheckedAt : now;
+    const fallbackExpiresAt = nextSnapshotRefreshAt(kind, checkedAt);
+    let expiresAt = Number.isFinite(headerRefreshAt) && headerRefreshAt > now
+        ? headerRefreshAt
+        : fallbackExpiresAt;
+    if (MIDNIGHT_REFRESH_KINDS.has(kind)) {
+        const scheduledExpiry = kind === 'wbccu'
+            ? nextWbccuInvalidationAt(checkedAt)
+            : nextBeijingMidnight(checkedAt);
+        expiresAt = Math.min(expiresAt, scheduledExpiry);
+    }
     const entry = {
         data,
         cacheVersion: SNAPSHOT_CACHE_VERSION,
         contentUpdatedAt: Number.isFinite(headerUpdatedAt) && headerUpdatedAt > 0 ? headerUpdatedAt : now,
-        checkedAt: Number.isFinite(headerCheckedAt) && headerCheckedAt > 0 ? headerCheckedAt : now,
-        expiresAt: Number.isFinite(headerRefreshAt) && headerRefreshAt > now
-            ? headerRefreshAt
-            : now + snapshotMaxAgeMs(kind),
+        checkedAt,
+        expiresAt,
         stale,
     };
     entry.savedAt = entry.checkedAt;
