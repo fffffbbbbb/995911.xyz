@@ -1,24 +1,24 @@
 {
   "source": "https://robertsspaceindustries.com/en/comm-link",
-  "fetchedAt": "2026-12-22T22:09:32.266Z",
+  "fetchedAt": "2026-12-24T22:02:28.837Z",
   "entries": [
+    {
+      "title": "Letter From The Chairman",
+      "description": "",
+      "published": "2026-12-24",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21505-Letter-From-The-Chairman"
+    },
+    {
+      "title": "Inside CIG: The Genesis of Alpha 5.0",
+      "description": "From the ground, trees, and settlements to the clouds that rain down on them, hear from the developers on how they created pioneering world-building tech and set their sights on a new horizon for Star Citizen.",
+      "published": "2026-12-24",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21504-Inside-CIG-The-Genesis-Of-Alpha-50"
+    },
     {
       "title": "Q&A: Alpha 5.0 New Features & Content",
       "description": "Alpha 5.0: New Horizons arrives with a range of new additions and improvements, and we went right to the teams involved to ask the questions we knew were on your mind. Touch down on Nyx I and fabricate on the move in…",
       "published": "2026-12-22",
       "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21483-Q-A-Alpha-50-New-Features-Content"
-    },
-    {
-      "title": "Traveler's Guide to the Galaxy: Nyx I",
-      "description": "Welcome to another edition of Traveler’s Guide to the Galaxy. These dispatches aim to provide early insights into the lore and design shaping new locations coming to the Star Citizen universe. This time, we explore Ny…",
-      "published": "2026-12-22",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21475-Travelers-Guide-To-The-Galaxy-Nyx-I"
-    },
-    {
-      "title": "Anvil HM6 Auxilia - Uphold & Outlast",
-      "description": "The Anvil HM6 Auxilia brings backup to the front line, keeping your crew armed, able, and ready for action.",
-      "published": "2026-12-22",
-      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21306-Anvil-HM6-Auxilia"
     }
   ]
 }
