@@ -22,7 +22,7 @@ export function openShipQueryTool(body) {
   const frame = document.createElement('iframe');
   frame.className = 'ship-query-frame';
   frame.title = '舰船信息查询';
-  frame.src = '/舰船查询/index.html';
+  frame.src = '/舰船查询/index.html?v=ship-query-4';
   frame.setAttribute('allow', 'fullscreen');
   frame.referrerPolicy = 'same-origin';
   body.replaceChildren(frame);

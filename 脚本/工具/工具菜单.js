@@ -8,7 +8,7 @@ import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机�
 import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-cache-2';
 import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
 import { cancelStarMapTool, openStarMapTool } from './星图.js?v=starmap-9';
-import { cancelShipQueryTool, openShipQueryTool } from './舰船查询.js?v=ship-query-1';
+import { cancelShipQueryTool, openShipQueryTool } from './舰船查询.js?v=ship-query-2';
 import { setToolMessage } from '../公共/接口请求.js?v=mission-query-47';
 
 const toolTitles = {

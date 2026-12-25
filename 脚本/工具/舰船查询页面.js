@@ -1,3 +1,6 @@
+import { createMissionLoader } from './任务查询.js?v=mission-query-47';
+import { readLocalResource, writeLocalResource } from '../公共/本地资源缓存.js?v=cargo-cache-1';
+
 const $ = (selector, root = document) => root.querySelector(selector);
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -415,6 +418,7 @@ function readGlb(buffer, T) {
 
 let modelToken = 0;
 let modelView = null;
+let modelController = null;
 let canvas = $('#ship-canvas');
 
 function replaceCanvas() {
@@ -426,6 +430,8 @@ function replaceCanvas() {
 
 function destroyModelView() {
   modelToken++;
+  modelController?.abort();
+  modelController = null;
   modelView?.dispose();
   modelView = null;
   const freshCanvas = replaceCanvas();
@@ -455,6 +461,8 @@ async function loadShipModel(ship) {
     return;
   }
   const token = modelToken;
+  const controller = new AbortController();
+  modelController = controller;
   const canvasElement = canvas;
   canvasElement.hidden = false;
   setModelControls(true);
@@ -467,10 +475,20 @@ async function loadShipModel(ship) {
       throw new Error('模型地址无效');
     }
     if (ship.model.revision) url.searchParams.set('v', ship.model.revision);
-    const response = await fetch(url.href, { cache: 'force-cache' });
-    if (!response.ok) throw new Error(`模型读取失败（HTTP ${response.status}）`);
-    const geometry = readGlb(await response.arrayBuffer(), window.THREE);
+    const cacheKey = `model:${url.pathname}${url.search}`;
+    let buffer = await readLocalResource(cacheKey);
+    const fromLocalCache = buffer instanceof ArrayBuffer && buffer.byteLength >= 28;
+    if (!fromLocalCache) {
+      $('#model-state').innerHTML = '<i></i>正在载入模型并写入本机缓存';
+      const response = await fetch(url.href, { cache: 'force-cache', signal: controller.signal });
+      if (!response.ok) throw new Error(`模型读取失败（HTTP ${response.status}）`);
+      buffer = await response.arrayBuffer();
+    } else {
+      $('#model-state').innerHTML = '<i></i>正在读取本机缓存模型';
+    }
+    const geometry = readGlb(buffer, window.THREE);
     if (token !== modelToken) { geometry.dispose(); return; }
+    if (!fromLocalCache) await writeLocalResource(cacheKey, buffer);
 
     const T = window.THREE;
     const renderer = new T.WebGLRenderer({ canvas: canvasElement, alpha: true, antialias: true });
@@ -612,13 +630,37 @@ async function loadShipModel(ship) {
     $('#model-state').hidden = true;
   } catch (error) {
     if (token !== modelToken) return;
+    if (error?.name === 'AbortError') return;
     console.error('舰船模型载入失败', error);
     $('#model-state').textContent = `模型载入失败 · ${error.message}`;
     $('#model-state').classList.add('error');
+  } finally {
+    if (modelController === controller) modelController = null;
   }
 }
 
 async function init() {
+  const page = $('.page');
+  const loadingHost = $('#ship-entry-loading');
+  const introLoader = createMissionLoader('正在建立舰船数据库连接', '正在读取舰船档案并准备查询界面…', false, {
+    minDurationMs: 5000,
+    minimumDurationMs: 5000,
+  });
+  loadingHost.replaceChildren(introLoader.element);
+  let introFinished = false;
+  async function finishIntro(success = true) {
+    if (introFinished) return;
+    introFinished = true;
+    introLoader.update(
+      success ? '舰船数据已就绪 · 正在完成扫描' : '舰船档案连接未完成',
+      success ? '即将打开舰船查询与三维预览…' : '正在整理错误信息…',
+    );
+    await introLoader.finish();
+    introLoader.cancel();
+    loadingHost.hidden = true;
+    page.hidden = false;
+  }
+
   const input = $('#ship-search');
   const results = $('#ship-picker-results');
   const empty = $('#empty-search');
@@ -786,9 +828,16 @@ async function init() {
   });
 
   try {
-    const response = await fetch('/脚本/数据/舰船查询.json', { cache: 'force-cache' });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
+    const catalogUrl = '/脚本/数据/舰船查询.json?v=ship-query-4';
+    const catalogCacheKey = `catalog:${catalogUrl}`;
+    let data = await readLocalResource(catalogCacheKey);
+    if (!Array.isArray(data?.ships)) {
+      const response = await fetch(catalogUrl, { cache: 'force-cache' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      data = await response.json();
+      if (!Array.isArray(data?.ships)) throw new Error('舰船数据格式无效');
+      await writeLocalResource(catalogCacheKey, data);
+    }
     const sourceShips = data.ships || [];
     ships = groupShipRecords(sourceShips);
     ships.forEach((ship) => { ship._totalCount = ships.length; });
@@ -800,24 +849,18 @@ async function init() {
     fillFilter(filters.size, ships.map((ship) => ship.size), (value) => `S${fmt(value, 0)}`);
     fillFilter(filters.career, ships.map((ship) => ship.careerZh));
     fillFilter(filters.role, ships.map((ship) => ship.roleZh));
-    const mergedDuplicates = numberValue(data.stats?.duplicateRecordsMerged) || 0;
-    const distinctProfiles = ships.reduce((count, ship) => count + ship._profiles.length, 0);
-    const groupedDuplicates = Math.max(0, sourceShips.length - distinctProfiles);
-    const configurableHulls = ships.filter((ship) => ship._profiles.length > 1).length;
-    const modeledHulls = ships.filter((ship) => ship.model).length;
-    const statusParts = [`舰船 ${fmt(ships.length, 0)} 艘`];
-    if (configurableHulls) statusParts.push(`${fmt(configurableHulls, 0)} 艘含可切换配置`);
-    if (mergedDuplicates + groupedDuplicates) statusParts.push(`合并 ${fmt(mergedDuplicates + groupedDuplicates, 0)} 条重复数据`);
-    statusParts.push(`${fmt(modeledHulls, 0)} 艘有关联模型`);
-    statusParts.push(`${fmt(data.stats?.uniqueModels || 0, 0)} 种模型`);
-    status.textContent = statusParts.join(' · ');
+    status.textContent = '';
+    status.hidden = true;
     status.classList.remove('error');
     const initial = ships.find((ship) => /Avenger Titan/i.test(ship.displayName || ship.name))
       || ships.find((ship) => ship.model)
       || ships[0];
+    await finishIntro();
     selectShip(initial);
   } catch (error) {
+    await finishIntro(false);
     status.textContent = `舰船数据读取失败 · ${error.message}`;
+    status.hidden = false;
     status.classList.add('error');
     empty.textContent = '舰船数据暂时无法读取，请刷新页面重试。';
     empty.classList.add('show');

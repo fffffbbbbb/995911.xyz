@@ -5,18 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#091722">
   <title>舰船信息查询</title>
-  <link rel="stylesheet" href="/样式/舰船查询.css?v=ship-query-3">
+  <link rel="stylesheet" href="/样式/舰船查询.css?v=ship-query-4">
 </head>
 <body>
 <main class="ship-query">
-  <div class="wrap page">
+  <div id="ship-entry-loading" class="ship-entry-loading" aria-live="polite"></div>
+  <div class="wrap page" hidden>
     <header class="page-head">
       <div>
         <div class="eyebrow">SHIP DATABASE</div>
         <h1>舰船查询</h1>
         <p>搜索舰船，查看性能、装配与本地三维模型</p>
       </div>
-      <div id="ship-data-status" class="ship-data-status" role="status">正在读取本地舰船数据…</div>
+      <div id="ship-data-status" class="ship-data-status" role="status" hidden></div>
     </header>
 
     <div class="ship-picker">
@@ -88,6 +89,6 @@
   </div>
 </main>
 <script src="/脚本/第三方/three.min.js"></script>
-<script type="module" src="/脚本/工具/舰船查询页面.js?v=ship-query-3"></script>
+<script type="module" src="/脚本/工具/舰船查询页面.js?v=ship-query-4"></script>
 </body>
 </html>

@@ -264,3 +264,8 @@ html,body{height:100%;overflow:hidden}
   .ship-query .console-left .console-group,.ship-query .console-right .console-group,.ship-query .console-bottom .console-group{padding:7px}
   .ship-query .console-footer-data .data-metrics{grid-template-columns:minmax(0,1fr)}
 }
+
+.ship-query .ship-entry-loading{display:grid;align-items:center;width:min(var(--max),calc(100% - 24px));height:100%;min-height:100%;margin:0 auto;padding:12px 0}
+.ship-query .ship-entry-loading[hidden]{display:none}
+.ship-query .ship-entry-loading .mission-loader{width:100%;min-height:min(84dvh,760px)}
+@media(max-width:760px){.ship-query .ship-entry-loading{width:calc(100% - 16px);padding:8px 0}.ship-query .ship-entry-loading .mission-loader{min-height:min(82dvh,650px)}}
