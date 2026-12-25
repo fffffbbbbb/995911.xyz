@@ -36,9 +36,15 @@ try {
   await wait(100);
   const el = name => document.querySelector('[data-mc-' + name + ']');
   check(el('status').textContent.includes('8.0000'), '未显示自动牌价');
+  check(!el('refresh'), '牌价刷新按钮应已移除');
   check([...el('mode').options].map(option => option.textContent).join('|') === 'Reddit|Facebook|Star Hangar|咸鱼', '平台选项错误');
   check(el('base').textContent.includes('104.70'), '普通定价错误');
-  check(el('amount').value === '108', '提现未跟随建议价格');
+  check(el('amount').value === '100', '提现金额应默认跟随美元成本，而非建议售价');
+  el('cost').value = '120';
+  el('cost').dispatchEvent(new Event('input', { bubbles: true }));
+  check(el('amount').value === '120', '成本变化后提现金额没有同步');
+  el('cost').value = '100';
+  el('cost').dispatchEvent(new Event('input', { bubbles: true }));
   el('follow').checked = false;
   el('follow').dispatchEvent(new Event('change'));
   el('amount').value = '125';

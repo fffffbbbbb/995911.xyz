@@ -21,7 +21,8 @@
       "sourceUrl": "https://github.com/StarCitizenWiki/scunpacked-data/blob/997c6a2e221c432ab8dfd43cbbca640b4e2e8494/starmap.json",
       "coordinateQuality": "exact",
       "celestialObjectCount": 52,
-      "exactLocationCount": 806
+      "exactLocationCount": 806,
+      "displayLocationCount": 800
     },
     {
       "id": 315,
@@ -42,7 +43,8 @@
       "sourceUrl": "https://github.com/StarCitizenWiki/scunpacked-data/blob/997c6a2e221c432ab8dfd43cbbca640b4e2e8494/starmap.json",
       "coordinateQuality": "exact",
       "celestialObjectCount": 25,
-      "exactLocationCount": 705
+      "exactLocationCount": 705,
+      "displayLocationCount": 699
     },
     {
       "id": 318,
@@ -63,7 +65,8 @@
       "sourceUrl": "https://github.com/StarCitizenWiki/scunpacked-data/blob/997c6a2e221c432ab8dfd43cbbca640b4e2e8494/starmap.json",
       "coordinateQuality": "exact",
       "celestialObjectCount": 46,
-      "exactLocationCount": 293
+      "exactLocationCount": 293,
+      "displayLocationCount": 287
     }
   ],
   "jumpPoints": [

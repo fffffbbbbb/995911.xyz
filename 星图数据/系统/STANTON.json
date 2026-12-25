@@ -121,7 +121,7 @@
       "code": "3d909735-063a-46a5-995e-83421908e905",
       "sourceUuid": "3d909735-063a-46a5-995e-83421908e905",
       "name": "Stanton - Terra",
-      "nameZh": "斯坦顿星系 · Terra",
+      "nameZh": "斯坦顿星系 · 泰拉",
       "type": "JUMPPOINT",
       "subType": "Manmade",
       "subTypeZh": "Manmade",
@@ -335,7 +335,7 @@
       "code": "1aacc387-4c9a-41d4-bba3-8a728eae07c6",
       "sourceUuid": "1aacc387-4c9a-41d4-bba3-8a728eae07c6",
       "name": "Stanton - Magnus",
-      "nameZh": "斯坦顿星系 · Magnus",
+      "nameZh": "斯坦顿星系 · 马格努斯",
       "type": "JUMPPOINT",
       "subType": "Manmade",
       "subTypeZh": "Manmade",
@@ -1248,7 +1248,9 @@
       "anchorUuid": null,
       "anchorSourceName": "INS Jericho",
       "anchorPosition": null,
-      "coordinateQuality": "schematic"
+      "coordinateQuality": "schematic",
+      "parentName": "MIC L1",
+      "parentNameZh": "MIC-L1 拉格朗日点"
     },
     {
       "id": 4105246968,

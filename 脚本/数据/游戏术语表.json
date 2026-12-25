@@ -10,7 +10,7 @@
     "bytes": 10228176,
     "englishBytes": 10608804,
     "matchedKeys": 91358,
-    "termCount": 14142,
+    "termCount": 14154,
     "indexedSourceKeys": 15283,
     "syncedAt": "2026-12-11T09:08:23.615Z",
     "notes": "另含任务分类与蓝图制造界面的人工补译。完整候选表来自两份公开 global.ini 的同资源键配对；同一英文的不同中文译文均保留并标记复核。覆盖物品、舰船、配件、护甲、武器、货币、地点、制造商、商店、阵营声望和游戏机制等类。 另补充 19 条任务声望等级名称，译法采用简译；Not Eligible 统一为“不符合资格”。"
@@ -117618,14 +117618,17 @@
     },
     {
       "english": "maxOx",
-      "chinese": "maxOx",
-      "aliases": [],
+      "chinese": "蛮牛",
+      "aliases": [
+        "MaxOx"
+      ],
       "category": "制造商",
       "sourceKeys": [
-        "manufacturer_NameMXOX"
+        "manufacturer_NameMXOX",
+        "item_DescMXOX_EMP_Device"
       ],
-      "reviewStatus": "英文原文保留（待确认）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "项目游戏本地化文件",
+      "notes": "制造商简体中文译名取自 _本地化源/global.ini。"
     },
     {
       "english": "microTech",
@@ -162010,6 +162013,939 @@
       "sourceKeys": [],
       "reviewStatus": "SCUnpacked 地点说明补充",
       "notes": "SCUnpacked 将 RMB-XXXX 描述为 Pyrotechnic Amalgamated remote mining base，且记录为已停运。星图中文名解释其类型，保留末尾编号区分地点。"
+    },
+    {
+      "english": "Stanton - Terra",
+      "chinese": "斯坦顿星系 · 泰拉",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Stanton - Magnus",
+      "chinese": "斯坦顿星系 · 马格努斯",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Pyro - Oso",
+      "chinese": "派罗星系 · 奥索",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Pyro - Castra",
+      "chinese": "派罗星系 · 卡斯塔",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Pyro - Terra",
+      "chinese": "派罗星系 · 泰拉",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Pyro - Cano",
+      "chinese": "派罗星系 · 卡诺",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Pyro - Hadrian",
+      "chinese": "派罗星系 · 哈德良",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Nyx - Castra",
+      "chinese": "尼克斯星系 · 卡斯塔",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Nyx - Bremen",
+      "chinese": "尼克斯星系 · 布莱梅",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Nyx - Virgil",
+      "chinese": "尼克斯星系 · 维吉尔",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Nyx - Odin",
+      "chinese": "尼克斯星系 · 奥丁",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Nyx - Tohil",
+      "chinese": "尼克斯星系 · 托希尔",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工核对（星图专名）",
+      "notes": "按完整星图跳跃点名称限定译名，避免与同名制造商、组件或其他术语词条冲突。"
+    },
+    {
+      "english": "Groupe Nouveau Paradigme",
+      "chinese": "新范式集团",
+      "aliases": [],
+      "category": "制造商",
+      "sourceKeys": [
+        "item_Desc_RADR_GRNP_S00_Agure",
+        "item_Desc_RADR_GRNP_S00_V6026"
+      ],
+      "reviewStatus": "项目游戏本地化文件",
+      "notes": "来自 _本地化源/global.ini 中的官方简体中文制造商译名。"
+    },
+    {
+      "english": "Combat",
+      "chinese": "战斗",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_combat"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Transporter",
+      "chinese": "运输",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_transporter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Exploration",
+      "chinese": "探索",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_exploration"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Industrial",
+      "chinese": "工业",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_industrial"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Support",
+      "chinese": "支援",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_support"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Multi-Role",
+      "chinese": "多用途",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_multi_role"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Competition",
+      "chinese": "竞速",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_competition"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Transport",
+      "chinese": "运输",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_transport"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Starter",
+      "chinese": "入门",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_starter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Snub Fighter",
+      "chinese": "附属战斗机",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_snub_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Generalist",
+      "chinese": "多用途",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_generalist"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Destroyer",
+      "chinese": "驱逐舰",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_destroyer"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Gunship",
+      "chinese": "炮艇",
+      "aliases": [],
+      "category": "舰船职业分类",
+      "sourceKeys": [
+        "scunpacked_ships_Career_gunship"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船职业分类 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Fighter",
+      "chinese": "重型战斗机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Fighter",
+      "chinese": "轻型战斗机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Medium Fighter",
+      "chinese": "中型战斗机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_medium_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Medium Freight",
+      "chinese": "中型货运",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_medium_freight"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Expedition",
+      "chinese": "远征",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_expedition"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Medical",
+      "chinese": "医疗",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_medical"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Freight",
+      "chinese": "轻型货运",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_freight"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Racing",
+      "chinese": "竞速",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_racing"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Pathfinder",
+      "chinese": "探路者",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_pathfinder"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Dropship",
+      "chinese": "登陆运输舰",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_dropship"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Interdiction",
+      "chinese": "拦截",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_interdiction"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Starter / Light Freight",
+      "chinese": "入门级／轻型货运",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_starter_light_freight"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Stealth Fighter",
+      "chinese": "隐形战斗机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_stealth_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Snub Fighter",
+      "chinese": "附属战斗机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_snub_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Salvage",
+      "chinese": "轻型打捞",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_salvage"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Luxury Touring",
+      "chinese": "豪华巡航",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_luxury_touring"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Gunship",
+      "chinese": "炮艇",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_gunship"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Frigate",
+      "chinese": "护卫舰",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_frigate"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Freight / Medium Fighter",
+      "chinese": "轻型货运／中型战斗机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_freight_medium_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Starter / Light Mining",
+      "chinese": "入门级／轻型采矿",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_starter_light_mining"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Modular",
+      "chinese": "模块化",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_modular"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Medium Freight / Gun Ship",
+      "chinese": "中型货运／炮艇",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_medium_freight_gun_ship"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Generalist",
+      "chinese": "多用途",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_generalist"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Medium Mining",
+      "chinese": "中型采矿",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_medium_mining"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Interceptor",
+      "chinese": "截击机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_interceptor"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Gunship",
+      "chinese": "重型炮艇",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_gunship"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Salvage",
+      "chinese": "重型打捞",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_salvage"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Mining",
+      "chinese": "轻型采矿",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_mining"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Refueling",
+      "chinese": "重型加油",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_refueling"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Freight",
+      "chinese": "重型货运",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_freight"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Destroyer",
+      "chinese": "驱逐舰",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_destroyer"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Stealth Bomber",
+      "chinese": "隐形轰炸机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_stealth_bomber"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Fighter / Bomber",
+      "chinese": "重型战斗机／轰炸机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_fighter_bomber"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Bomber",
+      "chinese": "重型轰炸机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_bomber"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Bomber",
+      "chinese": "轰炸机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_bomber"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Corvette",
+      "chinese": "轻型护卫舰",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_corvette"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Heavy Dropship",
+      "chinese": "重型登陆舰",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_heavy_dropship"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Medium Data",
+      "chinese": "中型数据运输",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_medium_data"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Snub Carrier",
+      "chinese": "小型舰载机母舰",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_snub_carrier"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Medium Salvage",
+      "chinese": "中型打捞",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_medium_salvage"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Passenger",
+      "chinese": "客运",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_passenger"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Recovery",
+      "chinese": "回收",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_recovery"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Touring",
+      "chinese": "巡航",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_touring"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Carrier",
+      "chinese": "轻型航母",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_carrier"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Science",
+      "chinese": "轻型科研",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_science"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Light Refueling",
+      "chinese": "轻型加油",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_light_refueling"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Starter / Pathfinder",
+      "chinese": "入门级／探路者",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_starter_pathfinder"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Starter / Light Fighter",
+      "chinese": "入门级／轻型战斗机",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_starter_light_fighter"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "Starter / Light Salvage",
+      "chinese": "入门级／轻型打捞",
+      "aliases": [],
+      "category": "舰船定位",
+      "sourceKeys": [
+        "scunpacked_ships_Role_starter_light_salvage"
+      ],
+      "reviewStatus": "人工校对（SCUnpacked 舰船字段）",
+      "notes": "用于舰船查询的 舰船定位 字段，优先于通用模型翻译。"
+    },
+    {
+      "english": "F7C-M Super Hornet Mk I",
+      "chinese": "F7C-M 超级大黄蜂 Mk I",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_f7c_m_super_hornet_mk_i"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "A2 Hercules Starlifter Wikelo War Special",
+      "chinese": "A2 大力神 星际运输船 · 维克洛战争特别版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_a2_hercules_starlifter_wikelo_war_special"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Intrepid Wikelo Work Special",
+      "chinese": "无畏 · 维克洛工作特别版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_intrepid_wikelo_work_special"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "L-21 Wolf Wikelo War Special",
+      "chinese": "L-21 狼 · 维克洛战争特别版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_l_21_wolf_wikelo_war_special"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Ares Star Fighter Inferno Wikelo War Special",
+      "chinese": "战神 星际战斗机 地狱火 · 维克洛战争特别版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_ares_star_fighter_inferno_wikelo_war_special"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Reclaimer 2949 Best In Show Edition",
+      "chinese": "回收者 2949 展会最佳展示版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_reclaimer_2949_best_in_show_edition"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "F7A Hornet Mk I",
+      "chinese": "F7A 大黄蜂 Mk I",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_f7a_hornet_mk_i"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Meteor",
+      "chinese": "流星",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_meteor"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Aurora Mk I MR",
+      "chinese": "极光 Mk I MR",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_aurora_mk_i_mr"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Aurora Mk I CL",
+      "chinese": "极光 Mk I CL",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_aurora_mk_i_cl"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "F7A Hornet Mk II",
+      "chinese": "F7A 大黄蜂 Mk II",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_f7a_hornet_mk_ii"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "F7C-M Super Hornet Mk II",
+      "chinese": "F7C-M 超级大黄蜂 Mk II",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_f7c_m_super_hornet_mk_ii"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Prospector Alliance",
+      "chinese": "勘探者 联盟版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [
+        "scunpacked_ships_Name_prospector_alliance"
+      ],
+      "reviewStatus": "人工校对（舰船查询）",
+      "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
     }
   ]
 }

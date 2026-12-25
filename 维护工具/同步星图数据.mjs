@@ -84,6 +84,7 @@ const LOCATION_NAME_TRANSLATIONS = {
   'Grim HEX': '六角湾',
   'Greycat Stanton I Production Complex-B': '灰猫斯坦顿 I 生产综合体-B',
   'QV Extraction Station Area': 'QV 采矿站区域',
+  'MIC L1': 'MIC-L1 拉格朗日点',
 };
 
 function sha256(value) {
@@ -185,13 +186,20 @@ function translate(value, index, overrides = {}, preferOverride = false) {
 
 function translateCelestialName(value, systemName, systemNameZh, translationIndex) {
   const text = String(value || '');
+  if (STAR_NAME_TRANSLATIONS[text]) return STAR_NAME_TRANSLATIONS[text];
+  const exact = translationIndex.get(text.toLocaleLowerCase('en-US'));
+  if (exact) return exact;
   const prefix = `${systemName} - `;
   if (text.startsWith(prefix)) {
     const suffix = text.slice(prefix.length);
     return `${systemNameZh} · ${translate(suffix, translationIndex, LOCATION_NAME_TRANSLATIONS)}`;
   }
-  return STAR_NAME_TRANSLATIONS[text]
-    || translate(text, translationIndex, { ...CELESTIAL_NAME_TRANSLATIONS, ...LOCATION_NAME_TRANSLATIONS });
+  return translate(text, translationIndex, { ...CELESTIAL_NAME_TRANSLATIONS, ...LOCATION_NAME_TRANSLATIONS });
+}
+
+function isInternalJumpPointHelper(location) {
+  if (location?.uuid || String(location?.type || '').toLowerCase() !== 'unknown') return false;
+  return /^jumppoint(?:locationsecurity-\d+|turrets)$/i.test(String(location?.name || '').trim());
 }
 
 async function loadScunpackedSource() {
@@ -279,7 +287,10 @@ async function relocalizeExistingSnapshot() {
   for (const system of galaxy.systems) {
     system.nameZh = translate(system.name, translationIndex, LOCALE_SYSTEM_NAMES, true);
     const shard = details.get(system.code);
-    if (shard) system.exactLocationCount = shard.locations.length;
+    if (shard) {
+      system.exactLocationCount = shard.locations.length;
+      system.displayLocationCount = shard.locations.filter((location) => !isInternalJumpPointHelper(location)).length;
+    }
   }
   const searchIndex = [...details.values()].flatMap((shard) => shard.locations.map((location) => ({
     instanceId: location.instanceId,
@@ -688,6 +699,15 @@ function makeSystemShard(system, exactLocations, sourceCelestials, jumpPoints, t
     legacyByUuid,
     idByUuid,
   ));
+  const celestialIds = new Set(celestialObjects.map((object) => String(object.id)));
+  const locationByObjectId = new Map([...idByUuid].map(([uuid, id]) => [String(id), locationsByUuid.get(uuid)]));
+  for (const object of celestialObjects) {
+    if (!object.parentId || celestialIds.has(String(object.parentId))) continue;
+    const parentLocation = locationByObjectId.get(String(object.parentId));
+    if (!parentLocation) continue;
+    object.parentName = parentLocation.name;
+    object.parentNameZh = translate(parentLocation.name, translationIndex, LOCATION_NAME_TRANSLATIONS);
+  }
   linkLocationsAndRegions(system, celestialObjects, locations, translationIndex);
   const previousObjectOrder = new Map();
   previousObjects.forEach((object, index) => {
@@ -960,6 +980,7 @@ async function main() {
       ...shard.system,
       celestialObjectCount: shard.celestialObjects.length,
       exactLocationCount: shard.locations.length,
+      displayLocationCount: shard.locations.filter((location) => !isInternalJumpPointHelper(location)).length,
     };
   });
   const jumpPoints = connections.map((connection) => ({

@@ -12,10 +12,10 @@ function loadStyles() {
   document.head.append(link);
 }
 
-async function requestRates(refresh = false) {
+async function requestRates() {
   if (!rateRequest) {
     rateRequest = (async () => {
-      const response = await fetch('/api/merchant-rates', { cache: refresh ? 'no-cache' : 'default' });
+      const response = await fetch('/api/merchant-rates', { cache: 'default' });
       if (!response.ok) throw new Error('牌价暂时不可用');
       const data = await response.json();
       const rates = {
@@ -47,7 +47,6 @@ export function openMerchantCalculator(container) {
       <section class="mc-rates" aria-label="汇率设置">
         <div class="mc-rates-top">
           <div><strong>结算汇率</strong> <a href="${RATE_SOURCE}" target="_blank" rel="noopener noreferrer">中银香港牌价 ↗</a></div>
-          <button type="button" data-mc-refresh>刷新牌价</button>
         </div>
         <p class="mc-rate-status" data-mc-status role="status">正在读取牌价…</p>
         <label class="mc-check"><input type="checkbox" data-mc-manual> 手动输入汇率</label>
@@ -73,7 +72,7 @@ export function openMerchantCalculator(container) {
         </section>
         <section class="mc-panel">
           <h3><span>02</span> 提现计算</h3>
-          <label class="mc-check"><input type="checkbox" data-mc-follow checked> 使用上方建议提现定价</label>
+          <label class="mc-check"><input type="checkbox" data-mc-follow checked> 提现金额跟随上方成本金额（USD）</label>
           <label>提现金额（USD）<input type="number" min="0" step="any" inputmode="decimal" data-mc-amount placeholder="输入美元金额"></label>
           <div class="mc-result mc-accent">
             <div><span>预计到账 · 港元</span><strong data-mc-hkd>—</strong></div>
@@ -131,7 +130,10 @@ export function openMerchantCalculator(container) {
     if (follow.disabled) follow.checked = false;
     const amount = el('amount');
     amount.readOnly = follow.checked;
-    if (follow.checked) amount.value = Number.isFinite(price?.withdrawalPrice) ? Math.ceil(price.withdrawalPrice) : '';
+    if (follow.checked) {
+      const costAmount = rule.currency === 'USD' ? readNumber(el('cost')) : NaN;
+      amount.value = Number.isFinite(costAmount) && costAmount > 0 ? String(costAmount) : '';
+    }
     const withdrawal = calculateWithdrawal(readNumber(amount), rates);
     const usable = withdrawal && withdrawal.hkd > 0;
     el('hkd').textContent = usable ? money(withdrawal.hkd, 'HKD') : '—';
@@ -172,13 +174,11 @@ export function openMerchantCalculator(container) {
     render();
   }
 
-  async function refreshRates(force = false) {
+  async function refreshRates() {
     const status = el('status');
-    const button = el('refresh');
     status.textContent = '正在读取中银香港牌价…';
-    button.disabled = true;
     try {
-      automaticRates = await requestRates(force);
+      automaticRates = await requestRates();
       if (automaticManualFallback) {
         el('manual').checked = false;
         el('manual-fields').hidden = true;
@@ -193,12 +193,10 @@ export function openMerchantCalculator(container) {
       el('manual').checked = true;
       el('manual-fields').hidden = false;
     } finally {
-      button.disabled = false;
       render();
     }
   }
 
-  el('refresh').addEventListener('click', () => refreshRates(true));
   el('manual').addEventListener('change', () => {
     automaticManualFallback = false;
     toggleManual();

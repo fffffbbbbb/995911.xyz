@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T11:30:04.486Z",
+  "updatedAt": "2026-12-25T05:57:47.675Z",
   "source": {
     "name": "StarCitizenWiki/scunpacked-data",
     "repository": "https://github.com/StarCitizenWiki/scunpacked-data",
@@ -34,12 +34,12 @@
     "systemShards": 3
   },
   "files": {
-    "galaxy": "badc26fe22f8aa84cde0635d4e00007c476e2b5703f889842fb9df3390fa99f9",
+    "galaxy": "4647de71de1257feece79315875048156b28b0e4eda3dd6384f50babf60617e1",
     "locationsIndex": "c7d0e1f31318c34d7ec0f98ef217516f77fd35e9d586d8f3e69102d3ff235e93",
     "systems": {
-      "STANTON": "de2987ace606c6883f697f2d9d8268848e9002f578a3b8a9dacac1363174545e",
-      "PYRO": "902d3a01cce6052746753f86bcd9984687c6444e7daf61a0fd1d7ca61346bba1",
-      "NYX": "30cdf543ffb80a4bd686aa480f2b454664b6c327eaca1c39ea22d930305a1840"
+      "STANTON": "7941db4e75bb533e2ce2573c4e3af7538c4ec8a5ededbe52e808670b464ffda9",
+      "PYRO": "75e13b8e4277305208c979de2e92865f23f8173f4f0eef3a96af15f8a1bf239b",
+      "NYX": "df7963f27034d40401e8e496105c99fe5889e85dcd035aca7aef3befa8acda3c"
     }
   }
 }

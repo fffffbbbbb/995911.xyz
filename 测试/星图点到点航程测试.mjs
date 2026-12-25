@@ -14,8 +14,12 @@ const routeMath = new Function(
 const optionStart = source.indexOf('function hasRoutePosition(');
 const optionEnd = source.indexOf('\nfunction makeResultButton(', optionStart);
 assert.ok(optionStart >= 0 && optionEnd > optionStart, '找不到地点选择项生成函数');
+const internalStart = source.indexOf('function isInternalJumpPointHelper(');
+const internalEnd = source.indexOf('\nfunction locationParentMap(', internalStart);
+assert.ok(internalStart >= 0 && internalEnd > internalStart, '找不到星图内部辅助地点识别函数');
+const isInternalJumpPointHelper = new Function(`${source.slice(internalStart, internalEnd)}\nreturn isInternalJumpPointHelper;`)();
 const helpers = new Function(
-  'normalizeText', 'BODY_TRANSLATIONS', 'locationTypeName', 'SYSTEM_LABELS', 'titleForSystem',
+  'normalizeText', 'BODY_TRANSLATIONS', 'locationTypeName', 'SYSTEM_LABELS', 'titleForSystem', 'isInternalJumpPointHelper',
   `${source.slice(optionStart, optionEnd)}\nreturn { createRoutePointOptions, resolveRoutePoint };`,
 )(
   (value) => String(value ?? '').normalize('NFKC').toLocaleLowerCase('zh-CN').replace(/[\s\-_'.’]/g, ''),
@@ -23,6 +27,7 @@ const helpers = new Function(
   (type) => ({ Planet: '行星', Moon: '卫星', Station: '空间站', Outpost: '前哨站' }[type] || String(type || '地点')),
   { STANTON: '斯坦顿星系', PYRO: '派罗星系', NYX: '尼克斯星系' },
   (system) => system.nameZh || system.code,
+  isInternalJumpPointHelper,
 );
 const driveStart = source.indexOf('function routeDriveDisplay(');
 const driveEnd = source.indexOf('\nfunction getRoutePickerMatches(', driveStart);
@@ -63,6 +68,7 @@ test('路线候选包括三个开放星系的恒星、天体和有坐标地点',
   assert.ok(routePoints.some((point) => point.id.startsWith('location:') && point.type));
   assert.equal(new Set(routePoints.map((point) => point.label)).size, routePoints.length, '候选显示名称必须唯一');
   assert.ok(routePoints.every((point) => point.system && ['x', 'y', 'z'].every((axis) => Number.isFinite(point.position[axis]))));
+  assert.ok(routePoints.every((point) => !/^jumppoint(?:locationsecurity-\d+|turrets)$/i.test(point.englishName || '')), '路线候选不应包含跳跃点内部辅助对象');
 });
 
 test('可以直接输入恒星中英文名并唯一解析到对应星系', () => {

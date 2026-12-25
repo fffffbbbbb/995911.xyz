@@ -1273,6 +1273,11 @@ function updateLocationModelLod(state) {
 
 const SPACE_LOCATION_NAME = /station|comm array|covalex|grim hex|gateway|jump point|asteroid mining|orbituary|ghost arena|ruin station|维克洛百货|通讯阵列|通信阵列|通讯矩阵|通信矩阵|空间站|星门|跳跃点|轨道讣闻|小行星采矿|竞技场/i;
 
+function isInternalJumpPointHelper(location) {
+  if (location?.uuid || String(location?.type || '').toLowerCase() !== 'unknown') return false;
+  return /^jumppoint(?:locationsecurity-\d+|turrets)$/i.test(String(location?.name || '').trim());
+}
+
 function locationParentMap(objects) {
   return new Map(objects.filter((object) => object.anchorUuid).map((object) => [object.anchorUuid, object]));
 }
@@ -1297,7 +1302,7 @@ function isOrbitalLocation(location, parentByUuid) {
 }
 
 function locationsForBody(data, body) {
-  const locations = data.locations || [];
+  const locations = (data.locations || []).filter((location) => !isInternalJumpPointHelper(location));
   const objects = bodyObjects(data);
   const kind = String(body?.type || '').toUpperCase();
   if (['ASTEROID_BELT', 'ASTEROID_FIELD'].includes(kind)) {
@@ -1352,6 +1357,7 @@ function orbitPositions(data) {
     .filter((object) => ['MANMADE', 'JUMPPOINT'].includes(String(object.type).toUpperCase()))
     .map((object) => object.anchorUuid).filter(Boolean));
   const candidateSpaceLocations = (data.locations || []).filter((location) => {
+    if (isInternalJumpPointHelper(location)) return false;
     if (!location.position || !['x', 'y', 'z'].every((axis) => Number.isFinite(Number(location.position[axis])))) return false;
     if (location.uuid && physicalAnchorUuids.has(location.uuid)) return false;
     return (location.uuid && spaceObjectUuids.has(location.uuid))
@@ -2034,7 +2040,7 @@ function createRoutePointOptions(systemData, locations, systemCode, systemMeta =
     });
   }
   for (const item of locations) {
-    if (item.system !== systemCode || item.hidden || item.qtValid === false || !hasRoutePosition(item.position)) continue;
+    if (isInternalJumpPointHelper(item) || item.system !== systemCode || item.hidden || item.qtValid === false || !hasRoutePosition(item.position)) continue;
     const name = item.nameZh || item.name;
     points.push({
       id: `location:${item.instanceId}`,
@@ -2340,7 +2346,7 @@ function renderSystemList(state) {
   }
   if (state.view === 'galaxy') {
     const systems = state.galaxy.systems;
-    state.resultList.innerHTML = systems.map((system) => makeResultButton(system, 'system', `${Number(system.celestialObjectCount || 0)} 个天体 · ${Number(system.exactLocationCount || 0).toLocaleString('zh-CN')} 个地点`)).join('');
+    state.resultList.innerHTML = systems.map((system) => makeResultButton(system, 'system', `${Number(system.celestialObjectCount || 0)} 个天体 · ${Number(system.displayLocationCount ?? system.exactLocationCount ?? 0).toLocaleString('zh-CN')} 个地点`)).join('');
     state.root.querySelector('[data-list-kicker]').textContent = '开放星系';
     state.root.querySelector('[data-list-count]').textContent = `${systems.length}`;
   } else {
@@ -2429,6 +2435,7 @@ function renderSearchResults(state, value, typeFilter = '') {
     if (text.includes(query)) items.push({ rank: text.startsWith(query) ? 0 : 1, html: makeResultButton(system, 'system', `星系 · ${system.code}`) });
   }
   for (const location of state.locationsIndex || []) {
+    if (isInternalJumpPointHelper(location)) continue;
     if (typeFilter && location.type?.toUpperCase() !== typeFilter) continue;
     const system = systemNames.get(location.system);
     const text = normalizeText(`${location.nameZh} ${location.name} ${location.type} ${location.system} ${location.bodyNameZh} ${location.regionNameZh} ${titleForSystem(system)}`);
@@ -2726,9 +2733,9 @@ function renderDetail(state, item, kind) {
           : item.anchorPosition ? 'API 天体世界坐标 · 系统内统一比例缩放' : '天体属性 · 估算位置')
     : item.position ? 'API 星系坐标' : '坐标未知';
   const metadata = isSystem
-    ? `<div class="starmap-detail-grid"><div><span>星系代码</span><strong>${escapeHtml(item.code)}</strong></div><div><span>状态</span><strong>${item.statusCode === 'P' ? '已开放' : '未知'}</strong></div><div><span>恒星与行星记录</span><strong>${Number(item.celestialObjectCount || 0).toLocaleString('zh-CN')}</strong></div><div><span>精确地点记录</span><strong>${Number(item.exactLocationCount || 0).toLocaleString('zh-CN')}</strong></div><div><span>阵营</span><strong>${escapeHtml(item.affiliation?.join('、') || '未知')}</strong></div><div><span>星系坐标</span><strong>${escapeHtml(coordinate)}</strong></div></div>`
+    ? `<div class="starmap-detail-grid"><div><span>星系代码</span><strong>${escapeHtml(item.code)}</strong></div><div><span>状态</span><strong>${item.statusCode === 'P' ? '已开放' : '未知'}</strong></div><div><span>恒星与行星记录</span><strong>${Number(item.celestialObjectCount || 0).toLocaleString('zh-CN')}</strong></div><div><span>可显示地点</span><strong>${Number(item.displayLocationCount ?? item.exactLocationCount ?? 0).toLocaleString('zh-CN')}</strong></div><div><span>阵营</span><strong>${escapeHtml(item.affiliation?.join('、') || '未知')}</strong></div><div><span>星系坐标</span><strong>${escapeHtml(coordinate)}</strong></div></div>`
     : kind === 'celestial'
-      ? `<div class="starmap-detail-grid"><div><span>所属星系</span><strong>${escapeHtml(titleForSystem(system?.code ? system : state.selectedSystem))}</strong></div><div><span>天体类型</span><strong>${escapeHtml(BODY_TRANSLATIONS[String(item.type).toUpperCase()] || '天体')}</strong></div><div><span>天体类别</span><strong>${escapeHtml(item.subTypeZh || item.subType || '未知')}</strong></div><div><span>天体半径数据</span><strong>${Number.isFinite(item.radiusMeters) && item.radiusMeters > 0 ? `${(Number(item.radiusMeters) / 1000).toLocaleString('zh-CN', { maximumFractionDigits: 1 })} km · ${item.radiusSource === 'celestial-km' ? '星图数据' : '地点数据'}` : '未知'}</strong></div><div><span>距所属天体</span><strong>${escapeHtml(parentDistanceText)}</strong></div><div><span>宜居记录</span><strong>${item.habitable === true ? '是' : item.habitable === false ? '否' : '未知'}</strong></div><div><span>数据精度</span><strong>${escapeHtml(precision)}</strong></div>${item.anchorPosition ? `<div class="wide"><span>天体世界坐标</span><strong class="starmap-coordinate">${escapeHtml(formatVector(item.anchorPosition))}</strong></div>` : ''}${item.parentId ? `<div class="wide"><span>所属天体</span><strong>${escapeHtml(state.systemData?.celestialObjects?.find((entry) => entry.id === item.parentId)?.nameZh || '恒星系')}</strong></div>` : ''}</div>`
+      ? `<div class="starmap-detail-grid"><div><span>所属星系</span><strong>${escapeHtml(titleForSystem(system?.code ? system : state.selectedSystem))}</strong></div><div><span>天体类型</span><strong>${escapeHtml(BODY_TRANSLATIONS[String(item.type).toUpperCase()] || '天体')}</strong></div><div><span>天体类别</span><strong>${escapeHtml(item.subTypeZh || item.subType || '未知')}</strong></div><div><span>天体半径数据</span><strong>${Number.isFinite(item.radiusMeters) && item.radiusMeters > 0 ? `${(Number(item.radiusMeters) / 1000).toLocaleString('zh-CN', { maximumFractionDigits: 1 })} km · ${item.radiusSource === 'celestial-km' ? '星图数据' : '地点数据'}` : '未知'}</strong></div><div><span>距所属天体</span><strong>${escapeHtml(parentDistanceText)}</strong></div><div><span>宜居记录</span><strong>${item.habitable === true ? '是' : item.habitable === false ? '否' : '未知'}</strong></div><div><span>数据精度</span><strong>${escapeHtml(precision)}</strong></div>${item.anchorPosition ? `<div class="wide"><span>天体世界坐标</span><strong class="starmap-coordinate">${escapeHtml(formatVector(item.anchorPosition))}</strong></div>` : ''}${item.parentId || item.parentNameZh ? `<div class="wide"><span>所属天体或区域</span><strong>${escapeHtml(parentCelestial?.nameZh || item.parentNameZh || '恒星系')}</strong></div>` : ''}</div>`
       : `<div class="starmap-detail-grid"><div><span>所属星系</span><strong>${escapeHtml(titleForSystem(system))}</strong></div><div><span>地点类型</span><strong>${escapeHtml(locationTypeName(item.type))}</strong></div><div><span>所属天体</span><strong>${escapeHtml(item.bodyNameZh || item.parentNameZh || '未知')}</strong></div><div><span>所属区域</span><strong>${escapeHtml(item.regionNameZh || '未知')}</strong></div><div><span>父级地点</span><strong>${escapeHtml(item.parentNameZh || '未知')}</strong></div><div><span>数据精度</span><strong>${escapeHtml(precision)}</strong></div><div class="wide"><span>三维世界坐标</span><strong class="starmap-coordinate">${escapeHtml(coordinate)}</strong></div></div>`;
   const action = state.options.mode === 'select' && kind !== 'system'
     ? '<button type="button" class="starmap-primary-action" data-confirm-selection>选择这个地点</button>'
