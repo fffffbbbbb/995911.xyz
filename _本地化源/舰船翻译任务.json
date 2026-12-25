@@ -1,0 +1,1 @@
+{"schemaVersion":1,"source":"https://raw.githubusercontent.com/StarCitizenWiki/scunpacked-data/master/ships.json","generatedAt":"2026-12-25T09:55:07.134Z","instructions":"术语表命中的专有词已替换为保护标记；只用 Edge 本地 Translator 翻译待译部分，保存后重新运行准备舰船数据.mjs。","stats":{"uniqueStrings":745,"exactGlossary":583,"queued":0},"rows":[]}

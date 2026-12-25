@@ -7,7 +7,7 @@ import { initSearch } from './搜索.js?v=avif-assets-1';
 import { initImageViewer } from './图片查看器.js?v=avif-preview-2';
 import { initTooltips } from './提示框.js';
 import { initToolModal } from '../工具/弹窗.js?v=4b362bf-111';
-import { initToolMenu } from '../工具/工具菜单.js?v=live-snapshot-18';
+import { initToolMenu } from '../工具/工具菜单.js?v=live-snapshot-19';
 import { initServerStatus } from '../状态/服务器状态.js?v=live-snapshot-10';
 import { initFunding } from '../状态/众筹数据.js?v=live-snapshot-10';
 import { initFestivalCountdown } from '../状态/节日倒计时.js?v=live-snapshot-12';

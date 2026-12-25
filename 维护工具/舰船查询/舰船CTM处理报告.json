@@ -1,0 +1,2821 @@
+{
+  "sourceModels": 214,
+  "converted": 0,
+  "alreadyPresent": 214,
+  "failed": [],
+  "newlyMapped": 0,
+  "modeledRecords": 263,
+  "uniqueModelsInShipData": 161,
+  "result": [
+    {
+      "url": "https://robertsspaceindustries.com/media/ct7eey0jlo7yzr/source/AEGIS-Avenger.ctm",
+      "linkId": 5,
+      "shipNames": [
+        "Avenger Stalker"
+      ],
+      "key": "70076c1ff7c84bcca1df391e",
+      "targetTriangles": 12000,
+      "triangles": 11852,
+      "existingTriangles": 11852,
+      "status": "exists",
+      "outputBytes": 258160
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/pr95737pl0obdr/source/AEGIS_AVENGER_TITAN.ctm",
+      "linkId": 6,
+      "shipNames": [
+        "Avenger Titan",
+        "Avenger Titan Renegade"
+      ],
+      "key": "55d245f89f06fc2362e0d515",
+      "targetTriangles": 12000,
+      "triangles": 4993,
+      "existingTriangles": 4993,
+      "status": "exists",
+      "outputBytes": 99724
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/a03drsgan2lp7r/source/AEGIS_AVENGER_WARLOCK.ctm",
+      "linkId": 7,
+      "shipNames": [
+        "Avenger Warlock"
+      ],
+      "key": "c47548a34e21cfc8810e3321",
+      "targetTriangles": 12000,
+      "triangles": 11863,
+      "existingTriangles": 11863,
+      "status": "exists",
+      "outputBytes": 245832
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/pj30vwd8f32r5r/source/AEGIS_ECLIPSE_ROTATED3.ctm",
+      "linkId": 8,
+      "shipNames": [
+        "Eclipse"
+      ],
+      "key": "1b94232883f9b38dc4840cda",
+      "targetTriangles": 12000,
+      "triangles": 11776,
+      "existingTriangles": 11776,
+      "status": "exists",
+      "outputBytes": 248004
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/oibvdxxco2narr/source/AEGIS-Gladius2.ctm",
+      "linkId": 9,
+      "shipNames": [
+        "Gladius",
+        "Gladius Pirate Edition"
+      ],
+      "key": "b2fa0f20677e7c46aa11e775",
+      "targetTriangles": 12000,
+      "triangles": 11845,
+      "existingTriangles": 11845,
+      "status": "exists",
+      "outputBytes": 244532
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/3hlkgpwpgsnzcr/source/AEGIS_GLADIUS_VALIANT.ctm",
+      "linkId": 10,
+      "shipNames": [
+        "Gladius Valiant"
+      ],
+      "key": "8a26858a2f846382468e7c17",
+      "targetTriangles": 12000,
+      "triangles": 11673,
+      "existingTriangles": 11673,
+      "status": "exists",
+      "outputBytes": 236056
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/6tk7y9bo869byr/source/AEGIS_HAMMERHEAD_v3.ctm",
+      "linkId": 11,
+      "shipNames": [
+        "Hammerhead"
+      ],
+      "key": "7b23ec14b3b3f9b0e1027164",
+      "targetTriangles": 22000,
+      "triangles": 18986,
+      "existingTriangles": 18986,
+      "status": "exists",
+      "outputBytes": 316800
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/rui1ecy702hcj/source.ctm",
+      "linkId": 12,
+      "shipNames": [
+        "Idris-M"
+      ],
+      "key": "8695eb9178a7728a749ff24a",
+      "targetTriangles": 40000,
+      "triangles": 35819,
+      "existingTriangles": 35819,
+      "status": "exists",
+      "outputBytes": 727664
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ld5xf2238sqvb/source.ctm",
+      "linkId": 13,
+      "shipNames": [
+        "Idris-P"
+      ],
+      "key": "3641fde926334a0c23c629b7",
+      "targetTriangles": 40000,
+      "triangles": 35838,
+      "existingTriangles": 35838,
+      "status": "exists",
+      "outputBytes": 730836
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/kvt3bfwjb1cxwr/source/AEGIS_JAVELIN.ctm",
+      "linkId": 14,
+      "shipNames": [
+        "Javelin"
+      ],
+      "key": "94ab48c90a9239e4fc2ed2fe",
+      "targetTriangles": 40000,
+      "triangles": 34901,
+      "existingTriangles": 34901,
+      "status": "exists",
+      "outputBytes": 719176
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/9gmwaxdtjwsnt/source.ctm",
+      "linkId": 15,
+      "shipNames": [
+        "Nautilus",
+        "Nautilus Solstice Edition"
+      ],
+      "key": "a6e6bb90f719e772e6832527",
+      "targetTriangles": 22000,
+      "triangles": 19596,
+      "existingTriangles": 19596,
+      "status": "exists",
+      "outputBytes": 311332
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/dsofjsnag9vvkr/source/AEGIS-Reclaimer.ctm",
+      "linkId": 16,
+      "shipNames": [
+        "Reclaimer"
+      ],
+      "key": "5a2d024e47f1cbbcc0b90f45",
+      "targetTriangles": 40000,
+      "triangles": 31309,
+      "existingTriangles": 31309,
+      "status": "exists",
+      "outputBytes": 478268
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/bllb5imymjgi5/source.ctm",
+      "linkId": 17,
+      "shipNames": [
+        "Redeemer"
+      ],
+      "key": "bcb9b10196e0c190497fe4de",
+      "targetTriangles": 12000,
+      "triangles": 11991,
+      "existingTriangles": 11991,
+      "status": "exists",
+      "outputBytes": 260172
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/h3h448c01rik3r/source/AEGIS-Retaliator.ctm",
+      "linkId": 18,
+      "shipNames": [
+        "Retaliator"
+      ],
+      "key": "56675a6fa402b021c73dfe75",
+      "targetTriangles": 12000,
+      "triangles": 11191,
+      "existingTriangles": 11191,
+      "status": "exists",
+      "outputBytes": 176512
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/u504isq8qo05fr/source/Citcon_concept.ctm",
+      "linkId": 19,
+      "shipNames": [
+        "Sabre"
+      ],
+      "key": "7168979330f0acd1723b3aa9",
+      "targetTriangles": 12000,
+      "triangles": 11940,
+      "existingTriangles": 11940,
+      "status": "exists",
+      "outputBytes": 250556
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/00pzvgs3qq7pnr/source/9-AEGIS-Sabre-Comet.ctm",
+      "linkId": 20,
+      "shipNames": [
+        "Sabre Comet"
+      ],
+      "key": "3c9b077233baec9f0ffb929f",
+      "targetTriangles": 12000,
+      "triangles": 11940,
+      "existingTriangles": 11940,
+      "status": "exists",
+      "outputBytes": 250556
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/3alow35h5klq4/source.ctm",
+      "linkId": 21,
+      "shipNames": [
+        "Sabre Firebird"
+      ],
+      "key": "cbcee269561161e2ed5654e8",
+      "targetTriangles": 12000,
+      "triangles": 11971,
+      "existingTriangles": 11971,
+      "status": "exists",
+      "outputBytes": 225452
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/7dvlji7ppe2s4/source.ctm",
+      "linkId": 22,
+      "shipNames": [
+        "Sabre Peregrine"
+      ],
+      "key": "7a6336327d23564022771163",
+      "targetTriangles": 12000,
+      "triangles": 11961,
+      "existingTriangles": 11961,
+      "status": "exists",
+      "outputBytes": 245472
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/t6ohbfjwlj9mfr/source/AEGIS_RAVEN-2.ctm",
+      "linkId": 23,
+      "shipNames": [
+        "Sabre Raven"
+      ],
+      "key": "9a7b3c246ef7b2872a7988d6",
+      "targetTriangles": 12000,
+      "triangles": 10549,
+      "existingTriangles": 10549,
+      "status": "exists",
+      "outputBytes": 210028
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/h8ltm795547gf/source.ctm",
+      "linkId": 24,
+      "shipNames": [
+        "Tiburon"
+      ],
+      "key": "a5c40f327bdfd47b61f08233",
+      "targetTriangles": 22000,
+      "triangles": 21312,
+      "existingTriangles": 21312,
+      "status": "exists",
+      "outputBytes": 463940
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/gnuun3ggh8pe3/source.ctm",
+      "linkId": 25,
+      "shipNames": [
+        "Vanguard Harbinger"
+      ],
+      "key": "d2a96a720df3def94356f0fe",
+      "targetTriangles": 12000,
+      "triangles": 11884,
+      "existingTriangles": 11884,
+      "status": "exists",
+      "outputBytes": 257552
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/8l566ksz0lnh5r/source/AEGIS_VANGUARD_HOPLITE.ctm",
+      "linkId": 26,
+      "shipNames": [
+        "Vanguard Hoplite"
+      ],
+      "key": "d8045b5a47138c7491190399",
+      "targetTriangles": 12000,
+      "triangles": 11881,
+      "existingTriangles": 11881,
+      "status": "exists",
+      "outputBytes": 264092
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/dqv0nm058q9xx/source.ctm",
+      "linkId": 27,
+      "shipNames": [
+        "Vanguard Sentinel"
+      ],
+      "key": "44f62a959d6ba41c305aff3a",
+      "targetTriangles": 12000,
+      "triangles": 11902,
+      "existingTriangles": 11902,
+      "status": "exists",
+      "outputBytes": 255180
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/jgq01rt1qdc35r/source/AEGIS-Vanguard.ctm",
+      "linkId": 28,
+      "shipNames": [
+        "Vanguard Warden"
+      ],
+      "key": "a1fc6f50fc4214777a38e206",
+      "targetTriangles": 12000,
+      "triangles": 11950,
+      "existingTriangles": 11950,
+      "status": "exists",
+      "outputBytes": 247504
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/6a5ypzjqsi3str/source/AEGIS_VULCAN.ctm",
+      "linkId": 29,
+      "shipNames": [
+        "Vulcan"
+      ],
+      "key": "7ed8fe24925c1c401407bda5",
+      "targetTriangles": 15000,
+      "triangles": 14924,
+      "existingTriangles": 14924,
+      "status": "exists",
+      "outputBytes": 298588
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/uott2v11q7fki/source.ctm",
+      "linkId": 30,
+      "shipNames": [
+        "Anvil Ballista Dunestalker",
+        "Anvil Ballista Snowblind",
+        "Ballista"
+      ],
+      "key": "e1e3c272b7c4acb62c38a3ec",
+      "targetTriangles": 15000,
+      "triangles": 14907,
+      "existingTriangles": 14907,
+      "status": "exists",
+      "outputBytes": 296012
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/tz3cozg51fyi7r/source/ANVIL_ARROW2.ctm",
+      "linkId": 31,
+      "shipNames": [
+        "Arrow"
+      ],
+      "key": "d140743922b5e1afe7923a01",
+      "targetTriangles": 12000,
+      "triangles": 11772,
+      "existingTriangles": 11772,
+      "status": "exists",
+      "outputBytes": 253204
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ppf2d374vdr7c/source.ctm",
+      "linkId": 32,
+      "shipNames": [
+        "Asgard"
+      ],
+      "key": "2915055862e3ca35f922b0ed",
+      "targetTriangles": 12000,
+      "triangles": 11704,
+      "existingTriangles": 11704,
+      "status": "exists",
+      "outputBytes": 225548
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/nmjy8eno0qwfs/source.ctm",
+      "linkId": 33,
+      "shipNames": [
+        "C8 Pisces",
+        "C8R Pisces"
+      ],
+      "key": "f495c07613cb7faa62614db6",
+      "targetTriangles": 5000,
+      "triangles": 4933,
+      "existingTriangles": 4933,
+      "status": "exists",
+      "outputBytes": 107284
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/i2k8f4qixapvh/source.ctm",
+      "linkId": 34,
+      "shipNames": [
+        "C8X Pisces Expedition"
+      ],
+      "key": "930f7c36355e44215bc9235e",
+      "targetTriangles": 5000,
+      "triangles": 4954,
+      "existingTriangles": 4954,
+      "status": "exists",
+      "outputBytes": 106908
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/5d19z1ni409r5/source.ctm",
+      "linkId": 35,
+      "shipNames": [
+        "Carrack",
+        "Carrack Expedition",
+        "Carrack Expedition w/C8X",
+        "Carrack w/C8X"
+      ],
+      "key": "701564c5361d74de5058b9d7",
+      "targetTriangles": 22000,
+      "triangles": 21833,
+      "existingTriangles": 21833,
+      "status": "exists",
+      "outputBytes": 458588
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/q61pn4wdthpvn/source.ctm",
+      "linkId": 36,
+      "shipNames": [
+        "Centurion"
+      ],
+      "key": "96f3979058d4ccc740616398",
+      "targetTriangles": 15000,
+      "triangles": 14607,
+      "existingTriangles": 14607,
+      "status": "exists",
+      "outputBytes": 320840
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/4blyneqonxfqbr/source/ANVIL-Crucible.ctm",
+      "linkId": 37,
+      "shipNames": [
+        "Crucible"
+      ],
+      "key": "7c44999c773bf10c3db969fd",
+      "targetTriangles": 15000,
+      "triangles": 14877,
+      "existingTriangles": 14877,
+      "status": "exists",
+      "outputBytes": 290112
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/z8jid7tacmes7r/source/ANVIL-Hornet-F7C3.ctm",
+      "linkId": 38,
+      "shipNames": [
+        "F7A Hornet Mk I",
+        "F7C Hornet Mk I"
+      ],
+      "key": "88492a108e651a4916a8ab7f",
+      "targetTriangles": 12000,
+      "triangles": 11964,
+      "existingTriangles": 11964,
+      "status": "exists",
+      "outputBytes": 243504
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/pf4v3rykdf0rl/source.ctm",
+      "linkId": 39,
+      "shipNames": [
+        "F7A Hornet Mk II"
+      ],
+      "key": "693a396ad26a00aa5e9e9557",
+      "targetTriangles": 12000,
+      "triangles": 11742,
+      "existingTriangles": 11742,
+      "status": "exists",
+      "outputBytes": 233576
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/yk49a70sob8nl/source.ctm",
+      "linkId": 40,
+      "shipNames": [
+        "F7C Hornet Mk II"
+      ],
+      "key": "e1618fd7421cd7622bab5b52",
+      "targetTriangles": 12000,
+      "triangles": 4903,
+      "existingTriangles": 4903,
+      "status": "exists",
+      "outputBytes": 106656
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/gmpmvy9gd8bwur/source/ANVIL_F7C_HORNET_WILDFIRE.ctm",
+      "linkId": 41,
+      "shipNames": [
+        "F7C Hornet Wildfire Mk I"
+      ],
+      "key": "22d62864e80f2346bdb7be47",
+      "targetTriangles": 12000,
+      "triangles": 11909,
+      "existingTriangles": 11909,
+      "status": "exists",
+      "outputBytes": 254524
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/316nwcsk1agm2r/source/ANVIL-Hornet-F7CM.ctm",
+      "linkId": 42,
+      "shipNames": [
+        "F7C-M Super Hornet Heartseeker Mk I",
+        "F7C-M Super Hornet Mk I"
+      ],
+      "key": "d96ad9d744d8a13b5d0b4de3",
+      "targetTriangles": 12000,
+      "triangles": 11935,
+      "existingTriangles": 11935,
+      "status": "exists",
+      "outputBytes": 250756
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ccve744c0n63o/source.ctm",
+      "linkId": 43,
+      "shipNames": [
+        "F7C-M Super Hornet Mk II"
+      ],
+      "key": "40dca6e5b96a95b180890e4c",
+      "targetTriangles": 12000,
+      "triangles": 11807,
+      "existingTriangles": 11807,
+      "status": "exists",
+      "outputBytes": 244104
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/sokp1oqaotbudr/source/ANVIL-Hornet-F7CR2.ctm",
+      "linkId": 44,
+      "shipNames": [
+        "F7C-R Hornet Tracker Mk I"
+      ],
+      "key": "8d55a75353d45239af749daa",
+      "targetTriangles": 12000,
+      "triangles": 11911,
+      "existingTriangles": 11911,
+      "status": "exists",
+      "outputBytes": 245824
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/le1xtd2whstll/source.ctm",
+      "linkId": 45,
+      "shipNames": [
+        "F7C-R Hornet Tracker Mk II"
+      ],
+      "key": "4431a2c4c3c28e98f862bd9d",
+      "targetTriangles": 12000,
+      "triangles": 11961,
+      "existingTriangles": 11961,
+      "status": "exists",
+      "outputBytes": 262224
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/ek9qoudwbhha1r/source/ANVIL-Hornet-F7CS2.ctm",
+      "linkId": 46,
+      "shipNames": [
+        "F7C-S Hornet Ghost Mk I"
+      ],
+      "key": "035839a92cf409ddea79d89c",
+      "targetTriangles": 12000,
+      "triangles": 11888,
+      "existingTriangles": 11888,
+      "status": "exists",
+      "outputBytes": 248360
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/d5mmnge4hnyjn/source.ctm",
+      "linkId": 47,
+      "shipNames": [
+        "F7C-S Hornet Ghost Mk II"
+      ],
+      "key": "cde09d99fae3db73032b634c",
+      "targetTriangles": 12000,
+      "triangles": 11473,
+      "existingTriangles": 11473,
+      "status": "exists",
+      "outputBytes": 248300
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/qo7vb25rgufzr/source.ctm",
+      "linkId": 48,
+      "shipNames": [
+        "F8C Lightning",
+        "F8C Lightning Executive Edition"
+      ],
+      "key": "a4e8b0d365fc230302565cb9",
+      "targetTriangles": 12000,
+      "triangles": 11911,
+      "existingTriangles": 11911,
+      "status": "exists",
+      "outputBytes": 251568
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/0z6gvbcvhpvqmr/source/ANVIL-Gladiator_LOD1.ctm",
+      "linkId": 49,
+      "shipNames": [
+        "Gladiator"
+      ],
+      "key": "1e6a7568691e5312eb3b630d",
+      "targetTriangles": 12000,
+      "triangles": 11772,
+      "existingTriangles": 11772,
+      "status": "exists",
+      "outputBytes": 266208
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/tg65rr2gd0owz/source.ctm",
+      "linkId": 50,
+      "shipNames": [
+        "Hawk"
+      ],
+      "key": "eef634864ffdb416d538a11c",
+      "targetTriangles": 12000,
+      "triangles": 11810,
+      "existingTriangles": 11810,
+      "status": "exists",
+      "outputBytes": 247900
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/tsoe8jbqj9n73r/source/ANVIL_HURRICANE_OBJ2.ctm",
+      "linkId": 51,
+      "shipNames": [
+        "Hurricane"
+      ],
+      "key": "010378f920c3ef8cc55ccb16",
+      "targetTriangles": 12000,
+      "triangles": 11761,
+      "existingTriangles": 11761,
+      "status": "exists",
+      "outputBytes": 259004
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/8vspejutqmh43/source.ctm",
+      "linkId": 52,
+      "shipNames": [
+        "Legionnaire"
+      ],
+      "key": "f5b7e0be5302f793e48d4411",
+      "targetTriangles": 15000,
+      "triangles": 14786,
+      "existingTriangles": 14786,
+      "status": "exists",
+      "outputBytes": 295900
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/p05ngl04o8ezx/source.ctm",
+      "linkId": 53,
+      "shipNames": [
+        "Liberator"
+      ],
+      "key": "09377ff346827b5053d85828",
+      "targetTriangles": 22000,
+      "triangles": 21801,
+      "existingTriangles": 21801,
+      "status": "exists",
+      "outputBytes": 437040
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/0c0ww0zksw4gc/source.ctm",
+      "linkId": 54,
+      "shipNames": [
+        "Paladin"
+      ],
+      "key": "ac27fc23625704c341cc3b61",
+      "targetTriangles": 12000,
+      "triangles": 11973,
+      "existingTriangles": 11973,
+      "status": "exists",
+      "outputBytes": 244548
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/u4dgcppvferjr/source.ctm",
+      "linkId": 55,
+      "shipNames": [
+        "Spartan"
+      ],
+      "key": "6fe8b19faf297364943e0d56",
+      "targetTriangles": 15000,
+      "triangles": 14971,
+      "existingTriangles": 14971,
+      "status": "exists",
+      "outputBytes": 336668
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/uoywzrnpv3ccyr/source/Terrapin_31_v2.ctm",
+      "linkId": 56,
+      "shipNames": [
+        "Terrapin"
+      ],
+      "key": "fcf1059ae7a7c423d94cc09a",
+      "targetTriangles": 12000,
+      "triangles": 11980,
+      "existingTriangles": 11980,
+      "status": "exists",
+      "outputBytes": 247020
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ybnxogutqokdt/source.ctm",
+      "linkId": 57,
+      "shipNames": [
+        "Terrapin Medic"
+      ],
+      "key": "708435f82bc8701f211b0592",
+      "targetTriangles": 12000,
+      "triangles": 11982,
+      "existingTriangles": 11982,
+      "status": "exists",
+      "outputBytes": 250076
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/7n06n2u3pz8b4r/source/ANVIL_VALKYRIE2.ctm",
+      "linkId": 58,
+      "shipNames": [
+        "Valkyrie",
+        "Valkyrie Liberator Edition"
+      ],
+      "key": "7e56a736c0413f1b48df9a7a",
+      "targetTriangles": 22000,
+      "triangles": 11850,
+      "existingTriangles": 11850,
+      "status": "exists",
+      "outputBytes": 272996
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/h23gran7882ykr/source/XIAN-Karthu-Al2.ctm",
+      "linkId": 59,
+      "shipNames": [
+        "Khartu-Al"
+      ],
+      "key": "5352e588001f2083c400e967",
+      "targetTriangles": 12000,
+      "triangles": 11971,
+      "existingTriangles": 11971,
+      "status": "exists",
+      "outputBytes": 226020
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/nwmuqf5rvz9elr/source/Xian_nox2.ctm",
+      "linkId": 60,
+      "shipNames": [
+        "Nox",
+        "Nox Kue"
+      ],
+      "key": "23ca862c5fa85fed9534a30d",
+      "targetTriangles": 15000,
+      "triangles": 14994,
+      "existingTriangles": 14994,
+      "status": "exists",
+      "outputBytes": 311056
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/x363ia21xbtwy/source.ctm",
+      "linkId": 61,
+      "shipNames": [
+        "San'tok.yāi"
+      ],
+      "key": "5ccf141b19196cda9c6d9949",
+      "targetTriangles": 12000,
+      "triangles": 8988,
+      "existingTriangles": 8988,
+      "status": "exists",
+      "outputBytes": 129632
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/h73lukwu3912e/source.ctm",
+      "linkId": 62,
+      "shipNames": [
+        "Argo Mole Carbon Edition",
+        "Argo Mole Talus Edition",
+        "MOLE"
+      ],
+      "key": "8c057bc291739b30fdfa3b93",
+      "targetTriangles": 12000,
+      "triangles": 11856,
+      "existingTriangles": 11856,
+      "status": "exists",
+      "outputBytes": 258332
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/e1ob5s8fr9ahb/source.ctm",
+      "linkId": 63,
+      "shipNames": [
+        "ATLS"
+      ],
+      "key": "7dd36feb32a5e366d3976e08",
+      "targetTriangles": 15000,
+      "triangles": 14910,
+      "existingTriangles": 14910,
+      "status": "exists",
+      "outputBytes": 279332
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ho14c755erc24/source.ctm",
+      "linkId": 64,
+      "shipNames": [
+        "ATLS GEO"
+      ],
+      "key": "be1c8d632f49f03b8cb89f1d",
+      "targetTriangles": 15000,
+      "triangles": 14829,
+      "existingTriangles": 14829,
+      "status": "exists",
+      "outputBytes": 285572
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/9elvwjdpctgyk/source.ctm",
+      "linkId": 65,
+      "shipNames": [
+        "CSV-SM"
+      ],
+      "key": "6f22d3c13cf937d81dae147c",
+      "targetTriangles": 15000,
+      "triangles": 4906,
+      "existingTriangles": 4906,
+      "status": "exists",
+      "outputBytes": 98088
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/0xo3ldzsn3t6t/source.ctm",
+      "linkId": 66,
+      "shipNames": [
+        "MOTH"
+      ],
+      "key": "3e0c81934d3fbdb21ec17066",
+      "targetTriangles": 12000,
+      "triangles": 11853,
+      "existingTriangles": 11853,
+      "status": "exists",
+      "outputBytes": 257412
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/d0upmaztijqc1r/source/ARGO-Cargo.ctm",
+      "linkId": 67,
+      "shipNames": [
+        "MPUV Cargo"
+      ],
+      "key": "3d26a95b4b801dbf6a4d03a5",
+      "targetTriangles": 5000,
+      "triangles": 4992,
+      "existingTriangles": 4992,
+      "status": "exists",
+      "outputBytes": 106708
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/koz4glzea88jer/source/ARGO-Personnel.ctm",
+      "linkId": 68,
+      "shipNames": [
+        "MPUV Personnel"
+      ],
+      "key": "c16eee3f79c5b7d78cb7de89",
+      "targetTriangles": 5000,
+      "triangles": 4934,
+      "existingTriangles": 4934,
+      "status": "exists",
+      "outputBytes": 108764
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/hq27gpdxae51s/source.ctm",
+      "linkId": 69,
+      "shipNames": [
+        "MPUV Tractor"
+      ],
+      "key": "e727cbe8c1c5b9670649c6dc",
+      "targetTriangles": 5000,
+      "triangles": 4966,
+      "existingTriangles": 4966,
+      "status": "exists",
+      "outputBytes": 112476
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/63n6mkbmv7vhv/source.ctm",
+      "linkId": 70,
+      "shipNames": [
+        "RAFT"
+      ],
+      "key": "132f64b24b5845f4fd724139",
+      "targetTriangles": 12000,
+      "triangles": 11999,
+      "existingTriangles": 11999,
+      "status": "exists",
+      "outputBytes": 283728
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/s476on9y6k89x/source.ctm",
+      "linkId": 71,
+      "shipNames": [
+        "SRV"
+      ],
+      "key": "f16c89316331afa6ed3e2988",
+      "targetTriangles": 12000,
+      "triangles": 3851,
+      "existingTriangles": 3851,
+      "status": "exists",
+      "outputBytes": 55508
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/wnckwb23w1qi4/source.ctm",
+      "linkId": 72,
+      "shipNames": [
+        "Defender"
+      ],
+      "key": "3f172916664e810460a5b5d1",
+      "targetTriangles": 12000,
+      "triangles": 11785,
+      "existingTriangles": 11785,
+      "status": "exists",
+      "outputBytes": 255664
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/0axxxncetg92w/source.ctm",
+      "linkId": 73,
+      "shipNames": [
+        "HoverQuad"
+      ],
+      "key": "dfb96a04c4436906afacaea9",
+      "targetTriangles": 15000,
+      "triangles": 14997,
+      "existingTriangles": 14997,
+      "status": "exists",
+      "outputBytes": 299012
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/tqfeltxgynglwr/source/MUSTANG_ALPHA.ctm",
+      "linkId": 74,
+      "shipNames": [
+        "Mustang Alpha",
+        "Mustang Alpha Vindicator"
+      ],
+      "key": "b35ed8e1ce58dd4a9a207324",
+      "targetTriangles": 12000,
+      "triangles": 4897,
+      "existingTriangles": 4897,
+      "status": "exists",
+      "outputBytes": 110004
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/ms92kv2ag2m0jr/source/MUSTANG_BETA.ctm",
+      "linkId": 75,
+      "shipNames": [
+        "Mustang Beta"
+      ],
+      "key": "e67cb781b1fbfa8ff511e90b",
+      "targetTriangles": 12000,
+      "triangles": 11993,
+      "existingTriangles": 11993,
+      "status": "exists",
+      "outputBytes": 259988
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/cncdl20mq6u32r/source/MUSTANG_DELTA.ctm",
+      "linkId": 76,
+      "shipNames": [
+        "Mustang Delta"
+      ],
+      "key": "e7f2d64da39f17b2715f6595",
+      "targetTriangles": 12000,
+      "triangles": 11918,
+      "existingTriangles": 11918,
+      "status": "exists",
+      "outputBytes": 258940
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/ghitj6nm4glctr/source/MUSTANG_GAMMA2.ctm",
+      "linkId": 77,
+      "shipNames": [
+        "Mustang Gamma"
+      ],
+      "key": "00f26f1b8ac025e3b6a4595e",
+      "targetTriangles": 12000,
+      "triangles": 12000,
+      "existingTriangles": 12000,
+      "status": "exists",
+      "outputBytes": 255740
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/301gcpt6z4zz3r/source/MUSTANG_OMEGA2.ctm",
+      "linkId": 78,
+      "shipNames": [
+        "Mustang Omega"
+      ],
+      "key": "9d56cc3e5839cf996d301c7b",
+      "targetTriangles": 12000,
+      "triangles": 12000,
+      "existingTriangles": 12000,
+      "status": "exists",
+      "outputBytes": 255740
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/slxqlrvkdld9k/source.ctm",
+      "linkId": 79,
+      "shipNames": [
+        "Nomad"
+      ],
+      "key": "9983fe6266e7fc5e0955a9ad",
+      "targetTriangles": 12000,
+      "triangles": 4928,
+      "existingTriangles": 4928,
+      "status": "exists",
+      "outputBytes": 107256
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/4qayc3taiskh3r/source/CNOU_PIONEER.ctm",
+      "linkId": 80,
+      "shipNames": [
+        "Pioneer"
+      ],
+      "key": "7e3c12bc80b62b7f776da7cc",
+      "targetTriangles": 22000,
+      "triangles": 20831,
+      "existingTriangles": 20831,
+      "status": "exists",
+      "outputBytes": 425772
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/4qv02svge2ljc/source.ctm",
+      "linkId": 81,
+      "shipNames": [
+        "A1 Spirit"
+      ],
+      "key": "09b7b99cf51689e1a803c933",
+      "targetTriangles": 12000,
+      "triangles": 10598,
+      "existingTriangles": 10598,
+      "status": "exists",
+      "outputBytes": 214416
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/5p7vdysvb5kxr/source.ctm",
+      "linkId": 82,
+      "shipNames": [
+        "A2 Hercules"
+      ],
+      "key": "f2312e14d23596fd8e001815",
+      "targetTriangles": 22000,
+      "triangles": 21393,
+      "existingTriangles": 21393,
+      "status": "exists",
+      "outputBytes": 439944
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/x4brx2gnrgk5a/source.ctm",
+      "linkId": 83,
+      "shipNames": [
+        "Ares Inferno"
+      ],
+      "key": "afbf896e9a4f18ef3fbc5741",
+      "targetTriangles": 12000,
+      "triangles": 11995,
+      "existingTriangles": 11995,
+      "status": "exists",
+      "outputBytes": 238376
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/fla4fmfc0ukau/source.ctm",
+      "linkId": 84,
+      "shipNames": [
+        "Ares Ion"
+      ],
+      "key": "cfc477cd170047e3b3a8c5b7",
+      "targetTriangles": 12000,
+      "triangles": 11885,
+      "existingTriangles": 11885,
+      "status": "exists",
+      "outputBytes": 235056
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/4su71rn23jaml/source.ctm",
+      "linkId": 85,
+      "shipNames": [
+        "C1 Spirit"
+      ],
+      "key": "7905326238b2558d1838990b",
+      "targetTriangles": 12000,
+      "triangles": 11951,
+      "existingTriangles": 11951,
+      "status": "exists",
+      "outputBytes": 249620
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/bzk12730mpuv8r/source/CRUSADER_HERCULES_STARLIFTER_C2.ctm",
+      "linkId": 86,
+      "shipNames": [
+        "C2 Hercules"
+      ],
+      "key": "850bb701c2bda830ed38153a",
+      "targetTriangles": 22000,
+      "triangles": 21953,
+      "existingTriangles": 21953,
+      "status": "exists",
+      "outputBytes": 390556
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ox23fi4mey7kb/source.ctm",
+      "linkId": 87,
+      "shipNames": [
+        "E1 Spirit"
+      ],
+      "key": "5f20ff8d41d12f50e9f0b40a",
+      "targetTriangles": 15000,
+      "triangles": 14932,
+      "existingTriangles": 14932,
+      "status": "exists",
+      "outputBytes": 296500
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/w558ix98pd084r/source/Crusader-Genesis-Starliner.ctm",
+      "linkId": 88,
+      "shipNames": [
+        "Genesis"
+      ],
+      "key": "dd05e9aa524e9725fa1f77d1",
+      "targetTriangles": 22000,
+      "triangles": 21955,
+      "existingTriangles": 21955,
+      "status": "exists",
+      "outputBytes": 405300
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/k3kld8ta9tes2/source.ctm",
+      "linkId": 89,
+      "shipNames": [
+        "Intrepid"
+      ],
+      "key": "b4027912e88b53473268cbad",
+      "targetTriangles": 12000,
+      "triangles": 4966,
+      "existingTriangles": 4966,
+      "status": "exists",
+      "outputBytes": 106272
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/hf0yvi22fmlt9r/source/CRUSADER_HERCULES_STARLIFTER_M2.ctm",
+      "linkId": 90,
+      "shipNames": [
+        "M2 Hercules"
+      ],
+      "key": "6db249588327002a0122d90c",
+      "targetTriangles": 22000,
+      "triangles": 21988,
+      "existingTriangles": 21988,
+      "status": "exists",
+      "outputBytes": 395640
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/r8rkg5ooz653ar/source/CRUSADER_MERCURY_STARRUNNER.ctm",
+      "linkId": 91,
+      "shipNames": [
+        "Mercury"
+      ],
+      "key": "ac6f3eee010929137ebc3c6a",
+      "targetTriangles": 12000,
+      "triangles": 11837,
+      "existingTriangles": 11837,
+      "status": "exists",
+      "outputBytes": 246224
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/3ibgatzkhr8lxr/source/DRAKE_Buccaneer-1.ctm",
+      "linkId": 92,
+      "shipNames": [
+        "Buccaneer"
+      ],
+      "key": "571c1fbc242a4af52364f6c8",
+      "targetTriangles": 12000,
+      "triangles": 9776,
+      "existingTriangles": 9776,
+      "status": "exists",
+      "outputBytes": 155272
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/lcpg319apivogr/source/DRAKE-Caterpillar.ctm",
+      "linkId": 93,
+      "shipNames": [
+        "Caterpillar"
+      ],
+      "key": "a6dd267a8a18a2b5d1bc411b",
+      "targetTriangles": 22000,
+      "triangles": 21726,
+      "existingTriangles": 21726,
+      "status": "exists",
+      "outputBytes": 498832
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ehmrf2bwa8343/source.ctm",
+      "linkId": 94,
+      "shipNames": [
+        "Clipper"
+      ],
+      "key": "60ec8bc4663751d7f172b70f",
+      "targetTriangles": 12000,
+      "triangles": 11894,
+      "existingTriangles": 11894,
+      "status": "exists",
+      "outputBytes": 249012
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/84zd04oj05btt/source.ctm",
+      "linkId": 95,
+      "shipNames": [
+        "Corsair"
+      ],
+      "key": "40fb6bff7abf2085577c39e6",
+      "targetTriangles": 12000,
+      "triangles": 9712,
+      "existingTriangles": 9712,
+      "status": "exists",
+      "outputBytes": 144416
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/7w8rse7wgq0bir/source/DRAKE_CUTLASSBLACK.ctm",
+      "linkId": 96,
+      "shipNames": [
+        "Cutlass Black",
+        "Cutlass Steel"
+      ],
+      "key": "52468607f059108e44629741",
+      "targetTriangles": 12000,
+      "triangles": 11847,
+      "existingTriangles": 11847,
+      "status": "exists",
+      "outputBytes": 261124
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ww8pshs4npg8i/source.ctm",
+      "linkId": 97,
+      "shipNames": [
+        "Cutlass Blue"
+      ],
+      "key": "72e8da21304575d99b8858f2",
+      "targetTriangles": 12000,
+      "triangles": 11956,
+      "existingTriangles": 11956,
+      "status": "exists",
+      "outputBytes": 269796
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/f5j9gogwnbh57/source.ctm",
+      "linkId": 98,
+      "shipNames": [
+        "Cutlass Red"
+      ],
+      "key": "961ee9454c5137af75373253",
+      "targetTriangles": 12000,
+      "triangles": 11908,
+      "existingTriangles": 11908,
+      "status": "exists",
+      "outputBytes": 263316
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/2pyvf2kk53lyn/source.ctm",
+      "linkId": 99,
+      "shipNames": [
+        "Cutter"
+      ],
+      "key": "7104ca182315cfa1188fc987",
+      "targetTriangles": 12000,
+      "triangles": 4649,
+      "existingTriangles": 4649,
+      "status": "exists",
+      "outputBytes": 67820
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/0eb0gbexdlfnc/source.ctm",
+      "linkId": 100,
+      "shipNames": [
+        "Cutter Rambler"
+      ],
+      "key": "28932bf895971570324416ed",
+      "targetTriangles": 12000,
+      "triangles": 3590,
+      "existingTriangles": 3590,
+      "status": "exists",
+      "outputBytes": 52016
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/7orvmsokx5aqy/source.ctm",
+      "linkId": 101,
+      "shipNames": [
+        "Cutter Scout"
+      ],
+      "key": "8b252cd10eba392b95ccce4a",
+      "targetTriangles": 12000,
+      "triangles": 3511,
+      "existingTriangles": 3511,
+      "status": "exists",
+      "outputBytes": 50456
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/l4f6394uo04qor/source/DRAKE-Dragonfly.ctm",
+      "linkId": 102,
+      "shipNames": [
+        "Dragonfly Black",
+        "Dragonfly Yellowjacket"
+      ],
+      "key": "46258e98e60fc6bbc7e07a50",
+      "targetTriangles": 15000,
+      "triangles": 10459,
+      "existingTriangles": 10459,
+      "status": "exists",
+      "outputBytes": 155624
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/p7gxg2sgvs9pd/source.ctm",
+      "linkId": 103,
+      "shipNames": [
+        "Golem"
+      ],
+      "key": "21c66193489dc1cc63f955c2",
+      "targetTriangles": 12000,
+      "triangles": 11980,
+      "existingTriangles": 11980,
+      "status": "exists",
+      "outputBytes": 224312
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/s532r4zzmsqms/source.ctm",
+      "linkId": 104,
+      "shipNames": [
+        "Golem OX"
+      ],
+      "key": "eb5c3929c9d55818d643c270",
+      "targetTriangles": 12000,
+      "triangles": 11919,
+      "existingTriangles": 11919,
+      "status": "exists",
+      "outputBytes": 230388
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/3rfns6dn3oc0zr/source/DRAKE_Herald.ctm",
+      "linkId": 105,
+      "shipNames": [
+        "Herald"
+      ],
+      "key": "bc7380de98ab20992edf4a1d",
+      "targetTriangles": 12000,
+      "triangles": 11814,
+      "existingTriangles": 11814,
+      "status": "exists",
+      "outputBytes": 266460
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/gz94wdswc1gx4/source.ctm",
+      "linkId": 106,
+      "shipNames": [
+        "Ironclad",
+        "Ironclad Assault"
+      ],
+      "key": "a12211e2ace53c2cd3771576",
+      "targetTriangles": 40000,
+      "triangles": 35538,
+      "existingTriangles": 35538,
+      "status": "exists",
+      "outputBytes": 746640
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/bkqg6vmixwic8r/source/DRAKE_KRAKEN.ctm",
+      "linkId": 107,
+      "shipNames": [
+        "Kraken",
+        "Kraken Privateer"
+      ],
+      "key": "1ce4653a10eb27bd0eba8b34",
+      "targetTriangles": 40000,
+      "triangles": 34760,
+      "existingTriangles": 34760,
+      "status": "exists",
+      "outputBytes": 784080
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/r39oa88712znw/source.ctm",
+      "linkId": 108,
+      "shipNames": [
+        "Mule"
+      ],
+      "key": "52355f67f8ef44e856dcc929",
+      "targetTriangles": 15000,
+      "triangles": 14855,
+      "existingTriangles": 14855,
+      "status": "exists",
+      "outputBytes": 315832
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/a7e2klipveiia/source.ctm",
+      "linkId": 109,
+      "shipNames": [
+        "Pitbull"
+      ],
+      "key": "abb56b3853c844b540bcb230",
+      "targetTriangles": 5000,
+      "triangles": 4987,
+      "existingTriangles": 4987,
+      "status": "exists",
+      "outputBytes": 103532
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/8jveur81q9gsyr/source/DRAKE_VULTURE.ctm",
+      "linkId": 110,
+      "shipNames": [
+        "Vulture"
+      ],
+      "key": "e4b27c3e99e2cafe1019195d",
+      "targetTriangles": 12000,
+      "triangles": 4978,
+      "existingTriangles": 4978,
+      "status": "exists",
+      "outputBytes": 102544
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/pujbt9uhoxz4ir/source/VANDUUL_BLADE_ROTATED4.ctm",
+      "linkId": 111,
+      "shipNames": [
+        "Blade"
+      ],
+      "key": "5e7179232651894248080b76",
+      "targetTriangles": 12000,
+      "triangles": 11964,
+      "existingTriangles": 11964,
+      "status": "exists",
+      "outputBytes": 245608
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/slwxueaytl5pqr/source/VANDUUL-Glaive2.ctm",
+      "linkId": 112,
+      "shipNames": [
+        "Glaive"
+      ],
+      "key": "cb780591aadaecbe4df541ce",
+      "targetTriangles": 12000,
+      "triangles": 11871,
+      "existingTriangles": 11871,
+      "status": "exists",
+      "outputBytes": 247152
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/fdxvamrt7opj4/source.ctm",
+      "linkId": 113,
+      "shipNames": [
+        "Prowler"
+      ],
+      "key": "e34831e815c473f8af954bda",
+      "targetTriangles": 12000,
+      "triangles": 11797,
+      "existingTriangles": 11797,
+      "status": "exists",
+      "outputBytes": 249664
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/7mcyjsqdebw9j/source.ctm",
+      "linkId": 114,
+      "shipNames": [
+        "Prowler Utility"
+      ],
+      "key": "02671d4910094414acf2d763",
+      "targetTriangles": 12000,
+      "triangles": 4995,
+      "existingTriangles": 4995,
+      "status": "exists",
+      "outputBytes": 107816
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/chon0e6cyh4ap/source.ctm",
+      "linkId": 115,
+      "shipNames": [
+        "Stinger"
+      ],
+      "key": "63d644e889550315fcb15449",
+      "targetTriangles": 12000,
+      "triangles": 11889,
+      "existingTriangles": 11889,
+      "status": "exists",
+      "outputBytes": 264536
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/19lrc087lssxz/source.ctm",
+      "linkId": 116,
+      "shipNames": [
+        "Talon"
+      ],
+      "key": "474e35689fb366f38d95f013",
+      "targetTriangles": 5000,
+      "triangles": 4986,
+      "existingTriangles": 4986,
+      "status": "exists",
+      "outputBytes": 105976
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/v20xo7hoq8txv/source.ctm",
+      "linkId": 117,
+      "shipNames": [
+        "Talon Shrike"
+      ],
+      "key": "5bb00abf22a07b49420343b5",
+      "targetTriangles": 5000,
+      "triangles": 4898,
+      "existingTriangles": 4898,
+      "status": "exists",
+      "outputBytes": 103812
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/tssz7488u5fid/source.ctm",
+      "linkId": 118,
+      "shipNames": [
+        "Railen"
+      ],
+      "key": "1c3aac025e1aec8102dbb95d",
+      "targetTriangles": 12000,
+      "triangles": 21861,
+      "existingTriangles": 21861,
+      "status": "exists",
+      "outputBytes": 468452
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/qy4irmrigsx1a/source.ctm",
+      "linkId": 119,
+      "shipNames": [
+        "Syulen"
+      ],
+      "key": "74317c9380e0379c07c9a5c0",
+      "targetTriangles": 12000,
+      "triangles": 4961,
+      "existingTriangles": 4961,
+      "status": "exists",
+      "outputBytes": 98508
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ktkmd5mcbr0k1/source.ctm",
+      "linkId": 120,
+      "shipNames": [
+        "Shiv"
+      ],
+      "key": "c0f5d874456f9f3c013a1a78",
+      "targetTriangles": 12000,
+      "triangles": 8939,
+      "existingTriangles": 8939,
+      "status": "exists",
+      "outputBytes": 136524
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/u86byyribprr4/source.ctm",
+      "linkId": 121,
+      "shipNames": [
+        "MDC"
+      ],
+      "key": "7c415ee907c2af71062eafab",
+      "targetTriangles": 15000,
+      "triangles": 14633,
+      "existingTriangles": 14633,
+      "status": "exists",
+      "outputBytes": 268520
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/2rvc42zfjg5yn/source.ctm",
+      "linkId": 122,
+      "shipNames": [
+        "MTC"
+      ],
+      "key": "8a647677b5c18ea1d0c63f41",
+      "targetTriangles": 15000,
+      "triangles": 14884,
+      "existingTriangles": 14884,
+      "status": "exists",
+      "outputBytes": 286820
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/z4lomjfwpmz1p/source.ctm",
+      "linkId": 123,
+      "shipNames": [
+        "ROC"
+      ],
+      "key": "9994988c3f9a07b4a637c98f",
+      "targetTriangles": 15000,
+      "triangles": 14999,
+      "existingTriangles": 14999,
+      "status": "exists",
+      "outputBytes": 313416
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/lkolu1566gbhk/source.ctm",
+      "linkId": 124,
+      "shipNames": [
+        "ROC-DS"
+      ],
+      "key": "07c7eebaae5068f053b12f75",
+      "targetTriangles": 15000,
+      "triangles": 14933,
+      "existingTriangles": 14933,
+      "status": "exists",
+      "outputBytes": 323124
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/f9pk8cfy0dclh/source.ctm",
+      "linkId": 125,
+      "shipNames": [
+        "STV"
+      ],
+      "key": "beb5be2af2ffa35d1fcee653",
+      "targetTriangles": 15000,
+      "triangles": 14718,
+      "existingTriangles": 14718,
+      "status": "exists",
+      "outputBytes": 314148
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/rtahvu6tt659t/source.ctm",
+      "linkId": 126,
+      "shipNames": [
+        "UTV"
+      ],
+      "key": "ac9355de5259c1c98d199d4d",
+      "targetTriangles": 15000,
+      "triangles": 14741,
+      "existingTriangles": 14741,
+      "status": "exists",
+      "outputBytes": 293784
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/9ppk6baqna8li/source.ctm",
+      "linkId": 127,
+      "shipNames": [
+        "L-21 Wolf"
+      ],
+      "key": "8928b2d43bb070d353678bff",
+      "targetTriangles": 12000,
+      "triangles": 11853,
+      "existingTriangles": 11853,
+      "status": "exists",
+      "outputBytes": 236048
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/k474tkm5usaev/source.ctm",
+      "linkId": 128,
+      "shipNames": [
+        "L-22 Alpha Wolf"
+      ],
+      "key": "d39c71b31d7d1f3b70ecd50b",
+      "targetTriangles": 12000,
+      "triangles": 11883,
+      "existingTriangles": 11883,
+      "status": "exists",
+      "outputBytes": 240660
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/v35vmkazu407pr/source/KRUGER-Merlin.ctm",
+      "linkId": 129,
+      "shipNames": [
+        "P-52 Merlin"
+      ],
+      "key": "01b51cb60c096c41b812a4c1",
+      "targetTriangles": 5000,
+      "triangles": 4953,
+      "existingTriangles": 4953,
+      "status": "exists",
+      "outputBytes": 110488
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/xtrbocrcv6aier/source/KRUGER-Archimedes.ctm",
+      "linkId": 130,
+      "shipNames": [
+        "P-72 Archimedes"
+      ],
+      "key": "986209be42112a29985d0799",
+      "targetTriangles": 5000,
+      "triangles": 4935,
+      "existingTriangles": 4935,
+      "status": "exists",
+      "outputBytes": 105304
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/kjtrayxqls6wk/source.ctm",
+      "linkId": 131,
+      "shipNames": [
+        "Fury"
+      ],
+      "key": "3e1287e72e72a9199b596d76",
+      "targetTriangles": 5000,
+      "triangles": 4895,
+      "existingTriangles": 4895,
+      "status": "exists",
+      "outputBytes": 100124
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/rnyr2daobfy9t/source.ctm",
+      "linkId": 132,
+      "shipNames": [
+        "Fury LX"
+      ],
+      "key": "f0ae9264a46050972a500c15",
+      "targetTriangles": 5000,
+      "triangles": 4873,
+      "existingTriangles": 4873,
+      "status": "exists",
+      "outputBytes": 98912
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/2bwvooii6vr0m/source.ctm",
+      "linkId": 133,
+      "shipNames": [
+        "Fury MX"
+      ],
+      "key": "a959b2a4d5f940d8d8c679fb",
+      "targetTriangles": 5000,
+      "triangles": 4956,
+      "existingTriangles": 4956,
+      "status": "exists",
+      "outputBytes": 94004
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/phfzwmf9f79wf/source.ctm",
+      "linkId": 134,
+      "shipNames": [
+        "Guardian"
+      ],
+      "key": "38a0b4961897b3f050baae0d",
+      "targetTriangles": 12000,
+      "triangles": 11911,
+      "existingTriangles": 11911,
+      "status": "exists",
+      "outputBytes": 252716
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/g3rs9hygkpybo/source.ctm",
+      "linkId": 135,
+      "shipNames": [
+        "Guardian MX"
+      ],
+      "key": "d2f29e72644c8b1adb510e22",
+      "targetTriangles": 12000,
+      "triangles": 11843,
+      "existingTriangles": 11843,
+      "status": "exists",
+      "outputBytes": 245600
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/cjmrvyc497vbu/source.ctm",
+      "linkId": 136,
+      "shipNames": [
+        "Guardian QI"
+      ],
+      "key": "959bfe333511559f39cc6599",
+      "targetTriangles": 12000,
+      "triangles": 11932,
+      "existingTriangles": 11932,
+      "status": "exists",
+      "outputBytes": 252892
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/glwpu3nj4csmg/source.ctm",
+      "linkId": 137,
+      "shipNames": [
+        "Pulse LX"
+      ],
+      "key": "5f1dcbcddbb78adc5091d98d",
+      "targetTriangles": 15000,
+      "triangles": 14914,
+      "existingTriangles": 14914,
+      "status": "exists",
+      "outputBytes": 295572
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/bitttll0saevhr/source/Razor_31_v2.ctm",
+      "linkId": 138,
+      "shipNames": [
+        "Razor"
+      ],
+      "key": "6d5533ee72b6573c1e7dbcc1",
+      "targetTriangles": 5000,
+      "triangles": 4895,
+      "existingTriangles": 4895,
+      "status": "exists",
+      "outputBytes": 104368
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/vu9g4x11mfr9sr/source/MISC_RAZOR_EX.ctm",
+      "linkId": 139,
+      "shipNames": [
+        "Razor EX"
+      ],
+      "key": "e112429a0b0f5e0dec17ec5a",
+      "targetTriangles": 5000,
+      "triangles": 4912,
+      "existingTriangles": 4912,
+      "status": "exists",
+      "outputBytes": 104540
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/s0o6a3dw3x2hzr/source/MISC_RAZOR_LX.ctm",
+      "linkId": 140,
+      "shipNames": [
+        "Razor LX"
+      ],
+      "key": "5f679867fe8616efeca33536",
+      "targetTriangles": 5000,
+      "triangles": 4887,
+      "existingTriangles": 4887,
+      "status": "exists",
+      "outputBytes": 109000
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/8irwyka793wucr/source/MISC-Endeavor.ctm",
+      "linkId": 141,
+      "shipNames": [
+        "Endeavor"
+      ],
+      "key": "913c21be72923c2b4659f48d",
+      "targetTriangles": 40000,
+      "triangles": 34986,
+      "existingTriangles": 34986,
+      "status": "exists",
+      "outputBytes": 660996
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/gjedu643ymv6b/source.ctm",
+      "linkId": 142,
+      "shipNames": [
+        "Expanse"
+      ],
+      "key": "3a53bf83a6d881704b5320a4",
+      "targetTriangles": 15000,
+      "triangles": 14723,
+      "existingTriangles": 14723,
+      "status": "exists",
+      "outputBytes": 312932
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/hrdlf2f0r76ho/source.ctm",
+      "linkId": 143,
+      "shipNames": [
+        "Fortune"
+      ],
+      "key": "2609383b9bc5a3ffa449b5c7",
+      "targetTriangles": 12000,
+      "triangles": 4942,
+      "existingTriangles": 4942,
+      "status": "exists",
+      "outputBytes": 109964
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/h31sdu0iioxgjr/source/MISC-Freelancer.ctm",
+      "linkId": 144,
+      "shipNames": [
+        "Freelancer"
+      ],
+      "key": "e56b48e8cc831e873202016a",
+      "targetTriangles": 12000,
+      "triangles": 11787,
+      "existingTriangles": 11787,
+      "status": "exists",
+      "outputBytes": 254580
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/u6mjeysgv5i9w/source.ctm",
+      "linkId": 145,
+      "shipNames": [
+        "Freelancer DUR"
+      ],
+      "key": "87b5356f4c6f18ffc5666dc1",
+      "targetTriangles": 12000,
+      "triangles": 10512,
+      "existingTriangles": 10512,
+      "status": "exists",
+      "outputBytes": 172164
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/idapj2mzbcr98/source.ctm",
+      "linkId": 146,
+      "shipNames": [
+        "Freelancer MAX"
+      ],
+      "key": "e8f6273b0015088243b3659c",
+      "targetTriangles": 12000,
+      "triangles": 11095,
+      "existingTriangles": 11095,
+      "status": "exists",
+      "outputBytes": 182756
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/hdpf9svz8der6/source.ctm",
+      "linkId": 147,
+      "shipNames": [
+        "Freelancer MIS"
+      ],
+      "key": "9e2dc330c2e019495d7cc484",
+      "targetTriangles": 12000,
+      "triangles": 10738,
+      "existingTriangles": 10738,
+      "status": "exists",
+      "outputBytes": 177480
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/8ay6e9wxefsn0r/source/MISC-HullA.ctm",
+      "linkId": 148,
+      "shipNames": [
+        "Hull A"
+      ],
+      "key": "012e9b91f05476384c8fcaf7",
+      "targetTriangles": 12000,
+      "triangles": 11948,
+      "existingTriangles": 11948,
+      "status": "exists",
+      "outputBytes": 229496
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ka3aq8d9zvhks/source.ctm",
+      "linkId": 149,
+      "shipNames": [
+        "Hull B"
+      ],
+      "key": "e0b7265fdabe240c846c29e9",
+      "targetTriangles": 12000,
+      "triangles": 21904,
+      "existingTriangles": 21904,
+      "status": "exists",
+      "outputBytes": 442264
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/3a5p02rnr932vr/source/MISC-HullC.ctm",
+      "linkId": 150,
+      "shipNames": [
+        "Hull C"
+      ],
+      "key": "ba2d2ef2ad53ba967f68baaa",
+      "targetTriangles": 40000,
+      "triangles": 35519,
+      "existingTriangles": 35519,
+      "status": "exists",
+      "outputBytes": 682260
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/u044v5azkzfwtr/source/MISC-HullD.ctm",
+      "linkId": 151,
+      "shipNames": [
+        "Hull D"
+      ],
+      "key": "24f9bd00a1a329cb9a58c339",
+      "targetTriangles": 22000,
+      "triangles": 21887,
+      "existingTriangles": 21887,
+      "status": "exists",
+      "outputBytes": 446196
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/st2avbfbqgj5br/source/MISC-HullE.ctm",
+      "linkId": 152,
+      "shipNames": [
+        "Hull E"
+      ],
+      "key": "b3ebe5a5607d50d9b3074fa9",
+      "targetTriangles": 40000,
+      "triangles": 34841,
+      "existingTriangles": 34841,
+      "status": "exists",
+      "outputBytes": 695868
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/6zgrthwk046r8/source.ctm",
+      "linkId": 153,
+      "shipNames": [
+        "Odyssey"
+      ],
+      "key": "24ea1cb37ea276da0638aa52",
+      "targetTriangles": 40000,
+      "triangles": 29274,
+      "existingTriangles": 29274,
+      "status": "exists",
+      "outputBytes": 575568
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/0lxkekoaagvfrr/source/MISC-Prospector.ctm",
+      "linkId": 154,
+      "shipNames": [
+        "Prospector"
+      ],
+      "key": "e69655aa209ad166b5a9ab74",
+      "targetTriangles": 12000,
+      "triangles": 9099,
+      "existingTriangles": 9099,
+      "status": "exists",
+      "outputBytes": 129836
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/ggvscct10a5hwr/source/MISC-Reliant.ctm",
+      "linkId": 155,
+      "shipNames": [
+        "Reliant Kore"
+      ],
+      "key": "70a6236038bc3dad0f9245e5",
+      "targetTriangles": 12000,
+      "triangles": 4984,
+      "existingTriangles": 4984,
+      "status": "exists",
+      "outputBytes": 98856
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/wsx2jml4c0tb3r/source/MISC-Reliant-News.ctm",
+      "linkId": 156,
+      "shipNames": [
+        "Reliant Mako"
+      ],
+      "key": "e02f05690d055a797630da0d",
+      "targetTriangles": 12000,
+      "triangles": 11964,
+      "existingTriangles": 11964,
+      "status": "exists",
+      "outputBytes": 233128
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/8ivsmrhvb606sr/source/MISC-Reliant-Researcher.ctm",
+      "linkId": 157,
+      "shipNames": [
+        "Reliant Sen"
+      ],
+      "key": "3ab5e9bc6a25078fd0e90758",
+      "targetTriangles": 12000,
+      "triangles": 11622,
+      "existingTriangles": 11622,
+      "status": "exists",
+      "outputBytes": 224964
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/a3vl48xznz5x1r/source/MISC-Reliant-Skirmisher-1.ctm",
+      "linkId": 158,
+      "shipNames": [
+        "Reliant Tana"
+      ],
+      "key": "50b3ac500826d6e12f10cd4d",
+      "targetTriangles": 12000,
+      "triangles": 4978,
+      "existingTriangles": 4978,
+      "status": "exists",
+      "outputBytes": 99480
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/5vy3qbg8wwm7jr/source/MISC-Starfarer-NEW.ctm",
+      "linkId": 159,
+      "shipNames": [
+        "Starfarer"
+      ],
+      "key": "a3a7ae5b50c12e72bcc07add",
+      "targetTriangles": 22000,
+      "triangles": 21821,
+      "existingTriangles": 21821,
+      "status": "exists",
+      "outputBytes": 479784
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/czc4kuisdi8p4r/source/MISC-StarFarer.ctm",
+      "linkId": 160,
+      "shipNames": [
+        "Starfarer Gemini"
+      ],
+      "key": "a248f811fa15be34314d4d7d",
+      "targetTriangles": 22000,
+      "triangles": 16942,
+      "existingTriangles": 16942,
+      "status": "exists",
+      "outputBytes": 257356
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/530mcyp8ze0k7/source.ctm",
+      "linkId": 161,
+      "shipNames": [
+        "Starlancer MAX"
+      ],
+      "key": "ccdfc265ff0ec209644b2164",
+      "targetTriangles": 22000,
+      "triangles": 21951,
+      "existingTriangles": 21951,
+      "status": "exists",
+      "outputBytes": 433808
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/wdzjq0i1s45md/source.ctm",
+      "linkId": 162,
+      "shipNames": [
+        "Starlancer TAC"
+      ],
+      "key": "282ce9a9b1afbb053accf007",
+      "targetTriangles": 22000,
+      "triangles": 21924,
+      "existingTriangles": 21924,
+      "status": "exists",
+      "outputBytes": 416272
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/lpj7ql9st3rse/source.ctm",
+      "linkId": 163,
+      "shipNames": [
+        "Starlite"
+      ],
+      "key": "e59b515dd6b8bf7ef925977d",
+      "targetTriangles": 12000,
+      "triangles": 11974,
+      "existingTriangles": 11974,
+      "status": "exists",
+      "outputBytes": 267700
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/3pbu69b7j423kr/source/Origin_100i_v2.ctm",
+      "linkId": 164,
+      "shipNames": [
+        "100i"
+      ],
+      "key": "0813485c9896f6e8a4360c5f",
+      "targetTriangles": 5000,
+      "triangles": 4947,
+      "existingTriangles": 4947,
+      "status": "exists",
+      "outputBytes": 92428
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/dxlin2lzrdqn8r/source/Origin_100i_combat.ctm",
+      "linkId": 165,
+      "shipNames": [
+        "125a"
+      ],
+      "key": "f8888084e410c5192d5e8fc6",
+      "targetTriangles": 5000,
+      "triangles": 4989,
+      "existingTriangles": 4989,
+      "status": "exists",
+      "outputBytes": 95396
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/bbcxmz62e3aaqr/source/Origin_100i_cargo.ctm",
+      "linkId": 166,
+      "shipNames": [
+        "135c"
+      ],
+      "key": "299073bbfe42ea0162fb49c3",
+      "targetTriangles": 5000,
+      "triangles": 4949,
+      "existingTriangles": 4949,
+      "status": "exists",
+      "outputBytes": 92520
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/wtjb81fo283zb/source.ctm",
+      "linkId": 167,
+      "shipNames": [
+        "300i"
+      ],
+      "key": "726d6b3fee4eb200c892d06f",
+      "targetTriangles": 12000,
+      "triangles": 4961,
+      "existingTriangles": 4961,
+      "status": "exists",
+      "outputBytes": 106184
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/vm94cq29ylqulr/source/ORIGIN-315P3.ctm",
+      "linkId": 168,
+      "shipNames": [
+        "315p"
+      ],
+      "key": "a48134606c9576814e87cc40",
+      "targetTriangles": 12000,
+      "triangles": 3718,
+      "existingTriangles": 3718,
+      "status": "exists",
+      "outputBytes": 59640
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/nc147yxwmx0m6r/source/ORIGIN-325A.ctm",
+      "linkId": 169,
+      "shipNames": [
+        "325a"
+      ],
+      "key": "7b43b88feffeae5d59534179",
+      "targetTriangles": 12000,
+      "triangles": 4991,
+      "existingTriangles": 4991,
+      "status": "exists",
+      "outputBytes": 115844
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/5q3xnx86ttntk/source.ctm",
+      "linkId": 170,
+      "shipNames": [
+        "350r"
+      ],
+      "key": "e64ae188dd8bc8384dcd5ce5",
+      "targetTriangles": 12000,
+      "triangles": 4961,
+      "existingTriangles": 4961,
+      "status": "exists",
+      "outputBytes": 107988
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/q2jta1eq8s1bt/source.ctm",
+      "linkId": 171,
+      "shipNames": [
+        "400i"
+      ],
+      "key": "1aab6ea105810b104c639b3f",
+      "targetTriangles": 12000,
+      "triangles": 11988,
+      "existingTriangles": 11988,
+      "status": "exists",
+      "outputBytes": 259524
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/wg6k6v0r1ysqyr/source/ORIGIN_600i_EXPLORER.ctm",
+      "linkId": 172,
+      "shipNames": [
+        "600i Explorer"
+      ],
+      "key": "e005460adca0550c44d3dc15",
+      "targetTriangles": 22000,
+      "triangles": 21951,
+      "existingTriangles": 21951,
+      "status": "exists",
+      "outputBytes": 444236
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/ohndkfqlx55tvr/source/ORIGIN_600i.ctm",
+      "linkId": 173,
+      "shipNames": [
+        "600i Touring"
+      ],
+      "key": "fdbb85ae66d35374f6360060",
+      "targetTriangles": 22000,
+      "triangles": 21879,
+      "existingTriangles": 21879,
+      "status": "exists",
+      "outputBytes": 465180
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/lzn7sgmz55lyt/source.ctm",
+      "linkId": 174,
+      "shipNames": [
+        "890 Jump"
+      ],
+      "key": "75e20cc6060aab37bd6116fd",
+      "targetTriangles": 40000,
+      "triangles": 35939,
+      "existingTriangles": 35939,
+      "status": "exists",
+      "outputBytes": 719748
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/65vy8lvrl6pmi/source.ctm",
+      "linkId": 175,
+      "shipNames": [
+        "G12"
+      ],
+      "key": "66a68f9527efcbe7b832df75",
+      "targetTriangles": 15000,
+      "triangles": 14938,
+      "existingTriangles": 14938,
+      "status": "exists",
+      "outputBytes": 291980
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/arqsgn0u5fgan/source.ctm",
+      "linkId": 176,
+      "shipNames": [
+        "G12a"
+      ],
+      "key": "2ae4153007928f81b65e2bed",
+      "targetTriangles": 15000,
+      "triangles": 14852,
+      "existingTriangles": 14852,
+      "status": "exists",
+      "outputBytes": 294824
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/35kua74sd3rou/source.ctm",
+      "linkId": 177,
+      "shipNames": [
+        "G12r"
+      ],
+      "key": "c89e80dce26c786cee65fc13",
+      "targetTriangles": 15000,
+      "triangles": 14830,
+      "existingTriangles": 14830,
+      "status": "exists",
+      "outputBytes": 277028
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/8mumlch9tu3q5/source.ctm",
+      "linkId": 178,
+      "shipNames": [
+        "M50"
+      ],
+      "key": "6b850e648d50efbd094c7b49",
+      "targetTriangles": 5000,
+      "triangles": 4980,
+      "existingTriangles": 4980,
+      "status": "exists",
+      "outputBytes": 102568
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/vx75fqpeoj5nf/source.ctm",
+      "linkId": 179,
+      "shipNames": [
+        "M80"
+      ],
+      "key": "17eb5bb901826b495f92f89d",
+      "targetTriangles": 12000,
+      "triangles": 4927,
+      "existingTriangles": 4927,
+      "status": "exists",
+      "outputBytes": 101024
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/tyhft6nzbm7car/source/ORIGIN_X1.ctm",
+      "linkId": 180,
+      "shipNames": [
+        "X1",
+        "X1 Force"
+      ],
+      "key": "9e593b67a2362675b98942df",
+      "targetTriangles": 15000,
+      "triangles": 11185,
+      "existingTriangles": 11185,
+      "status": "exists",
+      "outputBytes": 170072
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/8bzyhqppqtpf0r/source/ORIGIN_X1_VELOCITY.ctm",
+      "linkId": 181,
+      "shipNames": [
+        "X1 Velocity"
+      ],
+      "key": "f8ba56d39f64fa17fa049381",
+      "targetTriangles": 15000,
+      "triangles": 11549,
+      "existingTriangles": 11549,
+      "status": "exists",
+      "outputBytes": 174892
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/w29tifhncoqi9r/source/RSI-Apollo-Medivac.ctm",
+      "linkId": 182,
+      "shipNames": [
+        "Apollo Medivac"
+      ],
+      "key": "a0a4c9a6b8c920727abc5b9c",
+      "targetTriangles": 12000,
+      "triangles": 11930,
+      "existingTriangles": 11930,
+      "status": "exists",
+      "outputBytes": 263500
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/mwpjvt8oedqexr/source/RSI-Apollo-Triage.ctm",
+      "linkId": 183,
+      "shipNames": [
+        "Apollo Triage"
+      ],
+      "key": "bb81e1763cfc717518647c1e",
+      "targetTriangles": 12000,
+      "triangles": 11990,
+      "existingTriangles": 11990,
+      "status": "exists",
+      "outputBytes": 265236
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/9eqdurywku3r6/source.ctm",
+      "linkId": 184,
+      "shipNames": [
+        "Arrastra"
+      ],
+      "key": "d6ad2591d49240c217d9883f",
+      "targetTriangles": 15000,
+      "triangles": 14931,
+      "existingTriangles": 14931,
+      "status": "exists",
+      "outputBytes": 307808
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/891b8unsmtxhlr/source/RSI-Aurora2.ctm",
+      "linkId": 185,
+      "shipNames": [
+        "Aurora Mk I CL",
+        "Aurora Mk I ES",
+        "Aurora Mk I LN",
+        "Aurora Mk I MR",
+        "Aurora Mk I SE"
+      ],
+      "key": "0eb24b14f2818b66d85178dc",
+      "targetTriangles": 12000,
+      "triangles": 4925,
+      "existingTriangles": 4925,
+      "status": "exists",
+      "outputBytes": 106700
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/0i3lbvne36vx5r/source/RSI_AURORALX.ctm",
+      "linkId": 186,
+      "shipNames": [
+        "Aurora Mk I LX"
+      ],
+      "key": "08c2b4a3401d944cbf98053c",
+      "targetTriangles": 12000,
+      "triangles": 4923,
+      "existingTriangles": 4923,
+      "status": "exists",
+      "outputBytes": 111484
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/btj5u1v7p3tw5/source.ctm",
+      "linkId": 187,
+      "shipNames": [
+        "Aurora Mk II"
+      ],
+      "key": "bcccddc5997aabc1b71dddf3",
+      "targetTriangles": 12000,
+      "triangles": 4981,
+      "existingTriangles": 4981,
+      "status": "exists",
+      "outputBytes": 106920
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/dwwjcjv8h77str/source/RSI-Constellation-Andromeda_LOD2.ctm",
+      "linkId": 188,
+      "shipNames": [
+        "Constellation Andromeda"
+      ],
+      "key": "b431c1fa4ba181c4ff30ada7",
+      "targetTriangles": 15000,
+      "triangles": 11843,
+      "existingTriangles": 11843,
+      "status": "exists",
+      "outputBytes": 251164
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/exmhfqngu54v8r/source/RSI_CONSTELLATION_AQUILA.ctm",
+      "linkId": 189,
+      "shipNames": [
+        "Constellation Aquila"
+      ],
+      "key": "79dc0584996d01d00e6099e8",
+      "targetTriangles": 15000,
+      "triangles": 11973,
+      "existingTriangles": 11973,
+      "status": "exists",
+      "outputBytes": 291228
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/sceeoftxajvufr/source/RSI-Constellation-Phoenix_LOD2.ctm",
+      "linkId": 190,
+      "shipNames": [
+        "Constellation Phoenix",
+        "Constellation Phoenix Emerald"
+      ],
+      "key": "668b72b0340c66574e07c93e",
+      "targetTriangles": 15000,
+      "triangles": 11799,
+      "existingTriangles": 11799,
+      "status": "exists",
+      "outputBytes": 265544
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/gofcvcfhbztatr/source/RSI-Constellation-Taurus_LOD2.ctm",
+      "linkId": 191,
+      "shipNames": [
+        "Constellation Taurus"
+      ],
+      "key": "6f4f34a46dcf92879e220956",
+      "targetTriangles": 12000,
+      "triangles": 11848,
+      "existingTriangles": 11848,
+      "status": "exists",
+      "outputBytes": 247940
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/vmeefqhbg03j3/source.ctm",
+      "linkId": 192,
+      "shipNames": [
+        "Galaxy"
+      ],
+      "key": "14b57ca647fc99f802cd13b2",
+      "targetTriangles": 22000,
+      "triangles": 21967,
+      "existingTriangles": 21967,
+      "status": "exists",
+      "outputBytes": 458360
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/i680xvxq78pj7/source.ctm",
+      "linkId": 193,
+      "shipNames": [
+        "Hermes"
+      ],
+      "key": "8c725594daf0ecf37b9b1abb",
+      "targetTriangles": 12000,
+      "triangles": 21890,
+      "existingTriangles": 21890,
+      "status": "exists",
+      "outputBytes": 472404
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/k23zfbh7qeb8u/source.ctm",
+      "linkId": 194,
+      "shipNames": [
+        "Lynx"
+      ],
+      "key": "15d75f6a39d23436a59bbdc3",
+      "targetTriangles": 15000,
+      "triangles": 14901,
+      "existingTriangles": 14901,
+      "status": "exists",
+      "outputBytes": 294020
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/czulnarwojmb1/source.ctm",
+      "linkId": 195,
+      "shipNames": [
+        "Mantis"
+      ],
+      "key": "9bee9b7d088011c12a6d3282",
+      "targetTriangles": 12000,
+      "triangles": 11989,
+      "existingTriangles": 11989,
+      "status": "exists",
+      "outputBytes": 239228
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/0u646xp1k2qvl/source.ctm",
+      "linkId": 196,
+      "shipNames": [
+        "Meteor"
+      ],
+      "key": "7615de2262d664bb81a313ea",
+      "targetTriangles": 12000,
+      "triangles": 11842,
+      "existingTriangles": 11842,
+      "status": "exists",
+      "outputBytes": 232512
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/1v8ddmkxqouesr/source/RSI-Orion2.ctm",
+      "linkId": 197,
+      "shipNames": [
+        "Orion"
+      ],
+      "key": "577a0a353aaaf485df29b2f8",
+      "targetTriangles": 40000,
+      "triangles": 32910,
+      "existingTriangles": 32910,
+      "status": "exists",
+      "outputBytes": 442328
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/8734v3ynju5cc/source.ctm",
+      "linkId": 198,
+      "shipNames": [
+        "Perseus"
+      ],
+      "key": "0124e6c6cd18ef99b07def16",
+      "targetTriangles": 22000,
+      "triangles": 21858,
+      "existingTriangles": 21858,
+      "status": "exists",
+      "outputBytes": 462104
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/l8fs5ivw36mdvr/source/RSI-Polaris.ctm",
+      "linkId": 199,
+      "shipNames": [
+        "Polaris"
+      ],
+      "key": "a99b3bae84d72bb176a0c551",
+      "targetTriangles": 35000,
+      "triangles": 30925,
+      "existingTriangles": 30925,
+      "status": "exists",
+      "outputBytes": 486720
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/0qmls99k6e1kl/source.ctm",
+      "linkId": 200,
+      "shipNames": [
+        "Salvation"
+      ],
+      "key": "df23524fb77dcc6aa2e875d3",
+      "targetTriangles": 12000,
+      "triangles": 4986,
+      "existingTriangles": 4986,
+      "status": "exists",
+      "outputBytes": 105732
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/3rh0gzlnyxb3y/source.ctm",
+      "linkId": 201,
+      "shipNames": [
+        "Scorpius",
+        "Scorpius Antares"
+      ],
+      "key": "e89a0d49667ae2d462cfa698",
+      "targetTriangles": 12000,
+      "triangles": 11988,
+      "existingTriangles": 11988,
+      "status": "exists",
+      "outputBytes": 253020
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/01ym5jdsmj116/source.ctm",
+      "linkId": 202,
+      "shipNames": [
+        "Ursa Medivac"
+      ],
+      "key": "666d56115660d8c46077d158",
+      "targetTriangles": 15000,
+      "triangles": 14956,
+      "existingTriangles": 14956,
+      "status": "exists",
+      "outputBytes": 343116
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/jiqmrhig5saho/source.ctm",
+      "linkId": 203,
+      "shipNames": [
+        "Zeus Mk II CL"
+      ],
+      "key": "11e32f42f323b18e941f2676",
+      "targetTriangles": 12000,
+      "triangles": 11853,
+      "existingTriangles": 11853,
+      "status": "exists",
+      "outputBytes": 244248
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/3pkp6c6k9ulya/source.ctm",
+      "linkId": 204,
+      "shipNames": [
+        "Zeus Mk II ES"
+      ],
+      "key": "2c00a4d3dd887ccc6c7b550d",
+      "targetTriangles": 12000,
+      "triangles": 11841,
+      "existingTriangles": 11841,
+      "status": "exists",
+      "outputBytes": 244496
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/5hkahlymu8xjj/source.ctm",
+      "linkId": 205,
+      "shipNames": [
+        "Zeus Mk II MR"
+      ],
+      "key": "1d0fe28f9bc6dfad14f8309f",
+      "targetTriangles": 15000,
+      "triangles": 14971,
+      "existingTriangles": 14971,
+      "status": "exists",
+      "outputBytes": 308048
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/pwj6or2stnrmar/source/Cyclone_31_3.ctm",
+      "linkId": 206,
+      "shipNames": [
+        "Cyclone"
+      ],
+      "key": "8f5eeccb7e03d32561eeec86",
+      "targetTriangles": 15000,
+      "triangles": 14941,
+      "existingTriangles": 14941,
+      "status": "exists",
+      "outputBytes": 309972
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/i1bgu8c0m3r8tr/source/TUMBRIL_CYCLONE_AA.ctm",
+      "linkId": 207,
+      "shipNames": [
+        "Cyclone AA"
+      ],
+      "key": "7b09e79ce11632336a02ae28",
+      "targetTriangles": 15000,
+      "triangles": 14910,
+      "existingTriangles": 14910,
+      "status": "exists",
+      "outputBytes": 291284
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/jiwipkd7q2ukc/source.ctm",
+      "linkId": 208,
+      "shipNames": [
+        "Cyclone MT"
+      ],
+      "key": "80d8696f7429beffb636da9b",
+      "targetTriangles": 15000,
+      "triangles": 14699,
+      "existingTriangles": 14699,
+      "status": "exists",
+      "outputBytes": 310548
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/8cadofq6qo4dyr/source/TUMBRIL_CYCLONE_RC.ctm",
+      "linkId": 209,
+      "shipNames": [
+        "Cyclone RC"
+      ],
+      "key": "4b3cbba85e3ff128e617ac91",
+      "targetTriangles": 15000,
+      "triangles": 14859,
+      "existingTriangles": 14859,
+      "status": "exists",
+      "outputBytes": 300240
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/igt24zjwuo5g9r/source/TUMBRIL_CYCLONE_RN.ctm",
+      "linkId": 210,
+      "shipNames": [
+        "Cyclone RN"
+      ],
+      "key": "47e999744caeec4f2b0b4ab3",
+      "targetTriangles": 15000,
+      "triangles": 14908,
+      "existingTriangles": 14908,
+      "status": "exists",
+      "outputBytes": 297092
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/b50t19ut6e94tr/source/TUMBRIL_CYCLONE_TR_.ctm",
+      "linkId": 211,
+      "shipNames": [
+        "Cyclone TR"
+      ],
+      "key": "35fadbca9a1baa1e5c71e76e",
+      "targetTriangles": 15000,
+      "triangles": 14788,
+      "existingTriangles": 14788,
+      "status": "exists",
+      "outputBytes": 299844
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/dic42iqv0y11cr/source/TUMBRIL_NOVA_TANK.ctm",
+      "linkId": 212,
+      "shipNames": [
+        "Nova"
+      ],
+      "key": "9343369dd51f8158791eed14",
+      "targetTriangles": 15000,
+      "triangles": 14851,
+      "existingTriangles": 14851,
+      "status": "exists",
+      "outputBytes": 298928
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/ed2k9ve63sy9q/source.ctm",
+      "linkId": 213,
+      "shipNames": [
+        "Ranger CV"
+      ],
+      "key": "090aa79844ece15bdd6f3305",
+      "targetTriangles": 15000,
+      "triangles": 12879,
+      "existingTriangles": 12879,
+      "status": "exists",
+      "outputBytes": 192164
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/rxfh5x5wynvo3/source.ctm",
+      "linkId": 214,
+      "shipNames": [
+        "Ranger RC"
+      ],
+      "key": "ae790ddef24c0ac7395fd927",
+      "targetTriangles": 15000,
+      "triangles": 12885,
+      "existingTriangles": 12885,
+      "status": "exists",
+      "outputBytes": 192272
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/b7tvpl7woo3s1/source.ctm",
+      "linkId": 215,
+      "shipNames": [
+        "Ranger TR"
+      ],
+      "key": "93919cecaf913b840f4a7360",
+      "targetTriangles": 15000,
+      "triangles": 13103,
+      "existingTriangles": 13103,
+      "status": "exists",
+      "outputBytes": 196100
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/n1672tvhloxum/source.ctm",
+      "linkId": 216,
+      "shipNames": [
+        "Storm"
+      ],
+      "key": "a6a01789e3381f7278842f13",
+      "targetTriangles": 15000,
+      "triangles": 14494,
+      "existingTriangles": 14494,
+      "status": "exists",
+      "outputBytes": 286808
+    },
+    {
+      "url": "https://media.robertsspaceindustries.com/3ktsv52k62t3u/source.ctm",
+      "linkId": 217,
+      "shipNames": [
+        "Storm AA"
+      ],
+      "key": "f6ea4cc77257a4c8fd626981",
+      "targetTriangles": 15000,
+      "triangles": 14475,
+      "existingTriangles": 14475,
+      "status": "exists",
+      "outputBytes": 285912
+    },
+    {
+      "url": "https://robertsspaceindustries.com/media/21qi67il3hjrar/source/VANDUUL-Scythe4.ctm",
+      "linkId": 218,
+      "shipNames": [
+        "Scythe"
+      ],
+      "key": "ea9371de4f7e433de31f08a2",
+      "targetTriangles": 12000,
+      "triangles": 11779,
+      "existingTriangles": 11779,
+      "status": "exists",
+      "outputBytes": 233760
+    }
+  ]
+}
