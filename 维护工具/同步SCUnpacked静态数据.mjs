@@ -1,14 +1,16 @@
-import { cp, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
+import { access, cp, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { summarizeMissionCategories } from '../脚本/数据/任务分类.js';
 import { buildBlueprintBaseStats } from './蓝图基础属性.mjs';
+import { writeItemSnapshot } from './物品查询/物品快照.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DATA_ROOT = join(ROOT, '脚本', '数据', '静态快照', 'v1');
 const TASK_ROOT = join(DATA_ROOT, '任务');
 const BLUEPRINT_ROOT = join(DATA_ROOT, '蓝图');
+const ITEM_ROOT = join(DATA_ROOT, '物品');
 const STATE_FILE = join(ROOT, '脚本', '数据', '静态同步状态.json');
 const SOURCE_REPO = 'StarCitizenWiki/scunpacked-data';
 const TASK_PAGE_SIZE = 200;
@@ -491,6 +493,31 @@ async function readPreviousState() {
   catch { return null; }
 }
 
+async function itemSnapshotReady(sourceSha) {
+  try {
+    const latest = JSON.parse(await readFile(join(ITEM_ROOT, 'latest.json'), 'utf8'));
+    const index = JSON.parse(await readFile(join(ITEM_ROOT, 'index.json'), 'utf8'));
+    const pagesReady = await Promise.all(Object.entries(latest?.categories || {}).map(async ([category, entry]) => {
+      if (!Number.isInteger(entry?.pages) || entry.pages < 1) return false;
+      try {
+        await Promise.all(Array.from({ length: entry.pages }, (_, page) => (
+          access(join(ITEM_ROOT, 'details', category, `page-${page + 1}.json`))
+        )));
+        return true;
+      } catch { return false; }
+    }));
+    return latest?.schemaVersion === 1 && latest?.sourceSha === sourceSha
+      && Number.isInteger(latest?.total) && index?.schemaVersion === 1
+      && index?.sourceSha === sourceSha && index?.total === latest.total
+      && Array.isArray(index?.items) && index.items.length === latest.total
+      && Number.isInteger(latest?.excludedVehicleRecordCount)
+      && Number.isInteger(latest?.mergedDuplicateCount)
+      && Number.isInteger(latest?.representedSourceRecordCount)
+      && index.items.every((item) => item.type !== 'NOITEM_Vehicle' && Number.isInteger(item.sourceRecordCount))
+      && pagesReady.length > 0 && pagesReady.every(Boolean);
+  } catch { return false; }
+}
+
 async function readCurrentGameVersion() {
   try {
     const current = JSON.parse(await readFile(join(BLUEPRINT_ROOT, 'catalog.json'), 'utf8'));
@@ -590,8 +617,9 @@ export async function syncScUnpackedStaticData({ force = false, log = console.lo
   const sourceCommit = readSourceCommit(sourceDir);
   const sourceSha = sourceCommit.sha;
   const previous = await readPreviousState();
+  const hasCurrentItemSnapshot = await itemSnapshotReady(sourceSha);
   if (!force && previous?.schemaVersion >= 2 && previous?.taskSource === 'contracts'
-      && previous?.sourceSha === sourceSha) {
+      && previous?.sourceSha === sourceSha && previous?.itemSnapshotSchema === 2 && hasCurrentItemSnapshot) {
     log(`SCUnpacked 未更新（${sourceSha.slice(0, 12)}），本次无需生成静态数据。`);
     return { changed: false, sourceSha };
   }
@@ -621,6 +649,7 @@ export async function syncScUnpackedStaticData({ force = false, log = console.lo
   const backupRoot = `${DATA_ROOT}.previous`;
   const stageTaskRoot = join(stageRoot, '任务');
   const stageBlueprintRoot = join(stageRoot, '蓝图');
+  const stageItemRoot = join(stageRoot, '物品');
   await rm(stageRoot, { recursive: true, force: true });
   await rm(backupRoot, { recursive: true, force: true });
   try {
@@ -636,6 +665,11 @@ export async function syncScUnpackedStaticData({ force = false, log = console.lo
     source.blueprints, updatedAt, sourceSha, gameVersion, missionIndex,
     buildBlueprintBaseStats(source.blueprints, source.items, sourceSha), stageBlueprintRoot,
   );
+  const itemSummary = await writeItemSnapshot(source.items, {
+    sourceSha,
+    updatedAt,
+    outputRoot: stageItemRoot,
+  });
   await cleanupTaskSnapshots(taskSnapshotId, stageTaskRoot);
   try { await rename(DATA_ROOT, backupRoot); } catch {}
   await rename(stageRoot, DATA_ROOT);
@@ -651,6 +685,14 @@ export async function syncScUnpackedStaticData({ force = false, log = console.lo
     tasks: { snapshotId: taskSnapshotId, total: taskSnapshot.total, pages: taskSnapshot.pageCount,
       sourceContracts: source.contracts, entryTypes: Object.fromEntries(source.entryTypes) },
     blueprints: blueprintSummary,
+    itemSnapshotSchema: 2,
+    items: {
+      total: itemSummary.total,
+      sourceItemCount: itemSummary.sourceItemCount,
+      imageCount: itemSummary.imageCount,
+      translatedNameCount: itemSummary.translatedNameCount,
+      categories: Object.fromEntries(Object.entries(itemSummary.categories).map(([key, value]) => [key, value.total])),
+    },
   };
   await writeJson(STATE_FILE, state);
   const filesystem = await import('node:fs/promises');
@@ -659,7 +701,7 @@ export async function syncScUnpackedStaticData({ force = false, log = console.lo
     await filesystem.stat(join(BLUEPRINT_ROOT, 'details', sourceSha, file))
   ).size));
   const blueprintDataSize = detailSizes.reduce((total, size) => total + size, 0);
-  log(`静态同步完成：读取合约 ${source.contracts} 条，任务 ${taskSnapshot.total} 条 / ${taskSnapshot.pageCount} 页，蓝图 ${blueprintSummary.total} 条，蓝图详情 ${(blueprintDataSize / 1_000_000).toFixed(2)} MB / ${blueprintSummary.pages} 页。`);
+  log(`静态同步完成：读取合约 ${source.contracts} 条，任务 ${taskSnapshot.total} 条 / ${taskSnapshot.pageCount} 页，蓝图 ${blueprintSummary.total} 条，物品 ${itemSummary.total} 条（${itemSummary.imageCount} 条复用图片），蓝图详情 ${(blueprintDataSize / 1_000_000).toFixed(2)} MB / ${blueprintSummary.pages} 页。`);
   return { changed: true, sourceSha, state };
 }
 

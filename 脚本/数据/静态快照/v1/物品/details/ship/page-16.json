@@ -1,0 +1,7311 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "ship",
+  "page": 16,
+  "pageSize": 100,
+  "total": 1546,
+  "items": [
+    {
+      "id": "27a2e3a4-70e0-434f-b600-388f0971cf14",
+      "name": "RSI Skylark Missile Launcher",
+      "nameZh": "RSI 云雀 导弹发射器",
+      "category": "ship",
+      "type": "MissileLauncher",
+      "typeZh": "导弹发射器",
+      "subType": "MissileRack",
+      "subTypeZh": "导弹架",
+      "className": "MRCK_S03_RSI_Skylark_Five_S01",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "Item Type: Missile Rack\nManufacturer: RSI",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Missile Rack",
+          "unit": "",
+          "valueZh": "导弹架"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Roberts Space Industries",
+          "unit": "",
+          "valueZh": "罗伯茨太空工业"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Item 种类: 导弹架\n制造商:RSI",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "12f47a5d-e24e-4e20-9a94-3c74eade08c6",
+      "name": "RSI Noise Launcher",
+      "nameZh": "RSI 噪声场发射器",
+      "category": "ship",
+      "type": "WeaponDefensive",
+      "typeZh": "防御武器",
+      "subType": "CountermeasureLauncher",
+      "subTypeZh": "干扰弹发射器",
+      "className": "RSI_Mantis_CML_Chaff",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 150,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "RSI Noise Launcher",
+      "properties": [
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "fba15492-1bee-4ef0-8efd-815e3c500ea9",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 180,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0.8,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 144,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 2,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.2,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 503,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponDefensive",
+          "unit": "",
+          "valueZh": "武器防御"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "CountermeasureLauncher",
+          "unit": "",
+          "valueZh": "对策启动器"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 144,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Single",
+          "unit": "",
+          "valueZh": "单人"
+        },
+        {
+          "group": "武器",
+          "key": "Burst",
+          "label": "爆发",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "AlphaTotal",
+          "label": "阿尔法总计",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "DpsTotal",
+          "label": "总 DPS",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": "Infinite",
+          "unit": "",
+          "valueZh": "无限"
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "RSI 噪声场发射器",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "c77cbf67-ddc6-4818-a977-5d7609037db8",
+      "name": "RSI Noise Launcher",
+      "nameZh": "RSI 噪声场发射器",
+      "category": "ship",
+      "type": "WeaponDefensive",
+      "typeZh": "防御武器",
+      "subType": "CountermeasureLauncher",
+      "subTypeZh": "干扰弹发射器",
+      "className": "RSI_CML_Chaff",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 150,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "RSI Noise Launcher",
+      "properties": [
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "fba15492-1bee-4ef0-8efd-815e3c500ea9",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 180,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0.8,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 144,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 2,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.2,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 503,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponDefensive",
+          "unit": "",
+          "valueZh": "武器防御"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "CountermeasureLauncher",
+          "unit": "",
+          "valueZh": "对策启动器"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 144,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Single",
+          "unit": "",
+          "valueZh": "单人"
+        },
+        {
+          "group": "武器",
+          "key": "Burst",
+          "label": "爆发",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "AlphaTotal",
+          "label": "阿尔法总计",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "DpsTotal",
+          "label": "总 DPS",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": "Infinite",
+          "unit": "",
+          "valueZh": "无限"
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "RSI 噪声场发射器",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1afd5a8c-cf40-4218-9672-e2a617da1aea",
+      "name": "RSI Zeus Missile Launcher",
+      "nameZh": "RSI 宙斯 导弹发射器",
+      "category": "ship",
+      "type": "MissileLauncher",
+      "typeZh": "导弹发射器",
+      "subType": "MissileRack",
+      "subTypeZh": "导弹架",
+      "className": "MRCK_S04_RSI_Zeus_Right",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 1.116502,
+        "height": 2.004737,
+        "length": 8.84403
+      },
+      "occupancyScu": 4.2,
+      "description": "Bespoke missile launcher built into the wings of the Tana to make this Reliant variant a deceptively deadly dogfighter.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Missile Launcher",
+          "unit": "",
+          "valueZh": "导弹 发射器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Musashi Industrial & Starflight Concern",
+          "unit": "",
+          "valueZh": "武藏工业与星航株式会社"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Missiles",
+          "label": "导弹",
+          "value": "8xS2",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "定制的 导弹 发射器内置于 Tana 的机翼中,使这款 Reliant 变体成为看似致命的斗士。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "306c70c8-b414-4cd1-a0d1-2668fcba78ad",
+      "name": "Size 3 Fixed Mount",
+      "nameZh": "S3固定武器挂点",
+      "category": "ship",
+      "type": "Turret",
+      "typeZh": "炮塔",
+      "subType": "GunTurret",
+      "subTypeZh": "舰炮 炮塔",
+      "className": "Default_Fixed_Mount_S3",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 125,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.084,
+      "description": "Size 3 Fixed Mount",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 250,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "S3固定武器挂点",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c2af3f67-3ad7-4214-b502-4d00bb3df0b8",
+      "name": "Size 4 Fixed Mount",
+      "nameZh": "S4固定武器挂点",
+      "category": "ship",
+      "type": "Turret",
+      "typeZh": "炮塔",
+      "subType": "GunTurret",
+      "subTypeZh": "舰炮 炮塔",
+      "className": "Default_Fixed_Mount_S4",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 200,
+      "dimensions": {
+        "width": 0.8932018,
+        "height": 1.60379,
+        "length": 6.633023
+      },
+      "occupancyScu": 0.084,
+      "description": "Size 4 Fixed Mount",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "S4固定武器挂点",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0995529d-f2ce-4436-9807-1389fa429569",
+      "name": "SF7B Gatling",
+      "nameZh": "SF7B 加特林",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "BEHR_BallisticGatling_S7_Collector",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "",
+      "mass": 5860,
+      "dimensions": {
+        "width": 1.786404,
+        "height": 2.806632,
+        "length": 13.26605
+      },
+      "occupancyScu": 14.2,
+      "description": "Slug it out with large spacecraft and swiftly shred smaller ships with the SF7B ballistic Gatling. Built specifically for the Ares Inferno Star Fighter, the weapon seamlessly integrates into the body of the ship. The weapon's impressive rate of fire unleashes high-density rounds that tear through armor and shields, making it a perfect choice for situations where target saturation is key.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Ballistic Gatling",
+          "unit": "",
+          "valueZh": "弹道加特林"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "7",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "56466133-70bc-4a89-b81e-9650f23eeb65",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1179,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 6.17,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 7274,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 540,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 2994,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2994,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 15.3,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.77,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.77,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 2630,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 6750,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 7274,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 480,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2994,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Rapid",
+          "unit": "",
+          "valueZh": "快速"
+        },
+        {
+          "group": "武器",
+          "key": "Sustained",
+          "label": "持续",
+          "value": 3685.1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Burst",
+          "label": "爆发",
+          "value": 4320,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "AlphaTotal",
+          "label": "阿尔法总计",
+          "value": 540,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "DpsTotal",
+          "label": "总 DPS",
+          "value": 4320,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "用大型航天器击溃它,并用 SF7B 弹道加特林飞船迅速粉碎小型飞船。专为战神地狱火星际战斗机打造,该武器无缝集成到飞船的身体中。 该武器令人印象深刻的射速可释放高密度子弹,撕裂装甲和盾牌,使其成为目标饱和度至关重要的情况的完美选择。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "25ebe37d-5fdd-4319-ad41-71d768b5bed4",
+      "name": "SF7E Cannon",
+      "nameZh": "SF7E 加农炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "BEHR_LaserCannon_SF7E_S7",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "",
+      "mass": 35200,
+      "dimensions": {
+        "width": 1.786404,
+        "height": 2.806632,
+        "length": 13.26605
+      },
+      "occupancyScu": 14.2,
+      "description": "Engineers from Behring and Crusader collaborated to make the SF7E laser cannon the ideal weapon for the Ares Ion Star Fighter. A custom shell allows the massive weapon to seamlessly integrate into the body of the ship. Ideal for long-range engagements involving large and capital-class spacecraft, the SF7E's impressive accuracy and high damage-per-round make it a devastating weapon in the hands of a skilled shooter.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Cannon",
+          "unit": "",
+          "valueZh": "激光炮"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "7",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "5d4dfe17-f050-4554-9fe8-8e910c1df9d4",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1048,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 6.95,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 7284,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 5150,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 1.3005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.07,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.07,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 6750,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 7284,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 55,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 106,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 21355,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 128130,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 1.94,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 1200,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "来自 贝林财团 和 Crusader 合作使 SF7E 激光炮成为理想的 武器 战神 离子光 星际战斗机。定制外壳允许巨大的武器无缝集成到 身体 飞船。 SF7E 非常适合涉及大型和资本级航天器的远程交战,其令人印象深刻的精度和高每发伤害使其成为熟练射手手中的毁灭性武器。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "55a63f5c-3406-48ef-97fb-b3ced8858069",
+      "name": "SNS-R5x",
+      "nameZh": "SNS-R5x",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_NAVE_S02_SNSR5x",
+      "size": 2,
+      "grade": "D",
+      "manufacturer": "Nav-E7 Gadgets",
+      "manufacturerZh": "领航E7工具",
+      "manufacturerCode": "NAVE",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Perfect for an entry-level pilot, the SNS-R5x trades excessive frills for energy efficiency.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Nav-E7 Gadgets",
+          "unit": "",
+          "valueZh": "领航E7工具"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "D",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Competition",
+          "unit": "",
+          "valueZh": "竞争"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 630,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "SNS-R5x 非常适合入门级飞行员,它以过多的装饰换取能源效率。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "809c5792-ae9b-4a09-8fd2-0001296dfc9b",
+      "name": "SNS-R6",
+      "nameZh": "SNS-R6",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_NAVE_S01_SNSR6",
+      "size": 1,
+      "grade": "C",
+      "manufacturer": "Nav-E7 Gadgets",
+      "manufacturerZh": "领航E7工具",
+      "manufacturerCode": "NAVE",
+      "image": "",
+      "mass": 70,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "Increased power and performance makes the SNS-R6 stand out from other radars in its class. Get yours today to see why pilots the Empire over love components from Nav-E7 Gadgets.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Nav-E7 Gadgets",
+          "unit": "",
+          "valueZh": "领航E7工具"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Competition",
+          "unit": "",
+          "valueZh": "竞争"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 350,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "增强的功率和性能使 SNS-R6 从同类其他雷达中脱颖而出。立即获取您的雷达,了解为什么驾驶帝国而不是领航E7工具的爱组件。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d048771d-6001-4176-9b48-2788927f5d30",
+      "name": "SNS-R6x",
+      "nameZh": "SNS-R6x",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_NAVE_S02_SNS_R6x",
+      "size": 2,
+      "grade": "C",
+      "manufacturer": "Nav-E7 Gadgets",
+      "manufacturerZh": "领航E7工具",
+      "manufacturerCode": "NAVE",
+      "image": "",
+      "mass": 320,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "The SNS-R6x provides certainty when detecting electromagnetic emissions, as well as offering reasonable levels of energy efficiency.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Nav-E7 Gadgets",
+          "unit": "",
+          "valueZh": "领航E7工具"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Competition",
+          "unit": "",
+          "valueZh": "竞争"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 700,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "SNS-R6x 在检测电磁辐射时提供确定性,并提供合理的能源效率水平。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "01d37caa-d580-4443-b3bd-c1f856ec5bf6",
+      "name": "SNS-R7x",
+      "nameZh": "SNS-R7x",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_NAVE_S02_SNSR7x",
+      "size": 2,
+      "grade": "B",
+      "manufacturer": "Nav-E7 Gadgets",
+      "manufacturerZh": "领航E7工具",
+      "manufacturerCode": "NAVE",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Favoring energy efficiency above all, the SNS-R7x is a radar is ideal for those looking to manage their ship's levels effectively, whilst still providing excellent vision.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Nav-E7 Gadgets",
+          "unit": "",
+          "valueZh": "领航E7工具"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "B",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Competition",
+          "unit": "",
+          "valueZh": "竞争"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 735,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "SNS-R7x 更注重能源效率,是一款非常适合那些希望有效管理飞船水平的人,同时仍能提供出色的视野。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7a1e134a-6322-4035-ae65-10af4b0bb545",
+      "name": "SNSR5",
+      "nameZh": "SNSR5",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_NAVE_S01_SNSR5",
+      "size": 1,
+      "grade": "D",
+      "manufacturer": "Nav-E7 Gadgets",
+      "manufacturerZh": "领航E7工具",
+      "manufacturerCode": "NAVE",
+      "image": "",
+      "mass": 40,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "The SNSR5 radar small size and dependable performance makes it the perfect device for entry-level users.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Nav-E7 Gadgets",
+          "unit": "",
+          "valueZh": "领航E7工具"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "D",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Competition",
+          "unit": "",
+          "valueZh": "竞争"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 315,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "SNSR5 雷达小巧 尺寸 和可靠的性能使其成为入门级用户的完美设备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c91b0d85-f839-4450-95a4-f98c00ea5e37",
+      "name": "SNSR7",
+      "nameZh": "SNSR7",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_NAVE_S01_SNSR7",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Nav-E7 Gadgets",
+      "manufacturerZh": "领航E7工具",
+      "manufacturerCode": "NAVE",
+      "image": "",
+      "mass": 40,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "Engineered to give your vehicle the edge, the SNSR7 provides real-time tracking information on all surrounding emissions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Nav-E7 Gadgets",
+          "unit": "",
+          "valueZh": "领航E7工具"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "B",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Competition",
+          "unit": "",
+          "valueZh": "竞争"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 368,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "SNSR7 旨在为您的载具提供优势,提供有关所有周围排放的实时跟踪信息。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "59fd39c9-5771-4844-b81d-cbdd5ea6dc8f",
+      "name": "ST-171 Missile Rack",
+      "nameZh": "ST-171 导弹架",
+      "category": "ship",
+      "type": "MissileLauncher",
+      "typeZh": "导弹发射器",
+      "subType": "MissileRack",
+      "subTypeZh": "导弹架",
+      "className": "MRCK_S02_ORIG_400i_Octo_S01_L",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 0.801895,
+        "length": 3.316511
+      },
+      "occupancyScu": 0.252,
+      "description": "To help defend the Origin 400i, Behring built the SNT-171 \"Santoro\", which can carry and deploy eight S1 missiles.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Missile Rack",
+          "unit": "",
+          "valueZh": "导弹架"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Missiles",
+          "label": "导弹",
+          "value": "8xS1",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "为了帮助捍卫400i的起源,贝林财团建造了SNT-171\"Santoro\",它可以携带和部署8枚S1导弹。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "0aacb3f5-96b3-43a1-b566-d537d9e6cebe",
+      "name": "ST-205 Missile Rack",
+      "nameZh": "ST-205 导弹架",
+      "category": "ship",
+      "type": "MissileLauncher",
+      "typeZh": "导弹发射器",
+      "subType": "MissileRack",
+      "subTypeZh": "导弹架",
+      "className": "MRCK_S10_RSI_Polaris_Torpedo_Cylinder_Right_Inner",
+      "size": 10,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.8932018,
+        "height": 1.60379,
+        "length": 6.633023
+      },
+      "occupancyScu": 2.1,
+      "description": "To further improve the defenses of the Origin 400i, Behring built the SNT-205 \"Santoro\", which can carry and deploy eight S2 missiles.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Missile Rack",
+          "unit": "",
+          "valueZh": "导弹架"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Missiles",
+          "label": "导弹",
+          "value": "8xS2",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "为了进一步提高 起源400i 的防御,贝林财团建造了 SNT-205\"Santoro\",它可以携带和部署 8 枚 S2 导弹。",
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "13c22c4c-d46c-408b-b1af-589a11bd6033",
+      "name": "ST-205 Missile Rack",
+      "nameZh": "ST-205 导弹架",
+      "category": "ship",
+      "type": "MissileLauncher",
+      "typeZh": "导弹发射器",
+      "subType": "MissileRack",
+      "subTypeZh": "导弹架",
+      "className": "MRCK_S04_ORIG_400i_Octo_S02_L",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.8932018,
+        "height": 1.60379,
+        "length": 6.633023
+      },
+      "occupancyScu": 2.1,
+      "description": "To further improve the defenses of the Origin 400i, Behring built the SNT-205 \"Santoro\", which can carry and deploy eight S2 missiles.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Missile Rack",
+          "unit": "",
+          "valueZh": "导弹架"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Missiles",
+          "label": "导弹",
+          "value": "8xS2",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "为了进一步提高 起源400i 的防御,贝林财团建造了 SNT-205\"Santoro\",它可以携带和部署 8 枚 S2 导弹。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "1bb6ee6d-3930-4c03-b6c6-38aad3a4703b",
+      "name": "Stampede Module",
+      "nameZh": "Stampede 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Active_Stampede",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerZh": "铝热公司",
+      "manufacturerCode": "THCN",
+      "image": "/图片/蓝图成品/b30c97ccc9929787ee740d6a.avif",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.2113915,
+        "height": 0.187045,
+        "length": 0.3365072
+      },
+      "occupancyScu": 0.0106,
+      "description": "The Stampede uses a state of the art lens to increase mining laser power and reduce potential hazard associated with the deposit shattering. These improvements do come at the expense of a less powerful extraction laser.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Thermyte Concern",
+          "unit": "",
+          "valueZh": "铝热公司"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Active)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Active)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Laser Instability",
+          "label": "激光不稳定性",
+          "value": "-10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Mining Laser Power",
+          "label": "采矿 激光能量",
+          "value": "135%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Shatter Damage",
+          "label": "破碎伤害",
+          "value": "-10%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Extraction Laser Power",
+          "label": "采集激光功率",
+          "value": "85%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Duration",
+          "label": "持续时间",
+          "value": "30 seconds",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Uses",
+          "label": "用途",
+          "value": "6",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnDemand",
+          "unit": "",
+          "valueZh": "按需激活"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 6,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Stampede 使用最先进的晶状体来增加 采矿 激光能量并减少与沉积物破碎相关的潜在危险。这些改进确实是以牺牲功率较弱的提取激光为代价的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ffdf52bd-3de4-448c-82e8-d1f8c3e719bd",
+      "name": "STR-E2 Gimbal Mount",
+      "nameZh": "STR-E2 可动挂点",
+      "category": "ship",
+      "type": "Turret",
+      "typeZh": "炮塔",
+      "subType": "GunTurret",
+      "subTypeZh": "舰炮 炮塔",
+      "className": "Mount_Gimbal_S2_Stingray",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Flashfire Systems",
+      "manufacturerZh": "闪火公司",
+      "manufacturerCode": "FFSY",
+      "image": "",
+      "mass": 50,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 0.801895,
+        "length": 3.316511
+      },
+      "occupancyScu": 0.252,
+      "description": "This custom made gimbal mount for the Stingray is able to support up to S2 weaponry and allows for adaptive targeting.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Gimbal Mount",
+          "unit": "",
+          "valueZh": "云台支架"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Kruger Intergalactic",
+          "unit": "",
+          "valueZh": "克鲁格星际"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 720,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 850,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "炮塔",
+          "key": "RotationStyle",
+          "label": "旋转样式",
+          "value": "SingleAxis",
+          "unit": "",
+          "valueZh": "单轴"
+        },
+        {
+          "group": "炮塔",
+          "key": "ForceAlignSubgimbalsDuringPipAiming",
+          "label": "PIP 瞄准时强制对齐副万向节",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这款为黄貂鱼定制的云台支架能够支持多达 S2 武器,并允许自适应瞄准。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46643b07-bb39-4ac1-83e4-d428f0c01a75",
+      "name": "Surge Module",
+      "nameZh": "Surge 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Active_Surge",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerZh": "铝热公司",
+      "manufacturerCode": "THCN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.2113915,
+        "height": 0.187045,
+        "length": 0.3365072
+      },
+      "occupancyScu": 0.0106,
+      "description": "Instantly inject energy into a deposit with the Surge. It uses a special configuration of lenses to increase mining laser power and bypass a deposit's resistance. It does require careful management as the module also increases laser instability.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Thermyte Concern",
+          "unit": "",
+          "valueZh": "铝热公司"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Active)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Active)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Mining Laser Power",
+          "label": "采矿 激光能量",
+          "value": "150%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Resistance",
+          "label": "阻力",
+          "value": "-15%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Laser Instability",
+          "label": "激光不稳定性",
+          "value": "+10%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Duration",
+          "label": "持续时间",
+          "value": "15 seconds",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Uses",
+          "label": "用途",
+          "value": "7",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnDemand",
+          "unit": "",
+          "valueZh": "按需激活"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "立即将能量注入沉积物 Surge。它使用特殊配置的透镜来增加 采矿 激光能量 并绕过沉积物的阻力。 它确实需要仔细管理,因为模块也会增加激光的不稳定性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "631884a6-7e06-4612-986c-1b3e556aecac",
+      "name": "SW16BR1 “Buzzsaw” Repeater",
+      "nameZh": "SW16BR1“圆锯”实弹速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "BEHR_BallisticRepeater_S1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "/图片/蓝图成品/d7f074f4d43d7b240c8aabda.avif",
+      "mass": 36,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 1.105504,
+        "length": 0.801895
+      },
+      "occupancyScu": 0.084,
+      "description": "Firing from two barrels, the SW16BR1 \"Buzzsaw\" can overwhelm aggressors at medium to close range. Behring's expert craftsmanship allows the weapon to engage in sustained firefights before needing a cooldown, making it an excellent entry level ballistic repeater.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Ballistic Repeater",
+          "unit": "",
+          "valueZh": "弹道中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "e1541432-19b4-4013-ba97-e494793e7b87",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1500,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.33,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 1995,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 18,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 2664,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2664,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 1.4,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.07,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.07,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 525,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 1995,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 500,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2664,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Single",
+          "unit": "",
+          "valueZh": "单人"
+        },
+        {
+          "group": "武器",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0.54,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 0.54,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FirstAttack",
+          "label": "第一次攻击",
+          "value": 0.022,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Attack",
+          "label": "攻击",
+          "value": 0.022,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "SW16BR1\"Buzzsaw\"从两个枪管发射,可以在中近距离压倒侵略者。 贝林财团的专业工艺使该武器在需要冷却之前能够进行持续的交火,使其成为出色的入门级弹道连发器。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4ebab35-1d86-4259-82dc-cda6a7167c90",
+      "name": "SW16BR2 “Sawbuck” Repeater",
+      "nameZh": "SW16BR2“锯木架”实弹速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "BEHR_BallisticRepeater_S2",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "/图片/蓝图成品/11e29bda1e4cbd1a1e2ed173.avif",
+      "mass": 90,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 0.801895,
+        "length": 3.316511
+      },
+      "occupancyScu": 0.252,
+      "description": "The SW16BR2 Sawbuck is Behring's contribution to the expanding Ballistic Repeater market. Its sequential-firing double barrel configuration offers an effective middle-ground for operators looking for a higher rate of fire than a cannon, but without the fear of overheating that you would get with a gatling.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Ballistic Repeater",
+          "unit": "",
+          "valueZh": "弹道中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "12716ed0-0de8-473d-b944-5de255f82127",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1495,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.44,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 2153,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 24,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 2637,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2637,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.08,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.08,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 53,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 850,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 2153,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 500,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2637,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Single",
+          "unit": "",
+          "valueZh": "单人"
+        },
+        {
+          "group": "武器",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0.57,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 0.57,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FirstAttack",
+          "label": "第一次攻击",
+          "value": 0.022,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Attack",
+          "label": "攻击",
+          "value": 0.022,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "SW16BR2 Sawbuck 是 贝林财团 对不断扩大的弹道中继器市场的贡献。 其顺序射击双枪管配置为寻求比大炮更高射速的操作员提供了一个有效的中间地带,但又不必担心加特林机的过热。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bbfbb4b5-c26e-4bee-9d41-9679e102e860",
+      "name": "SW16BR3 “Shredder” Repeater",
+      "nameZh": "SW16BR3“碎纸机”实弹速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "BEHR_BallisticRepeater_S3",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "/图片/蓝图成品/0fb1d928fd4e8912d95837b7.avif",
+      "mass": 225,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "Blast your way out of trouble with this Behring size three ballistic repeater. The SW16BR3 \"Shredder\" distributes heat across both barrels to keep it firing when needed most. The weapon's shot grouping and damage falloff make it most deadly at medium or close range.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Ballistic Repeater",
+          "unit": "",
+          "valueZh": "弹道中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "3",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "3475867f-3de3-4752-ac41-1382cf7510d0",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1480,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.62,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 2398,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 45,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 2589,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2589,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 1.7,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.09,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.09,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 137,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1024,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 2398,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 500,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 2589,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Single",
+          "unit": "",
+          "valueZh": "单人"
+        },
+        {
+          "group": "武器",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0.6,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 0.6,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FirstAttack",
+          "label": "第一次攻击",
+          "value": 0.022,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Attack",
+          "label": "攻击",
+          "value": 0.022,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "用这款 贝林财团 尺寸 三弹道中继器。SW16BR3\"碎纸机\"在两个枪管之间分配热量,以在最需要的时候保持发射。 武器的射击分组和伤害衰减使其在中距离或近距离最致命。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfbd1437-b6aa-480a-b3a2-5d3ad001c726",
+      "name": "TMSB-5 Gatling",
+      "nameZh": "TMSB-5 加特林",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "BEHR_BallisticGatling_Hornet_Bespoke",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "",
+      "mass": 200,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "These twin ballistic gatling was designed in conjunction with Anvil Aerospace for use on the F7C Hornet Mk II and are intended to be gimbal mounted onto a ball turret for adaptive targeting.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Ballistic Gatling (x2)",
+          "unit": "",
+          "valueZh": "弹道加特林 (x2)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "837fdcba-50c6-4a50-aa8d-ebf5648e00e5",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1345.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.61,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 2166,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 52.7,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 5250,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 5250,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 2.25,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.11,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.11,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 4,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 2166,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 1050,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 5250,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Rapid",
+          "unit": "",
+          "valueZh": "快速"
+        },
+        {
+          "group": "武器",
+          "key": "Sustained",
+          "label": "持续",
+          "value": 565.8,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Burst",
+          "label": "爆发",
+          "value": 922.3,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "AlphaTotal",
+          "label": "阿尔法总计",
+          "value": 52.7,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "DpsTotal",
+          "label": "总 DPS",
+          "value": 922.3,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这些双弹道加特林是与铁砧航天一起设计的,用于 F7C 大黄蜂 Mk II,旨在安装在球炮塔上以进行自适应瞄准。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fbccf8e2-2085-48c3-bfa8-00226450636d",
+      "name": "TMSB-5 Gimbal Mount",
+      "nameZh": "TMSB-5 可动挂点",
+      "category": "ship",
+      "type": "Turret",
+      "typeZh": "炮塔",
+      "subType": "GunTurret",
+      "subTypeZh": "舰炮 炮塔",
+      "className": "Mount_Gimbal_BEHR_BallisticGatling_Hornet_Bespoke",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "",
+      "mass": 75,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "Designed in conjunction with Anvil Aerospace for use on the F7C Hornet Mk II, this gimbal mount allows for adaptive targeting and is fitted with bespoke twin ballistic gatling guns.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Gimbal Mount",
+          "unit": "",
+          "valueZh": "云台支架"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 720,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1024,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "炮塔",
+          "key": "RotationStyle",
+          "label": "旋转样式",
+          "value": "SingleAxis",
+          "unit": "",
+          "valueZh": "单轴"
+        },
+        {
+          "group": "炮塔",
+          "key": "ForceAlignSubgimbalsDuringPipAiming",
+          "label": "PIP 瞄准时强制对齐副万向节",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这款云台支架与铁砧航天一起设计,用于 F7C 大黄蜂 Mk II,可实现自适应瞄准,并配备定制的双弹道加特林机枪。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4b2e4ce4-ac79-4923-bfdd-ccce02129b27",
+      "name": "TMSB-5 Ball Turret",
+      "nameZh": "TMSB-5 球形炮台",
+      "category": "ship",
+      "type": "Turret",
+      "typeZh": "炮塔",
+      "subType": "BallTurret",
+      "subTypeZh": "球形炮塔",
+      "className": "ANVL_Hornet_F7CM_Mk2_Ball_Turret_Bespoke",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 3000,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "Designed in conjunction with Anvil Aerospace for use on the F7C Hornet Mk II, this turret featuring a fully integrated gimbal mount to allow for adaptive targeting and is fitted with bespoke twin ballistic gatling guns.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Ball Turret",
+          "unit": "",
+          "valueZh": "球炮塔"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 720,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "炮塔",
+          "key": "RotationStyle",
+          "label": "旋转样式",
+          "value": "SingleAxis",
+          "unit": "",
+          "valueZh": "单轴"
+        },
+        {
+          "group": "炮塔",
+          "key": "ForceAlignSubgimbalsDuringPipAiming",
+          "label": "PIP 瞄准时强制对齐副万向节",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这款炮塔与铁砧航天一起设计,用于 F7C 大黄蜂 Mk II,具有完全集成的云台支架,可实现自适应瞄准,并配备定制的双弹道加特林机枪。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "47ba04b0-010b-47cd-9f7d-209e2ec190b9",
+      "name": "Torpid Module",
+      "nameZh": "Torpid 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Active_Torpid",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.1704287,
+        "height": 0.1336606,
+        "length": 0.3127302
+      },
+      "occupancyScu": 0.0057,
+      "description": "The Torpid Module is a must for any ambitious miner. It makes mining more efficient by dramatically increasing the optimal charge rate while also reducing the catastrophic charge rate. The module does have a downside as a shattering deposit may prove more hazardous.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Greycat Industrial",
+          "unit": "",
+          "valueZh": "灰猫工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Active)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Active)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Rate",
+          "label": "最佳充电率",
+          "value": "+60%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Catastrophic Charge Rate",
+          "label": "灾难性充电率",
+          "value": "-60%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Shatter Damage",
+          "label": "破碎伤害",
+          "value": "+40%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Duration",
+          "label": "持续时间",
+          "value": "60 seconds",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Uses",
+          "label": "用途",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnDemand",
+          "unit": "",
+          "valueZh": "按需激活"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这 Torpid 模块 对于任何雄心勃勃的矿工来说都是必备的。它使 采矿 通过显着提高最佳充电率,同时降低灾难性的充电率,提高效率。 该模块确实有一个缺点,因为破碎的沉积物可能会更危险。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d1b1792f-21bc-456f-ae53-20f301920a55",
+      "name": "Torrent Module",
+      "nameZh": "Torrent 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_Torrent_MK1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerZh": "铝热公司",
+      "manufacturerCode": "THCN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.2161508,
+        "height": 0.1509762,
+        "length": 0.3023084
+      },
+      "occupancyScu": 0.0079,
+      "description": "Save time while mining with the Torrent Module. It requires steady hands to hit the sweet spot but accelerates the charge rate once there.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Thermyte Concern",
+          "unit": "",
+          "valueZh": "铝热公司"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Rate",
+          "label": "最佳充电率",
+          "value": "+30%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "-10%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "节省时间 采矿 使用 Torrent 模块。它需要稳定的手才能击中最佳位置,但一旦到达那里,充电速度就会加快。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c9944e4b-d911-4f92-9840-1a078659b123",
+      "name": "Torrent II Module",
+      "nameZh": "Torrent II 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_Torrent_MK2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerZh": "铝热公司",
+      "manufacturerCode": "THCN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.2277791,
+        "height": 0.1724172,
+        "length": 0.3021084
+      },
+      "occupancyScu": 0.0095,
+      "description": "Save time while mining with the Torrent II Module. It requires steady hands to hit the sweet spot but accelerates the charge rate once there.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Thermyte Concern",
+          "unit": "",
+          "valueZh": "铝热公司"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Rate",
+          "label": "最佳充电率",
+          "value": "+35%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "-3%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "节省时间 采矿 使用 Torrent II 模块。它需要稳定的手才能击中最佳位置,但一旦到达那里,充电速度就会加快。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "54f4471f-592d-49c1-a12f-fb24c4771ab2",
+      "name": "Torrent III Module",
+      "nameZh": "Torrent III 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_Torrent_MK3",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerZh": "铝热公司",
+      "manufacturerCode": "THCN",
+      "image": "/图片/蓝图成品/00ad9b59f3383f49b1392624.avif",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.2341965,
+        "height": 0.1858747,
+        "length": 0.3021084
+      },
+      "occupancyScu": 0.0105,
+      "description": "Save time while mining with the Torrent III Module. It requires steady hands to hit the sweet spot but accelerates the charge rate once there.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Thermyte Concern",
+          "unit": "",
+          "valueZh": "铝热公司"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Rate",
+          "label": "最佳充电率",
+          "value": "+40%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "-1%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "节省时间 采矿 使用 Torrent III 模块。它需要稳定的手才能击中最佳位置,但一旦到达,充电速度就会加快。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8ea47c7e-f70f-469d-abc2-911cc5013854",
+      "name": "TS-2",
+      "nameZh": "TS-2",
+      "category": "ship",
+      "type": "QuantumDrive",
+      "typeZh": "量子引擎",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "QDRV_WETK_S03_TS2_SCItem",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Wei-Tek",
+      "manufacturerZh": "未科技",
+      "manufacturerCode": "WETK",
+      "image": "/图片/蓝图成品/f371e17c5f1769118a2ea300.avif",
+      "mass": 1300,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "Advanced protective plating provides the TS-2 with superior durability and protection against the elements and aggressors, making it an ideal quantum drive for those moments when danger calls.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Quantum Drive",
+          "unit": "",
+          "valueZh": "量子驱动器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Wei-Tek",
+          "unit": "",
+          "valueZh": "未科技"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "3",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "A",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Military",
+          "unit": "",
+          "valueZh": "军人"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2300,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "QuantumFuelRequirement",
+          "label": "量子燃料需求",
+          "value": 0.14168,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "JumpRange",
+          "label": "跳跃距离",
+          "value": 3.402823e+38,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DisconnectRange",
+          "label": "断开连接范围",
+          "value": 73206,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRate",
+          "label": "燃料消耗率",
+          "value": 1.4168e-7,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 509717800,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 13.9,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 5075606,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 6349736,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "EngageSpeed",
+          "label": "参与速度",
+          "value": 190000000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 1.7,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationRate",
+          "label": "校准率",
+          "value": 1000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MinCalibrationRequirement",
+          "label": "最小校准要求",
+          "value": 5000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MaxCalibrationRequirement",
+          "label": "最大校准要求",
+          "value": 10000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationProcessAngleLimit",
+          "label": "校准过程角度限制",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationWarningAngleLimit",
+          "label": "校准警告角度限制",
+          "value": 8,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationDelayInSeconds",
+          "label": "校准延迟(以秒为单位)",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 6.3,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 400000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 12.7,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 250,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 50000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "EngageSpeed",
+          "label": "参与速度",
+          "value": 1500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PreRampUpThermalEnergyDraw",
+          "label": "预提升热能消耗",
+          "value": 27500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampUpThermalEnergyDraw",
+          "label": "增加热能消耗",
+          "value": 27500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InFlightThermalEnergyDraw",
+          "label": "飞行中的热能消耗",
+          "value": 27500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampDownThermalEnergyDraw",
+          "label": "降低热能消耗",
+          "value": 27500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PostRampDownThermalEnergyDraw",
+          "label": "后斜坡下降热能消耗",
+          "value": 27500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelConsumptionSCUPerGM",
+          "label": "量子燃料消耗",
+          "value": 0.00007455105550561508,
+          "unit": "SCU/Gm"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelEfficiencyGMPerSCU",
+          "label": "量子燃料效率",
+          "value": 13413.63,
+          "unit": "Gm/SCU"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRequirement10GM",
+          "label": "10 Gm 燃料需求",
+          "value": 0.38,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GMSeconds",
+          "label": "10 Gm 航行时间",
+          "value": 87,
+          "unit": "秒"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GM",
+          "label": "10 Gm 航行时间",
+          "value": "1:27",
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "先进的保护镀层为 TS-2 提供了卓越的耐用性以及抵御恶劣天气和侵害者的保护,使其成为理想的 量子驱动器 在危险时刻。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "94d8bfd7-1522-4ec4-b368-24c00d5a4eb9",
+      "name": "UTV",
+      "nameZh": "UTV",
+      "category": "ship",
+      "type": "SeatAccess",
+      "typeZh": "座位使用权",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GRIN_UTV_Driver_SeatAccess",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 16,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f6291672-5730-480e-aa04-3b2dddf8635b",
+      "name": "UTV",
+      "nameZh": "UTV",
+      "category": "ship",
+      "type": "SeatAccess",
+      "typeZh": "座位使用权",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GRIN_UTV_Passenger_SeatAccess",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 16,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ad4f59d3-1fca-470a-bece-a14484e9ff61",
+      "name": "V60-26",
+      "nameZh": "V60-26",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_GRNP_S00_V6026",
+      "size": null,
+      "grade": "A",
+      "manufacturer": "Groupe Nouveau Paradigme",
+      "manufacturerZh": "新范式集团",
+      "manufacturerCode": "GRNP",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.4009475,
+        "length": 1.105504
+      },
+      "occupancyScu": 0.021,
+      "description": "Providing crucial information during your operation, the V60-26 radar offers highly accurate and detailed updates on nearby emissions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Groupe Nouveau Paradigme",
+          "unit": "",
+          "valueZh": "新范式集团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "0",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "A",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Military",
+          "unit": "",
+          "valueZh": "军人"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 276,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "V60-26 雷达在您的操作过程中提供关键信息,提供有关附近排放的高度准确和详细的更新。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e0750711-1aba-4141-8470-090b1dfc4a6e",
+      "name": "V801-11",
+      "nameZh": "V801-11",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_GRNP_S01_V80111",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Groupe Nouveau Paradigme",
+      "manufacturerZh": "新范式集团",
+      "manufacturerCode": "GRNP",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "Designed for the battlefield, the V801-11 is a cut above the rest thanks to the rigid, iterative testing, guaranteeing its performance when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "GNP",
+          "unit": "",
+          "valueZh": "新范式集团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "A",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Military",
+          "unit": "",
+          "valueZh": "军人"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 690,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "V801-11 专为战场设计,通过严格的迭代测试,在您最需要的时候保证其性能。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "69b8ba78-889f-4547-97eb-1d477002fedc",
+      "name": "V801-12",
+      "nameZh": "V801-12",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_GRNP_S02_VB80112",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Groupe Nouveau Paradigme",
+      "manufacturerZh": "新范式集团",
+      "manufacturerCode": "GRNP",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "During field operations, the GNP V801-12 radar system allows for increased strategic planning owing to its capability for detecting a wide variety of emission signatures, revealing hazards and hostiles alike.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "GNP",
+          "unit": "",
+          "valueZh": "新范式集团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "A",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Military",
+          "unit": "",
+          "valueZh": "军人"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1380,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "在现场操作期间,新范式集团 V801-12 雷达系统能够检测各种发射特征,揭示危险和敌对等,因此可以增加战略规划。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5fd1c4a5-853e-4643-ae44-606d03a8edd8",
+      "name": "V880",
+      "nameZh": "V880",
+      "category": "ship",
+      "type": "Radar",
+      "typeZh": "雷达",
+      "subType": "MidRangeRadar",
+      "subTypeZh": "中距离雷达",
+      "className": "RADR_GRNP_S03_V880",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Groupe Nouveau Paradigme",
+      "manufacturerZh": "新范式集团",
+      "manufacturerCode": "GRNP",
+      "image": "",
+      "mass": 220,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "Providing useful assistance when detecting hostiles, the V880 brings the power of military technology to the consumer market.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Groupe Nouveau Paradigme",
+          "unit": "",
+          "valueZh": "新范式集团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "3",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "A",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Military",
+          "unit": "",
+          "valueZh": "军人"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4140,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "V880 在探测敌方时提供有用的帮助,将军事技术的力量带入消费市场。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "586a6f24-c94f-4cfc-9370-0df8a5ed3fe2",
+      "name": "Vaux Module",
+      "nameZh": "Vaux 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_Vaux_MK1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Shubin Interstellar",
+      "manufacturerZh": "舒宾星际",
+      "manufacturerCode": "SHIN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.1935889,
+        "height": 0.1423618,
+        "length": 0.2068686
+      },
+      "occupancyScu": 0.0046,
+      "description": "The Vaux Module from Shubin Interstellar reduces the charge rate when mining but makes extracting valuable ore faster.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Shubin Interstellar",
+          "unit": "",
+          "valueZh": "舒宾星际"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Extraction Laser Power",
+          "label": "采集激光功率",
+          "value": "115%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Rate",
+          "label": "最佳充电率",
+          "value": "-20%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "舒宾星际的 Vaux 模块降低了采矿时的装药率,但可以更快地提取有价值的矿石。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c60c2615-ec40-491b-9d60-adddf88782f0",
+      "name": "Vaux-C2 Module",
+      "nameZh": "Vaux-C2 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_Vaux_MK2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Shubin Interstellar",
+      "manufacturerZh": "舒宾星际",
+      "manufacturerCode": "SHIN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.1962065,
+        "height": 0.1513619,
+        "length": 0.2069893
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Vaux-C2 Module from Shubin Interstellar reduces the charge rate when mining but makes extracting valuable ore faster.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Shubin Interstellar",
+          "unit": "",
+          "valueZh": "舒宾星际"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Extraction Laser Power",
+          "label": "采集激光功率",
+          "value": "120%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Rate",
+          "label": "最佳充电率",
+          "value": "-15%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "舒宾星际的Vaux-C2模块降低了采矿时的装料率,但可以更快地提取有价值的矿石。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e40337f2-7f52-4160-95eb-0e96752bc3c2",
+      "name": "Vaux-C3 Module",
+      "nameZh": "Vaux-C3 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_Vaux_MK3",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Shubin Interstellar",
+      "manufacturerZh": "舒宾星际",
+      "manufacturerCode": "SHIN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.2257989,
+        "height": 0.1914053,
+        "length": 0.2068686
+      },
+      "occupancyScu": 0.0072,
+      "description": "The Vaux-C3 Module from Shubin Interstellar reduces the charge rate when mining but makes extracting valuable ore faster.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Shubin Interstellar",
+          "unit": "",
+          "valueZh": "舒宾星际"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Extraction Laser Power",
+          "label": "采集激光功率",
+          "value": "125%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Rate",
+          "label": "最佳充电率",
+          "value": "-5%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "舒宾星际的Vaux-C3模块降低了采矿时的装料率,但可以更快地提取有价值的矿石。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "995c2de5-f7e6-4646-83e3-4627ba5a5865",
+      "name": "VK-00",
+      "nameZh": "VK-00",
+      "category": "ship",
+      "type": "QuantumDrive",
+      "typeZh": "量子引擎",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "QDRV_WETK_S01_VK00_SCItem",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Wei-Tek",
+      "manufacturerZh": "未科技",
+      "manufacturerCode": "WETK",
+      "image": "/图片/蓝图成品/02ade8df11ec2e34c7dc5742.avif",
+      "mass": 150,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "When the stakes are high, Wei-Tek's advanced VK-00 quantum drive is the only choice you should trust to get you where you need to be.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Quantum Drive",
+          "unit": "",
+          "valueZh": "量子驱动器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Wei-Tek",
+          "unit": "",
+          "valueZh": "未科技"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "A",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Military",
+          "unit": "",
+          "valueZh": "军人"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 300,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "QuantumFuelRequirement",
+          "label": "量子燃料需求",
+          "value": 0.02156,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "JumpRange",
+          "label": "跳跃距离",
+          "value": 3.402823e+38,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DisconnectRange",
+          "label": "断开连接范围",
+          "value": 22485,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRate",
+          "label": "燃料消耗率",
+          "value": 2.156e-8,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 209834200,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 8.3,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 12210900,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 28659150,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "EngageSpeed",
+          "label": "参与速度",
+          "value": 1500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 1.7,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationRate",
+          "label": "校准率",
+          "value": 1000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MinCalibrationRequirement",
+          "label": "最小校准要求",
+          "value": 5000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MaxCalibrationRequirement",
+          "label": "最大校准要求",
+          "value": 10000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationProcessAngleLimit",
+          "label": "校准过程角度限制",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationWarningAngleLimit",
+          "label": "校准警告角度限制",
+          "value": 8,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationDelayInSeconds",
+          "label": "校准延迟(以秒为单位)",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 3.6,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 500000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 250,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 50000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 4,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PreRampUpThermalEnergyDraw",
+          "label": "预提升热能消耗",
+          "value": 1485,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampUpThermalEnergyDraw",
+          "label": "增加热能消耗",
+          "value": 1485,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InFlightThermalEnergyDraw",
+          "label": "飞行中的热能消耗",
+          "value": 1485,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampDownThermalEnergyDraw",
+          "label": "降低热能消耗",
+          "value": 1485,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PostRampDownThermalEnergyDraw",
+          "label": "后斜坡下降热能消耗",
+          "value": 1485,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelConsumptionSCUPerGM",
+          "label": "量子燃料消耗",
+          "value": 0.000023828336848807297,
+          "unit": "SCU/Gm"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelEfficiencyGMPerSCU",
+          "label": "量子燃料效率",
+          "value": 41966.84,
+          "unit": "Gm/SCU"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRequirement10GM",
+          "label": "10 Gm 燃料需求",
+          "value": 0.05,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GMSeconds",
+          "label": "10 Gm 航行时间",
+          "value": 59,
+          "unit": "秒"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GM",
+          "label": "10 Gm 航行时间",
+          "value": "0:59",
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当风险很高时,未科技先进的 VK-00 量子驱动器是您应该信任的唯一选择,可以让您到达您需要的地方。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bcdd8022-c2f4-49d0-8528-e4a3a7a01a03",
+      "name": "VT-T10 \"Veritas\" Torpedo",
+      "nameZh": "VT-T10 “真理” 鱼雷",
+      "category": "ship",
+      "type": "Missile",
+      "typeZh": "导弹",
+      "subType": "Torpedo",
+      "subTypeZh": "鱼雷",
+      "className": "MISL_S10_IR_BEHR_Torpedo",
+      "size": 10,
+      "grade": "A",
+      "manufacturer": "Behring Applied Technology",
+      "manufacturerZh": "贝林应用技术",
+      "manufacturerCode": "BEHR",
+      "image": "",
+      "mass": 449,
+      "dimensions": {
+        "width": 1,
+        "height": 1,
+        "length": 12
+      },
+      "occupancyScu": 0.1406,
+      "description": "Bring Behring's expert engineering to bear with the VT-T10 \"Veritas\" Torpedo. Originally designed for the Polaris, this size 10 torpedo has earned a reputation as a dependable and incredibly powerful ordnance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Behring",
+          "unit": "",
+          "valueZh": "贝林财团"
+        },
+        {
+          "group": "物品参数",
+          "key": "Tracking Signal",
+          "label": "跟踪信号",
+          "value": "Infrared",
+          "unit": "",
+          "valueZh": "红外线"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 667,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "RequiresLauncher",
+          "label": "需要启动器",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "EnableLifetime",
+          "label": "启用生命周期",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "MaxLifetime",
+          "label": "最长寿命",
+          "value": 150,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "ArmTime",
+          "label": "布阵时间",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "IgniteTime",
+          "label": "点燃时间",
+          "value": 0.8,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "CollisionDelayTime",
+          "label": "碰撞延迟时间",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "ExplosionSafetyDistance",
+          "label": "爆炸安全距离",
+          "value": 1500,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "ProjectileProximity",
+          "label": "近炸距离",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Distance",
+          "label": "距离",
+          "value": 40500,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "IsDumbMissile",
+          "label": "是否为无制导导弹",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LinearSpeed",
+          "label": "线速度",
+          "value": 270,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "BoostPhaseDuration",
+          "label": "升压阶段持续时间",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalPhaseEngagementTime",
+          "label": "末端制导持续时间",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalPhaseEngagementAngle",
+          "label": "末端制导角度",
+          "value": 45,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "FuelTankSize",
+          "label": "燃料箱容量",
+          "value": 64,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "BoostSpeed",
+          "label": "加速速度",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "BoostRotationAcceleration",
+          "label": "助推转向加速度",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "InterceptSpeed",
+          "label": "拦截速度",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "InterceptRotationAcceleration",
+          "label": "拦截旋转加速",
+          "value": 45,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalSpeed",
+          "label": "终端速度",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalRotationAcceleration",
+          "label": "终端旋转加速度",
+          "value": 65,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "IsCluster",
+          "label": "是否为集束弹药",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TrackingSignalType",
+          "label": "跟踪信号类型",
+          "value": "Infrared",
+          "unit": "",
+          "valueZh": "红外线"
+        },
+        {
+          "group": "导弹",
+          "key": "TrackingSignalMin",
+          "label": "跟踪信号最小值",
+          "value": 11.2,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockSignalAmplifier",
+          "label": "锁定信号增益",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockTime",
+          "label": "锁定时间",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockingAngle",
+          "label": "锁定角度",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "MinRatioForLock",
+          "label": "锁定的最小比率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockIncreaseRate",
+          "label": "锁增加率",
+          "value": 0.6,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockDecreaseRate",
+          "label": "锁定减少率",
+          "value": 9999,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockRangeMin",
+          "label": "锁定范围最小值",
+          "value": 2500,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockRangeMax",
+          "label": "锁定范围最大",
+          "value": 30000,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockResolutionRadius",
+          "label": "锁定分辨率半径",
+          "value": 700,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockResolutionFalloffPower",
+          "label": "锁定分辨率衰减功率",
+          "value": 4.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "SignalResilienceMin",
+          "label": "信号抗干扰下限",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "SignalResilienceMax",
+          "label": "信号抗干扰上限",
+          "value": 1.7,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "AllowDumbFiring",
+          "label": "允许无锁定发射",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 650000,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "将贝林财团的专业工程与 VT-T10 “真理” 鱼雷相结合。最初是为北极星设计的,这 尺寸 10 鱼雷赢得了可靠且威力极大的军用物品的声誉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fce50a6d-690e-4b2d-9104-f3743387e1f0",
+      "name": "XL-1",
+      "nameZh": "XL-1",
+      "category": "ship",
+      "type": "QuantumDrive",
+      "typeZh": "量子引擎",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "QDRV_WETK_S02_XL1_SCItem",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Wei-Tek",
+      "manufacturerZh": "未科技",
+      "manufacturerCode": "WETK",
+      "image": "/图片/蓝图成品/b3cdb7e9dfb6636b209f5387.avif",
+      "mass": 440,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 0.801895,
+        "length": 3.316511
+      },
+      "occupancyScu": 0.252,
+      "description": "Wei-Tek might be a new company, but their line of military-grade components is already gaining notoriety. The XL-1 is their premier medium quantum drive that expertly blends performance and durability.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Quantum Drive",
+          "unit": "",
+          "valueZh": "量子驱动器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Wei-Tek",
+          "unit": "",
+          "valueZh": "未科技"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "A",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Military",
+          "unit": "",
+          "valueZh": "军人"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 840,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "QuantumFuelRequirement",
+          "label": "量子燃料需求",
+          "value": 0.02398,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "JumpRange",
+          "label": "跳跃距离",
+          "value": 3.402823e+38,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DisconnectRange",
+          "label": "断开连接范围",
+          "value": 38076,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRate",
+          "label": "燃料消耗率",
+          "value": 2.398e-8,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 264152600,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 10.4,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 8588171,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 11693310,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "EngageSpeed",
+          "label": "参与速度",
+          "value": 84000000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 1.7,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationRate",
+          "label": "校准率",
+          "value": 1000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MinCalibrationRequirement",
+          "label": "最小校准要求",
+          "value": 5000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MaxCalibrationRequirement",
+          "label": "最大校准要求",
+          "value": 10000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationProcessAngleLimit",
+          "label": "校准过程角度限制",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationWarningAngleLimit",
+          "label": "校准警告角度限制",
+          "value": 8,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationDelayInSeconds",
+          "label": "校准延迟(以秒为单位)",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 5.4,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 400000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 22.86,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 250,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 50000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "EngageSpeed",
+          "label": "参与速度",
+          "value": 1500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 6,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PreRampUpThermalEnergyDraw",
+          "label": "预提升热能消耗",
+          "value": 13200,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampUpThermalEnergyDraw",
+          "label": "增加热能消耗",
+          "value": 13200,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InFlightThermalEnergyDraw",
+          "label": "飞行中的热能消耗",
+          "value": 13200,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampDownThermalEnergyDraw",
+          "label": "降低热能消耗",
+          "value": 13200,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PostRampDownThermalEnergyDraw",
+          "label": "后斜坡下降热能消耗",
+          "value": 13200,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelConsumptionSCUPerGM",
+          "label": "量子燃料消耗",
+          "value": 0.00007949950142455534,
+          "unit": "SCU/Gm"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelEfficiencyGMPerSCU",
+          "label": "量子燃料效率",
+          "value": 12578.7,
+          "unit": "Gm/SCU"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRequirement10GM",
+          "label": "10 Gm 燃料需求",
+          "value": 0.21,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GMSeconds",
+          "label": "10 Gm 航行时间",
+          "value": 65,
+          "unit": "秒"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GM",
+          "label": "10 Gm 航行时间",
+          "value": "1:05",
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "未科技 可能是一家新公司,但他们的军用级零部件系列已经声名狼藉。XL-1 是他们首屈一指的中型 量子驱动器 巧妙地融合了性能和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37d62503-f13e-4f41-8ba1-7a3a692dd79f",
+      "name": "XTR Module",
+      "nameZh": "XTR 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_XTR_MK1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.1720015,
+        "height": 0.1347369,
+        "length": 0.3217757
+      },
+      "occupancyScu": 0.006,
+      "description": "The XTR Module creates a wider mining window for deposits. It also makes the extraction laser less powerful so it can filter out more inert materials.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Greycat Industrial",
+          "unit": "",
+          "valueZh": "灰猫工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "+15%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Extraction Laser Power",
+          "label": "采集激光功率",
+          "value": "85%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "XTR 模块创造了一个更广泛的 采矿 沉积物的窗口。它还降低了提取激光的威力,因此它可以过滤掉更多的惰性物质。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79a47fc7-4950-41a8-b58d-aa3a6b7f686e",
+      "name": "XTR-L Module",
+      "nameZh": "XTR-L 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_XTR_MK2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.1823753,
+        "height": 0.1473286,
+        "length": 0.3217757
+      },
+      "occupancyScu": 0.0069,
+      "description": "The XTR-L Module creates a wider mining window for deposits. It also makes the extraction laser less powerful so it can filter out more inert materials.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Greycat Industrial",
+          "unit": "",
+          "valueZh": "灰猫工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "+22%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Extraction Laser Power",
+          "label": "采集激光功率",
+          "value": "90%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "XTR-L 模块创造了一个更宽的采矿窗口,用于沉积物。它还降低了提取激光器的威力,因此它可以过滤掉更多的惰性物质。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0595561-6252-4340-bd02-c9a748e2fe7b",
+      "name": "XTR-XL Module",
+      "nameZh": "XTR-XL 模块",
+      "category": "ship",
+      "type": "MiningModifier",
+      "typeZh": "采矿改性剂",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "Mining_Modules_Passive_XTR_MK3",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 1.5,
+      "dimensions": {
+        "width": 0.1831628,
+        "height": 0.1603117,
+        "length": 0.3217757
+      },
+      "occupancyScu": 0.0076,
+      "description": "The XTR-XL Module creates a wider mining window for deposits. It also makes the extraction laser less powerful so it can filter out more inert materials.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Greycat Industrial",
+          "unit": "",
+          "valueZh": "灰猫工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Module (Passive)",
+          "unit": "",
+          "valueZh": "采矿 模块 (Passive)"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "+25%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Extraction Laser Power",
+          "label": "采集激光功率",
+          "value": "95%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "ActivationMethod",
+          "label": "激活方法",
+          "value": "ActivateOnAttach",
+          "unit": "",
+          "valueZh": "激活时附加"
+        },
+        {
+          "group": "武器改性剂",
+          "key": "Charges",
+          "label": "收费",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "CanInterrupt",
+          "label": "可以打断",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器改性剂",
+          "key": "IsInterruptible",
+          "label": "可中断",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "XTR-XL 模块创造了一个更宽的采矿窗口,用于沉积物。它还降低了提取激光器的威力,因此它可以过滤掉更多的惰性物质。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

@@ -1,0 +1,6707 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 16,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "437181f9-5838-4d9a-a27d-4d8cf9b6dbdb",
+      "name": "Varhey Boots Bayoux",
+      "nameZh": "瓦黑 靴子 贝叶",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_03_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Varhey by R6Pro is a widely popular lightweight workboot made of a durable, but flexible, polyweave that ensures a safe, snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "R6Pro 的 Varhey 是一款广受欢迎的轻质工作靴,由耐用但灵活的多编织制成,确保安全、紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6203daf5-dead-4c68-b225-e18e0bef8875",
+      "name": "Varhey Boots Falstaff",
+      "nameZh": "瓦黑 靴子 福斯塔夫",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_03_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Varhey by R6Pro is a widely popular lightweight workboot made of a durable, but flexible, polyweave that ensures a safe, snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "R6Pro 的 Varhey 是一款广受欢迎的轻质工作靴,由耐用但灵活的多编织制成,确保安全、紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b75c61f6-4069-44b0-ad98-4af84daf930a",
+      "name": "Varhey Boots Fogforest",
+      "nameZh": "瓦黑 靴子 雾林",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_03_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Varhey by R6Pro is a widely popular lightweight workboot made of a durable, but flexible, polyweave that ensures a safe, snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "R6Pro 的 Varhey 是一款广受欢迎的轻质工作靴,由耐用但灵活的多编织制成,确保安全、紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bcd55149-c2a6-4a51-8067-0b35a2e952e7",
+      "name": "Varhey Boots Ochre",
+      "nameZh": "瓦黑 靴子 赭石",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_03_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Varhey by R6Pro is a widely popular lightweight workboot made of a durable, but flexible, polyweave that ensures a safe, snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "R6Pro 的 Varhey 是一款广受欢迎的轻质工作靴,由耐用但灵活的多编织制成,确保安全、紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c054c520-2074-4278-a4fc-9399e8914dca",
+      "name": "Cutlass T-Shirt",
+      "nameZh": "弯刀 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_01_cutlass",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Don't judge a ship by its reputation. Show that pilots of all ilk love the Cutlass line of ships because of their versatility, affordability, and general bad-assery. The front of this black t-shirt features the iconic ship swooping before of the Drake logo and has the ship's name proudly displayed on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "不要以声誉来判断飞船。表明各种类型的飞行员都喜欢弯刀系列的船,因为它们的多功能性、价格实惠和普遍的坏掉。 这款黑色 T 恤衫的正面印有标志性的飞船俯冲在 Drake 标志之前,背面自豪地展示了飞船的名字。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "45409060-cb8b-41fd-aed5-65c958724bfd",
+      "name": "Wan Shoes",
+      "nameZh": "万牌鞋",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_shoes_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Wan are synthetic leather loafers that perfectly balance a classic but modern style. Equally appropriate for work or casual wear, OpalSky designed these supremely comfortable slip-ons with an anti-scuff coating so there's no need for a polish and shine to keep them looking pristine.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Wan 是合成皮革乐福鞋,完美平衡了经典和现代风格。同样适合工作或休闲装,欧珀空设计了这些极其舒适的套穿鞋,带有防磨损涂层,因此无需抛光和光泽即可保持原始状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e43abcf9-4cfa-4587-a5b4-66dcd0e652e0",
+      "name": "Waylite Shoes Cobalt",
+      "nameZh": "威莱特 鞋子 钴蓝",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvy_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Stay on your feet all day with Northstar's Waylite. These slip resistant shoes utilize comfortable memory foam and shock absorbent technology to make these casual sneakers perfect for the office or home.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用 北极之星的 Waylite 整天站稳脚跟。这些防滑鞋采用舒适的记忆海绵和减震技术,使这些休闲运动鞋非常适合办公室或家庭。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c3e0e250-cb52-4812-9c32-966532a005ed",
+      "name": "Waylite Shoes Gold",
+      "nameZh": "威莱特 鞋子 金色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvy_shoes_01_01_gld",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Stay on your feet all day with Northstar's Waylite. These slip resistant shoes utilize comfortable memory foam and shock absorbent technology to make these casual sneakers perfect for the office or home.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用 北极之星的 Waylite 整天站稳脚跟。这些防滑鞋采用舒适的记忆海绵和减震技术,使这些休闲运动鞋非常适合办公室或家庭。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fd2d927c-1a9c-4181-b661-428382189203",
+      "name": "Waylite Shoes Chestnut",
+      "nameZh": "威莱特 鞋子 栗色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvy_shoes_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Stay on your feet all day with Northstar's Waylite. These slip resistant shoes utilize comfortable memory foam and shock absorbent technology to make these casual sneakers perfect for the office or home.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用 北极之星的 Waylite 整天站稳脚跟。这些防滑鞋采用舒适的记忆海绵和减震技术,使这些休闲运动鞋非常适合办公室或家庭。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "900153fe-e56d-4cd8-9b08-cd871970ed1d",
+      "name": "Waylite Shoes Desert",
+      "nameZh": "威莱特 鞋子 沙漠",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvy_shoes_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Stay on your feet all day with Northstar's Waylite. These slip resistant shoes utilize comfortable memory foam and shock absorbent technology to make these casual sneakers perfect for the office or home.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用 北极之星的 Waylite 整天站稳脚跟。这些防滑鞋采用舒适的记忆海绵和减震技术,使这些休闲运动鞋非常适合办公室或家庭。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3bb3ea87-923f-4b9b-8f8e-0b519746e719",
+      "name": "Waylite Shoes Crimson",
+      "nameZh": "威莱特 鞋子 猩红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvy_shoes_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Stay on your feet all day with Northstar's Waylite. These slip resistant shoes utilize comfortable memory foam and shock absorbent technology to make these casual sneakers perfect for the office or home.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用 北极之星的 Waylite 整天站稳脚跟。这些防滑鞋采用舒适的记忆海绵和减震技术,使这些休闲运动鞋非常适合办公室或家庭。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c79300f5-c4e3-4c0c-b468-448c43e19e1d",
+      "name": "Vivant Shoes",
+      "nameZh": "威万 鞋子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hwk_executive_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Hawksworth's",
+      "manufacturerZh": "哈克沃斯鞋业",
+      "manufacturerCode": "HWK",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into style and comfort with the Vivant shoes from Hawksworth's. These synthetic leather loafers feature an accentuated cap toe, metallic inlay atop the vamp, and a lightweight yet durable outsole made from a unique blend of rubber nanocomposites.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "穿上 威万 鞋履 哈克沃斯鞋业。这些合成皮革乐福鞋采用突出的帽头、鞋面顶部的金属镶嵌,以及由独特的橡胶纳米复合材料混合物制成的轻巧而耐用的外底。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "45985c07-701e-4f41-8602-da2c7ad8fba4",
+      "name": "Vivant Shoes Grey",
+      "nameZh": "威万 鞋子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hwk_executive_shoes_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Hawksworth's",
+      "manufacturerZh": "哈克沃斯鞋业",
+      "manufacturerCode": "HWK",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into style and comfort with the Vivant shoes from Hawksworth's. These synthetic leather loafers feature an accentuated cap toe, metallic inlay atop the vamp, and a lightweight yet durable outsole made from a unique blend of rubber nanocomposites.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "穿上 威万 鞋履 哈克沃斯鞋业。这些合成皮革乐福鞋采用突出的帽头、鞋面顶部的金属镶嵌,以及由独特的橡胶纳米复合材料混合物制成的轻巧而耐用的外底。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2ac92162-0375-4f28-a38c-6d9b03eee863",
+      "name": "Vivant Shoes Dark Blue",
+      "nameZh": "威万 鞋子 深蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hwk_executive_shoes_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Hawksworth's",
+      "manufacturerZh": "哈克沃斯鞋业",
+      "manufacturerCode": "HWK",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into style and comfort with the Vivant shoes from Hawksworth's. These synthetic leather loafers feature an accentuated cap toe, metallic inlay atop the vamp, and a lightweight yet durable outsole made from a unique blend of rubber nanocomposites.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "穿上 威万 鞋履 哈克沃斯鞋业。这些合成皮革乐福鞋采用突出的帽头、鞋面顶部的金属镶嵌,以及由独特的橡胶纳米复合材料混合物制成的轻巧而耐用的外底。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4e7a4cee-4a74-4691-8a9b-086ab0fc2a81",
+      "name": "microTech T-Shirt",
+      "nameZh": "微科 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_iae2024_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "A comfortable white cotton t-shirt featuring a large microTech logo across the front and a smaller one on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "一款舒适的白色棉质 T 恤衫,正面印有大号 microTech 标志,背面印有较小的标志。",
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "73788c89-6015-460d-9227-8c3a6f45c4f4",
+      "name": "microTech Hat",
+      "nameZh": "微科公司帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_microtech_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A blue, green, and gray cadet hat with microTech's name and logo emblazoned across the front panel.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "蓝色、绿色和灰色的学员帽,前面板上印有 microTech 的名称和标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8dbec337-9a0b-400d-887f-790e53d0b2e2",
+      "name": "One Light Shirt Red",
+      "nameZh": "唯光 衬衣 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_lum01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "During Luminalia, we're all one family. Celebrate with your loved ones in immense joy with this festive shirt from City Lights, crafted with high-quality, ultra soft fabric that's made to last.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "在光灯节期间,我们都是一家人。用这款来自城市之光的节日衬衫与您所爱的人一起庆祝,采用优质、超柔软的面料制成,经久耐用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d58002fa-7cb6-4af2-93d1-e9e1327eaef3",
+      "name": "One Light Shirt Teal",
+      "nameZh": "唯光 衬衣 蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_lum01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "During Luminalia, we're all one family. Celebrate with your loved ones in immense joy with this festive shirt from City Lights, crafted with high-quality, ultra soft fabric that's made to last.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "在光灯节期间,我们都是一家人。用这款来自城市之光的节日衬衫与您所爱的人一起庆祝,采用优质、超柔软的面料制成,经久耐用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "486d2684-a5f6-4146-bf6c-e72876f08ff7",
+      "name": "One Light Shirt Blue",
+      "nameZh": "唯光 衬衣 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_lum01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "During Luminalia, we're all one family. Celebrate with your loved ones in immense joy with this festive shirt from City Lights, crafted with high-quality, ultra soft fabric that's made to last.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "在光灯节期间,我们都是一家人。用这款来自城市之光的节日衬衫与您所爱的人一起庆祝,采用优质、超柔软的面料制成,经久耐用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "58f93ac5-24c5-4e87-a016-0622938bc869",
+      "name": "One Light Cap Red",
+      "nameZh": "唯光 帽子 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_lum01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Are you looking for the perfect Luminalia gift? City Lights has you covered with this soft and snug woven cap that not only keeps your head warm but shows off your holiday spirit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "您在寻找完美的光灯节礼物吗?城市之光 为你戴上这款柔软舒适的编织帽,不仅能让你的头部保持温暖,还能展现你的节日气氛。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f009df9e-97c8-45cc-b0af-76ea257698f3",
+      "name": "One Light Cap Teal",
+      "nameZh": "唯光 帽子 蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_lum01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Are you looking for the perfect Luminalia gift? City Lights has you covered with this soft and snug woven cap that not only keeps your head warm but shows off your holiday spirit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "您在寻找完美的光灯节礼物吗?城市之光 为你戴上这款柔软舒适的编织帽,不仅能让你的头部保持温暖,还能展现你的节日气氛。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0ebc2c2d-7aae-40d1-abda-168688da4b1e",
+      "name": "One Light Cap Blue",
+      "nameZh": "唯光 帽子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_lum01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Are you looking for the perfect Luminalia gift? City Lights has you covered with this soft and snug woven cap that not only keeps your head warm but shows off your holiday spirit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "您在寻找完美的光灯节礼物吗?城市之光 为你戴上这款柔软舒适的编织帽,不仅能让你的头部保持温暖,还能展现你的节日气氛。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e8fcde1-e30f-43b4-937b-ddf404adc8dd",
+      "name": "Wikelo Emporium Jacket",
+      "nameZh": "维克洛百货夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_13_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Super style! Supreme comfort! The Wikelo Emporium jacket is made with premium synthetic leather for a resilient and fashionable exterior, and an ultra-soft lining that enwraps the Human body like friend. Expect nothing less than the absolute best when Wikelo put their name on it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "超有风采!至高无上的舒适! 维克洛百货夹克采用优质合成皮革制成,外观富有弹性和时尚,超柔软的衬里像朋友一样包裹着人体。期待绝对最好的 维克洛 把他们的名字放在上面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "39f98c32-8fc6-45d8-a9ed-0c726f9c49ed",
+      "name": "Future Navy Pilot T-Shirt",
+      "nameZh": "未来海军飞行员 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_10_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Are you ready to shoot for the stars? Show the 'verse that you're on the way to being the best of the best: a pilot of the UEE Navy. In addition to the message emblazoned on the front, this show-stopping t-shirt features an all-over image of a blue and white nebula, the seal of the UEE Navy, and the Invictus logo.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "你准备好为明星而战了吗?向你展示你正在成为最优秀的一代:UEE海军的飞行员。 除了正面印有的信息外,这款引人注目的 T 恤衫还印有蓝白星云的通体图像、UEE海军的印章和 Invictus 标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6b74d1d3-ab4b-46f3-af0a-4e2c90f494e9",
+      "name": "Ventris Jumpsuit Crusader Edition",
+      "nameZh": "文楚斯 连身衣 十字军版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jumpsuit_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Ventris is a sleek jumpsuit that mixes several rip and stain resistant polymer fabrics for a dynamic design. It also features a half-zip front and adjustable belt to ensure an ideal fit while the soft inner lining makes it an ideal choice for all day wear. The special Crusader Edition was made to be worn by employees of the company and features the sword and C logo on the front.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Ventris 是一款时尚的连身衣,混合了多种防撕裂和防污聚合物面料,打造动感设计。它还具有半拉链前带和可调节腰带,以确保理想的贴合度,而柔软的内衬使其成为全天穿着的理想选择。 特别的十字军版是为公司员工佩戴而设计的,正面有剑和 C 标志。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "9a078c94-8132-4403-96d6-b6b3a03fc309",
+      "name": "Ventris Jumpsuit Crusader Edition Light Blue / Grey",
+      "nameZh": "文楚斯 连身衣 十字军版 淡蓝色/灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jumpsuit_01_08_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Ventris is a sleek jumpsuit that mixes several rip and stain resistant polymer fabrics for a dynamic design. It also features a half-zip front and adjustable belt to ensure an ideal fit while the soft inner lining makes it an ideal choice for all day wear. The special Crusader Edition was made to be worn by employees of the company and features the sword and C logo on the front.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Ventris 是一款时尚的连身衣,混合了多种防撕裂和防污聚合物面料,打造动感设计。它还具有半拉链前带和可调节腰带,以确保理想的贴合度,而柔软的内衬使其成为全天穿着的理想选择。 特别的十字军版是为公司员工佩戴而设计的,正面有剑和 C 标志。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "098af6ef-ecba-4229-ae66-9d9091f9b99d",
+      "name": "Ventris Jumpsuit Crusader Edition Light Blue / Dark Teal",
+      "nameZh": "文楚斯 连身衣 十字军版 淡蓝色/深蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jumpsuit_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Ventris is a sleek jumpsuit that mixes several rip and stain resistant polymer fabrics for a dynamic design. It also features a half-zip front and adjustable belt to ensure an ideal fit while the soft inner lining makes it an ideal choice for all day wear. The special Crusader Edition was made to be worn by employees of the company and features the sword and C logo on the front.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Ventris 是一款时尚的连身衣,混合了多种防撕裂和防污聚合物面料,打造动感设计。它还具有半拉链前带和可调节腰带,以确保理想的贴合度,而柔软的内衬使其成为全天穿着的理想选择。 特别的十字军版是为公司员工佩戴而设计的,正面有剑和 C 标志。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "64699e98-4a20-449f-bd4d-5f20a46119e0",
+      "name": "Ventris Jumpsuit Crusader Edition Blue",
+      "nameZh": "文楚斯 连身衣 十字军版 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jumpsuit_01_06_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Ventris is a sleek jumpsuit that mixes several rip and stain resistant polymer fabrics for a dynamic design. It also features a half-zip front and adjustable belt to ensure an ideal fit while the soft inner lining makes it an ideal choice for all day wear. The special Crusader Edition was made to be worn by employees of the company and features the sword and C logo on the front.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Ventris 是一款时尚的连身衣,混合了多种防撕裂和防污聚合物面料,打造动感设计。它还具有半拉链前带和可调节腰带,以确保理想的贴合度,而柔软的内衬使其成为全天穿着的理想选择。 特别的十字军版是为公司员工佩戴而设计的,正面有剑和 C 标志。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "df914121-324f-4e45-9eb1-24bb838472d2",
+      "name": "Ventra Gloves",
+      "nameZh": "文鹊 手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7aa2a9fb-839a-45e0-b8ba-6f510a363597",
+      "name": "Ventra Gloves Dark Red",
+      "nameZh": "文鹊 手套 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0df281eb-15d8-48b8-861f-1c5e6e9f2f23",
+      "name": "Ventra Gloves White",
+      "nameZh": "文鹊 手套 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bd1c4014-649f-49c9-846e-a4500e914d34",
+      "name": "Ventra Gloves Orange",
+      "nameZh": "文鹊 手套 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bf71167b-debd-4252-96de-0c24ccdd6acd",
+      "name": "Ventra Gloves Imperial",
+      "nameZh": "文鹊 手套 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d46bcd1-94f0-4685-9cfa-47a115ef7ea1",
+      "name": "Ventra Gloves Olive",
+      "nameZh": "文鹊 手套 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cc5026ba-dd1b-4538-a8de-0b1ce21ff09a",
+      "name": "Ventra Gloves Seagreen",
+      "nameZh": "文鹊 手套 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "118b43e3-3007-4fe6-a4d3-b02d65eecaa0",
+      "name": "Ventra Gloves Sienna",
+      "nameZh": "文鹊 手套 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2fd2a3ae-e74c-4dd5-8513-8192887f1d22",
+      "name": "Ventra Gloves Black",
+      "nameZh": "文鹊 手套 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eb0b6443-b5e7-4a8b-95d1-b1b7d96f472d",
+      "name": "Ventra Gloves Red",
+      "nameZh": "文鹊 手套 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d46bdb78-6e0a-49d2-aeb0-4b90ae6de4a6",
+      "name": "Ventra Gloves Aqua",
+      "nameZh": "文鹊 手套 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a27edb06-852d-42d9-badd-0a903579b824",
+      "name": "Ventra Gloves Tan",
+      "nameZh": "文鹊 手套 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d74f8a5-75a3-4968-8fc6-45c5ffd537f0",
+      "name": "Ventra Gloves Yellow",
+      "nameZh": "文鹊 手套 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0a78e20c-f62d-424a-9f49-2445d5c1bb8f",
+      "name": "Ventra Gloves Grey",
+      "nameZh": "文鹊 手套 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "022b7d7e-85a4-4be2-b00e-c412f8e79921",
+      "name": "Ventra Gloves Blue",
+      "nameZh": "文鹊 手套 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b896c933-d555-4091-8ce2-61b497444b00",
+      "name": "Ventra Gloves Green",
+      "nameZh": "文鹊 手套 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bfe9a4fb-b273-4d04-a327-e4670793678a",
+      "name": "Ventra Gloves Twilight",
+      "nameZh": "文鹊 手套 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a3ab9174-82c5-4251-9d38-ecc4d60029b0",
+      "name": "Ventra Gloves Dark Green",
+      "nameZh": "文鹊 手套 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "001a34eb-b3a0-4c39-807a-63e43dc467b0",
+      "name": "Ventra Gloves Violet",
+      "nameZh": "文鹊 手套 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7057fde4-8b64-4899-b762-e146ccfeae26",
+      "name": "Ventra Gloves Purple",
+      "nameZh": "文鹊 手套 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_gloves_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "使用菲奥蕾的文鹊手套保持双手温暖干燥。微缝合打造紧密、剪裁合身,让您看起来时尚而温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a1b11659-1f1a-4e6b-b5f7-66242442e641",
+      "name": "Waldron Jacket White",
+      "nameZh": "沃尔顿 夹克 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_07_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Waldron suit exudes sophistication by fusing classic style with contemporary flourishes. OpalSky redefines success with this geometric patterned jacket, featuring a pinstriped false-shirt and tie layered underneath, plus a unique split-seam back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Waldron 套装将经典风格与现代风格融为一体,散发着精致的气息。欧珀空这款几何图案夹克重新定义了成功,其特点是细条纹假衬衫和下面叠穿领带,以及独特的开衩后背。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "153c23bc-b453-4183-9139-f5dbd282dc22",
+      "name": "Waldron Jacket Black",
+      "nameZh": "沃尔顿 夹克 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_07_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Waldron suit exudes sophistication by fusing classic style with contemporary flourishes. OpalSky redefines success with this geometric patterned jacket, featuring a pinstriped false-shirt and tie layered underneath, plus a unique split-seam back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Waldron 套装将经典风格与现代风格融为一体,散发着精致的气息。欧珀空这款几何图案夹克重新定义了成功,其特点是细条纹假衬衫和下面叠穿领带,以及独特的开衩后背。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2f055639-b2e4-4482-a435-49d80706f6b2",
+      "name": "Waldron Jacket Blue",
+      "nameZh": "沃尔顿 夹克 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_07_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Waldron suit exudes sophistication by fusing classic style with contemporary flourishes. OpalSky redefines success with this geometric patterned jacket, featuring a pinstriped false-shirt and tie layered underneath, plus a unique split-seam back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Waldron 套装将经典风格与现代风格融为一体,散发着精致的气息。欧珀空这款几何图案夹克重新定义了成功,其特点是细条纹假衬衫和下面叠穿领带,以及独特的开衩后背。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "75a2e15a-60c1-49cd-838e-de3cad6c2037",
+      "name": "Waldron Pants White",
+      "nameZh": "沃尔顿 裤子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_pants_06_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Waldron suit fuses classic style with contemporary flourishes in a way that's become definitively OpalSky. The repeating geometric pattern travels the length of the jacket and pants to create a cutting edge look that will turn heads wherever you go.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Waldron 套装将经典风格与现代风格融为一体,已成为绝对的欧珀空。重复的几何图案贯穿夹克和裤子的长度,营造出一种前沿的外观,无论你走到哪里,都会引人注目。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "290d5c7a-e71e-419e-9d7e-0b8973ddb82c",
+      "name": "Waldron Pants Black",
+      "nameZh": "沃尔顿 裤子 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_pants_06_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Waldron suit fuses classic style with contemporary flourishes in a way that's become definitively OpalSky. The repeating geometric pattern travels the length of the jacket and pants to create a cutting edge look that will turn heads wherever you go.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Waldron 套装将经典风格与现代风格融为一体,已成为绝对的欧珀空。重复的几何图案贯穿夹克和裤子的长度,营造出一种前沿的外观,无论你走到哪里,都会引人注目。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2e70e815-a09e-44ea-b897-db2789acffd0",
+      "name": "Waldron Pants Blue",
+      "nameZh": "沃尔顿 裤子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_pants_06_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Waldron suit fuses classic style with contemporary flourishes in a way that's become definitively OpalSky. The repeating geometric pattern travels the length of the jacket and pants to create a cutting edge look that will turn heads wherever you go.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Waldron 套装将经典风格与现代风格融为一体,已成为绝对的欧珀空。重复的几何图案贯穿夹克和裤子的长度,营造出一种前沿的外观,无论你走到哪里,都会引人注目。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4066637-1cfa-4246-909c-72226f6c4ca0",
+      "name": "Wally's Bar Retro T-Shirt",
+      "nameZh": "沃利酒吧 T恤 复古",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_01_wallysbar",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Show your support for local businesses with the Wally's Bar Retro T-Shirt. This premium white shirt made from natural fibers showcases New Babbage's favorite bar, featuring a bright neon pink palm tree that's synonymous with Wally's décor.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "通过沃利酒吧 T恤 复古 表达您对当地企业的支持。这款由天然纤维制成的优质白色衬衫展示了新巴贝奇最喜欢的酒吧,以一棵明亮的霓虹粉色棕榈树为特色,是沃利装饰的代名词。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a55ae78-960a-498b-b1cc-91e179a4d8f9",
+      "name": "Esteril Lab Coat",
+      "nameZh": "无菌 实验室外套",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_jacket_01_01_scientist",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Esteril Lab Coat from luxury brand Fiore dares to answer the question, \"Should laboratory clothing be fashionable?\" with a resounding, \"Yes.\" Based on the bestselling Ati Jacket, this coat features slim tailoring, a high collar, and striking asymmetrical design.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "奢侈品牌菲奥蕾的无菌实验室外套敢于回答\"实验室服饰应该时尚吗\"的问题,并响亮地回答\"是\"。 这款外套以最畅销的 埃蒂夹克,采用修身剪裁、高领和引人注目的不对称设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f85c5a3-101f-4a8c-ab27-ad8a45dc671b",
+      "name": "Esteril Lab Coat ASD Edition",
+      "nameZh": "无菌 实验室外套 联科发版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_jacket_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Esteril Lab Coat from luxury brand Fiore dares to answer the question, \"Should laboratory clothing be fashionable?\" with a resounding, \"Yes.\" Based on the bestselling Ati Jacket, this coat features slim tailoring, a high collar, and striking asymmetrical design.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "奢侈品牌菲奥蕾的无菌实验室外套敢于回答\"实验室服饰应该时尚吗\"的问题,并响亮地回答\"是\"。 这款外套以最畅销的 埃蒂夹克,采用修身剪裁、高领和引人注目的不对称设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1806ffa5-84ed-4252-9daf-947fde440f9c",
+      "name": "MISC T-Shirt White",
+      "nameZh": "武藏 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek2025_misc",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Proclaim your admiration for MISC's cutting-edge ships with this high-quality white t-shirt, featuring the company's logo on the front and back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这款高品质白色 T 型衬衫,正面和背面均印有该公司的标志,表达您对 MISC 尖端船舶的钦佩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "068920d7-06fc-49a5-8ad5-c4c29f791139",
+      "name": "MISC Hat",
+      "nameZh": "武藏工业 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_misc_02_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Evoke the industrial spirit of MISC by sporting this tan hat featuring the company's emblem.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "通过佩戴这款带有公司标志的棕褐色帽子来唤起 MISC 的工业精神。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79741092-6bee-4e89-9b10-6f3decf616d0",
+      "name": "MISC Hat Blue and White",
+      "nameZh": "武藏工业 帽子 蓝白",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek2025_misc",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "This blue and white cadet hat features a minimalistic version of MISC's logo on the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这款蓝白相间的学员帽正面印有 MISC 标志的简约版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f254ba07-da76-463c-a26b-c3a6f54cd168",
+      "name": "MISC T-Shirt",
+      "nameZh": "武藏工业 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_misc_03_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This tan shirt sports the MISC name and logo. Perfect for those with an affinity for reliable industrial ships imbued with a slight Xi'an influence.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这款棕褐色衬衫带有 MISC 名称和徽标。非常适合那些有 亲度 可靠的工业船舶,带有轻微的西安影响。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5d57c2bd-3b1a-4eb1-b4fc-cb284d7ccae5",
+      "name": "Silverton Jacket CFP",
+      "nameZh": "西弗顿 夹克 繁荣公民",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.\n\nThe CFP edition is a deep, fjord blue with the CFP's distinctive logo printed across the chest and back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。\n\nCFP 版本是深邃的峡湾蓝色,胸部和背部印有 CFP 独特的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d48cdbef-41da-48e5-bd8b-4323216b6e2e",
+      "name": "Silverton Jacket Onyx",
+      "nameZh": "西弗顿 夹克 黑玛瑙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c9eb28ff-e673-4942-86df-1858401d7034",
+      "name": "Silverton Jacket Tan",
+      "nameZh": "西弗顿 夹克 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9c480668-5132-45a8-887a-91ca8a156c4c",
+      "name": "Silverton Jacket Blue",
+      "nameZh": "西弗顿 夹克 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c38d5709-6956-49fb-8cce-d55e23b57ee5",
+      "name": "Silverton Jacket Pine",
+      "nameZh": "西弗顿 夹克 松木色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "99d1661c-6494-4268-8a0d-64ce04b1ca38",
+      "name": "Silverton Jacket AA Defense",
+      "nameZh": "西弗顿 夹克 援联防卫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_05_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.\n\nThe AA Defense edition features a gray, urban camo pattern with bold white lettering across the chest showcasing that the wearer was a part of Alliance Aid's Defense Division, assisting Levski during their time of need.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。\n\nAA Defense 版采用灰色城市迷彩图案,胸前有醒目的白色字样,表明佩戴者是援助联盟国防部门的一员,在他们需要的时候提供帮助 列夫斯基。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b98c7ca-35a1-4c8e-ad7e-a24eef4d6aab",
+      "name": "Silverton Jacket AA Collections",
+      "nameZh": "西弗顿 夹克 援联收集",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.\n\nThe AA Collections edition is olive green with bold white lettering across the chest showcasing that the wearer was a part of Alliance Aid's Collections Division, assisting Levski during their time of need.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。\n\nAA 系列版为橄榄绿色,胸前有醒目的白色字样,表明佩戴者是援助联盟收藏部门的一员,在他们需要的时候提供帮助 列夫斯基。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "af8854a4-8fd8-40ea-8316-86d26bda2adb",
+      "name": "Silverton Jacket AA Transport",
+      "nameZh": "西弗顿 夹克 援联运输",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_04_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.\n\nThe AA Transport edition is predominately tan with bold white lettering across the chest showcasing that the wearer was a part of Alliance Aid's Transport Division, assisting Levski during their time of need.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。\n\nAA 运输版主要是棕褐色,胸前有醒目的白色字样,表明佩戴者是援助联盟运输部门的一员,在他们需要的时候提供帮助 列夫斯基。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "47fcf5a3-c00d-4a75-906b-0183f1aa32e0",
+      "name": "Silverton Jacket Brown",
+      "nameZh": "西弗顿 夹克 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "When you're on the frontier, you need reliable clothing that won't fray when the going gets tough. That's why DMC made the Silverton jacket with double-stitched, element-resistant leather and plenty of roomy pockets so you can keep your supplies on hand. With the Silverton, you'll be prepared for anything.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "当你在边疆时,你需要可靠的服饰,在遇到困难时不会磨损。这就是为什么丹宁牛仔制作了 Silverton 夹克 采用双缝、抗元素皮革和大量宽敞的口袋,这样您就可以随身携带补给。 有了 Silverton,您将为任何事情做好准备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d73fc595-1268-47fc-a965-c86522928e37",
+      "name": "Silverton Pants Indigo",
+      "nameZh": "西弗顿 长裤 靛蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_pants_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Made with a sturdy blend of tough and flexible materials, the Silverton pants are the perfect fit for someone who needs heavy-duty workwear without sacrificing mobility. Got a job to do? We've got you covered.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Silverton 裤子采用坚固耐用的坚韧柔韧材料混合制成,非常适合需要重型工作服而又不牺牲活动性的人。有 合约 要做? 我们已经为您准备好了。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2b3adcf0-d968-4752-b87a-bf083e97fa7e",
+      "name": "Silverton Pants CFP",
+      "nameZh": "西弗顿 长裤 繁荣公民",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_pants_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Made with a sturdy blend of tough and flexible materials, the Silverton pants are the perfect fit for someone who needs heavy-duty workwear without sacrificing mobility. Got a job to do? We've got you covered.\n\nThe CFP edition is a deep fjord blue with black accents.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Silverton 裤子采用坚固耐用的坚韧柔韧材料混合制成,非常适合需要重型工作服而又不牺牲活动性的人。有 合约 要做? 我们已经为您准备好了。\n\nCFP 版本是带有黑色点缀的深峡湾蓝色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e20fe5a9-0a6b-4d63-b54d-7ea70be8e40d",
+      "name": "Silverton Pants Jade",
+      "nameZh": "西弗顿 长裤 翡翠色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_pants_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Made with a sturdy blend of tough and flexible materials, the Silverton pants are the perfect fit for someone who needs heavy-duty workwear without sacrificing mobility. Got a job to do? We've got you covered.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Silverton 裤子采用坚固耐用的坚韧柔韧材料混合制成,非常适合需要重型工作服而又不牺牲活动性的人。有 合约 要做? 我们已经为您准备好了。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "457f27cb-80a9-419f-b230-7c1a8fbfa033",
+      "name": "Silverton Pants Olive",
+      "nameZh": "西弗顿 长裤 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_pants_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Made with a sturdy blend of tough and flexible materials, the Silverton pants are the perfect fit for someone who needs heavy-duty workwear without sacrificing mobility. Got a job to do? We've got you covered.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Silverton 裤子采用坚固耐用的坚韧柔韧材料混合制成,非常适合需要重型工作服而又不牺牲活动性的人。有 合约 要做? 我们已经为您准备好了。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "09d1e163-9466-4415-aebf-877eaf274cfa",
+      "name": "Silverton Pants Sage",
+      "nameZh": "西弗顿 长裤 鼠尾草色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_pants_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Made with a sturdy blend of tough and flexible materials, the Silverton pants are the perfect fit for someone who needs heavy-duty workwear without sacrificing mobility. Got a job to do? We've got you covered.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Silverton 裤子采用坚固耐用的坚韧柔韧材料混合制成,非常适合需要重型工作服而又不牺牲活动性的人。有 合约 要做? 我们已经为您准备好了。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6ee8024f-13b5-48b5-81ae-ddbe65ca3bfc",
+      "name": "Silverton Pants Charcoal",
+      "nameZh": "西弗顿 长裤 炭灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Made with a sturdy blend of tough and flexible materials, the Silverton pants are the perfect fit for someone who needs heavy-duty workwear without sacrificing mobility. Got a job to do? We've got you covered.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Silverton 裤子采用坚固耐用的坚韧柔韧材料混合制成,非常适合需要重型工作服而又不牺牲活动性的人。有 合约 要做? 我们已经为您准备好了。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "05cddb57-26fa-4dab-aa79-1f4a5c11a9d9",
+      "name": "Hillcrest Boots",
+      "nameZh": "希尔克雷斯特 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_shoes_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Spend all day in your Hillcrest boots. Rugged yet refined, the boots feature a stylish and waterproof brown synthetic leather with red inlays and yellow stitching. A comfortable, odor absorbing insole and slip resistant outer sole will keep you comfortable and on your feet.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 27,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "在希尔克雷斯特靴子中度过一整天。这款靴子坚固而精致,采用时尚防水的棕色合成皮革,带有红色镶嵌和黄色缝线。 舒适、吸异味的鞋垫和防滑外底将使您保持舒适和站立。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "276cd707-7a2d-4d65-9d2e-3bc509d8a225",
+      "name": "Trailblazer Boots",
+      "nameZh": "先驱 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_05_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "These leather ankle-high boots feature a dura-tread sole, reinforced metal eyeholes for secure lacing, and a soft-stretch ankle to make taking them on and off a breeze. A classic design from Grindstone that can easily go from the office to the trail.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "这款皮革及踝靴采用硬质胎面鞋底、用于安全系带的加固金属眼孔以及柔软的弹力脚踝,让穿脱变得轻而易举。Grindstone 的经典设计,可以轻松地从办公室到小径。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d8036474-f729-4bdf-95dd-6c592200d364",
+      "name": "Volatus Balaclava Stealth Kitten",
+      "nameZh": "翔空 蒙面头套 暗影猫",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_mask_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Volatus Balaclava is a staple for security and military operatives. Designed using strong, breathable, 100% Sol-grown cotton with reinforced polymer fibers embedded into the material, this balaclava serves to both keep you comfortable, as well as obscure your identity. The signature pink with blue whiskers imprinted on this mask, combined with the limited-edition Shinobi Sally icon make this face wear a statement piece for any look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Volatus Balaclava 是安全和军事人员的必备品。这款巴拉克拉法帽采用坚固、透气的 100% Sol 生长棉制成,材料中嵌入了增强聚合物纤维,既能让您保持舒适,又能掩盖您的身份。 这 信号 这款面具上印有蓝色胡须的粉红色,结合限量版的 Shinobi Sally 图标,使这张脸成为适合任何造型的个性单品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6edb2097-8cc5-47af-90a9-cddf597d4b8d",
+      "name": "Tipper Hat Whammer's",
+      "nameZh": "小费帽 温姆堡版",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_hat_01_whammers01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Tipper hat from Stegman's features a pre-curved bill for comfortable wear from day one.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 8,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Stegman's 的小费帽采用预弯曲的喙,从第一天起就穿着舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b94eb351-72a8-40a3-b6d6-f65c09e2c73f",
+      "name": "Tipper Hat Ellroy's",
+      "nameZh": "小费帽埃尔罗伊版",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_hat_02_ellroys01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Tipper hat from Stegman's features a pre-curved bill for comfortable wear from day one.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 8,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Stegman's 的小费帽采用预弯曲的喙,从第一天起就穿着舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "450f8e9c-4d81-441f-8c54-807bb1086b94",
+      "name": "Tipper Hat Kel-To",
+      "nameZh": "小费帽凯尔托版",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_hat_01_kelto01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Tipper hat from Stegman's features a pre-curved bill for comfortable wear from day one.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 8,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "Stegman's 的小费帽采用预弯曲的喙,从第一天起就穿着舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c9842901-8d78-4273-8bc5-2297f4389171",
+      "name": "Treadlight Shoes",
+      "nameZh": "小心谨慎鞋",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Make business casual with Octagon's elite Treadlight line of shoes. Elegant but unassuming for the truly independent operator, the Treadlight's premium construction looks as at home in the boardroom as it does at the spaceport. Extremely durable rubber-mesh soles and an easy-to-clean artificial leather exterior allow for extended use without the usual wear and tear.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "用八边形的精英 Treadlight 系列鞋打造商务休闲装。对于真正独立的运营商来说,Treadlight 的优质结构优雅但不起眼,在董事会和太空港看起来一样自在。 极其耐用的橡胶网鞋底和易于清洁的人造皮革外壳允许长时间使用,而不会产生通常的磨损。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c367fff0-b946-4873-acfd-bbf270f5d2f5",
+      "name": "Duck Sword T-Shirt",
+      "nameZh": "小鸭刀 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_banu03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Stories abound of Human's love of space adventures with Drake Cutlass, so a Banu souli enthusiastically designed this shirt.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "人类对太空冒险的热爱与 Drake Cutlass 的故事比比皆是,所以 巴努 souli 热情地设计了这款衬衫。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6a2e5f5-c390-4399-ae1a-85997e018029",
+      "name": "Intergalactic Aerospace Expo T-Shirt",
+      "nameZh": "星系际航空航天博览会 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_expo_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The logo for the Intergalactic Aerospace Expo graces this magenta shirt made from 100% cotton.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "星际航空航天博览会的标志为这款由 100% 纯棉制成的洋红色衬衫增光添彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "040f1b65-c351-49da-af08-b9bd3928646f",
+      "name": "Rescue Required T-Shirt",
+      "nameZh": "需要救援 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_assistance_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "In space, no one can hear your scream. That's why they created ECN alerts. Commemorate the kindness of strangers with the Rescue Required shirt, featuring an astronaut fleeing from danger.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "在太空中,没有人能听到你的尖叫声。这就是他们创建 ECN 警报的原因。 用 Rescue Required 衬衫纪念陌生人的善意,上面有一名宇航员逃离危险。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfcff8c6-0a9d-4a87-adfd-ca73a2edfca4",
+      "name": "Cliffback T-Shirt",
+      "nameZh": "崖归 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "00fd8adb-9306-44cf-b285-1f9b3f5e2a98",
+      "name": "Cliffback T-Shirt Dark Red",
+      "nameZh": "崖归 T恤 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a5989f0f-1607-4402-84eb-5babd0a20c4e",
+      "name": "Cliffback T-Shirt White",
+      "nameZh": "崖归 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a51139f3-4547-4ba8-adfe-e6dbbbdd85fa",
+      "name": "Cliffback T-Shirt Orange",
+      "nameZh": "崖归 T恤 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "da739f16-1141-4fd7-9a3e-acc6d67cd5fa",
+      "name": "Cliffback T-Shirt Imperial",
+      "nameZh": "崖归 T恤 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c938355a-00b5-477e-87b0-fa06d1b17594",
+      "name": "Cliffback T-Shirt Seagreen",
+      "nameZh": "崖归 T恤 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f1437b2-f9cf-44c4-a171-e8dad0412053",
+      "name": "Cliffback T-Shirt Sienna",
+      "nameZh": "崖归 T恤 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c1497637-e863-405a-8c0b-fd3e2ae350bc",
+      "name": "Cliffback T-Shirt Black",
+      "nameZh": "崖归 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "277913db-ceaf-4898-b792-82363aa27547",
+      "name": "Cliffback T-Shirt Red",
+      "nameZh": "崖归 T恤 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eb5db470-1763-4297-80f4-0b48d1654cca",
+      "name": "Cliffback T-Shirt Aqua",
+      "nameZh": "崖归 T恤 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4b19973-810d-4453-ae07-877d7c7ca672",
+      "name": "Cliffback T-Shirt Tan",
+      "nameZh": "崖归 T恤 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "91288bdc-44ee-4125-8f0b-cc95ed7ffa1e",
+      "name": "Cliffback T-Shirt Yellow",
+      "nameZh": "崖归 T恤 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f1dbf8f-a8bc-4499-bbe4-c54b027ae73d",
+      "name": "Cliffback T-Shirt Grey",
+      "nameZh": "崖归 T恤 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5692dd55-2269-40f7-8d2e-f6566ce39301",
+      "name": "Cliffback T-Shirt Blue",
+      "nameZh": "崖归 T恤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 16,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

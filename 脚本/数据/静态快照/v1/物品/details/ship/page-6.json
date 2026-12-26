@@ -1,0 +1,4732 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "ship",
+  "page": 6,
+  "pageSize": 100,
+  "total": 1546,
+  "items": [
+    {
+      "id": "0ad693c8-8923-4a58-83bc-d8ffe22242c7",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Zeus_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e2bab80-5f93-49a8-b7fe-c59011d7acff",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_Breachable_OpenClose_Perseus_Personnel",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 19000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f497bcc-57e7-40c4-9e47-71980c6a9553",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_RSI_Meteor_Ground_Fuelport",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 32
+    },
+    {
+      "id": "10c09c8d-43b7-4717-ba01-2000aa8d0f86",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Carrack_Docking",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 21000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "1302b291-4753-42d1-a724-b8e3641071a5",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Exterior_MISC_Starlancer_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 24500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "14c3c643-7679-4d77-9bd2-06b7c23cbdd5",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Docking_Animator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15de3627-2cae-424c-bd9d-24c5a697eedc",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_crus_Starlifter_Rear_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 31500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "18dcf328-2d82-43d6-8549-f541ba28e483",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Valkyrie",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 17500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1947e83f-5287-4cd7-a463-82063e51014b",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_RSI_Aurora_GS_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "1c3f3404-32ab-4a06-9761-be6a75a30367",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Constellation_CargoBay_Taurus",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 6000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 7
+    },
+    {
+      "id": "1c5c4ae9-cd7a-4c4c-aa81-3462618aa45f",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Exterior_DRAK_Clipper_Lift",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 5
+    },
+    {
+      "id": "1e84125e-f864-4dba-8887-3426566be25c",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Exterior_ANVL_Liberator_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 105000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "20002afa-24dd-4963-9980-226bbd2f1f63",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Spirit",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 11600,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "201aff6c-168b-40a4-890e-0f4c1f75d2f5",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_ANVL_Cargopod_Left",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "205e6ad6-9f57-45b1-82d4-6bb6f9803b79",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_MPUV_Cargo_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "223cd445-2658-40ee-9544-db0151c84cc4",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_RSI_Constellation_GS_Phoenix_Airlock_Addon",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 7500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 9
+    },
+    {
+      "id": "231e4fb9-8948-438b-9904-4178464d1528",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_IP_Vanguard_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 7000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "23d1f387-9d90-4a95-82c4-482424ce1a81",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Docking_Animator_ANVL_Liberator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 2000,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 24000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a9b82ca-0668-4aef-9ed9-38cb58fcd8b5",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_ARGO_MOTH_Elevator_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "2ac03c80-a831-4973-9454-166dba323809",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Docking_Animator_DRAK_Command_Module",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 2000,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "2e32912e-f6f5-4be6-820b-b4b9e7ea66da",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_Breachable_OpenClose_Aurora_Mk2_Cargo_Rack",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 300,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "3157a45d-c6a0-4704-a776-12b3feccce15",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Exterior_AEGS_Retaliator_Rear_TorpedoBay",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "327a6655-7875-4d50-92f0-5765f1e0f496",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Exterior_ANVL_Liberator_Elevator_Door_Left",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 30000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "32818d61-7bd8-4430-802a-3c8954f864e7",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_Component_Breachable",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "331d6500-232e-478c-ae38-c0023d9279cc",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Perseus_Airlock_Int_Mid",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 28500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "334c7d8d-d80d-4d63-9e6a-a80c2c4de58e",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Zeus_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "37d46e6e-72bb-403f-98cd-a519d93838f4",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Reclaimer_Airlock_Dock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 15000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3c2c9370-4ed7-4f54-9f60-a55fe378a3d3",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Reliant",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2300,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ccfbee4-babd-48a3-ad22-5bdafe5731bd",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Zeus_Ladder_Gate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3f62df5f-228f-43ab-8dc1-6d407be83cc0",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Exterior_DRAK_Ironclad_Hanger_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 60000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "41e4bfb3-4a99-443a-b918-f71ba14704c2",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_VNCL_Stinger_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 8800,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4209243b-b5d7-3980-76b8-ad9beb274c8d",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_MRAI_Guardian_MX_Elevator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4322ad7f-7a77-40d7-bf7e-8daa09a151b8",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_GLSN_Shiv_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "4609dabd-21d1-43be-8490-82f60819780a",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_Breachable_OpenClose_AEGS_Idris_Front_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "46a50aa4-fe10-48b8-8772-5075e13ef21b",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_Breachable_OpenClose_GAMA_Tyilui_Hangar",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 12600,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4725faf9-4517-41f2-adfd-d3ad9e2fb36c",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_ARGO_MOTH_Personnel",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 9000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4788570a-76e6-6d9c-d8ac-6a6b28999b84",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_RSI_Apollo_Elevator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 6000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5338374d-1a50-4e2f-88a1-9ded3d061052",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_Breachable_OpenClose_Constellation_Mk5_Personnel",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 8000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "53cf62ad-f096-4bd1-8dc8-7314cc975c8c",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_Starfarer_CargoDoor",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 22100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "56003793-3611-402a-bed5-8475e6ed06cb",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_Ironclad_Int_Docking",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "58df0aca-f7b5-43b4-bbce-7bd63c3a78a1",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_AEGS_Idris_Rear",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2520000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5cfe0576-ae03-4eb4-a459-1f7e66af651d",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_RSI_Polaris_Hangar_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 642600,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e1ca131-b57d-4594-a096-51e91e92fb4b",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_RSI_Constellation_GS_Ground_Fuelport",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "617445c9-ec05-4b86-ad7a-d0b67fc32c44",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_crus_Starlifter_Rear_Ramp_A2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 43600,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61e13ce3-d4df-4c1b-8bc0-5d25c6623ca1",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_RSI_Constellation_Mk5_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 13500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "659ac989-5185-45c2-a466-1cc46060413a",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_Cutlass_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4600,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "67f790cf-2f87-4694-ae64-da5d6f092e58",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_RSI_Polaris_CargoRamp_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 300000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "69880379-2d17-433e-9c57-e96ee524a7d2",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Constellation_Elevator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "6cc8536a-ba23-47dc-ad07-5a0bd937bca8",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_GAMA_Railen_RearAirlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 11400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "6dc24490-8030-479f-88bf-bf8b0a37ac41",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Reclaimer_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 15000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "717c18c9-db8c-4160-92f4-c167da510cbc",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_ARGO_MOTH_RearElevator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 9000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72cb37c7-f58e-4936-a86a-1a5dff5468b0",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_IP_Prowler_Drop",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3800,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7e659595-ca84-4361-bcae-9d28729f570a",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_NoRoomConnector_RSI_Constellation_GS_Merlin_Bay",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1234,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9463e0e4-7d09-4ea7-b27b-280cc56d4961",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Constellation_Merlin_Docking",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 6000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d3ac8e7-a202-4882-835b-590f2e4b254d",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_MISC_Hull_B",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 8000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "9fb9314e-40bf-4b87-a8f1-45b68b551359",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Docking_Animator_DRAK_Ironclad",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 2000,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 20000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a1c9f2d7-593d-4679-8b3d-22204a9f0b86",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Aurora_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "a230509d-8a57-4c2f-87e4-cbd32e2abda5",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_Freelancer_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "b3d4b487-2caa-484e-ac69-c8ad20a4e4d9",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Redeemer",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 11900,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9dc9328-2477-4d52-b00b-86310f401cfa",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_Starlite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba184daa-70c3-4e13-9dfd-0a4df4b07695",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Caterpillar_Docking_Collar",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 2000,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 28500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "c08d2e65-3fce-45c8-ad16-e68290da9b96",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Galaxy_Docking_Collar",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 2000,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c58ea601-320c-4a24-a994-c1ca13d663dc",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_RAFT",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 12200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c6a89dc0-231a-4b30-8369-f38eee878fd1",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_IP_Skylark_Constellation_Mk5_Docking",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 13500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "cff78396-c9b6-43ba-b311-bdc855ab2a08",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_IP_Prowler",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 7400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d7e5524f-175a-46aa-92d4-f7550b4a3681",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_Asgard_Rear",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 14000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "de1543cc-4876-454d-9649-b4fbd18a54aa",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_Liberator_Docking_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 45000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dec459f2-d44a-41ec-aaa0-a92769cd8e0c",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Exterior_ANVL_Liberator_Bay_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 45000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "e5ce64f1-c7dc-4b3e-9c64-1c4c1fd409af",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_StarRunner",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 9800,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e9af8bdb-ccfe-40e8-95f2-04985da8a662",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Docking_Animator_MISC_Hull_B_Ext",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 12000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9b962d6-07d7-49ae-979a-768fcdcd52e6",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_DRAK_Ironclad_Docking",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 20000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff634075-d44d-4d9f-8d69-85cce6268372",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenClose_400i_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 12300,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "00ec9ca2-6a4e-4b53-9ad3-bc257d330743",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Double_AEGS_2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 256
+    },
+    {
+      "id": "01110139-794e-4133-9bbe-cbe520c4117d",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_9x16_Small_MultiCloseProximity",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 170
+    },
+    {
+      "id": "028101f8-a9b9-4ec5-8dc0-b732bc170cf3",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_Physical_Clipper_OpenLockLight",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 43
+    },
+    {
+      "id": "029af46e-4bee-4cfc-97d1-34a5a06ade35",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_4x3_Elevator_RSI_Lift",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 25
+    },
+    {
+      "id": "02ea923b-c288-4a1a-a96f-d53a9bc7227f",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_Physical_Retaliator_FrontCargo_Lift_Exterior",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 18
+    },
+    {
+      "id": "03636749-c12d-48b7-be78-fb02161a1cca",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_Airlock_MISC_Freelancer_MAX_Derelict",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 125
+    },
+    {
+      "id": "04c27fcb-6cc7-48dc-b459-3324f59e9599",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_9x16_Small_ANVL_Carrack_Pods",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 11
+    },
+    {
+      "id": "062c6737-da4d-4254-a048-8e76545b0e24",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_AEGS_Reclaimer_Ladder_Lift",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "071fc2e1-c6a7-435f-9d80-f1c573990aae",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_400i_Armoury",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 11
+    },
+    {
+      "id": "08476dae-4a57-4013-9bff-d9ab374a2654",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_AEGS_Hammerhead_Left",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 24000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "0b965b65-c587-4c36-b483-a4ebb9facae3",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_9x16_Orig_physical",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 5
+    },
+    {
+      "id": "12ce6234-3409-4eaa-8c9a-bcd4517a3dc7",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_MISC_9x16_Elevator_UpDown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 15
+    },
+    {
+      "id": "17d79d20-1858-405b-be14-a83cefc49564",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_400i_Exterior_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5300,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1a03089c-cee0-4916-b07a-7aff53a9850b",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Constellation_Mk5_CargoBay",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 31500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c899352-aefe-4a56-8e2f-ed591280c44e",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Caterpillar_SideElevator_Room2_Left",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 42000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 10
+    },
+    {
+      "id": "1d703c08-1870-4f44-beb7-3888d87c86fb",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_1x1_3D_Gama_Hyun_Cargobay",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 32
+    },
+    {
+      "id": "2277e3e1-f777-40c3-8061-2fbea9f9b3f2",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORIG_400i_Lift_Garage",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "2673eb4a-afac-4f86-b7b8-658a292e7450",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Double_AEGS_Airlock_Locked",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "269efcc5-15c1-4f16-b638-b9f6fc639930",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_DRAK_Corsair_Docking_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "27c7d8f1-56ea-4b86-b4fd-3e7f2902a4b6",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_Idris_ARGO_Locked",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 8000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "28e7a504-efe3-4d66-bc99-b3ab2d530a9a",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_CRUS_Starlifter_Door_Bottom",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 13500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "2bf97fa1-53b3-492e-bff8-3875e7672a1a",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_9x16_Elevator_UpDown_ARGO",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 9
+    },
+    {
+      "id": "2d7e111c-e1a8-490b-a0ea-a493b00fbf28",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_CRUS_Starlifter",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2e92d26e-9467-4e5a-855d-07df8199cd42",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_CNOU_Nomad_Cargo_Bed",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "2f1b41ee-d168-4bf7-af0f-735a781dfae8",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ANVL_Valkyrie_Door_Left_CitizenCon",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 6000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 7
+    },
+    {
+      "id": "30bd6547-0ecd-4810-9cd4-8f946f40670d",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_ANVL_Paladin_Blastshield_Lower",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "32c05ac2-990f-4daa-b327-b2c4365f110a",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_400i_Docking_Collar",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "38d4cbee-a2b3-40cb-88ac-fed31565d355",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Ext_Dam_RSI_Polaris_Airlock_Exterior_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 24000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    }
+  ]
+}

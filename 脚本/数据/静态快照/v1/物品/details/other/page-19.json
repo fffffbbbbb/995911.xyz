@@ -1,0 +1,4240 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 19,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "71a65fca-b58c-461d-ba4b-4ed0032ae45d",
+      "name": "Prowler Deadlock Camo Livery",
+      "nameZh": "徘徊者 僵局迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Grey_Grey_Yellow_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Disguise the silhouette of the Prowler with the Deadlock Camo livery, featuring a grey camo pattern with yellow highlights.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "用 Deadlock 迷彩涂装来掩饰徘徊者的轮廓,该涂装具有带有黄色亮点的灰色迷彩图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba1985ee-060c-4016-bed9-d68e54860bde",
+      "name": "Prowler Wanderer Livery",
+      "nameZh": "徘徊者 流浪者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_AlienWeek_Platinum_Silver_Purple_Mosaic",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Wanderer livery features crisscrossing purple and grey lines over a platinum foundation. Inspired by the sacred Xi'an gardens of R.aip?uang, famous for its trails that wander in surprising ways and encourage a focus on the journey instead of the destination.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "Wanderer 涂装在铂金基础上以紫色和灰色交叉的线条为特色。灵感来自神圣的西安花园?Uang 以其以令人惊讶的方式漫步的小径而闻名,并鼓励人们专注于旅程而不是目的地。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "25b3d795-84c3-41c2-88d5-94c82c75e07f",
+      "name": "Prowler Hamada Livery",
+      "nameZh": "徘徊者 岩漠涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Tan_Brown_Cream",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Hamada livery mixes tan and various shade of brown on the Prowler.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "滨田涂装在徘徊者身上混合了棕褐色和各种深浅不一的棕色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fd8fa88f-6f7f-4c83-b8e1-c42aaff42627",
+      "name": "Prowler Ocellus Livery",
+      "nameZh": "徘徊者 眼纹涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Ocellus livery replicates the look of the Prowler during the Second Tevarin War. It features a bold red fuselage meant to draw attention and trick aggressors into shooting at the most heavily armored part of the ship.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "Ocellus 涂装复制了第二次特瓦林战争期间徘徊者的外观。它采用大胆的红色机身,旨在吸引注意力并诱骗侵略者向飞船最重装甲的部分开火。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9c08388f-6969-4a2b-95cc-540f1d509f1e",
+      "name": "Prowler Silverado Livery",
+      "nameZh": "徘徊者 银嚣涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Silver_Titanium_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Elevate the Prowler above the ordinary with the Silverado livery featuring striking silver with black and gold highlight.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "Silverado 涂装采用醒目的银色和黑色和金色亮点,将 Prowler 提升到普通之外。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd2b2955-a2b5-47d9-80e5-c91545aadca4",
+      "name": "Francis the Party Animal Plushie",
+      "nameZh": "派对动物弗朗西斯 毛绒玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushy_orison_whale_1_d",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.3182,
+        "height": 0.2231,
+        "length": 0.6655
+      },
+      "occupancyScu": 0.0283,
+      "description": "There's only one thing Francis the Stormwal loves more than sailing through the clouds in Crusader's atmosphere and that's a good party. Make Francis the featured guest at your next event with this soft and squeezable plushie that's already wearing a hat fit for the occasion.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "风暴弗朗西斯只有一件事比在十字军的大气层中航行更喜欢,那就是一场精彩的派对。 让弗朗西斯成为您下一次活动的特色嘉宾,这款柔软且可挤压的毛绒玩具已经穿着适合该场合的帽子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "487d7599-1d72-4067-8655-b17acef94d3d",
+      "name": "Pyro Resupply Commemorative Display",
+      "nameZh": "派罗补给纪念品",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Static_Diorama_Cargo_Scavanger_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 3.5,
+        "height": 1.65,
+        "length": 3.5
+      },
+      "occupancyScu": 20,
+      "description": "Remember your part in resupplying the dangerous Pyro system with this commemorative display featuring artfully arrayed large cargo containers tagged with decorative graffiti.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "记住你在为危险的 派罗 系统补充方面所扮演的角色 显示器 具有巧妙排列的大型货柜,上面贴有装饰性涂鸦。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "30d9c6da-a116-45ea-b321-33ccdddfedf8",
+      "name": "Turret",
+      "nameZh": "炮塔",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "TMBL_Cyclone_Module_AntiAir",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 80,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "9ec50960-3cea-4dd1-b2cb-bbeb33a65ca5",
+      "name": "Turret",
+      "nameZh": "炮塔",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "TMBL_Cyclone_Module_Cargo",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 80,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f243d9b6-39c3-43e0-beb1-ca267a122a23",
+      "name": "Bacon Club Sandwich",
+      "nameZh": "培根总汇三明治",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_sandwich_twyns_01_bacon_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1327,
+        "height": 0.0304,
+        "length": 0.1386
+      },
+      "occupancyScu": 0.0002,
+      "description": "Two kinds of bacon - one thick cut and heavily smoked, the other crisp and sweet - join creamy aioli, roasted zucchini and bitter greens on white bread. At Twyn's, it's what's inside that counts.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "41",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "两种培根——一种是厚切的、浓烈的烟熏,另一种是脆而甜的——将奶油蒜泥蛋黄酱、烤西葫芦和苦菜放在白面包上。在 Twyn's,里面的东西才是最重要的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1415af2f-08e9-4995-b3e6-ac395862de53",
+      "name": "Spray",
+      "nameZh": "喷雾",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_spray_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "42218328-771d-49fd-920a-e6507b0be399",
+      "name": "Pizza Box",
+      "nameZh": "披萨箱",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_05x05x05_MissionItem_pizzabox_1_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1.2,
+      "dimensions": {
+        "width": 0.4,
+        "height": 0.0356,
+        "length": 0.4004
+      },
+      "occupancyScu": 0.0057,
+      "description": "Keep your oven-fresh pizza piping hot while transporting.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "运输时保持烤箱新鲜的披萨滚烫。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0df8a4e8-b328-44ae-a0c4-a54522210aa2",
+      "name": "Picoball",
+      "nameZh": "皮可球",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_CY_toy_volleyball_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.2411,
+        "height": 0.2411,
+        "length": 0.2421
+      },
+      "occupancyScu": 0.0084,
+      "description": "An athletic ball modified to resemble the famous microTech mascot Pico the Penguin.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "一种经过修改的运动球,类似于著名的微型科技吉祥物企鹅皮科。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2c6e2098-af0e-41a7-b166-34422ff6c60b",
+      "name": "Picoball",
+      "nameZh": "皮可球",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_CY_toy_volleyball_1_a_Triggerfish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.2411,
+        "height": 0.2411,
+        "length": 0.2421
+      },
+      "occupancyScu": 0.0084,
+      "description": "An athletic ball modified to resemble the famous microTech mascot Pico the Penguin.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "一种经过修改的运动球,类似于著名的微型科技吉祥物企鹅皮科。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "01dd3fba-9457-47c0-bca1-2d09b5eaa23c",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_Pitambu",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "03386967-f4a8-41e5-bc55-33067672c848",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_Pitambu",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4bc6b9ed-eac8-4c70-88d8-58743fed5bda",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Pitambu",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e31d988-6609-46f6-82f3-24354844c0b9",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_Pitambu",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60deb833-f312-4d9d-bcac-247de330384f",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Pitambu",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.12,
+        "height": 0.0904,
+        "length": 0.1154
+      },
+      "occupancyScu": 0.0009,
+      "description": "The skin of the pitambu is thin and waxy and easily peeled away using its green leaf-like growths. Inside is a is crisp and watery, bright red flesh which is filled with tiny white seeds that have a mild, nutty taste. The flesh and seeds are traditionally consumed together.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "25",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hydrating, Hypo-Metabolic, Immune Boosting",
+          "unit": "",
+          "valueZh": "保湿、低代谢、增强免疫力"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "pitambu 的皮薄而蜡质,使用其绿叶状生长物很容易剥离。里面是脆而水汪汪的鲜红色果肉,里面充满了微小的白色种子,具有温和的坚果味。 传统上,肉和种子是一起食用的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7388e39d-b6e9-4dba-a4f2-68b924737c4f",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_Pitambu",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bbddb1be-6a54-4fb0-b435-844bb436357d",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_Pitambu",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cb99beb7-c38e-4ae3-a54d-6dbb785073fc",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_Pitambu",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e318e567-ccf6-488a-bce2-8550e8ef83c5",
+      "name": "Pitambu",
+      "nameZh": "皮坦布果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_Pitambu",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9edc6ea5-fa76-4617-9a33-33b8ee756ba1",
+      "name": "Pint Glass",
+      "nameZh": "品脱杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_glass_pint_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A large drinking vessel able to hold a pint (568 ml) of liquid and made from tempered glassware.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 564,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "一种大型饮水容器,可容纳一品脱(568 毫升)液体,由钢化玻璃器皿制成。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "430571e7-7b36-4251-90c5-a124c93ac4cd",
+      "name": "Tumbler Glass",
+      "nameZh": "平底杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_glass_tumbler_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A short and wide drinking vessel made from tempered glassware.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 300,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "一种由钢化玻璃器皿制成的短而宽的饮用容器。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b5ab0a94-cecd-4b95-8129-42c793cd7ff0",
+      "name": "Tumbler Glass",
+      "nameZh": "平底杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_glass_liquid_test",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A short and wide drinking vessel made from tempered glassware.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "一种由钢化玻璃器皿制成的短而宽的饮用容器。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "004d306f-f8d6-4d69-9f13-1dd91342dcfe",
+      "name": "Screen",
+      "nameZh": "屏幕",
+      "category": "other",
+      "type": "Display",
+      "typeZh": "显示器",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ShipSelectorKiosk_LorvilleGround",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 32
+    },
+    {
+      "id": "0ef77bd4-8e8e-495d-9c2e-d04253c8164d",
+      "name": "Screen",
+      "nameZh": "屏幕",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Console_Standing_Angled_MedicalBed_FreeStanding_LT_Hospital_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 9
+    },
+    {
+      "id": "a147ad41-cd70-47b6-ac16-bb7fb98b64fc",
+      "name": "Screen",
+      "nameZh": "屏幕",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Console_Standing_Angled_MedicalBed_Template",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d7ebbe21-e107-4aae-979e-00db7d3627d4",
+      "name": "Water Bottle",
+      "nameZh": "瓶装水",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_water_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "Water filtered to the highest UEE standards.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "44",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hydrating",
+          "unit": "",
+          "valueZh": "补水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "按照地球联合帝国最高标准过滤的水。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "02be5ce1-2720-4cbd-9421-1c2b7f566f13",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_spray_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "07f36567-ac56-4062-b7af-eb1153b0f5f3",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_cleaning_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1427,
+        "height": 0.3668,
+        "length": 0.0686
+      },
+      "occupancyScu": 0.0023,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "096adc5a-50b6-4485-bb91-42b6ebe4f754",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_alcohol_22_jeanluc_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0899999,
+        "height": 0.2954299,
+        "length": 0.0904999
+      },
+      "occupancyScu": 0.0019,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d733f89-d75f-4fe1-8867-e5f1b03f3fe0",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Bottle",
+      "typeZh": "瓶子",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Bottle_Chibanzoo_Cream",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Bottle",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "瓶子",
+      "sourceRecordCount": 12
+    },
+    {
+      "id": "2bf9bfaa-9be5-40ca-a6ac-c54eb15f1005",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_spray_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1892,
+        "height": 0.2012,
+        "length": 0.0755
+      },
+      "occupancyScu": 0.0023,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "62735fa4-0e74-4c29-9f6b-1ee4e292e544",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_alcohol_22_jeanluc_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0899999,
+        "height": 0.2951386,
+        "length": 0.0904999
+      },
+      "occupancyScu": 0.0019,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6823c3ad-055b-4566-aa56-1292b3f36de6",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_water_2_a_Triggerfish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2.5,
+      "dimensions": {
+        "width": 0.0703,
+        "height": 0.2207,
+        "length": 0.0704
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f13d774-ddc5-463c-84c3-90dd775078c5",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_water_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0703,
+        "height": 0.2207,
+        "length": 0.0704
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "95836865-7169-455f-b58a-0b1d602a9ac4",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_bottle_cleaning_3_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1653,
+        "height": 0.3488,
+        "length": 0.1653
+      },
+      "occupancyScu": 0.0067,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e8abb938-4efc-4c62-90ef-4b1bf580bc6b",
+      "name": "Bottle",
+      "nameZh": "瓶子",
+      "category": "other",
+      "type": "Bottle",
+      "typeZh": "瓶子",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Bottle_Template",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Bottle",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "瓶子",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "514de168-f5aa-4fee-abad-844458e233ff",
+      "name": "Shattered Vanduul Lance Display",
+      "nameZh": "破碎的剜度长矛展示品",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Flair_Vanduullance_Displaycase_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 4.63,
+      "description": "Mounted onto a standing case, this display shows the remains of a Vanduul lance recovered from the aftermath of the Battle of Vega.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "该显示器安装在一个站立的箱子上,显示了从织女星战役后回收的剜度长枪的残骸。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcdbf388-f8d9-49ac-aab8-fe2df0c8ebed",
+      "name": "Puglisi Collection: Armor",
+      "nameZh": "普利西收藏：护甲",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Puglisi_Armor",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Puglisi Collection: Armor Description",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "(PH) 普利西收藏：护甲 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "00cb5618-bc6a-4604-b4d0-b36637dc45d3",
+      "name": "Puglisi Collection: Artifact",
+      "nameZh": "普利西收藏：手工艺品",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_RockContainer",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Puglisi Collection: Artifact Description",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "(PH) 普利西收藏：手工艺品 Description",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "42f9e673-acc3-4259-96ce-fb3926698900",
+      "name": "Puglisi Collection: Scythe Plating",
+      "nameZh": "普利西收藏：死镰装甲",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Vanduul_Armor",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Puglisi Collection: Scythe Plating Description",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "(PH) 普利西收藏：死镰装甲 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a247b9a-5a37-40cf-9658-a8c943a79de9",
+      "name": "Puglisi Collection: Skull",
+      "nameZh": "普利西收藏：头骨",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Puglisi_Skull",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Puglisi Collection: Skull Description",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "(PH) 普利西收藏：头骨 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "764f8f93-1a3b-4116-b1e0-02cc19b26a22",
+      "name": "Puglisi Collection: Vasli Fragment",
+      "nameZh": "普利西收藏：Vasli 碎片",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Vasli_Fragment_Stone",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Puglisi Collection: Vasli Fragment Description",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "(PH) 普利西收藏：Vasli 碎片 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0b45378f-af70-46a0-a6de-c156c6ff9d1d",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Prota",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.0844,
+        "height": 0.0901,
+        "length": 0.0831
+      },
+      "occupancyScu": 0.0005,
+      "description": "A resilient slime mold that can form in extremely corrosive environments and pressure, Prota secretes a strong adhesive that can be distilled into a commercial-grade glue.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "Prota 是一种弹性粘菌,可以在极强的腐蚀性环境和压力下形成,它分泌一种强力粘合剂,可以蒸馏成商业级胶水。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1065fbcc-b306-4ec4-8acc-9bcc451f839a",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Prota",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13fef5cb-ee61-4c61-b177-47f15c9c1e4b",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_Prota",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "380c835a-9828-4b5e-8505-42df5ea98e73",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_Prota",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "57c72284-2d5a-4ac5-9647-eb573f9cd5ae",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_Prota",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c8b6ac2-4475-45b9-b6c6-ca5b92c86b1d",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_Prota",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "739b9d47-b260-44d4-94fd-015e585f0e8e",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_Prota",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8cf31d27-742c-4832-bed4-8c3673f156fd",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_Prota",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "edc6aea7-285d-4526-a18d-d8bbabb45265",
+      "name": "Prota",
+      "nameZh": "普罗塔菌",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_Prota",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "34364d4d-98df-4c9a-91a7-b60d04eb6420",
+      "name": "Liquor Cabinet",
+      "nameZh": "奇珍酒柜",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Interaction",
+      "subTypeZh": "墙面互动装饰",
+      "className": "Flair_LiquorCabinet",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Liquor Cabinet Description",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "(PH) 奇珍酒柜 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33228b90-3fa0-4a32-8cf1-460ae91aa2ce",
+      "name": "Pico the Penguin Luminalia Plushie",
+      "nameZh": "企鹅皮可 毛绒玩具 光灯节版",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Static",
+      "subTypeZh": "静态装饰",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_2_c",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.4726,
+        "height": 0.5267,
+        "length": 0.5288
+      },
+      "occupancyScu": 0.0494,
+      "description": "Even Pico the Penguin takes time away from shredding the slopes to celebrate Luminalia. This version of microTech's charming mascot features Pico in a red and green jacket and holding a Luminalia-themed snowboard.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "就连企鹅笔雀也抽出时间去庆祝 光灯节。这个版本的 microTech 迷人的吉祥物是 Pico 穿着红色和绿色夹克,手持 光灯节 主题滑雪板。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "140e8251-7561-4729-9977-445674f67426",
+      "name": "Pico the Penguin Plushie",
+      "nameZh": "企鹅皮可 毛绒玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.5378,
+        "height": 0.4942,
+        "length": 0.4418
+      },
+      "occupancyScu": 0.0494,
+      "description": "This adorable mascot of New Babbage loves nothing more than carving their way down the snow covered slopes of microTech.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这个可爱的吉祥物 新巴贝奇 最喜欢的就是在 microTech 的白雪覆盖的山坡上开凿。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4ff54eea-238b-4d69-9812-43a32ce0bf0a",
+      "name": "Pico the Penguin Plushie",
+      "nameZh": "企鹅皮可 毛绒玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.4726,
+        "height": 0.4942,
+        "length": 0.5288
+      },
+      "occupancyScu": 0.0494,
+      "description": "This adorable mascot of New Babbage loves nothing more than carving their way down the snow covered slopes of microTech.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这个可爱的吉祥物 新巴贝奇 最喜欢的就是在 microTech 的白雪覆盖的山坡上开凿。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d1a53c1-72d4-49d5-8485-11e2fbd56f2e",
+      "name": "Pico the Penguin Plushie",
+      "nameZh": "企鹅皮可 毛绒玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_3_a_Triggerfish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.6103,
+        "height": 0.504,
+        "length": 0.4479
+      },
+      "occupancyScu": 0.055,
+      "description": "This adorable mascot of New Babbage loves nothing more than carving their way down the snow covered slopes of microTech.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这个可爱的吉祥物 新巴贝奇 最喜欢的就是在 microTech 的白雪覆盖的山坡上开凿。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1f6cc6f-f46a-441a-a1ba-8393c33ad35e",
+      "name": "Pico the Penguin Plushie",
+      "nameZh": "企鹅皮可 毛绒玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_3_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.6103,
+        "height": 0.504,
+        "length": 0.4479
+      },
+      "occupancyScu": 0.055,
+      "description": "This adorable mascot of New Babbage loves nothing more than carving their way down the snow covered slopes of microTech.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这个可爱的吉祥物 新巴贝奇 最喜欢的就是在 microTech 的白雪覆盖的山坡上开凿。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4702f97f-6c1d-4ed3-97b2-d546878b2f9d",
+      "name": "Pico the Penguin Party Animal Orange Plushie",
+      "nameZh": "企鹅皮可 派对动物 橙色毛绒玩具",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_2_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.4726,
+        "height": 0.5267,
+        "length": 0.5288
+      },
+      "occupancyScu": 0.0527,
+      "description": "No one can shred the slopes or celebrate quite like Pico the Penguin. This version of the charming microTech mascot makes any occasion more fun and festive by sporting a vibrant orange jacket and playful party hat.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "没有人能像企鹅皮克那样在斜坡上大放异彩或庆祝。这个版本的迷人 microTech 吉祥物通过搭配充满活力的橙色夹克和俏皮的派对帽子,让任何场合都更加有趣和喜庆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9297b3fd-b529-4930-ba38-9a74b39455c3",
+      "name": "Pico the Penguin Party Animal Orange Plushie",
+      "nameZh": "企鹅皮可 派对动物 橙色毛绒玩具",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_2_b_Triggerfish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.4726,
+        "height": 0.5267,
+        "length": 0.5288
+      },
+      "occupancyScu": 0.0527,
+      "description": "No one can shred the slopes or celebrate quite like Pico the Penguin. This version of the charming microTech mascot makes any occasion more fun and festive by sporting a vibrant orange jacket and playful party hat.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "没有人能像企鹅皮克那样在斜坡上大放异彩或庆祝。这个版本的迷人 microTech 吉祥物通过搭配充满活力的橙色夹克和俏皮的派对帽子,让任何场合都更加有趣和喜庆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "62a52a44-d40f-4c77-ac98-fb62e9612e79",
+      "name": "Pico the Penguin Party Animal Green Plushie",
+      "nameZh": "企鹅皮可 派对动物 绿色毛绒玩具",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.5378,
+        "height": 0.5267,
+        "length": 0.4418
+      },
+      "occupancyScu": 0.05,
+      "description": "No one can shred the slopes or celebrate quite like Pico the Penguin. This version of the charming microTech mascot makes any occasion more fun and festive by sporting a vibrant green jacket and playful party hat.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "没有人能像企鹅皮克那样在斜坡上大放异彩或庆祝。这个版本的迷人 microTech 吉祥物通过搭配充满活力的绿色夹克和俏皮的派对帽子,让任何场合都更加有趣和喜庆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "233876b6-c5b4-456d-a89b-740109770c35",
+      "name": "Pico the Penguin Party Animal Purple Plushie",
+      "nameZh": "企鹅皮可 派对动物 紫色毛绒玩具",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_toy_plushie_penguin_3_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.6103,
+        "height": 0.5368,
+        "length": 0.4479
+      },
+      "occupancyScu": 0.0587,
+      "description": "No one can shred the slopes or celebrate quite like Pico the Penguin. This version of the charming microTech mascot makes any occasion more fun and festive by sporting a vibrant purple jacket and playful party hat.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "没有人能像企鹅皮科那样在斜坡上大放异彩或庆祝。这个版本的迷人 microTech 吉祥物通过搭配充满活力的紫色夹克和俏皮的派对 帽子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be44e4bc-39e6-4bd1-a422-dc7d439bd9b1",
+      "name": "Get Up Coffee (Black)",
+      "nameZh": "起床咖啡（黑咖啡）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_guc_01_black_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Get Up Coffee is roasted with care to ensure a smooth blend of rich coffee flavor brewed to perfection. Served black and unsweetened, enjoy coffee in its purest expression.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "15",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "脱水,认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "Get Up Coffee 经过精心烘焙,确保浓郁的咖啡风味完美融合。黑色和不加糖,享受最纯粹的咖啡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1873456-fa9d-4a91-870b-5f56f65a5c8b",
+      "name": "Get Up Coffee (Mocha)",
+      "nameZh": "起床咖啡（摩卡咖啡）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_guc_01_mocha_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Get Up Coffee is roasted with care to ensure a smooth blend of rich coffee flavor brewed to perfection. Enjoy your break even more with Mocha, our coffee enhanced with a swirl of chocolate and milk.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "15",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "脱水,认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "Get Up Coffee 经过精心烘焙,确保浓郁的咖啡风味完美融合。享受摩卡咖啡,享受更美好的休息,我们的咖啡加入了巧克力和牛奶的漩涡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2c7594f-41dc-4174-8add-8d4eba648a56",
+      "name": "Get Up Coffee  (Milk)",
+      "nameZh": "起床咖啡（牛奶咖啡）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_guc_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Get Up Coffee is roasted with care to ensure a smooth blend of rich coffee flavor brewed to perfection. A splash of milk rounds out the flavor and emphasizes its natural sweetness.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "15",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "脱水,认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "Get Up Coffee 经过精心烘焙,以确保浓郁的咖啡风味完美融合。一点牛奶使味道更加完美,并强调其天然的甜味。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e28ffc3b-f67c-4564-8653-7d388161527c",
+      "name": "Get Up Coffee (Cinnamon)",
+      "nameZh": "起床咖啡（肉桂咖啡）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_guc_01_cinnamon_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Get Up Coffee is roasted with care to ensure a smooth blend of rich coffee flavor brewed to perfection. A touch of cinnamon is the perfect accent to awaken your taste buds even more.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "15",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "脱水,认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "Get Up Coffee 经过精心烘焙,确保浓郁的咖啡风味完美融合。淡淡的肉桂是进一步唤醒味蕾的完美口音。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8186f14f-5872-40d8-8f43-10ea11077433",
+      "name": "Get Up Coffee (Decaf)",
+      "nameZh": "起床咖啡（脱因咖啡）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_guc_01_decaf_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Get Up Coffee is roasted with care to ensure a smooth blend of rich coffee flavor brewed to perfection. Our decaf replaces the caffeine typically found in coffee with other natural and gentle stimulants.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "15",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "脱水,认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "Get Up Coffee 经过精心烘焙,以确保浓郁的咖啡风味完美融合。我们的无咖啡因咖啡用其他天然和温和的兴奋剂取代了咖啡中常见的咖啡因。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "407433fa-418a-4efc-94fe-a7efd328b5cf",
+      "name": "Origin M80 BIS '56 Coin",
+      "nameZh": "起源 M80 BIS '56 硬币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_IAE_BIS_Origin_M80_2026",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "Celebrating the M80's finalist status in the 2956 \"Best In Show\" event, this collector's coin highlights the full magnitude of the ship. Featuring an intricate engraving of the ship in gold over blue accents, the coin captures the M80 soaring through space.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这枚收藏币庆祝 M80 在 2956 年\"最佳展示\"活动中的决赛状态,突出了飞船的全部规模。 这枚硬币在蓝色点缀上刻有金色的飞船,捕捉了 M80 在太空中翱翔的景象。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "66f709d7-fc2a-40d8-adde-77d556339b15",
+      "name": "Origin White Pawn",
+      "nameZh": "起源白兵",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_pawn_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this white chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款白色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aae815c1-8b23-4ddc-996f-f23c8d912dae",
+      "name": "Origin White Rook",
+      "nameZh": "起源白车",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_rook_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this white chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款白色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "702d29a4-ea9e-4c06-86d5-857b86ba67f5",
+      "name": "Origin White Queen",
+      "nameZh": "起源白后",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_queen_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this white chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款白色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79924811-0c84-462f-aa8e-5f655c5a04ab",
+      "name": "Origin White Knight",
+      "nameZh": "起源白马",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_knight_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this white chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款白色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70a68700-0f9a-49bf-b408-ef38ed8de862",
+      "name": "Origin White King",
+      "nameZh": "起源白王",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_king_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this white chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款白色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6a669db1-0329-46fc-a0b9-a9444efe8cd1",
+      "name": "Origin White Bishop",
+      "nameZh": "起源白象",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_bishop_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this white chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款白色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "02acd374-f953-4812-a0ad-e55c98b9df5f",
+      "name": "Origin Black Pawn",
+      "nameZh": "起源黑兵",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_pawn_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this black chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款黑色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cc59d92a-a095-44c5-b4c5-e59735149f88",
+      "name": "Origin Black Rook",
+      "nameZh": "起源黑车",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_rook_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this black chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款黑色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cd0139eb-beac-4cf8-835f-d58a58cdc8da",
+      "name": "Origin Black Queen",
+      "nameZh": "起源黑后",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_queen_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this black chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款黑色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2268f514-0089-499f-93a6-78156974217e",
+      "name": "Origin Black Knight",
+      "nameZh": "起源黑马",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_knight_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this black chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款黑色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cf9acc78-d417-492f-a132-e7afe042f1e3",
+      "name": "Origin Black King",
+      "nameZh": "起源黑王",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_king_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this black chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款黑色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "17b90587-f5be-4367-9d96-3b8b86d8d51d",
+      "name": "Origin Black Bishop",
+      "nameZh": "起源黑象",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORI_game_chess_1_bishop_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Made exclusively for Origin Jumpworks and included with the 890 Jump, this black chess piece is a modern version of a classic set.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款黑色棋子专为 起源跃动 并包含在 890 跃动中,是经典套装的现代版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fc89492f-a38c-4beb-9720-da4276aee0eb",
+      "name": "Organs",
+      "nameZh": "器官",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_OrganHarvesting",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "abe32dec-49aa-4e38-8e97-f768ee7bb39e",
+      "name": "Wall Display",
+      "nameZh": "墙 显示器",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Wall_Hab_HT",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 19,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "2034cae6-00a2-48c8-8c4a-b7cbb1ecd1e1",
+      "name": "Cheddar Ham Burrito",
+      "nameZh": "切达奶酪火腿卷饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burrito_torp_01_ham_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.0753,
+        "height": 0.0595,
+        "length": 0.169
+      },
+      "occupancyScu": 0.0008,
+      "description": "Torpedo Burrito crams a full payload of flavor into their Cheddar Ham burrito, featuring chunks of smoked ham and creamy sharp cheddar cheese wrapped in their signature size-4 multi-grain tortilla.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating",
+          "unit": "",
+          "valueZh": "脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "Torpedo 卷饼 在他们的切达奶酪火腿卷饼中塞满了完整的风味,以大块的烟熏火腿和奶油锋利的切达干酪包裹在他们的 信号 尺寸 -4 多粮玉米饼。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dc61d954-56b9-4d76-9883-387841cc6b2b",
+      "name": "Bronze Mya Vase",
+      "nameZh": "青铜米亚花瓶",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Static_Vase_Col_Large_1_Flair_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 1,
+      "description": "With subtle etched patterns and a brushed bronze finish, this artisanal vase emulates the original Mya vases used to store water during the planet's dry seasons.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "这款手工花瓶具有微妙的蚀刻图案和拉丝青铜饰面,模仿了在地球旱季储存水的原始 Mya 花瓶。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1b0c1f0d-36b5-4f0d-8ff1-05cadb6e997a",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Gas_Hydrogen",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 25755,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4c9ab95b-cb2a-4145-aa22-12da28605aaf",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_gas_flammable_hydrogen",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 28.8,
+      "dimensions": {
+        "width": 0.5004,
+        "height": 0.5004,
+        "length": 0.5004
+      },
+      "occupancyScu": 0.1253,
+      "description": "The most abundant element in the universe. The building block of stars. Highly flammable in its pure form.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "宇宙中最丰富的元素。恒星的基石。 纯净形式高度易燃。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5517caf4-3101-4c3a-9b7b-c26619551f33",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Gas_Hydrogen",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6940c823-0f97-443f-bc6f-35e4dd21a89c",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Gas_Hydrogen",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1360,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "74c37612-a6d5-4497-a5d2-fcd131d8442c",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Gas_Hydrogen",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 680,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a37e04a1-3960-41b0-80f5-2f29dc525c1e",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Gas_Hydrogen",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 11000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f27be49a-eb78-4fb1-bfb2-9563c9f7d1c8",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Gas_Hydrogen",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9035429-c185-4dcc-87af-16945bbc08db",
+      "name": "Hydrogen",
+      "nameZh": "氢",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Gas_Hydrogen",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5450,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e0e2f20-ad71-47f6-a788-4f2e308c8caa",
+      "name": "Hydrogen Fuel",
+      "nameZh": "氢燃料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_PlasmaFuel",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11de316c-53c1-4ad2-a925-cd550bee4384",
+      "name": "Hydrogen Fuel",
+      "nameZh": "氢燃料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_PlasmaFuel",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61cace6e-5870-44ff-ae79-c8d06a635e52",
+      "name": "Hydrogen Fuel",
+      "nameZh": "氢燃料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_PlasmaFuel",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bdf3969b-8257-4284-b9db-1cef61a348ff",
+      "name": "Hydrogen Fuel",
+      "nameZh": "氢燃料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_PlasmaFuel",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c6bb96e4-fda8-4b39-9079-f0a1e403bc81",
+      "name": "Hydrogen Fuel",
+      "nameZh": "氢燃料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_PlasmaFuel",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "sourceRecordCount": 1
+    }
+  ]
+}

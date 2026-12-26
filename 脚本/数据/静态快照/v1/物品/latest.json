@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "total": 9999,
+  "sourceItemCount": 22749,
+  "imageCount": 1474,
+  "translatedNameCount": 9948,
+  "pageSize": 100,
+  "pageCounts": {
+    "armor": 26,
+    "ship": 16,
+    "weapons": 7,
+    "clothing": 19,
+    "other": 35
+  },
+  "categories": {
+    "armor": {
+      "label": "防具",
+      "total": 2545,
+      "pages": 26
+    },
+    "ship": {
+      "label": "船舶设备",
+      "total": 1546,
+      "pages": 16
+    },
+    "weapons": {
+      "label": "工具与武器",
+      "total": 654,
+      "pages": 7
+    },
+    "clothing": {
+      "label": "服饰",
+      "total": 1848,
+      "pages": 19
+    },
+    "other": {
+      "label": "物品与杂物",
+      "total": 3406,
+      "pages": 35
+    }
+  },
+  "source": "https://github.com/StarCitizenWiki/scunpacked-data/blob/997c6a2e221c432ab8dfd43cbbca640b4e2e8494/items.json",
+  "indexPath": "index.json",
+  "contentVersion": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494-2026-12-26T09:10:54.083Z",
+  "translatedDescriptionCount": 8298,
+  "translatedPropertyLabelCount": 263,
+  "translatedPropertyValueCount": 570,
+  "translationEngine": "Microsoft Edge Translator API · 本机模型",
+  "excludedVehicleRecordCount": 1105,
+  "mergedDuplicateCount": 4250,
+  "representedSourceRecordCount": 14249
+}

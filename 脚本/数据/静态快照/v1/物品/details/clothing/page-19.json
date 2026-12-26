@@ -1,0 +1,3277 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 19,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "24b20f66-0a75-471e-a03e-7ebd4d146a01",
+      "name": "K7 Pants",
+      "nameZh": "K7 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eac33b3c-6a21-4e04-84e7-6f42e00110f4",
+      "name": "K7 Pants Dark Red",
+      "nameZh": "K7 长裤 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f19e6228-940c-4a60-aace-266a930955c1",
+      "name": "K7 Pants White",
+      "nameZh": "K7 长裤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63101831-4900-4a61-9f90-9fea0679f138",
+      "name": "K7 Pants Orange",
+      "nameZh": "K7 长裤 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "09a03303-cc65-4fa3-9d23-160944399b06",
+      "name": "K7 Pants Imperial",
+      "nameZh": "K7 长裤 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "57b6c0d2-23a4-4962-9712-ea488182b030",
+      "name": "K7 Pants Olive",
+      "nameZh": "K7 长裤 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c7db14ad-37c5-4745-a253-c4f577cedbdf",
+      "name": "K7 Pants Seagreen",
+      "nameZh": "K7 长裤 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "26cac158-8e28-419e-a0e5-4e7419b14a1b",
+      "name": "K7 Pants Sienna",
+      "nameZh": "K7 长裤 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e1f9272-492c-45dd-a57c-b2aaa22676a7",
+      "name": "K7 Pants Black",
+      "nameZh": "K7 长裤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "30711b13-cc9c-435e-977c-e2caf09cb1ce",
+      "name": "K7 Pants Red",
+      "nameZh": "K7 长裤 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "62f7b4b0-7737-46a8-9dc6-446ad0dd66e6",
+      "name": "K7 Pants Aqua",
+      "nameZh": "K7 长裤 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd8fc7fd-74d8-4492-9055-66bfcf3beb5b",
+      "name": "K7 Pants Tan",
+      "nameZh": "K7 长裤 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4266a145-86ea-4162-8731-b3ef03809b5f",
+      "name": "K7 Pants Yellow",
+      "nameZh": "K7 长裤 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d76fb7cd-cff4-4735-9667-d9dfa10e95db",
+      "name": "K7 Pants Grey",
+      "nameZh": "K7 长裤 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9fe29632-ec8c-4748-b906-865278d00c6b",
+      "name": "K7 Pants Blue",
+      "nameZh": "K7 长裤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bf3859ac-bdd7-4b11-95f9-319d3b4eaecc",
+      "name": "K7 Pants Green",
+      "nameZh": "K7 长裤 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7bc2c62b-4278-4349-89dd-22354c531496",
+      "name": "K7 Pants Twilight",
+      "nameZh": "K7 长裤 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0edd3669-a5eb-405c-889b-3ce3b4660880",
+      "name": "K7 Pants Dark Green",
+      "nameZh": "K7 长裤 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "df7b47f1-f6bc-4b0d-b315-eae6afc109f9",
+      "name": "K7 Pants Violet",
+      "nameZh": "K7 长裤 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "055c3ff0-e24c-4d87-ab0d-274440b74be7",
+      "name": "K7 Pants Purple",
+      "nameZh": "K7 长裤 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's K7 are an all-purpose cargo pants. Four easy access pockets provide extra storage while the triple-stitched polymer weave fabric is designed to withstand all kinds of weather conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "丹宁牛仔的 K7 是一款万能工装裤。四个方便取用的口袋提供额外的储物空间,而三层缝合的聚合物编织面料旨在承受各种天气状况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "160b0acb-5134-43ec-a931-6172928428d0",
+      "name": "MC-Pinhead Hat \"Voyager\"",
+      "nameZh": "MC-钉头帽“旅行者”",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_02_01_centurion",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The MC-Pinhead military cadet hat from CBD features metal bullet studs embedded into its panels. The special Voyager edition comes in red with a gold band. \n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "MC-Pinhead 军事学员 帽子 来自 CBD 的面板上嵌入了金属子弹耳钉。特别版的 Voyager 采用红色,带有金色带子。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b7ede6b4-7379-4fb5-9680-ba8c7441ca66",
+      "name": "MPUV-1C Flight Jacket",
+      "nameZh": "MPUV-1C飞行夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_04_mpuv01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Show how far you'll go for the Argo Cargo. This flight jacket celebrates the ship that changed the cargo game and became ubiquitous at spaceports across the empire. Made from synthetic leather, it features two front pockets, a ribbed waistband, and cuffs that guarantees a good fit. There's also an Argo logo on the front and a stylish silhouette of the ship across the back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "展示你能为Argo Cargo走多远。这次飞行夹克庆祝 飞船改变了货运游戏,并在帝国各地的太空港变得无处不在。 它由合成皮革制成,具有两个前袋、一个罗纹腰带和袖口,保证了良好的贴合度。正面还有一个 Argo 标志,背面还有时尚的轮廓 飞船.",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c565b33e-49d4-4bb9-8b60-87576d937cef",
+      "name": "ODOK Jacket",
+      "nameZh": "ODOK夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Doomsday",
+      "manufacturerZh": "末日护甲",
+      "manufacturerCode": "DOOM",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "A plain jacket covered by a thick apron, shoulder pauldrons, dust flaps, and a reinforced metal collar complete with tether.\n\n\nWomen's sizes currently not available.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -7,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "一个普通的夹克,上面覆盖着一条厚围裙、肩肩甲、防尘挡板和一个配有系绳的加固金属项圈。\n\n\n目前没有女装尺码。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1cb67f40-d462-4900-8754-8e33884b8e45",
+      "name": "PH - 987_shoes_01_01_9tails01",
+      "nameZh": "PH - 987_shoes_01_01_9tails01",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shoes_01_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "From bustling backstreets to crowded clubs, the UrbEx boots will make your next step a bold one. The boots blend a stylish design with reinforced high ankle support and ultra durable outsoles.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "从熙熙攘攘的后街到拥挤的俱乐部,UrbEx 靴子将使您的下一步成为大胆的一步。这款靴子将时尚设计与加固的高脚踝支撑和超耐用的外底融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e4be6b9b-cc87-4651-af9c-599c6f72c113",
+      "name": "PH - cbd_hat_03_01_fleetweek2022",
+      "nameZh": "PH - cbd_帽子_03_01_fleetweek2022",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_01_fleetweek2022",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "PH - cbd_hat_03_01_fleetweek2022",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - cbd_帽子_03_01_fleetweek2022",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f7eb996-9da0-46d0-a957-90b3ad67e7ca",
+      "name": "PH - eld_shirt_03_01_9tails01",
+      "nameZh": "PH - eld_衬衫_03_01_9tails01",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_03_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "A partial zip pullover shirt with mesh arm accents and a button collar. Escar Limited's Balboa line delivers cutting edge style suitable for any system or situation. \n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "带有网状臂装饰和按钮领的部分拉链套头衫。埃斯卡有限公司的 Balboa 系列提供适合任何系统或情况的尖端款式。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5c389744-d866-4d9f-9e56-c2db595b77db",
+      "name": "PH - eld_shirt_04_01_fleetweek2022",
+      "nameZh": "PH - eld_衬衫_04_01_fleetweek2022",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_01_fleetweek2022",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "PH - eld_shirt_04_01_fleetweek2022",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - eld_衬衫_04_01_fleetweek2022",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b7e32efd-d7b8-485f-9309-90c1d2fa0293",
+      "name": "PH - hdh_pants_02_01_02",
+      "nameZh": "PH - hdh_裤子_02_01_02",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_02_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "7.3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "在雨天穿着 Zelena 裤子和 Bisbee 靴子保持温暖和干燥。两者均采用防水材料和内置排汗技术制成,即使是最恶劣的世界,它们也将成为您在最恶劣的世界中冒险的首选。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bafd7a86-b7cf-4639-8614-58db692225f1",
+      "name": "PH - hdh_pants_02_01_03",
+      "nameZh": "PH - hdh_裤子_02_01_03",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "7.3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "在雨天穿着 Zelena 裤子和 Bisbee 靴子保持温暖和干燥。两者均采用防水材料和内置排汗技术制成,即使是最恶劣的世界,它们也将成为您在最恶劣的世界中冒险的首选。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f1fb048a-3c31-4714-9156-eb33ab28ee28",
+      "name": "PH - hdh_pants_02_01_07",
+      "nameZh": "PH - hdh_裤子_02_01_07",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "7.3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "在雨天穿着 Zelena 裤子和 Bisbee 靴子保持温暖和干燥。两者均采用防水材料和内置排汗技术制成,即使是最恶劣的世界,它们也将成为您在最恶劣的世界中冒险的首选。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "280479a4-49e8-436e-b8e5-cd34717a3c62",
+      "name": "PH - hdh_pants_02_01_11",
+      "nameZh": "PH - hdh_裤子_02_01_11",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_02_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stay warm and dry on rainy days in the Zelena pants and the Bisbee boots. Both made with water-repellant materials and built-in sweat-wicking technology, they'll be your go-to choice for adventures on even the most hostile worlds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "7.3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "在雨天穿着 Zelena 裤子和 Bisbee 靴子保持温暖和干燥。两者均采用防水材料和内置排汗技术制成,即使是最恶劣的世界,它们也将成为您在最恶劣的世界中冒险的首选。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d806c681-70ef-49b7-b7b9-80d1c0802617",
+      "name": "PH - hdh_boots_01_01_13",
+      "nameZh": "PH - hdh_boots_01_01_13",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_boots_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Built to last, the Paradan boots from Habidash are simple, sturdy, and reliable. The outer layer of the boots is made from a thick synthetic material that will protect the wearer from water, sand, or snow, while the inside features a pliable foam that ensures the boots will remain comfortable for years to come.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "帕拉丹 靴子经久耐用,哈比达什 简单、坚固、可靠。 靴子的外层由厚实的合成材料制成,可以保护穿着者免受水、沙子或雪的伤害,而内层则采用柔韧的泡沫,确保靴子在未来几年内保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bbd3bfcf-d7b1-4d25-8db6-a93d0e7cfbba",
+      "name": "PH - hdh_boots_01_01_16",
+      "nameZh": "PH - hdh_boots_01_01_16",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_boots_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Built to last, the Paradan boots from Habidash are simple, sturdy, and reliable. The outer layer of the boots is made from a thick synthetic material that will protect the wearer from water, sand, or snow, while the inside features a pliable foam that ensures the boots will remain comfortable for years to come.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "帕拉丹 靴子经久耐用,哈比达什 简单、坚固、可靠。 靴子的外层由厚实的合成材料制成,可以保护穿着者免受水、沙子或雪的伤害,而内层则采用柔韧的泡沫,确保靴子在未来几年内保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0194151e-e684-4948-851c-a62176211a94",
+      "name": "PH - hdh_boots_01_01_17",
+      "nameZh": "PH - hdh_boots_01_01_17",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_boots_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Built to last, the Paradan boots from Habidash are simple, sturdy, and reliable. The outer layer of the boots is made from a thick synthetic material that will protect the wearer from water, sand, or snow, while the inside features a pliable foam that ensures the boots will remain comfortable for years to come.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "帕拉丹 靴子经久耐用,哈比达什 简单、坚固、可靠。 靴子的外层由厚实的合成材料制成,可以保护穿着者免受水、沙子或雪的伤害,而内层则采用柔韧的泡沫,确保靴子在未来几年内保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dca5f034-30ea-4108-9326-a9a4a28e0688",
+      "name": "PH - hdh_boots_01_01_18",
+      "nameZh": "PH - hdh_boots_01_01_18",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_boots_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Built to last, the Paradan boots from Habidash are simple, sturdy, and reliable. The outer layer of the boots is made from a thick synthetic material that will protect the wearer from water, sand, or snow, while the inside features a pliable foam that ensures the boots will remain comfortable for years to come.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "帕拉丹 靴子经久耐用,哈比达什 简单、坚固、可靠。 靴子的外层由厚实的合成材料制成,可以保护穿着者免受水、沙子或雪的伤害,而内层则采用柔韧的泡沫,确保靴子在未来几年内保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "df9ee778-1e26-489a-b1fc-31f7ed4ee80b",
+      "name": "PH - nrs_shoes_03_01_9tails01",
+      "nameZh": "PH - nrs_shoes_03_01_9tails01",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_03_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Stylish yet rugged, NorthStar's Li-Tok boots are made from a composite nylon fabric, vulcanized rubber grips that hold fast to a variety of surfaces, and reinforced ankle support making these perfect for hanging out or on the job.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "时尚而坚固, 北极之星的利托 靴子由复合尼龙面料制成,硫化橡胶握把可紧固地固定在各种表面上,并加固脚踝支撑,非常适合闲逛或在 合约.\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "42633084-6ebe-402e-abd8-7af0dad71664",
+      "name": "PH - scu_service_shirt_01_ellroys01_01",
+      "nameZh": "PH - scu_service_衬衫_01_ellroys01_01",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_shirt_01_ellroys01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "PH - scu service shirt 01",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - scu 服务衬衫 01",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8215d211-c654-4743-9468-067a95c233ea",
+      "name": "PH - scu_service_shirt_01_kelto01_01",
+      "nameZh": "PH - scu_service_衬衫_01_kelto01_01",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_shirt_01_kelto01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "PH - scu service shirt 01",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - scu 服务衬衫 01",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70c2d69e-b902-4a98-8204-6a4d34cc136e",
+      "name": "PH - scu_service_shirt_01_whammers01_01",
+      "nameZh": "PH - scu_service_衬衫_01_whammers01_01",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_shirt_01_whammers01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "PH - scu service shirt 01",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - scu 服务衬衫 01",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7fbcb909-d950-4382-a50b-a61188ec6e82",
+      "name": "PH - scu_service_shirt_02_ellroys01_01",
+      "nameZh": "PH - scu_service_衬衫_02_ellroys01_01",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_shirt_02_ellroys01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "PH - scu service shirt 01",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - scu 服务衬衫 01",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7ff6220-18bf-4194-b9be-028a9c98316e",
+      "name": "PH - scu_service_shirt_02_kelto01_01",
+      "nameZh": "PH - scu_service_衬衫_02_kelto01_01",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_shirt_02_kelto01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "PH - scu service shirt 01",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - scu 服务衬衫 01",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e040b947-b048-4617-8602-f532ce63707f",
+      "name": "PH - scu_service_shirt_02_whammers01_01",
+      "nameZh": "PH - scu_service_衬衫_02_whammers01_01",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_shirt_02_whammers01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "PH - scu service shirt 01",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "PH - scu 服务衬衫 01",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c74fb9b8-e3de-40e5-8a26-1d6f02be2f37",
+      "name": "RSI Hat",
+      "nameZh": "RSI 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_rsi_01_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The iconic RSI logo graces the front panel of this black hat featuring a burnt orange accent stripe.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "标志性的 RSI 标志为这款黑色帽子的前面板增光添彩,带有焦橙色的强调条纹。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a43efee-2b7a-4b2a-b46a-98d8ce3616bb",
+      "name": "RSI T-Shirt",
+      "nameZh": "RSI T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_rsi_02_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Celebrate the company most responsible for bringing Humanity to the stars. This classic black t-shirt features the iconic RSI logo.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "庆祝这家最负责将人类带到星空的公司。这款经典的黑色 T 恤衫饰有标志性的 RSI 标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "62e99ace-7332-4f2e-99f7-513f678794ed",
+      "name": "TABA Hat",
+      "nameZh": "TABA帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_taba_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A black and white cadet hat with TABA Freightline's name and logo emblazoned across the front and back panels.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "黑白相间的学员帽,正面和后面板上印有 TABA Freightline 的名称和标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6de4f3d6-00c4-4b3b-bc63-b53f482d138e",
+      "name": "UDF Hat",
+      "nameZh": "UDF帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_unified_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A blue and red cadet hat with Unified Distribution Management's name and logo emblazoned across the front and back panels.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "蓝色和红色的学员帽,前后面板上印有统一配送管理公司的名称和标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cd94dd46-a34d-4808-88e8-b0319c06515c",
+      "name": "WK-8 Shoes",
+      "nameZh": "WK-8 鞋",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The WK-8 impact boots from R6 Pro continue the company's proud tradition of affordable, durable utility footwear. Designed to thrive in all kinds of environments, the WK-8's are the result of extensive field testing with the Empire's most trusted security operatives.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 19,
+      "descriptionZh": "R6 Pro 的 WK-8 冲击靴延续了该公司引以为豪的传统,即价格实惠、耐用实用鞋。 WK-8 专为在各种环境中茁壮成长而设计,是帝国最值得信赖的安全人员进行广泛现场测试的结果。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa482baf-49f5-4d73-957a-cbf593d62a89",
+      "name": "XS-90 Explorer Goggles",
+      "nameZh": "XS-90 探险家目镜",
+      "category": "clothing",
+      "type": "Char_Accessory_Eyes",
+      "typeZh": "角色配饰 · 眼部",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "rmb_goggles_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Rambler",
+      "manufacturerZh": "漫步者",
+      "manufacturerCode": "RMB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.154,
+        "height": 0.041,
+        "length": 0.156
+      },
+      "occupancyScu": 0.0008,
+      "description": "With a sleek design suitable for all face shapes, the XS-98 Explorer goggles ensure a fog-free view in any climate, and come with a patented coating that offers strong UV-protection and cuts down on unwanted glare.",
+      "properties": [],
+      "detailPage": 19,
+      "descriptionZh": "XS-98 Explorer 护目镜采用适合所有脸型的时尚设计,确保在任何气候下都能获得无雾视野,并带有专利涂层,可提供强大的紫外线防护并减少不必要的眩光。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

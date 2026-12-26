@@ -1,0 +1,3948 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 7,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "28ed6c8a-8d8b-4791-bd61-355abf7861db",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Vice_Freeze",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1495,
+        "height": 0.0316,
+        "length": 0.1223
+      },
+      "occupancyScu": 0.0005,
+      "description": "A synthetic tranquilizer used for muscle therapy that causes very heavy sedation in the user while also activating the nerve endings in their muscles. Originally created as a way to rebuild damaged/rebuilt muscle tissue, it found another use as a sedative weight-loss supplement, and when in a concentrated form, as a party drug.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "一种用于肌肉治疗的合成镇静剂,可使使用者产生非常严重的镇静作用,同时激活肌肉中的神经末梢。 它最初是作为重建受损/重建肌肉组织的一种方式而创建的,它找到了另一种用途,作为镇静减肥补充剂,当以浓缩形式出现时,它作为派对药物。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "67b794fe-a029-45a2-83c4-31dd44ca387f",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Freeze",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7056553f-a996-47ab-92d6-6b58a9871386",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Freeze",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7cb94d9d-e03c-4fc8-9245-92389b0b4ee5",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Freeze",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8dc26e83-f2b9-4f5d-a6d3-e30ad56c1905",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Freeze",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0dd0808-9695-4d2c-85ac-fd41b531bac0",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Freeze",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e5dd7535-29d7-415e-a1f0-a8de1fd6ad0b",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Freeze",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9a906fca-8116-4334-9ac7-7b2fce486d8c",
+      "name": "Cave Kopion Horn",
+      "nameZh": "洞穴寇骈犬角",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_KopionHorn_Cave",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "The horn of the kopion is made of a unique combination of bone and naturally-occurring carbon nanomaterials. When properly processed, it can be used to aid in bone regeneration with a far greater rate of success than lab-grown materials. This application has made it a valuable commodity.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "kopion 的角由骨骼和天然碳纳米材料的独特组合制成。如果处理得当,它可用于帮助骨骼重生,其成功率比实验室培养的材料要高得多。 该应用程序使其成为一种有价值的商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a1c29aed-648d-4ffd-9746-6e8797a78e89",
+      "name": "Pitbull Bloodlet Livery",
+      "nameZh": "斗牛犬 放血涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pitbull_Red_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Dive into combat with this blood red livery for your Pitbull to show everyone on the battlefield exactly what you're out for.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "穿上这款血红色的比特犬涂装投入战斗,向战场上的每个人展示你的目标。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "539ff102-fd2a-40eb-913c-009725824493",
+      "name": "Pitbull Wind Chill Livery",
+      "nameZh": "斗牛犬 风寒涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pitbull_Cream_Silver_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Wind Chill livery for the Pitbull features crisp white paint with black highlights and silver accents.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Pitbull 的 Wind Chill 涂装采用清爽的白色油漆,带有黑色亮点和银色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81b6a572-6cd8-4ddc-8ece-642806ab51e3",
+      "name": "Pitbull Aquamarine Livery",
+      "nameZh": "斗牛犬 海蓝涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pitbull_Metal_Metal_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Aquamarine livery gives a metallic teal base with subtle yellow accents to make a statement, before you throw a punch.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "海蓝宝石涂装采用金属青色底色,带有微妙的黄色点缀,在您出拳之前彰显个性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e87f3bd2-b9fc-429b-9b6b-66cdfc4a8e41",
+      "name": "Pitbull Hardstrike Livery",
+      "nameZh": "斗牛犬 重击涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pitbull_Yellow_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "When you want them to see you coming, the Hardstrike livery is a bold explosion of yellow to make every fight even more vibrant.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "当你想让他们看到你的到来时,Hardstrike 涂装是大胆的黄色爆炸,让每场战斗都更加充满活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5cfe6f54-93a1-4467-b144-b728e072ae33",
+      "name": "Beanbag",
+      "nameZh": "豆袋 沙发",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_Beanbag_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 1.24,
+        "height": 1.19,
+        "length": 1.11
+      },
+      "occupancyScu": 1.66,
+      "description": "Chair Decoration",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "椅子装饰",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e628df8a-122c-46a9-a4cc-710183fef436",
+      "name": "Advocacy Badge (Replica)",
+      "nameZh": "督导局警徽（复制品）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_advocacy_badge",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.125,
+        "height": 0.0274,
+        "length": 0.125
+      },
+      "occupancyScu": 0.0003,
+      "description": "A high quality replica Advocacy Agent badge featuring solid construction and authentic detailing. This item is intended for decorative or recreational purposes only.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "高品质的复制品 Advocacy Agent 徽章具有坚固的结构和真实的细节。此物品仅用于装饰或娱乐目的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "34ca03ed-aaf7-405d-98b8-6cf03cd9165e",
+      "name": "Stinger Insularis Livery",
+      "nameZh": "毒刺 凫蓝蛇涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Stinger_Silver_Grey_Teal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Insularis livery adds a sleek, ethereal teal and patina metal finish to emphasize and celebrate the otherworldly nature of the Stinger.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Insularis 涂装添加了时尚、空灵的青色和铜绿金属饰面,以强调和庆祝 Stinger 的超凡脱俗的本质。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "efdd048a-7c29-4601-b2b6-d8a5990a7a1e",
+      "name": "Stinger Black Widow Livery",
+      "nameZh": "毒刺 黑寡妇涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Stinger_Red_Black_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Sink your claws into your prey with the black and deep reds of the Esperia Stinger's Black Widow livery.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "用黑色和深红色的爪子刺入猎物 埃斯佩里亚 毒刺的黑寡妇涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "df34221a-190e-45f2-a8c6-ead7c0a2f146",
+      "name": "Stinger Mamba Livery",
+      "nameZh": "毒刺 黑曼巴涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Stinger_Black_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Your enemies will never see you coming with the black-on-black Mamba livery for the Esperia Stinger.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "你的敌人永远不会看到你穿着黑底黑的曼巴涂装来 埃斯佩里亚 毒刺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63b86c01-d57e-45a8-9a91-206d02be41c8",
+      "name": "Stinger Deathstalker Livery",
+      "nameZh": "毒刺 金煞蝎涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Stinger_Black_Black_Bronze",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Bring pain to the battlefield on bronze-clad wings with the Deathstalker livery for the Esperia Stinger.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "在青铜覆盖的翅膀上为战场带来痛苦,为埃斯佩里亚毒刺涂装的死亡潜行者涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "715e954c-fb55-4c1a-86ff-e0b1629bbacc",
+      "name": "Stinger Pit Viper Livery",
+      "nameZh": "毒刺 绿蝮蛇涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Stinger_Green_Green_Brown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Pit Viper livery for the Esperia Stinger features metallic green plating accented with dark bronze.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "\"坑地\"的 Viper 涂装 埃斯佩里亚毒刺 采用金属绿色镀层和深青铜色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fec0eafa-22d7-4494-a74e-1f385a488371",
+      "name": "Stinger Meridian Livery",
+      "nameZh": "毒刺 子午线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Stinger_Silver_Silver_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Meridian livery gives the Stinger a simple yet stylish metallic silver finish.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Meridian 涂装赋予 Stinger 简单而时尚的金属银色饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e5086306-a0f6-4031-bc93-a06483ede2a6",
+      "name": "Gladius Invictus Blue and Gold Livery",
+      "nameZh": "短剑 不败蓝金涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Fleetweek_Blue_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring a vibrant blue base color and gold highlights, the Invictus Blue and Gold livery will give your Gladius a striking style.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Invictus 蓝色和金色涂装采用鲜艳的蓝色底色和金色亮点,将为您的 Gladius 带来引人注目的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "820c52ef-3717-4ada-b5c9-4b4b34ee3e7d",
+      "name": "Gladius Dunlevy",
+      "nameZh": "短剑 邓莱维",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Grey_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Honor the famed Captain who shaped the course of the UEE Navy's elite fighter squadron with the Dunlevy livery for the Aegis Gladius. It pays to tribute to Captain Alexandra Dunlevy and Squadron 42 with red highlights against a grey base paint.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "向这位著名的上尉致敬,他为圣盾短剑设计了邓利维制服,塑造了东海军精锐战斗机中队的航向。 它向亚历山德拉·邓利维上尉和第 42 中队致敬,红色亮点与灰色底漆相映成趣。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e9d4463d-69ec-4e55-a14b-e42386690617",
+      "name": "Gladius Foundation Guide Livery",
+      "nameZh": "短剑 奠基节指导涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Blue_Turquoise",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43a9a267-8f89-42a6-967e-44efec1d28b2",
+      "name": "Gladius Pirate Livery",
+      "nameZh": "短剑 海盗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Red and black with white highlights this special edition Gladius livery was created to celebrate those unafraid to engage pirate forces.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "红色和黑色搭配白色亮点这款特别版的 Gladius 涂装是为了庆祝那些不畏惧与海盗部队交战的人而创建的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d07c7122-a671-45f5-a02c-d30de9d80eba",
+      "name": "Gladius Timberline Livery",
+      "nameZh": "短剑 林木线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Fleetweek_Green_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Gladius with the Timberline livery that's olive green with orange accents.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "使用带有橙色点缀的 Timberline 涂装定制您的 Gladius。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "653f1f14-10fa-49f2-876b-8a3e7f1005fc",
+      "name": "Gladius Model",
+      "nameZh": "短剑 模型",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Model_Aegis_Gladius",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Model: Aegis Gladius Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Aegis Gladius Description",
+          "unit": "",
+          "valueZh": "圣盾 短剑 描述"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "(PH) 型号:圣盾 短剑 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11a6e31d-02df-403d-8d92-49d24c71d79f",
+      "name": "Gladius IceBreak Livery",
+      "nameZh": "短剑 破冰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Luminalia_2954_White_Blue_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your Gladius with a paint scheme cooler than a snow storm. The IceBreak livery mixes crisp, cool white with a frostbitten blue for an exciting look suitable for any season.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "为您的 Gladius 配备比暴风雪更酷的油漆方案。IceBreak 涂装将清爽、凉爽的白色与冻伤的蓝色混合在一起,打造适合任何季节的令人兴奋的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9693c801-fa2f-485b-a8ed-10663b40290a",
+      "name": "Gladius Disrupt Camo Livery",
+      "nameZh": "短剑 破碎迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Black_Grey_Grey_Geometric",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Disrupt Camo livery utilizes carbon fiber grays and blacks printed in a disruptive pattern to keep your enemies guessing.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Disrupt Camo 涂装采用碳纤维灰色和黑色印制破坏性图案,让你的敌人不断猜测。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9242a0d1-0519-450d-aad2-b6230841ab15",
+      "name": "Gladius Deck the Hull Livery",
+      "nameZh": "短剑 盛装打扮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Luminalia_2954_Green_Red_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a6ff2516-37d6-49ee-95cf-fde3d8de85e5",
+      "name": "Gladius Frostbite Camo Livery",
+      "nameZh": "短剑 霜冻迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Fleetweek_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Soar like the winter winds with the Frostbite Camo livery for your Gladius.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "像冬风一样翱翔,为您的 Gladius 穿上寒霜镇迷彩涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ea77577b-d7fc-460e-939d-878843cf945d",
+      "name": "Gladius Solar Winds Livery",
+      "nameZh": "短剑 太阳风涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_TalkLikeAPirate_Metal_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Fly in style with the Solar Winds livery that gives the Gladius a metallic silver finish with maroon highlights.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Solar Winds 涂装赋予 Gladius 带有栗色亮点的金属银色饰面,让您以时尚的方式飞行。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6f9edf21-a4aa-4953-83c0-6426fed31308",
+      "name": "Gladius Nightbreak Livery",
+      "nameZh": "短剑 夜影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_FW2955_Grey_Black_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Discreetly soar through the night sky in the Gladius with the Nightbreak livery, which is primarily black with red highlights.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "穿着 Gladius 谨慎地翱翔在夜空中,穿着 Nightbreak 涂装,该涂装以黑色为主,带有红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "047d54d4-e288-4649-a369-412775d9a641",
+      "name": "Gladius Valiant Livery",
+      "nameZh": "短剑 勇士涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Gladius_Valiant",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Part of the ?Masters of Flight? series, this special edition livery honors the look of the Gladius used by famed defense pilot Condi Hillard who became the first Human on record to defeat a Vanduul in combat.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "飞行大师的一部分? 系列,这款特别版涂装是为了纪念著名防御飞行员康迪·希拉德 (Condi Hillard) 使用的 Gladius 的外观,他成为有记录以来第一个在战斗中击败剜度的人类。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "818e49c0-70d5-402d-9c6d-dde6ecfad9ed",
+      "name": "Gladius Dunlevy Model",
+      "nameZh": "短剑邓莱维变体模型",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_SQ_gladius_model_1_stand_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.37,
+        "height": 0.14,
+        "length": 0.14
+      },
+      "occupancyScu": 0.0082,
+      "description": "This exquisitely detailed Gladius model honors the light fighter that's been protecting the UEE for centuries. Soaring above a stand featuring the UEE logo and ship's name, the Dunlevy variant of the Gladius was crafted to honor Captain Alexandra Dunlevy, who shaped the course of the Navy's elite Squadron 42.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "这款精致细致的短剑 模型 向几个世纪以来一直保护地球联合帝国的轻型战斗机致敬。 Gladius 的 Dunlevy 变体翱翔在印有地球联合帝国标志和飞船名称的看台上,是为了纪念亚历山德拉·邓利维上尉而制作的,他塑造了海军精锐中队 42 的航向。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c7ebd9b4-6229-442e-9ce5-352600517b03",
+      "name": "Tumbril Nova Model \"UEE Army\" Box",
+      "nameZh": "盾博尔新星盒装模型“地球联合帝国陆军涂装”",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_Clutter",
+      "subTypeZh": "表面装饰杂物",
+      "className": "Flair_Model_Tmbl_Nova_Green_Box",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Description for Model: Tumbril Nova UEE Army",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Tumbril Nova UEE Army",
+          "unit": "",
+          "valueZh": "盾博尔 新星 地球联合帝国 Army"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "(PH) 型号说明:盾博尔 新星 地球联合帝国 Army",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2cc9682d-9f5f-454b-8826-7493b5926235",
+      "name": "Tumbril Nova Model \"Badland\" Box",
+      "nameZh": "盾博尔新星盒装模型“荒地涂装”",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_Clutter",
+      "subTypeZh": "表面装饰杂物",
+      "className": "Flair_Model_Tmbl_Nova_Dsrt_Box",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Description for Model: Tumbril Nova Badlands",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Tumbril Nova Badlands",
+          "unit": "",
+          "valueZh": "盾博尔 新星 Badlands"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "(PH) 型号描述:盾博尔 新星 Badlands",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "58bd6c4f-b0cf-47a2-83fe-1ba4e0b9d7f3",
+      "name": "Tumbril Nova Model \"Snowblind\" Box",
+      "nameZh": "盾博尔新星盒装模型“雪盲涂装”",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_Clutter",
+      "subTypeZh": "表面装饰杂物",
+      "className": "Flair_Model_Tmbl_Nova_Snow_Box",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Description for Model: Tumbril Nova Snowblind",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Tumbril Nova Snowblind",
+          "unit": "",
+          "valueZh": "盾博尔 新星 Snowblind"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "(PH) 型号说明:盾博尔 新星 Snowblind",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d0528baa-faa1-43da-972f-acd9046e46a2",
+      "name": "Tumbril Nova Model \"UEE Army\"",
+      "nameZh": "盾博尔新星模型“地球联合帝国陆军涂装”",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Model_Tmbl_Nova_Green",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Description for Model: Tumbril Nova UEE Army",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Tumbril Nova UEE Army",
+          "unit": "",
+          "valueZh": "盾博尔 新星 地球联合帝国 Army"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "(PH) 型号说明:盾博尔 新星 地球联合帝国 Army",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "849873ac-6506-4783-8238-2ac0136532ad",
+      "name": "Tumbril Nova Model \"Badland\"",
+      "nameZh": "盾博尔新星模型“荒地涂装”",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Model_Tmbl_Nova_Dsrt",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Description for Model: Tumbril Nova Badlands",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Tumbril Nova Badlands",
+          "unit": "",
+          "valueZh": "盾博尔 新星 Badlands"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "(PH) 型号描述:盾博尔 新星 Badlands",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b2fab51-19ed-4d7c-b9bf-c088d73994d9",
+      "name": "Tumbril Nova Model \"Snowblind\"",
+      "nameZh": "盾博尔新星模型“雪盲涂装”",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Model_Tmbl_Nova_Snow",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Description for Model: Tumbril Nova Snowblind",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Tumbril Nova Snowblind",
+          "unit": "",
+          "valueZh": "盾博尔 新星 Snowblind"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "(PH) 型号说明:盾博尔 新星 Snowblind",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c1507bc-c268-4951-9da2-d83c38924f23",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Dopple",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "24ba2f98-7f86-4b35-b82a-f39a5df5a767",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Dopple",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3642e17d-ef51-4a8a-9cf5-6e04d3f72fa3",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Dopple",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "47df6faa-e0d4-4408-8cd7-ad31ea1a6c68",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Dopple",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6d50716d-0d9b-4ce9-8260-e4bffac19d4d",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Dopple",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "74b44fe0-063d-44e1-a89b-98295945a544",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Vice_Dopple",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1495,
+        "height": 0.0316,
+        "length": 0.1223
+      },
+      "occupancyScu": 0.0005,
+      "description": "A dissociative drug that creates a strong feeling of separation. People, places, and objects familiar to the user take on a distorted and unreal quality. Some users report a detachment from emotions. Doplencyethorphine is used in small dosages medically to help with extreme emotion issues and rage management problems. Recreational users take it for the effect of resetting the mundane and everyday into something new and different. Side effects include memory loss, panic attacks, paranoia, and psychotic episodes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "一种解离药物,会产生强烈的分离感。使用者熟悉的人、地方和物体呈现出扭曲和不真实的品质。 一些用户报告说,他们与情绪脱离。Doplencyethorphine 在医学上以小剂量使用,以帮助解决极端情绪问题和愤怒管理问题。 娱乐用户认为它的作用是将平凡和日常重置为新的和不同的东西。副作用包括记忆力减退、惊恐发作、偏执狂和精神病发作。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d8d81989-a7e7-4ff1-80c7-39728668f21a",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Dopple",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f3741500-b243-43b3-9976-44c1752ee3fb",
+      "name": "Dopple",
+      "nameZh": "多普勒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Dopple",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "104ceb6e-4d78-428e-8a02-2620ce1e1ecd",
+      "name": "Inert Materials",
+      "nameZh": "惰性物质",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_InertMaterials",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1fded95a-08e4-4d5b-84f4-3a40342713e0",
+      "name": "Inert Materials",
+      "nameZh": "惰性物质",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_InertMaterials",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2c32b965-07a5-4062-9f0c-5600d72fc696",
+      "name": "Inert Materials",
+      "nameZh": "惰性物质",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_InertMaterials",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "825821ef-b21a-48c4-8f6c-6be6adfb0893",
+      "name": "Inert Materials",
+      "nameZh": "惰性物质",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_InertMarterials",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "94863457-67c5-48c0-95de-74b15135efa6",
+      "name": "Inert Materials",
+      "nameZh": "惰性物质",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_InertMaterials",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "985db7db-586f-4ffd-9e60-f8baf05b8f1d",
+      "name": "Inert Materials",
+      "nameZh": "惰性物质",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_IntertMaterials",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bbc00a82-ccac-4cd5-a5c7-374bf5b0fff0",
+      "name": "Inert Materials",
+      "nameZh": "惰性物质",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_InertMaterials",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "23abef12-d20e-41a5-a24e-eeba10df0c50",
+      "name": "Elespo",
+      "nameZh": "俄列斯泼",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Elespo",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "980a8f2c-d66a-4f28-b498-89a3a9015b51",
+      "name": "Elespo",
+      "nameZh": "俄列斯泼",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Elespo",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "acbd6f38-1fa7-4799-af0e-d4d98f71f4c0",
+      "name": "Elespo",
+      "nameZh": "俄列斯泼",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Elespo",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bf0b20bc-ab78-4c27-a1ee-7ee05b4706ec",
+      "name": "Elespo",
+      "nameZh": "俄列斯泼",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Elespo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c46d8d27-0bb6-46c7-91cd-bfa66da5b202",
+      "name": "Elespo",
+      "nameZh": "俄列斯泼",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Elespo",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cb959de7-1c14-49a8-9796-f1bbe7ae38df",
+      "name": "Elespo",
+      "nameZh": "俄列斯泼",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Elespo",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cf7e47e4-20a2-41d1-a007-1e1a1cc262f1",
+      "name": "Elespo",
+      "nameZh": "俄列斯泼",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Elespo",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33ce1b51-c592-4024-8040-fd2a26cb4b9b",
+      "name": "Avocado and Corn Sandwich",
+      "nameZh": "鳄梨玉米三明治",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_sandwich_twyns_01_avocado_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1327,
+        "height": 0.0304,
+        "length": 0.1386
+      },
+      "occupancyScu": 0.0002,
+      "description": "A rich, creamy avocado mash layered with a sweet and spicy corn salad and served on spelt bread. At Twyn's, it's what's inside that counts.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "41",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "浓郁的奶油鳄梨泥,上面铺上甜辣的玉米沙拉,放在斯佩尔特小麦面包上。在 Twyn's,里面的东西才是最重要的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "42d4e0a1-d37b-4046-a91b-4c10f6f55d28",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_510",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.5010136,
+        "height": 0.5010136,
+        "length": 0.5010136
+      },
+      "occupancyScu": 0.1258,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43043529-76d5-4f8e-bcec-c3298195abc8",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.5040002,
+        "height": 0.5040002,
+        "length": 0.5040002
+      },
+      "occupancyScu": 0.128,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "7afa8a33-44d4-41c5-914e-45a56475d98b",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_964",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.55,
+        "height": 0.55,
+        "length": 0.55
+      },
+      "occupancyScu": 0.1664,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "b03ecdaa-4329-430f-83c9-1cc18181b8d0",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_173",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.318195,
+        "height": 0.318195,
+        "length": 0.318195
+      },
+      "occupancyScu": 0.0322,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d962a6e1-da31-4311-b6b3-e0376e271fed",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_249",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.4000036,
+        "height": 0.4000036,
+        "length": 0.4000036
+      },
+      "occupancyScu": 0.064,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dc6dd811-2ea2-41f1-9fc0-fada7a0f4ec3",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_362",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.472597,
+        "height": 0.472597,
+        "length": 0.472597
+      },
+      "occupancyScu": 0.1056,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "de47d1f3-d301-4d7a-8281-f56f4292dc95",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_702",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.4904685,
+        "height": 0.4904685,
+        "length": 0.4904685
+      },
+      "occupancyScu": 0.118,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "deabbb44-9360-478f-b774-6f138d62a53d",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_427",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.5065118,
+        "height": 0.5065118,
+        "length": 0.5065118
+      },
+      "occupancyScu": 0.1299,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e0fc4223-1a43-4297-bd18-e1f5fd07bce5",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_205",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.4998961,
+        "height": 0.4998961,
+        "length": 0.4998961
+      },
+      "occupancyScu": 0.1249,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e900b640-1ee2-4a9f-b0ec-070bc992004d",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_104",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.4992052,
+        "height": 0.4992052,
+        "length": 0.4992052
+      },
+      "occupancyScu": 0.1244,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f00d1588-4b04-4e95-981d-9bd1d6bfb0c7",
+      "name": "Shipment",
+      "nameZh": "发货",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_MissionItem_DeliveryBox_Generic_a_156",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.5130007,
+        "height": 0.5130007,
+        "length": 0.5130007
+      },
+      "occupancyScu": 0.135,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d286214d-fa11-4ee5-97e3-8dcac74987e9",
+      "name": "Fhaal Fire Kacho",
+      "nameZh": "法尔之火卡乔面",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Box",
+      "subTypeZh": "盒子",
+      "className": "Food_box_bbk_01_fhaal_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1498,
+        "height": 0.0422,
+        "length": 0.1497
+      },
+      "occupancyScu": 0.0008,
+      "description": "Big Benny's kacho is based on traditional family recipes straight from Corel, combining springy noodles and a rich, warm broth to create a taste enjoyed the 'verse over. The Fhaal Fire flavor takes heat to another level with its bold spice blend.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "30",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "Big Benny's kacho 以直接来自 Corel 的传统家庭食谱为基础,结合了弹力面条和浓郁、温暖的肉汤,创造出令人愉悦的味道。Fhaal Fire 风味以其大胆的香料混合物将热量提升到另一个层次。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70380ee7-e0b5-45f1-a0b8-90b20fe6ccb0",
+      "name": "Ketchup",
+      "nameZh": "番茄酱",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_condiments_ketchup_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1242,
+        "height": 0.2441,
+        "length": 0.0442
+      },
+      "occupancyScu": 0.0009,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ccd4753-7127-48f6-9699-867ea22f6817",
+      "name": "Defender Platinum Livery",
+      "nameZh": "防卫者 铂金涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Defender_Silver_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Platinum livery uses several shades of silver to accentuate the Defender's unique look.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "铂金涂装使用多种深浅不一的银色来突出 Defender 的独特外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "05c8b395-cfa6-4e12-bf3b-ba62b76e1ed0",
+      "name": "Defender Stormbringer Livery",
+      "nameZh": "防卫者 风暴使者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Defender_IAE2951_Black_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the 2951 IAE with this custom Defender livery. Blending blue and black with white accents, the paint scheme gives the ship an electric new look.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "用这款定制的 Defender 涂装庆祝 2951 IAE。将蓝色和黑色与白色点缀融为一体,涂装方案赋予飞船电动新外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a780540a-0371-4e5f-9924-54cfa13c349e",
+      "name": "Defender Harmony Livery",
+      "nameZh": "防卫者 和谐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Defender_Teal_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Harmony livery is meant to showcase Humanity's peaceful relationship with aliens with a semi-pearlescent blue main coat marked with organic reflective red to suggest the coming together of disparate species and cultures. The Harmony livery has been designed and produced by the UEE's Diplomatic Corps and freely licensed to all spacecraft manufacturers. Now Banu Defender owners can celebrate the UEE's intentions of working toward a peaceful galaxy.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Harmony 涂装旨在展示人类与外星人的和平关系,半珠光蓝色的主要外套标有有机反光红色,以暗示不同物种和文化的融合。 Harmony 涂装由地球联合帝国的外交使团设计和生产,并免费授权给所有航天器制造商。现在 巴努 防卫者 所有者可以庆祝地球联合帝国为和平银河系而努力的意图。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9037a260-de99-4690-9088-834a9af54615",
+      "name": "Defender Polar Livery",
+      "nameZh": "防卫者 极地涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Defender_IAE2951_Grey_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Defender with this white and grey livery specifically designed for the 2951 IAE.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "用这款专为 2951 IAE 设计的白色和灰色涂装改装您的 Defender。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c7867ff-d27d-46c4-a9d4-4c7adc86b8f5",
+      "name": "Defender Wanderer Livery",
+      "nameZh": "防卫者 流浪者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Defender_AlienWeek_Platinum_Silver_Purple_Mosaic",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Wanderer livery features crisscrossing purple and grey lines over a platinum foundation. Inspired by the sacred Xi'an gardens of R.aip?uang, famous for its trails that wander in surprising ways and encourage a focus on the journey instead of the destination.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Wanderer 涂装在铂金基础上以紫色和灰色交叉的线条为特色。灵感来自神圣的西安花园?Uang 以其以令人惊讶的方式漫步的小径而闻名,并鼓励人们专注于旅程而不是目的地。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "04a3695c-cf61-4bec-a008-9f89302fd2ed",
+      "name": "Defender Ocellus Livery",
+      "nameZh": "防卫者 眼纹涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Defender_AlienWeek_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Ocellus livery adapts and updates the iconic colors and design used on some Tevarin ships to bring a striking new look to the Defender. The livery gives the fuselage a prominent red section while shimmering green covers the rest of the ship. Thick grey lines swoop through both colors to provide a unique geometric pattern.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "Ocellus 涂装调整并更新了一些 Tevarin 船只上使用的标志性颜色和设计,为捍卫者号带来了引人注目的新外观。涂装使机身具有突出的红色部分,而闪闪发光的绿色覆盖了飞船的其余部分。 粗灰色线条穿过两种颜色,提供独特的几何图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0ace073a-7aeb-4e13-977f-df5f40a84e31",
+      "name": "Ship Ammunition",
+      "nameZh": "飞船弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "2a7f928e-eeb0-43c3-b13d-b494f0bbd0a9",
+      "name": "Ship Ammunition",
+      "nameZh": "飞船弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size8",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "2e9c2701-9035-40ab-b5f2-b073a1d5e15a",
+      "name": "Ship Ammunition",
+      "nameZh": "飞船弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size9",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "5e22c208-ff23-462e-b321-fc5e390e858e",
+      "name": "Ship Ammunition",
+      "nameZh": "飞船弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size8",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "8209462b-3230-4f7e-93a3-325fb2202dbd",
+      "name": "Ship Ammunition",
+      "nameZh": "飞船弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size8",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "99ec48bd-98d7-45b7-ad03-cf9f82b675a6",
+      "name": "Ship Ammunition",
+      "nameZh": "飞船弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "a6f977e1-5e12-4309-8a16-502588ca11b4",
+      "name": "Ship Ammunition",
+      "nameZh": "飞船弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size8",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "d15b41ac-67b2-4325-845f-bf312153d7fe",
+      "name": "Twenty-Sided Die Ship Manufacturers",
+      "nameZh": "飞船制造商二十面骰子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_dice_1_d20_IAE2954_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0293,
+      "description": "When you have too many choices in your hangar, this fun novelty die is a great way to decide what to pilot. Rolled along a surface, this twenty-sided die will display the logo of a ship manufacturer or the Intergalactic Aerospace Expo. If you get the IAE logo, we suggest taking your newest vehicle out for a ride.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "当您的机库中有太多选择时,这款有趣的精美工艺品模具是决定驾驶什么的好方法。沿着表面滚动,这个二十面的模具将显示飞船制造商或星际航空航天博览会的标志。 如果您获得 IAE 标志,我们建议您带上您最新的载具出去兜风。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "67a22871-aa24-4a33-b59e-1b4f8cad1aa9",
+      "name": "MOTH Dolomite Livery",
+      "nameZh": "飞蛾 白云石涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Moth_white_grey_orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Dolomite livery turns the MOTH white and grey with orange highlights.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "白云石涂装将 MOTH 变成白色和灰色,并带有橙色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6646b29-8d14-4e5d-ab42-75123ec2a398",
+      "name": "MOTH Tide Pool Livery",
+      "nameZh": "飞蛾 潮池涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Moth_blue_grey_green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The colorful Tide Pool livery makes the MOTH blue with grey and green highlights.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "色彩缤纷的潮汐池涂装使 MOTH 成为蓝色,带有灰色和绿色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "662b2d7e-7939-43b5-b3b4-6c2cf59daa24",
+      "name": "MOTH Lovestruck Livery",
+      "nameZh": "飞蛾 痴情涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Moth_pink_grey_black_iridescent",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Inspired by the colors of Coramor, the Lovestruck livery is a stylish iridescent pink and black look for your MOTH.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "灵感来自科拉爱人节的颜色,Lovestruck 涂装是适合您的 MOTH 的时尚彩虹色粉色和黑色外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e161ff99-0426-424c-b36d-e8fba658839a",
+      "name": "MOTH Juniper Livery",
+      "nameZh": "飞蛾 杜松涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Moth_green_grey_orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make the MOTH green with grey and orange highlights by equipping the Juniper livery.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "通过装备 Juniper 涂装,使 MOTH 成为带有灰色和橙色亮点的绿色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "816559a4-5b92-47e0-8d33-6d408c1c50e8",
+      "name": "MOTH Rockwell Livery",
+      "nameZh": "飞蛾 洛克威尔涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Moth_grey_grey_grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Maintain a low profile with the Rockwell livery, which covers the MOTH in subtle shades of grey.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "使用罗氏涂装保持低调,它以微妙的灰色阴影覆盖 MOTH。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "167198fb-ba5f-4ad5-97ca-b7da3f0554cd",
+      "name": "MOTH Sundial Livery",
+      "nameZh": "飞蛾 日晷涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Moth_orange_grey_black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "With an orange front and black back section, the Sundial livery divides the MOTH in two.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "日晷涂装采用橙色正面和黑色背面,将 MOTH 一分为二。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ffbe3ee8-a5ed-4d93-95cb-691cffaab856",
+      "name": "MOTH Skylight Livery",
+      "nameZh": "飞蛾天窗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Moth_Yellow_Grey_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Primarily yellow with grey and blue highlights, the Skylight livery helps make the MOTH more visible.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "天窗涂装以黄色为主,带有灰色和蓝色亮点,有助于使飞蛾更加显眼。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd3df180-9aa4-4ee8-adaf-29f934674505",
+      "name": "Flight Recorder",
+      "nameZh": "飞行记录仪",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_075x05x05_MissionItem_blackbox",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.527329,
+        "height": 0.527329,
+        "length": 0.527329
+      },
+      "occupancyScu": 0.1466,
+      "description": "Device used to record a vehicle's final moments during an attack or accident.",
+      "properties": [],
+      "detailPage": 7,
+      "descriptionZh": "用于记录载具在袭击或事故期间的最后时刻的设备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c02d6b2-da89-4ca2-bbbe-16397ba9808f",
+      "name": "Fizzz Cola",
+      "nameZh": "飞滋可乐",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_fizzz_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "A refreshing burst of fizzzy cola flavor!",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "16",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "清爽的汽水可乐风味!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a663297e-ad1d-4383-baae-f4f3d85b5146",
+      "name": "Fizzz Cola",
+      "nameZh": "飞滋可乐",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_fizzz_01_a_test",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "A refreshing burst of fizzzy cola flavor!",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "16",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 400,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "清爽的汽水可乐风味!",
+      "sourceRecordCount": 1
+    }
+  ]
+}

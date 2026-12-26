@@ -1,0 +1,4290 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 34,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "340e3a9a-5587-4c44-8fd9-6360fe9597c1",
+      "name": "RS1 Odysey Spacesuits",
+      "nameZh": "RS1 奥德塞 太空服",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_RS1OdyseySpacesuits",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6ed0ed1b-2dd8-4971-a8c8-089c89ade780",
+      "name": "RS1 Odysey Spacesuits",
+      "nameZh": "RS1 奥德塞 太空服",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_RS1OdyseySpacesuits",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "864432a2-8b06-42a6-afc4-17225948bb22",
+      "name": "RS1 Odysey Spacesuits",
+      "nameZh": "RS1 奥德塞 太空服",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_RS1OdyseySpacesuits",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "93491fb3-4295-4b41-bdc8-192358f7351a",
+      "name": "RS1 Odysey Spacesuits",
+      "nameZh": "RS1 奥德塞 太空服",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_RS1OdyseySpacesuits",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcb1eadd-c5dd-45d7-aa78-95a341913179",
+      "name": "RS1 Odysey Spacesuits",
+      "nameZh": "RS1 奥德塞 太空服",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_RS1OdyseySpaceSuits",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e4ac7ad6-0a03-4105-b10d-7a13d1b569d2",
+      "name": "RS1 Odysey Spacesuits",
+      "nameZh": "RS1 奥德塞 太空服",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_RS1OdyseySpacesuits",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "efd19e59-b737-421a-894b-57ef24b7c3a9",
+      "name": "RS1 Odysey Spacesuits",
+      "nameZh": "RS1 奥德塞 太空服",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_RS1OdyseySpacesuits",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b6205a2d-563c-415d-9e8f-7873283aea8b",
+      "name": "RSI Polaris Torpedo Rack",
+      "nameZh": "RSI 北极星 鱼雷架",
+      "category": "other",
+      "type": "AttachedPart",
+      "typeZh": "附件",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "MRCK_S05_RSI_Perseus_Torpedo_Holder",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.8932018,
+        "height": 1.60379,
+        "length": 6.633023
+      },
+      "occupancyScu": 2.1,
+      "description": "Bring the impressive firepower of the Polaris to bear with this bespoke torpedo rack holding seven massive S10 torpedoes.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Torpedo Rack",
+          "unit": "",
+          "valueZh": "鱼雷架"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Roberts Space Industries",
+          "unit": "",
+          "valueZh": "罗伯茨太空工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "10",
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "这款定制的鱼雷架可容纳七枚大型 S10 鱼雷,让您发挥北极星令人印象深刻的火力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "03a1874b-98ae-4637-873d-90278e05d577",
+      "name": "RSI Ship Arm Chair",
+      "nameZh": "RSI 飞船扶手椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_RSI_template",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 1.11,
+        "height": 1.56,
+        "length": 1.23
+      },
+      "occupancyScu": 2.14,
+      "description": "Chair Decoration",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "椅子装饰",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "47ea02e4-f770-4565-9aeb-7fa3f9fba3cc",
+      "name": "RSI Ship Arm Chair",
+      "nameZh": "RSI 飞船扶手椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Armchair_RSI",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.786,
+        "height": 1.361,
+        "length": 1.391
+      },
+      "occupancyScu": 1.49,
+      "description": "Arm Chair Decoration",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "扶手椅装饰",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e254481-dc68-476a-b9e6-a7f416c992e8",
+      "name": "RSI Venture Executive Armor Display",
+      "nameZh": "RSI 探险家 行政 轻型护甲 展示",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Statue_Stand_flightsuit_gold_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 4.11,
+      "description": "Add some luster to your armor collection with the RSI Venture Executive Armor Display. Showcasing a gold-plated set of the Venture Armor, this display case preserves the set in an immaculate stasis for all to see.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "为您的盔甲收藏增添一些光彩 RSI 探险家 行政 轻型护甲 展示。展示一套镀金的 Venture Armor,这款显示器 外壳将套装保存在完美的静止状态,供所有人观看。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "64fec53b-26e2-4ac1-9bcb-3c9bed9ec6d7",
+      "name": "RSI Constellation Mk V Missile Rack",
+      "nameZh": "RSI 星座 Mk V 导弹架",
+      "category": "other",
+      "type": "AttachedPart",
+      "typeZh": "附件",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "MRCK_S02_RSI_Constellation_Mk5_Missile_Holder_Right",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.8932018,
+        "height": 1.60379,
+        "length": 6.633023
+      },
+      "occupancyScu": 2.1,
+      "description": "",
+      "properties": [],
+      "detailPage": 34,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "cb2b3432-ab5f-4499-96e6-12a0620e3eb4",
+      "name": "RSI Accent Chair",
+      "nameZh": "RSI 休闲椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_RSI_phoenix_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 1.11,
+        "height": 1.56,
+        "length": 1.23
+      },
+      "occupancyScu": 2.14,
+      "description": "Styled after the seats aboard the RSI Constellation Phoenix, this grey and white accent chair is fantastic way to show your love of space travel even when staying at home.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "这款灰白相间的椅子仿照 RSI Constellation Phoenix 上的座椅设计,即使在家里也能展示您对太空旅行的热爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2c7b59c8-2c40-4dfe-97cf-9b99f1dd9f19",
+      "name": "RSI Constellation Painting",
+      "nameZh": "RSI星座绘画",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_FL_Painting_Constellation_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Rendered with incredible detail, this beautiful painting features RSI's iconic ship sailing through a tempestuous stretch of unexplored space.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "这幅美丽的画作以令人难以置信的细节呈现,以 RSI 标志性的飞船在汹涌的未开发空间中航行。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f096438-0eab-42e2-98c2-6ef4c418922e",
+      "name": "Size 1 Vehicle Weapon Ammuniton",
+      "nameZh": "S1载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Size 1 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S1载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11c6dff8-62cc-4ce2-9ff0-334e68dc0bce",
+      "name": "Size 1 Vehicle Weapon Ammuniton",
+      "nameZh": "S1载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition_Size1",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Size 1 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S1载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5123706c-3cb4-4662-9693-25bf3bc3099f",
+      "name": "Size 1 Vehicle Weapon Ammuniton",
+      "nameZh": "S1载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size1",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "58a1c0fb-ddf9-43b4-881a-c07da8331210",
+      "name": "Size 1 Vehicle Weapon Ammuniton",
+      "nameZh": "S1载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition_Size1",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Size 1 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S1载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5c3cb43a-bcc7-41d0-bce5-ee4d293a5c91",
+      "name": "Size 1 Vehicle Weapon Ammuniton",
+      "nameZh": "S1载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size1",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Size 1 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S1载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d0821d7-3ea5-482d-b89f-107235119547",
+      "name": "Size 1 Vehicle Weapon Ammuniton",
+      "nameZh": "S1载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size1",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Size 1 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S1载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ad64f38b-fd0a-457a-a3a9-a09708438dbd",
+      "name": "Size 1 Vehicle Weapon Ammuniton",
+      "nameZh": "S1载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size1",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Size 1 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S1载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "02d03421-2fab-4575-bfd0-f8668a856962",
+      "name": "Size 2 Vehicle Weapon Ammuniton",
+      "nameZh": "S2载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size2",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Size 2 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S2载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37dfe814-eda7-4af2-b2b3-dd1632ff7b79",
+      "name": "Size 2 Vehicle Weapon Ammuniton",
+      "nameZh": "S2载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition_Size2",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Size 2 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S2载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40c3a547-bf39-4508-bb88-cfc50035bd52",
+      "name": "Size 2 Vehicle Weapon Ammuniton",
+      "nameZh": "S2载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size2",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Size 2 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S2载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "532ee58d-ac42-4dc5-abf6-cb614976a7cc",
+      "name": "Size 2 Vehicle Weapon Ammuniton",
+      "nameZh": "S2载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Size 2 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S2载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8e99aaf-5584-4394-af30-99ea0b622735",
+      "name": "Size 2 Vehicle Weapon Ammuniton",
+      "nameZh": "S2载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size2",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Size 2 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S2载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e04fd370-c00e-4730-b165-5c8f391966c7",
+      "name": "Size 2 Vehicle Weapon Ammuniton",
+      "nameZh": "S2载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition_Size2",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Size 2 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S2载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f2df89fb-6e48-40cc-961b-a1df01741bda",
+      "name": "Size 2 Vehicle Weapon Ammuniton",
+      "nameZh": "S2载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size2",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Size 2 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S2载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13aff6c1-c0d9-471b-a8e4-224b9b788d4c",
+      "name": "Size 3 Vehicle Weapon Ammuniton",
+      "nameZh": "S3载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size3",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Size 3 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S3载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c2df804-a325-4f90-9987-35fa7e02801e",
+      "name": "Size 3 Vehicle Weapon Ammuniton",
+      "nameZh": "S3载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size3",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Size 3 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S3载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "884c9c2e-7d58-4680-8764-e17a5027737b",
+      "name": "Size 3 Vehicle Weapon Ammuniton",
+      "nameZh": "S3载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition_Size3",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Size 3 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S3载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8fc4b66e-dc95-4b4b-9de7-4fe9d73025fb",
+      "name": "Size 3 Vehicle Weapon Ammuniton",
+      "nameZh": "S3载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size3",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Size 3 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S3载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b09d0c9a-fdf8-4d77-ac38-acdc067a6b4a",
+      "name": "Size 3 Vehicle Weapon Ammuniton",
+      "nameZh": "S3载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition_Size3",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Size 3 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S3载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c796b5b4-9361-449f-88d3-699ed197c496",
+      "name": "Size 3 Vehicle Weapon Ammuniton",
+      "nameZh": "S3载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size3",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Size 3 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S3载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d64c85ae-35f1-48fb-9209-cda761ba66ce",
+      "name": "Size 3 Vehicle Weapon Ammuniton",
+      "nameZh": "S3载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size3",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Size 3 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S3载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1d4fd318-e510-48bc-95be-dc5e5b851194",
+      "name": "Size 4 Vehicle Weapon Ammuniton",
+      "nameZh": "S4载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size4",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Size 4 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S4载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "25e23ec0-6494-421f-b3bf-44ee2a7a56af",
+      "name": "Size 4 Vehicle Weapon Ammuniton",
+      "nameZh": "S4载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size4",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Size 4 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S4载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "389c4e8d-c1fa-4219-8add-c874757ef08c",
+      "name": "Size 4 Vehicle Weapon Ammuniton",
+      "nameZh": "S4载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size4",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Size 4 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S4载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d156bbc-eebb-4843-a9e5-c418cfb1bba8",
+      "name": "Size 4 Vehicle Weapon Ammuniton",
+      "nameZh": "S4载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size4",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Size 4 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S4载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae2438b3-49e1-4305-b3c3-cf0979f51d49",
+      "name": "Size 4 Vehicle Weapon Ammuniton",
+      "nameZh": "S4载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition_Size4",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Size 4 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S4载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c989a780-6312-4e5f-a601-6f5a6281bc7a",
+      "name": "Size 4 Vehicle Weapon Ammuniton",
+      "nameZh": "S4载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size4",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Size 4 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S4载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f6cd89db-4615-4d1b-b081-cfedcb1d3992",
+      "name": "Size 4 Vehicle Weapon Ammuniton",
+      "nameZh": "S4载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition_Size4",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Size 4 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S4载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0957e3a0-cd45-412b-8739-2db4c7be6822",
+      "name": "Size 5 Vehicle Weapon Ammuniton",
+      "nameZh": "S5载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size5",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Size 5 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S5载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f02cab8-4065-4864-b801-7b2651456b24",
+      "name": "Size 5 Vehicle Weapon Ammuniton",
+      "nameZh": "S5载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size5",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Size 5 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S5载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "14ec34e8-f9bf-4871-9f34-43d45043ef38",
+      "name": "Size 5 Vehicle Weapon Ammuniton",
+      "nameZh": "S5载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition_Size5",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Size 5 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S5载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e8083bb-356d-4dbc-bfb7-3692e6b256d4",
+      "name": "Size 5 Vehicle Weapon Ammuniton",
+      "nameZh": "S5载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition_Size5",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Size 5 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S5载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "371005a1-12d3-42f5-87b4-a6a83ec7ce4c",
+      "name": "Size 5 Vehicle Weapon Ammuniton",
+      "nameZh": "S5载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size5",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Size 5 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S5载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aebdd39c-aee6-4eaa-806f-0b8f798f3a30",
+      "name": "Size 5 Vehicle Weapon Ammuniton",
+      "nameZh": "S5载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size5",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Size 5 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S5载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bc7e30be-9e11-4ac5-86f0-a582fdd64f95",
+      "name": "Size 5 Vehicle Weapon Ammuniton",
+      "nameZh": "S5载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size5",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Size 5 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S5载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0bcd7503-a74e-4bd7-b3fc-dda226a529d7",
+      "name": "Size 6 Vehicle Weapon Ammuniton",
+      "nameZh": "S6载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition_Size6",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Size 6 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S6载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2dd6aebd-5319-42a3-94fd-a066c28cce78",
+      "name": "Size 6 Vehicle Weapon Ammuniton",
+      "nameZh": "S6载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size6",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Size 6 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S6载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3d0e0615-2a6b-44e1-b64f-89a14c61f35f",
+      "name": "Size 6 Vehicle Weapon Ammuniton",
+      "nameZh": "S6载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size6",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Size 6 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S6载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4e87e652-5451-4298-9a0b-e451459ef40d",
+      "name": "Size 6 Vehicle Weapon Ammuniton",
+      "nameZh": "S6载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition_Size6",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Size 6 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S6载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b4aa1591-20f0-4af9-a62b-fb62a98a7f54",
+      "name": "Size 6 Vehicle Weapon Ammuniton",
+      "nameZh": "S6载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size6",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Size 6 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S6载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba0cd2ee-c232-4b45-aac4-8ccba929b812",
+      "name": "Size 6 Vehicle Weapon Ammuniton",
+      "nameZh": "S6载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size6",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Size 6 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S6载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e856d459-1a37-4878-bf01-448feab860b6",
+      "name": "Size 6 Vehicle Weapon Ammuniton",
+      "nameZh": "S6载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size6",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Size 6 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S6载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "132f5f5e-dc6c-4c1e-a5c5-250de9060c4c",
+      "name": "Size 7 Vehicle Weapon Ammuniton",
+      "nameZh": "S7载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ShipAmmunition_Size7",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Size 7 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S7载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3226450a-de4e-4a9c-8428-eed180efd8fe",
+      "name": "Size 7 Vehicle Weapon Ammuniton",
+      "nameZh": "S7载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ShipAmmunition_Size7",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Size 7 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S7载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "642cca7d-bfe0-43ab-99f8-5a6997726cf5",
+      "name": "Size 7 Vehicle Weapon Ammuniton",
+      "nameZh": "S7载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ShipAmmunition_Size7",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Size 7 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S7载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72b3ad10-e531-481a-8394-8c232d8b3078",
+      "name": "Size 7 Vehicle Weapon Ammuniton",
+      "nameZh": "S7载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ShipAmmunition_Size7",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Size 7 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S7载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c0d20564-6337-4da5-b39a-d1b8236edd12",
+      "name": "Size 7 Vehicle Weapon Ammuniton",
+      "nameZh": "S7载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ShipAmmunition_Size7",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Size 7 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S7载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c37533b2-637d-45fb-b479-bfc7908a74db",
+      "name": "Size 7 Vehicle Weapon Ammuniton",
+      "nameZh": "S7载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ShipAmmunition_Size7",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Size 7 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S7载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e2eee033-d04e-43ce-9a04-c225984e9a2b",
+      "name": "Size 7 Vehicle Weapon Ammuniton",
+      "nameZh": "S7载具武器弹药",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ShipAmmunition_Size7",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Size 7 Vehicle Weapon Ammuniton",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "S7载具武器弹药",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "92414374-3f8c-4171-926b-2f629536f85f",
+      "name": "SRV Dark Storm Livery",
+      "nameZh": "SRV 暗暴涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SRV_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Black with yellow highlights, the Dark Storm livery gives the SRV a sleek yet discreet look.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "黑色和黄色亮点,Dark Storm 涂装赋予 SRV 时尚而低调的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a979dbc0-1549-42d9-aec0-686a1b2e68c5",
+      "name": "SRV Lovestruck Livery",
+      "nameZh": "SRV 痴情涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SRV_Lovestruck_Pink_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Inspired by the colors of Coramor, the Lovestruck livery is a stylish metallic pink and black look for your SRV.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "灵感来自科拉爱人节的颜色,Lovestruck 涂装是适合您的 SRV 的时尚金属粉色和黑色外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "327644ba-fc9d-4afa-b4b5-22b0d0663db9",
+      "name": "SRV Sky Blue Livery",
+      "nameZh": "SRV 天蓝色涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SRV_Blue_Beige",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Sky Blue livery is a striking light blue that helps make it easily seen during space-based operations.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "天蓝色涂装是一种醒目的浅蓝色,有助于在天基行动中轻松看到它。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3d48eb3c-0d9c-43bd-84f4-e8d2f35bbd49",
+      "name": "SRV Overcast Livery",
+      "nameZh": "SRV 阴雨涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SRV_White_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Have your SRV looking good on recovery operations with the Overcast livery, which is white with black highlights.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "让您的 SRV 在恢复操作中看起来不错,使用阴天涂装,白色带有黑色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e12fe16-0a1e-40c0-96d3-e35d915219bd",
+      "name": "STV Electric Green Livery",
+      "nameZh": "STV 电光绿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_STV_Green_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Style and a striking color combine with the Electric Green livery. It gives the STV a vivid green look with black accents.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "风格和醒目的色彩与电绿色涂装相结合。它使 STV 具有鲜艳的绿色外观和黑色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a297ea4e-6b1e-4192-bf97-b8dc18408949",
+      "name": "STV Cobalt Grey Livery",
+      "nameZh": "STV 钴灰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_STV_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Cobalt Grey livery for the STV is a black base with grey accents and features cool blue seat coverings.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "STV 的钴灰色涂装是黑色底色,带有灰色点缀,并配有凉爽的蓝色 座椅覆盖物。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9778ac5-26bf-4876-ae49-deabf83ab9ff",
+      "name": "STV Blue Carbon Livery",
+      "nameZh": "STV 蓝碳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_STV_Silver_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Ground adventures never looked so good with the Blue Carbon livery, which gives the STV a sleek carbon-fiber finish trimmed with vibrant blue.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "Blue Carbon 涂装的地面冒险从未如此美好,它使 STV 具有光滑的碳纤维饰面,饰有鲜艳的蓝色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f2fa54ca-345b-4542-b62f-c3cb692b1c93",
+      "name": "STV Whirlwind Livery",
+      "nameZh": "STV 旋流涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_STV_Racing_Blue_Blue_Blue_TigerStripes",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Whirlwind livery mixes various shades of blue in a memorable animal stripe pattern to give the STV a daring look.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "旋风涂装将各种深浅不一的蓝色混合在令人难忘的动物条纹图案中,赋予 STV 大胆的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "66033ed4-504c-4824-bf45-be6cfc5ac40e",
+      "name": "STV Finish Line Livery",
+      "nameZh": "STV 终点线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_STV_Racing_Yellow_White_Grey_Stripes",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Give the STV a classic racing design with the Finish Line livery. It features a yellow stripe across the front, a grey one on the back, and white highlights.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "为 STV 提供经典的赛车设计,并采用终点线涂装。它的正面有一条黄色条纹,背面有一条灰色条纹,还有白色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1581e12a-b162-40c1-ae28-0adf5edc15ad",
+      "name": "T.A.B.A. Cargo Plushie",
+      "nameZh": "T.A.B.A 货箱玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_FL_toy_plushy_taba_cargo_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4,
+      "dimensions": {
+        "width": 0.5,
+        "height": 0.5,
+        "length": 0.5
+      },
+      "occupancyScu": 0.1335,
+      "description": "Here's a haul you can hug. This plushie shaped like a cargo container features T.A.B.A. Freightline branding with the company's logo and black and grey color scheme.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "这是您可以拥抱的收获物。这款毛绒玩具形状像货物货柜,具有 T.A.B.A. 带有公司标志和黑色和灰色配色方案的 Freightline 品牌。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9b956ea3-e7ed-46ca-85fb-18793979f70f",
+      "name": "T.A.B.A. Container Model",
+      "nameZh": "T.A.B.A 集装箱模型",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_1H_CY_cargo_model_1_d",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.1,
+        "length": 0.1
+      },
+      "occupancyScu": 0.003,
+      "description": "There's no need for a tractor beam to move this cargo container. This finely detailed model features T.A.B.A. Freightline branding with the company's logo and grey color scheme.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "不需要牵引光束来移动这个货物货柜。这个精细的模型具有 T.A.B.A. 带有公司徽标和灰色配色方案的 Freightline 品牌。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1afc0022-b8fc-4174-8687-6dfc5b744b98",
+      "name": "TH-01 Propulsor",
+      "nameZh": "TH-01 推进器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_MissionItem_prototype_ship_component_2_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 28.8,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.2151,
+      "description": "Specifically fabricated to be compatible with Orison's floating platforms, the TH-01's metal frame and bespoke heat sinks ensure the propulsor can provide crucial lift for prolonged periods of time without risk of overheating.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 25,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "TH-01 的金属框架和定制散热器专为与 奥里森 的浮动平台兼容而制造,确保推进器能够长时间提供关键的升力,而不会有过热的风险。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "84eda7f0-91a9-4d2b-8b1c-55c431f8518b",
+      "name": "TH-01 Propulsor",
+      "nameZh": "TH-01 推进器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_MissionItem_prototype_ship_component_1_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 28.8,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.4572,
+      "description": "Specifically fabricated to be compatible with Orison's floating platforms, the TH-01's metal frame and bespoke heat sinks ensure the propulsor can provide crucial lift for prolonged periods of time without risk of overheating.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 25,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "TH-01 的金属框架和定制散热器专为与 奥里森 的浮动平台兼容而制造,确保推进器能够长时间提供关键的升力,而不会有过热的风险。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2385b193-66a9-475c-9450-b756e8b83fe8",
+      "name": "Tholo (Translated)",
+      "nameZh": "Tholo（通用语版）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_1H_CY_banu_tholo_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.09,
+        "height": 0.02,
+        "length": 0.093
+      },
+      "occupancyScu": 0.0001,
+      "description": "A small three-sided token representative of Cassa, the Banu patron of luck. Spinning the tholo reveals an answer meant to help guide the user during decision-making. This particular tholo has been translated into common.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "一个小型三面令牌,代表卡萨,巴努 幸运的守护神。旋转 tholo 会显示一个答案,旨在帮助指导用户在决策过程中。 这个特殊的 tholo 已被翻译成通用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6490c0b0-b7ba-4ea0-abb0-7f1b4fbe897a",
+      "name": "UDM Cargo Plushie",
+      "nameZh": "UDM 货箱玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_FL_toy_plushy_unified_cargo_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4,
+      "dimensions": {
+        "width": 0.5,
+        "height": 0.5,
+        "length": 0.5
+      },
+      "occupancyScu": 0.1335,
+      "description": "Here's a haul you can hug. This plushie shaped like a cargo container features Unified Distribution Management branding with the company's logo and white and purple color scheme.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "这是您可以拥抱的收获。这款毛绒玩具形状像货物货柜,具有统一配送管理公司品牌,带有公司标志以及白色和紫色配色方案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ac913ec-bfca-464d-b5e6-0c422f52bbea",
+      "name": "UDM Container Model",
+      "nameZh": "UDM 集装箱模型",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_1H_CY_cargo_model_1_e",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.1,
+        "length": 0.1
+      },
+      "occupancyScu": 0.003,
+      "description": "There's no need for a tractor beam to move this cargo container. This finely detailed model features Unified Distribution Management branding with the company's logo and white and purple color scheme.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "不需要牵引光束来移动这件货物货柜。这款精细的型号具有统一配送管理公司品牌,带有公司的标志以及白色和紫色配色方案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "901efa69-b9c9-4136-90eb-f90f2f807687",
+      "name": "UNE Gold Ingot (Flawed)",
+      "nameZh": "UNE 金锭（破损）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_currency_bar_1_flawed_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A gold ingot cast by the United Nations of Earth (UNE) that is rated as being in flawed condition. These ingots were used in areas of the UNE where technological issues often hampered secure and instant money transfers. This rare item features the a worn three ring, six star logo used by the UNE within a circular recess and an elaborate, textured pattern across the rest of it.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "地球联合国 (UNE) 铸造的金锭,被评为有缺陷。这些锭用于 UNE 的地区,这些地区技术问题经常阻碍安全和即时的汇款。 这款稀有物品的特点是 UNE 在圆形凹槽内使用了一个磨损的三环六星标志,其其余部分有一个精致的纹理图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "75108e51-f04e-4f9a-a5e2-0dfbdf513728",
+      "name": "UNE Gold Ingot (Damaged)",
+      "nameZh": "UNE 金锭（损坏）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_currency_bar_1_damaged_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A heavily damaged gold ingot cast by the United Nations of Earth (UNE). These ingots were used in areas of the UNE where technological issues often hampered secure and instant money transfers. Broken but still rare, an elaborate, textured pattern is still apparent on the ingot.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "地球联合国 (UNE) 铸造的严重损坏的金锭。这些锭用于 UNE 的地区,这些地区技术问题经常阻碍安全和即时的汇款。 破损但仍然罕见,锭上仍然可以看到精致的纹理图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "96e85b07-5573-4ed8-8832-0ba69737831c",
+      "name": "UNE Gold Ingot (Pristine)",
+      "nameZh": "UNE 金锭（完好）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_currency_bar_1_pristine_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A gold ingot cast by the United Nations of Earth (UNE) that has remained in pristine condition. These ingots were used in areas of the UNE where technological issues often hampered secure and instant money transfers. This rare item features the three ring, six star logo used by the UNE within a circular recess and an elaborate, textured pattern across the rest of it.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "地球联合国 (UNE) 铸造的金锭一直保持原始状态。这些锭用于 UNE 的地区,这些地区技术问题经常阻碍安全和即时的汇款。 这款稀有物品在圆形凹槽内印有 UNE 使用的三环六星标志,其余部分饰有精致的纹理图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "227094dc-269c-48d2-99bc-6d75e93e67db",
+      "name": "UNE Silver Ingot (Flawed)",
+      "nameZh": "UNE 银锭（破损）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_currency_bar_1_flawed_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A silver ingot cast by the United Nations of Earth (UNE) that is rated as being in flawed condition. These ingots were used in areas of the UNE where technological issues often hampered secure and instant money transfers. This rare item features a worn three ring, six star logo used by the UNE within a circular recess and an elaborate, textured pattern across the rest of it.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "地球联合国 (UNE) 铸造的银锭,被评为有缺陷。这些锭被用于 UNE 的地区,这些地区技术问题经常阻碍安全和即时的汇款。 这款稀有物品的特点是 UNE 在圆形凹槽内使用过的三环六星标志,其其余部分饰有精致的纹理图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fb9672f8-8f25-47ea-b90e-9f0702958375",
+      "name": "UNE Silver Ingot (Damaged)",
+      "nameZh": "UNE 银锭（损坏）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_currency_bar_1_damaged_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A heavily damaged silver ingot cast by the United Nations of Earth (UNE). These ingots were used in areas of the UNE where technological issues often hampered secure and instant money transfers. Broken but still rare, an elaborate, textured pattern is still apparent on the ingot.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "地球联合国 (UNE) 铸造的严重损坏的银锭。这些锭用于 UNE 的地区,这些地区技术问题经常阻碍安全和即时的汇款。 破损但仍然罕见,锭上仍然可以看到精致的纹理图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "402c93b8-c991-49f2-9971-faa7c71bd87a",
+      "name": "UNE Silver Ingot (Pristine)",
+      "nameZh": "UNE 银锭（完好）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_currency_bar_1_pristine_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A silver ingot cast by the United Nations of Earth (UNE) that has remained in pristine condition. These ingots were considered official currency and used in areas of the UNE where technological issues often hampered secure and instant money transfers. This rare item features the three ring, six star logo used by the UNE within a circular recess and an elaborate, textured pattern across the rest of it.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "地球联合国 (UNE) 铸造的银锭,一直保持原始状态。这些锭被视为官方货币,并在 UNE 的地区使用,这些地区技术问题经常阻碍安全和即时的汇款。 这款稀有物品在圆形凹槽内印有 UNE 使用的三环六星标志,其余部分饰有精致的纹理图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "36e45d1d-3390-4614-b0f0-9bb7179663a2",
+      "name": "UTV Resistor Camo Livery",
+      "nameZh": "UTV 电阻迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_UTV_Brown_Grey_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Light brown and grey camo combine with red highlights for the Resistor Camo livery.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "浅棕色和灰色迷彩与红色亮点相结合,打造 Resistor 迷彩涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "04a30642-3fe6-4552-811d-05e0770111fd",
+      "name": "UTV Bonanza Livery",
+      "nameZh": "UTV 横财涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_UTV_Gold_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Bonanza livery gives the UTV a lustrous look with its gold and black finish.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "Bonanza 涂装赋予 UTV 金色和黑色饰面光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7a646838-b4cc-4e39-85e7-744a6465fde3",
+      "name": "UTV Wilderness Camo Livery",
+      "nameZh": "UTV 荒野迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_UTV_Green_Grey_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Wilderness Camo livery brings a classic green and grey camo pattern to the UTV with red highlights.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "Wilderness 迷彩涂装为 UTV 带来了经典的绿色和灰色迷彩图案,并带有红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a6b254ad-61b9-4893-b4ea-33dba18a1976",
+      "name": "UTV Keystone Livery",
+      "nameZh": "UTV 基石涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_UTV_White_Blue_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Crisp white with blue accents, the Keystone livery celebrates the workers whose mining, refining, hauling, salvaging, and more have made the empire what it is today.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "清爽的白色和蓝色点缀,Keystone 涂装庆祝了工人,他们的采矿、炼油、运输、打捞等使帝国成为今天的样子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ad48b8cb-b0a1-41c9-b72b-70d8f865903d",
+      "name": "UTV Reckoner Livery",
+      "nameZh": "UTV 清算者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_UTV_Grey_Black_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Bright pops of orange stand out against the grey base paint of the Reckoner livery.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "明亮的橙色在 Reckoner 涂装的灰色底漆的衬托下显得格外醒目。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "59a459cf-9cbd-4c6f-8cb5-4b5013cf205f",
+      "name": "X1 2954 Auspicious Red Dragon Livery",
+      "nameZh": "X1 2954吉祥红辰龙涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_X1_LunarNewYear2954_Red_Gold_Dragon",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Dragon livery. Outfit your ship with this bold red base paint complemented by gold accents and a stylized graphic of a dragon.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "在新的一年里,用吉祥的红龙涂装寻求和平与繁荣。用这种大胆的红色底漆装备你的飞船,辅以金色点缀和龙的风格化图形。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "86a2ad62-8eab-4601-b972-a2ca92b5ff93",
+      "name": "X1 2954 Auspicious Red Dog Livery",
+      "nameZh": "X1 2954吉祥红戌狗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_X1_LunarNewYear2954_Red_Gold_Dog",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Dog livery. Outfit your ship with this bold red base paint complemented by gold accents and a stylized graphic of a dog.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "在新的一年里,用吉祥的红狗涂装寻求和平与繁荣。用这种大胆的红色底漆装备你的飞船,辅以金色点缀和风格化的狗图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2d90b2a-7f1a-4ab9-9b02-f7f1c88be2cf",
+      "name": "X1 Shadow Livery",
+      "nameZh": "X1 暗影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_X1_Black_Black_Orange",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Infinity Custom worked with Origin on the Shadow livery for the X1, which is primarily black with grey lettering and orange highlights.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "Infinity Custom 与 Origin 合作开发了 X1 的 Shadow 涂装,该涂装以黑色为主,带有灰色字母和橙色高光。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4acefded-90e4-4308-a923-1f364dc135f9",
+      "name": "X1 Supersonic Livery",
+      "nameZh": "X1 超音速涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_X1_Grey_Orange_White",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Infinity Custom worked with Origin to design the Supersonic livery for the X1. It is grey with orange highlights to accent the vehicle's streamlined design.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "Infinity Custom 与 Origin 合作为 X1 设计了 Supersonic 涂装。它是灰色的,带有橙色的亮点,以突出载具的流线型设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "22bf25f6-00a4-458d-b3df-32a346f0268c",
+      "name": "X1 Blueshift Livery",
+      "nameZh": "X1 蓝移涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_X1_Blue_Black_White",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Infinity Custom worked with Origin on the Blueshift livery, which is dark blue and black with X1 in vibrant white.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "Infinity Custom 与 Origin 合作开发了 Blueshift 涂装,该涂装是深蓝色和黑色,X1 是鲜艳的白色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "725b2bc7-57b5-49cd-806c-0110433eab65",
+      "name": "X1 Scarlet Livery",
+      "nameZh": "X1 猩红涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_X1_Red_White_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Infinity Custom worked closely with Origin to develop the exclusive Scarlet livery, which enhances the striking look of the X1 with bold red accents.",
+      "properties": [],
+      "detailPage": 34,
+      "descriptionZh": "Infinity Custom 与 Origin 密切合作,开发了独特的 Scarlet 涂装,以大胆的红色点缀增强了 X1 的醒目外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3bd72e48-7d23-4aa8-bced-ab1c92b77e4b",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ProcyonCanister_Time",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f0d27f1-707a-451d-a34c-f9d57b24db26",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ProcyonCanister_Time",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 165,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "557c666c-ba5e-40de-b9a6-34f4568e413d",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ProcyonCanister_Time",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 135,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c5efd60-805f-4dbf-8df4-255f03604e21",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_ProcyonCanister_Time",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 180,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 34,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

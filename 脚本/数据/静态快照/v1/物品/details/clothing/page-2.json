@@ -1,0 +1,6672 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 2,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "17502f4f-6f15-459d-a754-13eefec83e2c",
+      "name": "Ixonia Gloves Coal",
+      "nameZh": "艾修尼亚手套 煤炭",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "thp_gloves_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tehachapi",
+      "manufacturerZh": "特哈查比",
+      "manufacturerCode": "THP",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "When you're preparing for the tough day ahead, don't leave your hands ungarded. These gloves feature built-in knuckle plates, secured to the durable synthetic leather and cotton fabric with a strong polymer-reinforced thread.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "当您为即将到来的艰难一天做准备时,不要让双手手无懈可击。这些 手套 具有内置指关节板,用坚固的聚合物增强线固定在耐用的合成皮革和棉织物上。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "226926dd-924e-4098-a127-325f26cd8710",
+      "name": "Amaris Shirt",
+      "nameZh": "爱玛黎丝 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_05_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The rugged Amaris Shirt is a breathable long-sleeve shirt reinforced by raised fabric on the shoulders to create an elegant but industrial look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "粗犷的爱玛黎丝衬衫是一款透气的长袖衬衫,肩部采用凸起面料,营造出优雅而工业的外观。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "9573db27-601e-4c9e-8c94-f56929773a85",
+      "name": "Amaris Shirt Falstaff",
+      "nameZh": "爱玛黎丝 衬衫 福斯塔夫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_05_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The rugged Amaris Shirt is a breathable long-sleeve shirt reinforced by raised fabric on the shoulders to create an elegant but industrial look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "粗犷的爱玛黎丝衬衫是一款透气的长袖衬衫,肩部采用凸起面料,营造出优雅而工业的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4af9e5f-73e0-4d22-84f0-4d25a90407b1",
+      "name": "Amaris Shirt Fogforest",
+      "nameZh": "爱玛黎丝 衬衫 雾林",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_05_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The rugged Amaris Shirt is a breathable long-sleeve shirt reinforced by raised fabric on the shoulders to create an elegant but industrial look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "粗犷的爱玛黎丝衬衫是一款透气的长袖衬衫,肩部采用凸起面料,营造出优雅而工业的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6400df60-19b1-4c4b-97ba-809da6fc99a2",
+      "name": "Amaris Shirt Ochre",
+      "nameZh": "爱玛黎丝 衬衫 赭石",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_05_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The rugged Amaris Shirt is a breathable long-sleeve shirt reinforced by raised fabric on the shoulders to create an elegant but industrial look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "粗犷的爱玛黎丝衬衫是一款透气的长袖衬衫,肩部采用凸起面料,营造出优雅而工业的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "533c9f98-0bed-4310-9ffc-ec708e6ccd0c",
+      "name": "Ambrus Suit",
+      "nameZh": "安布卢斯服",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_fashion_suit_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "MuyMuy",
+      "manufacturerZh": "穆伊穆伊",
+      "manufacturerCode": "MYM",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "MuyMuy's Ambrus suit was expertly crafted by artisans on Saisei from natural brocade silk and worsted ma'xy.un wool. Featuring bold coloration and a relaxed fit, it lets the wearer maintain comfort without sacrificing style.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "MuyMuy 的 安布卢斯服 由 Saisei 的工匠采用天然锦缎丝绸和精纺 ma'xy.un 羊毛精心制作而成。它具有大胆的色彩和宽松的版型,让穿着者在不牺牲风格的情况下保持舒适。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "83cde079-4af9-4039-b7a9-0d04d3d22de9",
+      "name": "Li'tova Meditation T-Shirt",
+      "nameZh": "安和之道 冥想 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvy_training_shirt_02_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0049,
+      "description": "Featuring the famous Li'tova maxim \"the greater the thought, the greater the action\" written in golden Xi'an script, this fuchsia and gray t-shirt is made from moisture-wicking fabric that stretches with your movements. Whether you're meditating or doing a more intense workout, this performance shirt will remind you to try your best.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款紫红色和灰色 T 恤衫采用著名的 Li'tova 格言\"思想越伟大,操作越伟大\",采用吸湿排汗面料制成,可随着您的动作而伸展。 无论您是在冥想还是进行更剧烈的锻炼,这款高性能衬衫都会提醒您尽力而为。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a98c29e0-4cc2-4023-91d0-4133f5583332",
+      "name": "Enkel Shirt",
+      "nameZh": "安可 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Enkel is a simple, no-frills shirt designed to be comfortable, first and foremost.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 27,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 Enkel 是一款简单、简洁的衬衫,首先是舒适的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd8d8a58-385d-4db2-a8ab-edb71af814e3",
+      "name": "Enkel Shirt Saddle",
+      "nameZh": "安可 衬衫 马鞍",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_03_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Enkel is a simple, no-frills shirt designed to be comfortable, first and foremost.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 27,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 Enkel 是一款简单、简洁的衬衫,首先是舒适的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7df3a63a-a8cf-4a21-a725-c84f968ae64e",
+      "name": "Enkel Shirt Sirocco",
+      "nameZh": "安可 衬衫 热风",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_03_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Enkel is a simple, no-frills shirt designed to be comfortable, first and foremost.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 27,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 Enkel 是一款简单、简洁的衬衫,首先是舒适的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9ee82184-16d8-42c3-bace-bc743379a53f",
+      "name": "Enkel Shirt Valencia",
+      "nameZh": "安可 衬衫 瓦伦西亚",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_03_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Enkel is a simple, no-frills shirt designed to be comfortable, first and foremost.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 27,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 Enkel 是一款简单、简洁的衬衫,首先是舒适的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f93c037-eaf7-44a4-9afd-9bc2b2fc2c99",
+      "name": "Enkel Shirt Primrose",
+      "nameZh": "安可 衬衫 樱草",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_03_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Enkel is a simple, no-frills shirt designed to be comfortable, first and foremost.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 27,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 Enkel 是一款简单、简洁的衬衫,首先是舒适的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c1454b56-c40e-45b4-86a7-374d3112d355",
+      "name": "SafeCore Boots",
+      "nameZh": "安全核心 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_08_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The SafeCore boots are a soft-shelled offering from Grindstone intended to provide more flexibility while traversing in adverse conditions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "安全核心靴子是 Grindstone 的一款软壳产品,旨在在不利条件下穿越时提供更大的灵活性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1d6a9e0b-c5cc-48a2-ae18-cd2317ced5b0",
+      "name": "SafeCore Boots Shuttle Gray",
+      "nameZh": "安全核心 靴子 灰色班车",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_08_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The SafeCore boots are a soft-shelled offering from Grindstone intended to provide more flexibility while traversing in adverse conditions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "安全核心靴子是 Grindstone 的一款软壳产品,旨在在不利条件下穿越时提供更大的灵活性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "009eb97b-d6bf-4e23-b525-2002227668b0",
+      "name": "SafeCore Boots Armadillo",
+      "nameZh": "安全核心 靴子 犰狳",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_08_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The SafeCore boots are a soft-shelled offering from Grindstone intended to provide more flexibility while traversing in adverse conditions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "安全核心靴子是 Grindstone 的一款软壳产品,旨在在不利条件下穿越时提供更大的灵活性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4d5cb6e9-f10d-4852-b0e2-c8092021c963",
+      "name": "SafeCore Boots Tosca",
+      "nameZh": "安全核心 靴子 托斯卡",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_08_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The SafeCore boots are a soft-shelled offering from Grindstone intended to provide more flexibility while traversing in adverse conditions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "安全核心靴子是 Grindstone 的一款软壳产品,旨在在不利条件下穿越时提供更大的灵活性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "423341dc-1bba-4c4d-8470-9ad71187c8b0",
+      "name": "SafeCore Boots Westar",
+      "nameZh": "安全核心 靴子 西塔",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_08_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The SafeCore boots are a soft-shelled offering from Grindstone intended to provide more flexibility while traversing in adverse conditions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "安全核心靴子是 Grindstone 的一款软壳产品,旨在在不利条件下穿越时提供更大的灵活性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d327a65-fd5c-45b4-a55e-f6cd845ea013",
+      "name": "Alban Shirt",
+      "nameZh": "奥尔本 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Alban is a long sleeve shirt made from comfortable, natural fabrics. Featuring a deep V-neck, its asymmetrical patchwork design provides it with a bit of texture and a two-toned look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Alban 是一款长袖衬衫,由舒适的天然面料制成。采用深 V 领设计,其不对称拼布设计为其提供了一点质感和双色调外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b1e0c85-d343-4d5e-ae5d-b0e18d77b353",
+      "name": "Alban Shirt Greenwood",
+      "nameZh": "奥尔本 衬衫 绿林",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_04_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Alban is a long sleeve shirt made from comfortable, natural fabrics. Featuring a deep V-neck, its asymmetrical patchwork design provides it with a bit of texture and a two-toned look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Alban 是一款长袖衬衫,由舒适的天然面料制成。采用深 V 领设计,其不对称拼布设计为其提供了一点质感和双色调外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b8e7f555-36f7-4b4f-bec3-83c0fbc48de8",
+      "name": "Alban Shirt Striker",
+      "nameZh": "奥尔本 衬衫 前锋",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_04_05_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Alban is a long sleeve shirt made from comfortable, natural fabrics. Featuring a deep V-neck, its asymmetrical patchwork design provides it with a bit of texture and a two-toned look.\n\nThe Striker edition is a worn grey with dark grey patches.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Alban 是一款长袖衬衫,由舒适的天然面料制成。采用深 V 领设计,其不对称拼布设计为其提供了一点质感和双色调外观。\n\nStriker 版是带有深灰色补丁的破旧灰色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bee7f1ef-3e54-4522-a4ff-fa48581fb8bc",
+      "name": "Alban Shirt Sage",
+      "nameZh": "奥尔本 衬衫 鼠尾草",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_04_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Alban is a long sleeve shirt made from comfortable, natural fabrics. Featuring a deep V-neck, its asymmetrical patchwork design provides it with a bit of texture and a two-toned look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Alban 是一款长袖衬衫,由舒适的天然面料制成。采用深 V 领设计,其不对称拼布设计为其提供了一点质感和双色调外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d08f5da8-f8b1-42d3-b24e-a71799891dbf",
+      "name": "Alban Shirt Smoke",
+      "nameZh": "奥尔本 衬衫 烟雾",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_shirt_04_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Alban is a long sleeve shirt made from comfortable, natural fabrics. Featuring a deep V-neck, its asymmetrical patchwork design provides it with a bit of texture and a two-toned look.\n\nThe Smoke edition features a worn gray color.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Alban 是一款长袖衬衫,由舒适的天然面料制成。采用深 V 领设计,其不对称拼布设计为其提供了一点质感和双色调外观。\n\n烟雾版采用破旧的灰色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1b4921e-87bb-4716-afef-d60c9cbbfce4",
+      "name": "Orison T-Shirt White",
+      "nameZh": "奥里森 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Named after an old word for \"prayer,\" the city of Orison is unlike any other in the empire. Commemorate this special locale with the image of one of the city's iconic cloud vistas framed inside the name.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "奥里森市以\"祈祷\"的古老词命名,与帝国的任何其他城市都不同。用该城市标志性的云景之一的图像来纪念这个特殊的地方。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2203a993-73f7-4ade-95b8-4fc2039e45d2",
+      "name": "Orison T-Shirt Black",
+      "nameZh": "奥里森 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus02_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Named after an old word for \"prayer,\" the city of Orison is unlike any other in the empire. Commemorate this special locale with the image of one of the city's iconic cloud vistas framed inside the name.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "奥里森市以\"祈祷\"的古老词命名,与帝国的任何其他城市都不同。用该城市标志性的云景之一的图像来纪念这个特殊的地方。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "02826a44-68c2-42a1-8270-36734610fa57",
+      "name": "Orison Shipyards T-Shirt White",
+      "nameZh": "奥里森船厂 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus07_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The massive Orison shipyards are a sight unlike any other in the UEE. This shirt features a floating ring platform flanked by blossoms from the Hosanna tree, which was specifically cultivated to grow in the gardens of Orison.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "巨大的 奥里森 造船厂是地球联合帝国中其他任何一个都不一样的景象。这款衬衫具有一个浮动的环形平台,两侧是和散那树的花朵,这些树是专门为在花园中种植的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "31509d6a-2a2f-4d48-9b24-39a1e2a5ca29",
+      "name": "Orison Shipyards T-Shirt Black",
+      "nameZh": "奥里森船厂 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus07_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The massive Orison shipyards are a sight unlike any other in the UEE. This shirt features a floating ring platform flanked by blossoms from the Hosanna tree, which was specifically cultivated to grow in the gardens of Orison.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "巨大的 奥里森 造船厂是地球联合帝国中其他任何一个都不一样的景象。这款衬衫具有一个浮动的环形平台,两侧是和散那树的花朵,这些树是专门为在花园中种植的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9acc4629-465b-4e08-b84d-f6d8edc3117c",
+      "name": "Allpa Pants Shadow",
+      "nameZh": "奥帕 裤子 暗影色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_pants_03_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "If you're in the adventure business, you'll need clothing that can take the heat. The Allpa Pants were made with heavyweight cotton that features AlejoFlex technology, providing the wearer with a wide range of movement during tough jobs while maintaining its durability.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "如果您从事冒险行业,您将需要可以承受热量的服饰。Allpa 裤子采用采用 AlejoFlex 技术的厚重棉制成,为穿着者在艰苦的工作中提供广泛的活动范围,同时保持其耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3093b322-1de0-4125-ade3-71cb55c5b9ca",
+      "name": "Allpa Pants Olive",
+      "nameZh": "奥帕 裤子 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_pants_03_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "If you're in the adventure business, you'll need clothing that can take the heat. The Allpa Pants were made with heavyweight cotton that features AlejoFlex technology, providing the wearer with a wide range of movement during tough jobs while maintaining its durability.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "如果您从事冒险行业,您将需要可以承受热量的服饰。Allpa 裤子采用采用 AlejoFlex 技术的厚重棉制成,为穿着者在艰苦的工作中提供广泛的活动范围,同时保持其耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6d0a9de6-5b40-461c-8221-b4358594befc",
+      "name": "Allpa Pants Brown",
+      "nameZh": "奥帕 裤子 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_pants_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "If you're in the adventure business, you'll need clothing that can take the heat. The Allpa Pants were made with heavyweight cotton that features AlejoFlex technology, providing the wearer with a wide range of movement during tough jobs while maintaining its durability.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "如果您从事冒险行业,您将需要可以承受热量的服饰。Allpa 裤子采用采用 AlejoFlex 技术的厚重棉制成,为穿着者在艰苦的工作中提供广泛的活动范围,同时保持其耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "24439606-8c70-40a5-87ed-51a9fef0dcfa",
+      "name": "Opus Gloves",
+      "nameZh": "奥普斯手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dyl_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Dyna Lei",
+      "manufacturerZh": "戴纳·蕾",
+      "manufacturerCode": "DYL",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Give any outfit that final elegant touch with the Opus opera gloves from Dyna Lei. Contrasting black velvet and rich leather impeccably trimmed with gold satin to create an understated impact that's sure to liven any evening.\n\nMen sizes are currently unavailable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "为任何装扮增添最后的优雅气息 Opus opera 手套 来自戴纳·蕾。对比鲜明的黑色天鹅绒和丰富的皮革,无可挑剔地饰有金色缎面,营造出低调的冲击力,一定会让任何夜晚充满活力。\n\n男士尺码目前不可用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cbfd8fd6-4fda-4c8f-ab70-1dec05543334",
+      "name": "Orsen Officer Pants",
+      "nameZh": "奥森 军官裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_pants_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "These practical, no-nonsense trousers provide the support and durability that those working in the defensive services would expect.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这些实用、严肃的裤子提供了在防卫装置服务中工作的人员所期望的支撑和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f13fa60-7837-46ec-ae16-6862e2676bda",
+      "name": "Balboa Shirt",
+      "nameZh": "巴波亚 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "A partial zip pullover shirt with mesh arm accents and a button collar. Escar Limited's Balboa line delivers cutting edge style suitable for any system or situation. \n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "带有网状臂装饰和按钮领的部分拉链套头衫。埃斯卡有限公司的 Balboa 系列提供适合任何系统或情况的尖端款式。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2eb29dba-ada5-48ff-b88b-8634a64d0a63",
+      "name": "Badami Gloves Olivine",
+      "nameZh": "巴达米手套 橄榄石",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "clda_gloves_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Caldera",
+      "manufacturerZh": "火山臼公司",
+      "manufacturerCode": "CLDA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Badami Gloves are lined with an advanced cut-resistant barrier that combines with a triple-layered interior to create an advanced impact protection system that could only have been designed by Caldera.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Badami 手套内衬先进的防割屏障,与三层内部相结合,形成先进的冲击保护系统,只能由火山臼公司设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "621b11aa-8e95-4536-a40a-5792e7abbc5e",
+      "name": "Badami Gloves Graphite",
+      "nameZh": "巴达米手套 石墨",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "clda_gloves_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Caldera",
+      "manufacturerZh": "火山臼公司",
+      "manufacturerCode": "CLDA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Badami Gloves are lined with an advanced cut-resistant barrier that combines with a triple-layered interior to create an advanced impact protection system that could only have been designed by Caldera.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Badami 手套内衬先进的防割屏障,与三层内部相结合,形成先进的冲击保护系统,只能由火山臼公司设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcdd9be5-3fac-42c1-bf33-fe77c3291e63",
+      "name": "Badami Gloves Deadwood",
+      "nameZh": "巴达米手套 朽木",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "clda_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Caldera",
+      "manufacturerZh": "火山臼公司",
+      "manufacturerCode": "CLDA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Badami Gloves are lined with an advanced cut-resistant barrier that combines with a triple-layered interior to create an advanced impact protection system that could only have been designed by Caldera.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Badami 手套内衬先进的防割屏障,与三层内部相结合,形成先进的冲击保护系统,只能由火山臼公司设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2ccbd0c3-9d79-4734-97eb-1bb84d679031",
+      "name": "Barrymore Pumps",
+      "nameZh": "巴里摩尔帆布鞋",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dyl_shoes_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Dyna Lei",
+      "manufacturerZh": "戴纳·蕾",
+      "manufacturerCode": "DYL",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Barrymore pumps are part of the Dyna Lei essentials collection. The shoes feature classic yet subtle curves and supportive insoles for an ultra-comfortable fit ideal for all day wear.\n\nMen sizes are currently unavailable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "巴里摩尔帆布鞋是戴纳·蕾必备系列的一部分。这款鞋具有经典而微妙的曲线和支撑性鞋垫,提供超舒适的贴合感,非常适合全天穿着。\n\n男士尺码目前不可用。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "ac9cf610-bde5-45a9-9f26-90b67cd76da8",
+      "name": "Baru Gloves Viridian (Left Only)",
+      "nameZh": "巴努手套 铬绿色（仅左手）",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 36,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "使用 Baru 手套,确保您的手始终干燥且温度合适。由手背上的金属板保护的先进传感器系统可监控和调节手套内的状况。 专利合成皮革与特殊超细纤维编织在一起,与传感器配合使用,肩带袖口提供紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "67d77c60-6329-4872-ab85-54e51d1fc7fe",
+      "name": "Baru Gloves Slate (Left Only)",
+      "nameZh": "巴努手套 蓝灰色（仅左手）",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 36,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "使用 Baru 手套,确保您的手始终干燥且温度合适。由手背上的金属板保护的先进传感器系统可监控和调节手套内的状况。 专利合成皮革与特殊超细纤维编织在一起,与传感器配合使用,肩带袖口提供紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1394ce60-dead-4fd1-9945-ebd7c621e47d",
+      "name": "Baru Gloves Moss (Left Only)",
+      "nameZh": "巴努手套 苔绿色（仅左手）",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 36,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "使用 Baru 手套,确保您的手始终干燥且温度合适。由手背上的金属板保护的先进传感器系统可监控和调节手套内的状况。 专利合成皮革与特殊超细纤维编织在一起,与传感器配合使用,肩带袖口提供紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2ff68d7-d240-4e11-97ce-87ee7b9c3954",
+      "name": "Baru Gloves Brick (Left Only)",
+      "nameZh": "巴努手套 砖红色（仅左手）",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 36,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "使用 Baru 手套,确保您的手始终干燥且温度合适。由手背上的金属板保护的先进传感器系统可监控和调节手套内的状况。 专利合成皮革与特殊超细纤维编织在一起,与传感器配合使用,肩带袖口提供紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8acb55be-2219-445b-abe9-ebc981aa8cbd",
+      "name": "Baru Gloves (Left Only)",
+      "nameZh": "巴努手套（仅左手）",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 36,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "使用 Baru 手套,确保您的手始终干燥且温度合适。由手背上的金属板保护的先进传感器系统可监控和调节手套内的状况。 专利合成皮革与特殊超细纤维编织在一起,与传感器配合使用,肩带袖口提供紧密贴合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "228eef67-ec80-44ca-a6c8-dd962fe7d6b9",
+      "name": "RangeFinder Jacket Arctic",
+      "nameZh": "靶场专家 夹克 北极",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_03_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This insulation outdoor jacket from DMC is lined with reinforced padding to provide durable comfort for everyday wear.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款绝缘户外夹克来自 丹宁牛仔 内衬加固衬垫,为日常穿着提供持久的舒适感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae883eec-d5ce-480e-b7e7-2b1e36e66086",
+      "name": "RangeFinder Jacket Gunmetal",
+      "nameZh": "靶场专家 夹克 炮铜",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_03_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This insulation outdoor jacket from DMC is lined with reinforced padding to provide durable comfort for everyday wear.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款绝缘户外夹克来自 丹宁牛仔 内衬加固衬垫,为日常穿着提供持久的舒适感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f32cfb7-57d5-4d33-af9b-ee69d9161a80",
+      "name": "RangeFinder Jacket Sandstone",
+      "nameZh": "靶场专家 夹克 砂岩",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_03_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This insulation outdoor jacket from DMC is lined with reinforced padding to provide durable comfort for everyday wear.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款绝缘户外夹克来自 丹宁牛仔 内衬加固衬垫,为日常穿着提供持久的舒适感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "24eae38f-0ea4-4d51-96c6-e5d0dbadf682",
+      "name": "RangeFinder Jacket Element",
+      "nameZh": "靶场专家 夹克 元素",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_03_01_microtech",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This insulation outdoor jacket from DMC is lined with reinforced padding to provide durable comfort for everyday wear.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款绝缘户外夹克来自 丹宁牛仔 内衬加固衬垫,为日常穿着提供持久的舒适感。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4ceb0ca3-1ebd-41be-a5ff-bd1e57db89c0",
+      "name": "RangeFinder Jacket Aqua",
+      "nameZh": "靶场专家 夹克衫 湖绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_03_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This insulation outdoor jacket from DMC is lined with reinforced padding to provide durable comfort for everyday wear.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款绝缘户外夹克来自 丹宁牛仔 内衬加固衬垫,为日常穿着提供持久的舒适感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7ad1e532-9af6-476d-a8c7-5048b92b3f88",
+      "name": "Normstar T-Shirt",
+      "nameZh": "北及之星 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_banu04_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Normstar knows the secret to making Human shoes that are comfortable on the feet and pleasing to the eye. A Banu souli created this shirt in honor of that great accomplishment.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Normstar 知道制作脚部舒适、赏心悦目的人类鞋的秘诀。A 巴努 souli 创造了这款衬衫,以纪念这一伟大的成就。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8904bbde-09dc-4b12-8353-6e452983cf8c",
+      "name": "Bellito Shirt",
+      "nameZh": "贝利托 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_06_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Enhance your basic t-shirt game with this stylish short sleeve t-shirt from City Lights, which features a dynamic, asymmetrical line across the front.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "用这款时尚的短袖 T 恤衫增强您的基本 T 恤衫游戏 城市之光,正面有一条动感的不对称线条。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1795ef21-9985-4543-8fa8-8be93eba261f",
+      "name": "Bello T-Shirt Blue",
+      "nameZh": "贝罗 T恤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This stylish t-shirt from City Lights is made from a lighter fabric that's perfect for warmer climates.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款时尚的 T 恤衫来自 城市之光 由较轻的面料制成,非常适合温暖的气候。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "beb6b7e0-d315-431e-8422-ab612d8fd71a",
+      "name": "Bello T-Shirt Maroon",
+      "nameZh": "贝罗 T恤 栗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_03_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This stylish t-shirt from City Lights is made from a lighter fabric that's perfect for warmer climates.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款时尚的 T 恤衫来自 城市之光 由较轻的面料制成,非常适合温暖的气候。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d52dff9c-70ff-40e7-a640-0f559c8f47be",
+      "name": "Bello T-Shirt Navy",
+      "nameZh": "贝洛 T恤 海军蓝",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_03_nvy01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Show your support with this special t-shirt featuring the official Navy logo. City Lights will donate a portion of every sale to Operation Solace's Vega Relief Fund.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "用这款带有海军官方标志的特别 T 恤衫来表达您的支持。城市之光 将把每笔销售的一部分捐赠给 Operation Solace 的织女星救济基金。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3451df7e-1b60-4e47-a793-9c15e63b6478",
+      "name": "Benaderet Dress",
+      "nameZh": "本德雷长裙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dyl_shirt_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Dyna Lei",
+      "manufacturerZh": "戴纳·蕾",
+      "manufacturerCode": "DYL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Dyna Lei has crafted the Benaderet dress out of rich, quilted, mocha-colored leather and gilded the look with a belted waist, off-the-shoulder straps, asymmetrical lines, and a matching choker to top it all off.\n\nMen's sizes currently not available.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "戴纳·蕾 本德雷长裙 采用丰富的绗缝摩卡色皮革制成,并用腰带、露肩肩带、不对称线条和配套的项链为造型镀金。\n\n男士尺码目前不可用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "967fe120-742f-4745-8a85-a144e6044912",
+      "name": "Pips T-Shirt",
+      "nameZh": "必事 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_pips_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Comfort meets refreshing style with this Pips graphic t-shirt, which features the popular energy drink's logo on the front and \"Power Up\" on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款 Pips 图案 T 型衬衫将舒适与清爽风格融为一体,正面印有流行的能量饮料标志,背面印有\"Power Up\"。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "452886b0-90dd-4b79-b865-3975844d9d64",
+      "name": "Bibiana Shirt",
+      "nameZh": "毕碧安娜 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_bar_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Part of their Essential Professional line, Fiore designed the Bibiana for those who want that retro look but with modern durability. The top features a refined pinpoint Oxford long sleeve shirt woven into a dark grey vest and suspenders adorned with gold clips as colorful accents. Additional eye-catching accessories include a black bow tie and sleeve garters.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "作为其 Essential Professional 系列的一部分, 菲奥蕾 为那些想要复古外观但又具有现代耐用性的人设计了 Bibiana。上衣采用精致的精尖牛津长袖衬衫,编织成深灰色背心和吊带,饰有金色夹子作为彩色点缀。 其他引人注目的配饰包括黑色领结和袖吊袜带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac482ff8-7ade-4fd9-9f08-46decffef303",
+      "name": "Frontier 11 Classic Horizon",
+      "nameZh": "边境 11 经典款 地平线",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_07_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Constructed with large pockets and made from durable synth-cloth, the Frontier 11 Classic pants from DMC are a rugged garment designed to handle whatever life might throw your way.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Frontier 11 Classic 裤子采用大口袋制成,由耐用的合成布制成,是一款坚固的服装,旨在应对生活中可能遇到的任何挑战。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c5a5cd6a-0087-44b2-8e4b-9a13ebc73245",
+      "name": "Frontier 11 Classic Navy",
+      "nameZh": "边境 11 经典款 海军灰",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_07_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Constructed with large pockets and made from durable synth-cloth, the Frontier 11 Classic pants from DMC are a rugged garment designed to handle whatever life might throw your way.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Frontier 11 Classic 裤子采用大口袋制成,由耐用的合成布制成,是一款坚固的服装,旨在应对生活中可能遇到的任何挑战。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c00d68ac-b124-474d-aeac-9f5892d458d9",
+      "name": "Frontier 11 Classic Onyx",
+      "nameZh": "边境 11 经典款 玛瑙黑",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_07_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Constructed with large pockets and made from durable synth-cloth, the Frontier 11 Classic pants from DMC are a rugged garment designed to handle whatever life might throw your way.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Frontier 11 Classic 裤子采用大口袋制成,由耐用的合成布制成,是一款坚固的服装,旨在应对生活中可能遇到的任何挑战。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c9954ef-7fae-48aa-806e-42cf41bd7f20",
+      "name": "Frontier 11 Classic Sand",
+      "nameZh": "边境 11 经典款 沙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_07_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Constructed with large pockets and made from durable synth-cloth, the Frontier 11 Classic pants from DMC are a rugged garment designed to handle whatever life might throw your way.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Frontier 11 Classic 裤子采用大口袋制成,由耐用的合成布制成,是一款坚固的服装,旨在应对生活中可能遇到的任何挑战。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b2b6d33d-38fd-4aad-b445-f91d9cf4a6d6",
+      "name": "Frontier 11 Classic Pine",
+      "nameZh": "边境 11 经典款 松绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_07_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Constructed with large pockets and made from durable synth-cloth, the Frontier 11 Classic pants from DMC are a rugged garment designed to handle whatever life might throw your way.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Frontier 11 Classic 裤子采用大口袋制成,由耐用的合成布制成,是一款坚固的服装,旨在应对生活中可能遇到的任何挑战。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bb55b431-8793-44fc-b5df-f424c6a72f6e",
+      "name": "Frontier 11 Classic Brick",
+      "nameZh": "边境 11 经典款 砖红",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_07_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Constructed with large pockets and made from durable synth-cloth, the Frontier 11 Classic pants from DMC are a rugged garment designed to handle whatever life might throw your way.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Frontier 11 Classic 裤子采用大口袋制成,由耐用的合成布制成,是一款坚固的服装,旨在应对生活中可能遇到的任何挑战。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8fb106aa-af0d-4376-8b1b-946b731ab1c6",
+      "name": "Edgeriders Shoes",
+      "nameZh": "边缘骑士 鞋子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ups_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Upsiders",
+      "manufacturerZh": "上行者",
+      "manufacturerCode": "UPS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Nothing will take you back to the golden era club scene of Prime in the 2920s like Upsiders' new Edgerider sneakers. These slip-on sneakers feature daz patterning and modern impact cushioning to keep you up and active for days on end.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "没有什么能像上行者的新款 Edgerider 运动鞋一样带您回到 2920 年代 Prime 的黄金时代俱乐部场景。这些套穿式运动鞋具有 daz 图案和现代冲击缓冲功能,让您连续几天保持活力和活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9da3c93c-24ae-4267-a20a-6a0c22564b8c",
+      "name": "Edgeriders Shoes Meringue",
+      "nameZh": "边缘骑士 鞋子 蛋白霜",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ups_shoes_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Upsiders",
+      "manufacturerZh": "上行者",
+      "manufacturerCode": "UPS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Nothing will take you back to the golden era club scene of Prime in the 2920s like Upsiders' new Edgerider sneakers. These slip-on sneakers feature daz patterning and modern impact cushioning to keep you up and active for days on end.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "没有什么能像上行者的新款 Edgerider 运动鞋一样带您回到 2920 年代 Prime 的黄金时代俱乐部场景。这些套穿式运动鞋具有 daz 图案和现代冲击缓冲功能,让您连续几天保持活力和活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4951c009-1720-4eec-94c6-0c5e532fee64",
+      "name": "Edgeriders Shoes Tangelo",
+      "nameZh": "边缘骑士 鞋子 桔柚",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ups_shoes_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Upsiders",
+      "manufacturerZh": "上行者",
+      "manufacturerCode": "UPS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Nothing will take you back to the golden era club scene of Prime in the 2920s like Upsiders' new Edgerider sneakers. These slip-on sneakers feature daz patterning and modern impact cushioning to keep you up and active for days on end.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "没有什么能像上行者的新款 Edgerider 运动鞋一样带您回到 2920 年代 Prime 的黄金时代俱乐部场景。这些套穿式运动鞋具有 daz 图案和现代冲击缓冲功能,让您连续几天保持活力和活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11a3e18d-3eab-4de7-b2f7-1aa26f5b8cbe",
+      "name": "Edgeriders Shoes Bluebee",
+      "nameZh": "边缘骑士 鞋子 蓝铃花",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ups_shoes_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Upsiders",
+      "manufacturerZh": "上行者",
+      "manufacturerCode": "UPS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Nothing will take you back to the golden era club scene of Prime in the 2920s like Upsiders' new Edgerider sneakers. These slip-on sneakers feature daz patterning and modern impact cushioning to keep you up and active for days on end.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "没有什么能像上行者的新款 Edgerider 运动鞋一样带您回到 2920 年代 Prime 的黄金时代俱乐部场景。这些套穿式运动鞋具有 daz 图案和现代冲击缓冲功能,让您连续几天保持活力和活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "19679355-64de-4b20-bd16-8675df3fdcfc",
+      "name": "Edgeriders Shoes Cherry Crush",
+      "nameZh": "边缘骑士 鞋子 樱桃碎粉",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ups_shoes_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Upsiders",
+      "manufacturerZh": "上行者",
+      "manufacturerCode": "UPS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Nothing will take you back to the golden era club scene of Prime in the 2920s like Upsiders' new Edgerider sneakers. These slip-on sneakers feature daz patterning and modern impact cushioning to keep you up and active for days on end.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "没有什么能像上行者的新款 Edgerider 运动鞋一样带您回到 2920 年代 Prime 的黄金时代俱乐部场景。这些套穿式运动鞋具有 daz 图案和现代冲击缓冲功能,让您连续几天保持活力和活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b094603-c015-4d52-b990-630e6dc27ac8",
+      "name": "Misfit Jacket",
+      "nameZh": "边缘人 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_jacket_05_05_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "Embody the hardcore attitude with the Misfit jacket. Durable synthetic leather combines with anarchic stylings for a jacket meant to send a message. Its distinct look includes spikes across the shoulder and right arm, two buckled straps on the left arm, and a badass image on the back highlighted by three lights powered via electronic boxes affixed to the front.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "体现硬核态度 边缘人夹克。耐用的合成皮革与无政府主义风格相结合,打造 夹克 旨在传递信息。 其独特的外观包括肩部和右臂上的尖刺、左臂上的两条带扣带,以及背面的坏蛋图像,由三盏灯通过固定在前面的电子盒供电。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "ed5e3fb1-de20-42ec-b321-05b69dac3cf1",
+      "name": "Misfit Jacket Crossdraw",
+      "nameZh": "边缘人 夹克 交叉",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_jacket_05_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "Embody the hardcore attitude with the Misfit jacket. Durable synthetic leather combines with anarchic stylings for a jacket meant to send a message. Its distinct look includes spikes across the shoulder and right arm, two buckled straps on the left arm, and a badass image on the back highlighted by three lights powered via electronic boxes affixed to the front.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "体现硬核态度 边缘人夹克。耐用的合成皮革与无政府主义风格相结合,打造 夹克 旨在传递信息。 其独特的外观包括肩部和右臂上的尖刺、左臂上的两条带扣带,以及背面的坏蛋图像,由三盏灯通过固定在前面的电子盒供电。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "42197fc4-d1d3-4edb-9974-d3a0dba0a653",
+      "name": "Misfit Jacket Striker",
+      "nameZh": "边缘人 夹克 前锋",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_jacket_05_06_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "Embody the hardcore attitude with the Misfit jacket. Durable synthetic leather combines with anarchic stylings for a jacket meant to send a message. Its distinct look includes spikes across the shoulder and right arm, two buckled straps on the left arm, and a badass image on the back highlighted by three lights powered via electronic boxes affixed to the front.\n\nThe Striker edition is a green camo with a white bone pattern on the back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "体现硬核态度 边缘人夹克。耐用的合成皮革与无政府主义风格相结合,打造 夹克 旨在传递信息。 其独特的外观包括肩部和右臂上的尖刺、左臂上的两条带扣带,以及背面的坏蛋图像,由三盏灯通过固定在前面的电子盒供电。\n\nStriker 版是一款绿色迷彩,背面有白色骨头图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a36483e1-8051-441f-86d9-953a4827180d",
+      "name": "Misfit Jacket Rawhide",
+      "nameZh": "边缘人 夹克 生皮",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_jacket_05_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "Embody the hardcore attitude with the Misfit jacket. Durable synthetic leather combines with anarchic stylings for a jacket meant to send a message. Its distinct look includes spikes across the shoulder and right arm, two buckled straps on the left arm, and a badass image on the back highlighted by three lights powered via electronic boxes affixed to the front.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "体现硬核态度 边缘人夹克。耐用的合成皮革与无政府主义风格相结合,打造 夹克 旨在传递信息。 其独特的外观包括肩部和右臂上的尖刺、左臂上的两条带扣带,以及背面的坏蛋图像,由三盏灯通过固定在前面的电子盒供电。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b6c91d7a-28b5-4148-8384-2eca4f1d7d0e",
+      "name": "Misfit Jacket Veritas",
+      "nameZh": "边缘人 夹克 真理",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_jacket_05_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "Embody the hardcore attitude with the Misfit jacket. Durable synthetic leather combines with anarchic stylings for a jacket meant to send a message. Its distinct look includes spikes across the shoulder and right arm, two buckled straps on the left arm, and a badass image on the back highlighted by three lights powered via electronic boxes affixed to the front.\n\nThe Veritas edition is a bloody red, with a kopion's spine and ribcage printed along the back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "体现硬核态度 边缘人夹克。耐用的合成皮革与无政府主义风格相结合,打造 夹克 旨在传递信息。 其独特的外观包括肩部和右臂上的尖刺、左臂上的两条带扣带,以及背面的坏蛋图像,由三盏灯通过固定在前面的电子盒供电。\n\nVeritas 版本是血红色,背面印有 kopion 的脊柱和胸腔。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "45edd712-ed38-4998-9379-47a6983198b7",
+      "name": "Flatcat Fail T-Shirt",
+      "nameZh": "扁平猫的失败 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_banu08_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "A Banu souli used special vid-capable fabric when designing this shirt so it loops the Flatcat Fail vid Humans find so funny at a super high resolution!",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "A 巴努 在设计这款衬衫时使用了特殊的视频面料,所以它循环了 Flatcat Fail vid 人类在超高分辨率下发现的有趣!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "746bee07-54dd-4cb8-9c15-d09deb9e37e2",
+      "name": "Protean Boots",
+      "nameZh": "变幻自如 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "These rugged and durable boots from R6 Pro are perfect to wear on your ship or while planetside. Padded insole cushions ensure they'll also be comfortable in any situation. \n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -7,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这些来自 R6 Pro 的坚固耐用的靴子非常适合在飞船或行星侧穿着。带衬垫的鞋垫确保它们在任何情况下都能感到舒适。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "339c0845-7cba-478a-b61c-61d51784e079",
+      "name": "Protean Boots (Modified)",
+      "nameZh": "变幻自如 靴子（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_01_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "This version of R6 Pro's Protean boots has been modified from its original form. These rugged and durable boots from R6 Pro are perfect to wear on your ship or while planetside. Padded insole cushions ensure they'll also be comfortable in any situation.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -7,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "此版本的 R6 Pro 变幻自如 靴子已从其原始形式进行了修改。R6 Pro 的这些坚固耐用的靴子非常适合在飞船或行星侧穿着。 带衬垫的鞋垫确保它们在任何情况下都能感到舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "979c18d6-3e59-4038-be76-8364bb0196fc",
+      "name": "Variable Service Shoes",
+      "nameZh": "变量服务鞋",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_chef_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Code Blue Apparel's Variable Service Shoes are constructed from a rigid rubber-carbon splice that help provide protection from physical impacts or piercings. The exterior is sprayed with artileather for a professional finish and offers maximum ease-of-cleaning.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Code Blue Apparel 的变量服务鞋由刚性橡胶-碳接头制成,有助于提供防止物理撞击或穿孔的保护。外部喷涂有仿皮,打造专业饰面,并提供最大的易清洁性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a82f62f1-fd2b-4b5d-a60d-f87337885a13",
+      "name": "Pollux Pants",
+      "nameZh": "波利克斯 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "rmb_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Rambler",
+      "manufacturerZh": "漫步者",
+      "manufacturerCode": "RMB",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0138,
+      "description": "Durable comfort becomes fashion forward thanks to the edgy details in the Pollux pants from Rambler. The thick, woven fabric is reinforced with leather panels and accented by the unique lace front. \n\nMen's sizes currently not available.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "耐用的舒适感成为时尚前卫的前卫细节 波利克斯 长裤 来自漫步者。厚实的梭织面料采用皮革面板加固,并由独特的蕾丝正面点缀。\n\n男士尺码目前不可用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3abb4278-e7dc-4f08-8bab-45785d679c52",
+      "name": "Burgundy Paisley Bandana",
+      "nameZh": "勃艮第佩斯利头巾",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_bandana_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Made from only the finest cotton, this bandana from Alejo Brothers features a double-sided print and sewn edges to guarantee durability.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款头巾仅由最优质的棉制成,采用双面印花和缝制边缘,保证耐用性。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "0f2f9441-015c-4473-a713-7c73ea72768e",
+      "name": "Invictus Flyby Hat Grey",
+      "nameZh": "不败飞掠帽子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek2023_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A classic grey cadet hat commemorating Invictus Launch Week and featuring the silhouette of a ship across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "经典的灰色 cadet 帽子,纪念 不败舰队启航周 并以飞船的轮廓为特色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "18efa5a5-38f5-4ef5-82c6-77658b554b90",
+      "name": "Invictus Flyby Hat Blue",
+      "nameZh": "不败飞掠帽子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek2023_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A classic blue cadet hat commemorating Invictus Launch Week and featuring the silhouette of a ship across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "经典的蓝色学员帽 纪念 不败舰队启航周 并以飞船的轮廓为特色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "744b5541-a4a3-406d-855b-3e15b01a9710",
+      "name": "Invictus 2953 T-Shirt Grey",
+      "nameZh": "不败舰队启航周2953 T恤 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek2023_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Celebrate Invictus Launch Week 2953 with this grey t-shirt made from a comfortable cotton blend and featuring the silhouette of a ship across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "庆祝 不败舰队启航周 2953 这款灰色 T 恤衫,采用舒适的棉混纺面料制成,正面饰有飞船的轮廓。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6fdb2d68-1045-469b-a10a-e1081e2db86d",
+      "name": "Invictus 2953 T-Shirt Blue",
+      "nameZh": "不败舰队启航周2953 T恤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek2023_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Celebrate Invictus Launch Week 2953 with this blue t-shirt made from a comfortable cotton blend and featuring the silhouette of a ship across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "庆祝 不败舰队启航周 2953 这款蓝色 T 恤衫,采用舒适的棉混纺面料制成,正面饰有飞船的轮廓。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "39650719-7e97-44bb-8ff7-0b526fd2b786",
+      "name": "Invictus Flyby T-Shirt Olive Green",
+      "nameZh": "不败舰队巡航 T恤 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek_01_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Few things are as awe-inspiring as a UEE Navy fleet flyby. This comfortable, cotton blend Invictus Launch Week t-shirt celebrates that memorable sight.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "很少有东西能像UEE海军舰队飞越更令人敬畏。这款舒适的棉混纺不败舰队启航周 t-衬衫庆祝了这一令人难忘的景象。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "64fdf455-f0aa-443a-85ce-2dc0a5fde7a1",
+      "name": "Invictus Flyby T-Shirt Blue",
+      "nameZh": "不败舰队巡航 T恤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_01_fleetweek2021",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Few things are as awe-inspiring as a UEE Navy fleet flyby. This comfortable, cotton blend Invictus Launch Week t-shirt celebrates that memorable sight.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "很少有东西能像UEE海军舰队飞越更令人敬畏。这款舒适的棉混纺不败舰队启航周 t-衬衫庆祝了这一令人难忘的景象。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a577eeb0-69f7-41fb-bdd8-67cc04204a76",
+      "name": "Invictus Flyby T-Shirt Dark Green",
+      "nameZh": "不败舰队巡航 T恤 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek_02_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Few things are as awe-inspiring as a UEE Navy fleet flyby. This comfortable, cotton blend Invictus Launch Week t-shirt celebrates that memorable sight.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "很少有东西能像UEE海军舰队飞越更令人敬畏。这款舒适的棉混纺不败舰队启航周 t-衬衫庆祝了这一令人难忘的景象。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a910c243-1510-42fa-b64e-e09cab638469",
+      "name": "Invictus Hat Olive Green",
+      "nameZh": "不败舰队周 帽子 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek_01_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Show your support for the Navy and the brave souls that serve the Empire with this classic cadet hat commemorating Invictus Launch Week.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "用这款经典的学员帽来表达您对海军和为帝国服务的勇敢灵魂的支持,纪念不败舰队启航周。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6d3712a7-b1f3-4d23-9921-85ba93ae5824",
+      "name": "Invictus Hat Blue",
+      "nameZh": "不败舰队周 帽子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek2025_invictus_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A classic cadet hat commemorating Invictus Launch Week. It features the Invictus logo across the front and back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "经典的学员 帽子 纪念不败舰队启航周。它的正面和背面都有 Invictus 标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b8969809-ae7b-429d-b4cd-a30ebe4f4e94",
+      "name": "Invictus Hat Blue",
+      "nameZh": "不败舰队周 帽子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_01_fleetweek2021",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Show your support for the Navy and the brave souls that serve the Empire with this classic cadet hat commemorating Invictus Launch Week.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "用这款经典的学员帽来表达您对海军和为帝国服务的勇敢灵魂的支持,纪念不败舰队启航周。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4027c62b-cfb1-44f0-a016-f4ff33305614",
+      "name": "Invictus Hat Beige",
+      "nameZh": "不败舰队周 帽子 米黄",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek2025_invictus_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A classic cadet hat commemorating Invictus Launch Week. It features the Invictus logo across the front and back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "经典的学员 帽子 纪念不败舰队启航周。它的正面和背面都有 Invictus 标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c65f469b-cdf3-4537-b863-7a36b17bd5fe",
+      "name": "Invictus Hat Dark Green",
+      "nameZh": "不败舰队周 帽子 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek_02_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Show your support for the Navy and the brave souls that serve the Empire with this classic cadet hat commemorating Invictus Launch Week.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "用这款经典的学员帽来表达您对海军和为帝国服务的勇敢灵魂的支持,纪念不败舰队启航周。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fd50e4bf-dd23-433d-9531-f863f4e51115",
+      "name": "Invictus T-Shirt Blue",
+      "nameZh": "不败舰队周 T恤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek2025_invictus_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Commemorate the biggest fleet flyby of the year with this comfortable t-shirt, featuring the seal of the UEE Navy on the front and the Invictus Launch Week logo on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "用这款舒适的 T 型衬衫纪念今年最大的舰队飞行,正面印有 UEE海军,背面印有不败舰队启航周标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d8be4209-eb85-4d5d-8717-ee027051c8f4",
+      "name": "Invictus T-Shirt Beige",
+      "nameZh": "不败舰队周 T恤 米黄",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek2025_invictus_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Commemorate the biggest fleet flyby of the year with this comfortable t-shirt, featuring the seal of the UEE Navy on the front and the Invictus Launch Week logo on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "用这款舒适的 T 型衬衫纪念今年最大的舰队飞行,正面印有 UEE海军,背面印有不败舰队启航周标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0ebd6e10-59aa-4960-bb2c-f55d5c3d13b1",
+      "name": "Invictus Flight Jacket",
+      "nameZh": "不败雄心飞行夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Celebrate launch week in iconic style with this commemorative flight jacket featuring a Navy patch on the front and a large Invictus patch on the back. This synthetic leather jacket comes with two front pockets and ribbed waistband and cuffs that guarantee a good fit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款纪念飞行夹克以标志性风格庆祝发布周,正面有海军蓝补丁,背面有大号 Invictus 补丁。这款合成皮革夹克配有两个前袋和罗纹腰带和袖口,保证合身。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "b9b8af89-265a-40a8-94a1-bba1340348cf",
+      "name": "Invictus Flight Jacket Steel",
+      "nameZh": "不败雄心飞行夹克 银钢",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_04_fleetweek2024_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Celebrate Launch Week in iconic style with this commemorative flight jacket featuring a Navy patch on the front and a large Invictus patch on the back. This synthetic leather jacket comes with two front pockets and ribbed waistband and cuffs that guarantee a good fit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款纪念飞行夹克正面饰有海军蓝徽章,背面饰有大号 Invictus 徽章,以标志性风格庆祝发布周。这款合成皮革夹克配有两个前袋和罗纹腰带和袖口,保证合身。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcf7ce46-6163-4684-96cc-5aa6e62318cd",
+      "name": "Bracewell Boots",
+      "nameZh": "布雷塞韦尔 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Durable, dependable, and comfortable. The Bracewell are high ankle boots designed to thrive amidst unpredictable weather conditions with a water-resistant finish, high-traction soles, and a toggle-locked top enclosure to help keep out any precipitation.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "耐用、可靠、舒适。Bracewell 是一款高踝靴,专为在不可预测的天气状况中茁壮成长而设计,具有防水饰面、高牵引力鞋底和肘节锁定的顶部外壳,有助于防止任何降水。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fcd84a03-dfc3-4bc7-b5b5-d137ba9c1285",
+      "name": "Bracewell Boots Grey",
+      "nameZh": "布雷塞韦尔 靴子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Durable, dependable, and comfortable. The Bracewell are high ankle boots designed to thrive amidst unpredictable weather conditions with a water-resistant finish, high-traction soles, and a toggle-locked top enclosure to help keep out any precipitation.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "耐用、可靠、舒适。Bracewell 是一款高踝靴,专为在不可预测的天气状况中茁壮成长而设计,具有防水饰面、高牵引力鞋底和肘节锁定的顶部外壳,有助于防止任何降水。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "156fa89f-34b1-47f2-9c66-6f02e890b29b",
+      "name": "Bracewell Boots Blue",
+      "nameZh": "布雷塞韦尔 靴子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Durable, dependable, and comfortable. The Bracewell are high ankle boots designed to thrive amidst unpredictable weather conditions with a water-resistant finish, high-traction soles, and a toggle-locked top enclosure to help keep out any precipitation.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "耐用、可靠、舒适。Bracewell 是一款高踝靴,专为在不可预测的天气状况中茁壮成长而设计,具有防水饰面、高牵引力鞋底和肘节锁定的顶部外壳,有助于防止任何降水。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d7ab0b1-d9af-40a7-897f-a48340410c29",
+      "name": "Bracewell Boots Blue and Grey",
+      "nameZh": "布雷塞韦尔 靴子 蓝色/灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_01_04_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Durable, dependable, and comfortable. The Bracewell are high ankle boots designed to thrive amidst unpredictable weather conditions with a water-resistant finish, high-traction soles, and a toggle-locked top enclosure to help keep out any precipitation.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "耐用、可靠、舒适。Bracewell 是一款高踝靴,专为在不可预测的天气状况中茁壮成长而设计,具有防水饰面、高牵引力鞋底和肘节锁定的顶部外壳,有助于防止任何降水。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "147536d0-7697-48cf-afd2-9abd7f879434",
+      "name": "Brocius Waist Apron",
+      "nameZh": "布罗修防护围裙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_10_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Habidash's Brocius Waist Apron features a quilted front panel paired with side skirting to protect the wearer from any overspills or other dirtying work while still providing freedom of movement.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 布罗修防护围裙 采用绗缝前面板和侧踢脚线,可保护穿着者免受任何溢出或其他脏污工作的影响,同时仍提供活动自由。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "08fbac01-4b7b-4553-9ef4-878a0b0d84f1",
+      "name": "Brocius Waist Apron Finch",
+      "nameZh": "布罗修防护围裙 芬奇",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_10_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Habidash's Brocius Waist Apron features a quilted front panel paired with side skirting to protect the wearer from any overspills or other dirtying work while still providing freedom of movement.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 布罗修防护围裙 采用绗缝前面板和侧踢脚线,可保护穿着者免受任何溢出或其他脏污工作的影响,同时仍提供活动自由。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7dc210ff-1164-47b9-b440-50b79e96ccbd",
+      "name": "Brocius Waist Apron Cloudcover",
+      "nameZh": "布罗修防护围裙 精装",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_10_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Habidash's Brocius Waist Apron features a quilted front panel paired with side skirting to protect the wearer from any overspills or other dirtying work while still providing freedom of movement.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 布罗修防护围裙 采用绗缝前面板和侧踢脚线,可保护穿着者免受任何溢出或其他脏污工作的影响,同时仍提供活动自由。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e7ca1dbc-d84f-4aac-b66a-b2f03c61fd02",
+      "name": "Brocius Waist Apron Daylight",
+      "nameZh": "布罗修防护围裙 日光",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_10_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Habidash's Brocius Waist Apron features a quilted front panel paired with side skirting to protect the wearer from any overspills or other dirtying work while still providing freedom of movement.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "哈比达什的 布罗修防护围裙 采用绗缝前面板和侧踢脚线,可保护穿着者免受任何溢出或其他脏污工作的影响,同时仍提供活动自由。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

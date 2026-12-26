@@ -50,10 +50,36 @@ jobs:
           }
           NODE
           )"
+          item_snapshot_schema="$(node - <<'NODE'
+          try {
+            const fs = require('fs');
+            const path = require('path');
+            const latest = JSON.parse(fs.readFileSync('脚本/数据/静态快照/v1/物品/latest.json', 'utf8'));
+            const index = JSON.parse(fs.readFileSync('脚本/数据/静态快照/v1/物品/index.json', 'utf8'));
+            const pagesReady = Object.entries(latest.categories || {}).every(([category, value]) => {
+              if (!Number.isInteger(value.pages) || value.pages < 1) return false;
+              for (let page = 1; page <= value.pages; page += 1) {
+                if (!fs.existsSync(path.join('脚本/数据/静态快照/v1/物品/details', category, `page-${page}.json`))) return false;
+              }
+              return true;
+            });
+            const ready = latest.schemaVersion === 1 && Number.isInteger(latest.total)
+              && latest.sourceSha === index.sourceSha && index.schemaVersion === 1
+              && index.total === latest.total && index.items?.length === latest.total && pagesReady
+              && Number.isInteger(latest.excludedVehicleRecordCount)
+              && Number.isInteger(latest.mergedDuplicateCount)
+              && Number.isInteger(latest.representedSourceRecordCount)
+              && index.items.every(item => item.type !== 'NOITEM_Vehicle' && Number.isInteger(item.sourceRecordCount));
+            console.log(ready ? 'true' : 'false');
+          } catch {
+            console.log('false');
+          }
+          NODE
+          )"
           echo "sha=$source_sha" >> "$GITHUB_OUTPUT"
-          if [[ "$source_sha" == "$previous_sha" && "$hauling_schema" == "true" ]]; then
+          if [[ "$source_sha" == "$previous_sha" && "$hauling_schema" == "true" && "$item_snapshot_schema" == "true" ]]; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
-            echo "SCUnpacked is unchanged at ${source_sha:0:12}."
+            echo "SCUnpacked is unchanged at ${source_sha:0:12}, and local item snapshots are ready."
           else
             echo 'changed=true' >> "$GITHUB_OUTPUT"
             echo "SCUnpacked data or local schema needs refresh at ${source_sha:0:12}."

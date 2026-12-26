@@ -1,0 +1,6796 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 5,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "5415b6e8-4b70-40ef-9667-0c71b586a7ab",
+      "name": "Ardent Boots White",
+      "nameZh": "厄登 靴子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3baa5546-317b-4540-9734-e270f09c85c3",
+      "name": "Ardent Boots Orange",
+      "nameZh": "厄登 靴子 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bda31c85-96fc-4ca6-b223-bbcc151c6e04",
+      "name": "Ardent Boots Imperial",
+      "nameZh": "厄登 靴子 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cdb7c21d-bdda-40f5-942c-b1fb1234e8cb",
+      "name": "Ardent Boots Olive",
+      "nameZh": "厄登 靴子 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7d181def-1a79-4689-ad6e-e26ba97608ef",
+      "name": "Ardent Boots Seagreen",
+      "nameZh": "厄登 靴子 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "443138f9-b7b7-4836-86b1-ad1267506a3e",
+      "name": "Ardent Boots Sienna",
+      "nameZh": "厄登 靴子 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b3717896-ee23-4b0b-a2a7-0c0b959f6e54",
+      "name": "Ardent Boots Black",
+      "nameZh": "厄登 靴子 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9b72879-237b-4cf6-9287-e27544f94e81",
+      "name": "Ardent Boots Red",
+      "nameZh": "厄登 靴子 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bdbd5f67-2345-4c9e-a334-8bb49c45d37e",
+      "name": "Ardent Boots Aqua",
+      "nameZh": "厄登 靴子 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b387f1f-9f69-47f3-906f-53017c5253a0",
+      "name": "Ardent Boots Tan",
+      "nameZh": "厄登 靴子 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "936d7af8-f840-455f-be75-09e7726be39b",
+      "name": "Ardent Boots Yellow",
+      "nameZh": "厄登 靴子 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "80577e81-1fa4-4db3-a7f9-5432a4e62b79",
+      "name": "Ardent Boots Grey",
+      "nameZh": "厄登 靴子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "974fea21-5f6d-4bfb-a9ea-5c6209049f86",
+      "name": "Ardent Boots Blue",
+      "nameZh": "厄登 靴子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "842d17bf-18be-4d47-b8ca-e92cf18507a4",
+      "name": "Ardent Boots Green",
+      "nameZh": "厄登 靴子 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c889ba3d-3119-469c-9c5d-072f470e8045",
+      "name": "Ardent Boots Twilight",
+      "nameZh": "厄登 靴子 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d5a7ee44-dc9d-46ec-8744-95fc20adf9f1",
+      "name": "Ardent Boots Dark Green",
+      "nameZh": "厄登 靴子 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a91f0fd9-8262-4cee-929e-307f6ac703f7",
+      "name": "Ardent Boots Violet",
+      "nameZh": "厄登 靴子 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "99549b34-5b60-4ae8-9623-96f66a6f8a24",
+      "name": "Ardent Boots Purple",
+      "nameZh": "厄登 靴子 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_05_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Who says NorthStar can't keep it pro? The Ardent boot features a molded rubber sole and all-weather construction to withstand a constant battery from the elements.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "谁说北极之星不能保持专业?Ardent 靴子采用模压橡胶鞋底和全天候结构,可承受恒定的 电池 来自自然因素。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e3b4803a-83cf-44f5-9db9-6af06a1cfa42",
+      "name": "Chokehold Gloves",
+      "nameZh": "扼喉 手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_02_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "当你买不起手脚时。灵活的多织提供出色的抓地力,加上烧蚀陶瓷半加固和贴身袖口。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e3c8d1cf-bfbf-4cfe-97c9-ae6bef0fa592",
+      "name": "Chokehold Gloves Grime Blue",
+      "nameZh": "扼喉 手套 沧蓝",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_02_02_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Grime version is dyed a dusky blue to keep you subtle, but not unsightly.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "当你买不起手脚时。灵活的多织提供出色的抓地力,加上烧蚀陶瓷半加固和贴身袖口。 Grime 版本被染成暗蓝色,让你保持微妙,但又不难看。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2364ccda-e3fa-4d7a-a2cf-30af731705a2",
+      "name": "Chokehold Gloves Sleet",
+      "nameZh": "扼喉 手套 冻雨",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_02_02_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Sleet version is dyed a well-worn grey to keep you subtle, but not unsightly.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "当你买不起手脚时。灵活的多织提供出色的抓地力,加上烧蚀陶瓷半加固和贴身袖口。 Sleet 版本被染成陈旧的灰色,让你保持微妙,但又不难看。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "424e65a6-88da-4913-b621-67a7cdd5cb16",
+      "name": "Chokehold Gloves Molten",
+      "nameZh": "扼喉 手套 熔火",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_02_02_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Molten version is dyed a deep red to keep you subtle, but not unsightly.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "当你买不起手脚时。灵活的多织提供出色的抓地力,加上烧蚀陶瓷半加固和贴身袖口。 Molten 版本被染成深红色,让你保持微妙,但又不难看。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd9cd32c-7b68-4522-9d8c-493fc555db61",
+      "name": "Chokehold Gloves Molehill Brown",
+      "nameZh": "扼喉 手套 鼹丘棕",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_02_02_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Molehill version is dyed a neutral brown to keep you subtle, but not unsightly.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "当你买不起手脚时。灵活的多织提供出色的抓地力,加上烧蚀陶瓷半加固和贴身袖口。 Molehill 版本被染成中立棕色,让你保持微妙,但又不难看。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "727263cc-fe27-483b-bd3a-9c411e2e65dd",
+      "name": "CFP Hat",
+      "nameZh": "繁荣公民 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_01_cfp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A comfortable blue and black cadet hat with the CFP's logo on the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "舒适的蓝黑相间的学员帽,正面有 CFP 的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15d804c1-9610-488a-97f3-7ea6033a4064",
+      "name": "DefenseCon '56 Pants",
+      "nameZh": "防务展2956 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_04_defcon2956",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Turn up the heat and celebrate DefenseCon 2956 in style in these flame-accented cargo pants made from triple-stitched polymer weave fabric, with four easy access pockets.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款火焰工装裤采用三层缝合聚合物编织面料制成,并配有四个方便取用的口袋,以时尚的方式庆祝 DefenseCon 2956。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d029bbf7-378a-4c2d-84ff-fb765183059a",
+      "name": "DefenseCon '56 Hat",
+      "nameZh": "防务展2956 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_defcon2956",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Show your appreciation for the everyday heroes of the UEE with the official DefenseCon 2956 hat.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "表达您对地球联合帝国日常英雄的感激之情 官方 DefenseCon 2956 帽子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1cf2afeb-8eb8-4068-9438-db1028331e66",
+      "name": "DefenseCon '56 T-Shirt",
+      "nameZh": "防务展2956 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvy_training_shirt_02_defcon2956",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0049,
+      "description": "Turn up the heat and celebrate DefenseCon 2956 in style this flame-accented t-shirt with front collar tabs and a rear quarter zip.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款带有火焰装饰的 T 型衬衫带有前领标签和后四分之一拉链,以时尚的方式庆祝 DefenseCon 2956。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "73882e93-2dbf-423a-b498-719f8e194876",
+      "name": "Franz Pants",
+      "nameZh": "弗兰茨 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_pants_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Franz monochrome striped pants from CBD are elevated with the addition of bold black brush strokes applied freehand.\n\nMen's sizes currently not available.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "来自 CBD 的 Franz 单色条纹裤子通过徒手应用的大胆黑色笔触而得到提升。\n\n男士尺码目前不可用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5831f7ee-1eca-46e5-a231-70380178773b",
+      "name": "Frontier 05 Pants Spring",
+      "nameZh": "弗龙捷05 裤子 春日绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_03_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's Frontier collection has been a staple of frontier living for centuries. These heavy denim workpants have double-stitched reinforcement and stainguard technology, making them dependable pants for any environment day in and day out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "几个世纪以来,丹宁牛仔的 Frontier 系列一直是边疆生活的必备品。这款厚重的牛仔工作裤采用双缝加固和防污技术,使其成为日复一日适合任何环境的可靠裤子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e4abb70c-0d56-4549-be9f-58dceaf0f83a",
+      "name": "Frontier 05 Pants Winter",
+      "nameZh": "弗龙捷05 裤子 冬日白",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_03_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's Frontier collection has been a staple of frontier living for centuries. These heavy denim workpants have double-stitched reinforcement and stainguard technology, making them dependable pants for any environment day in and day out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "几个世纪以来,丹宁牛仔的 Frontier 系列一直是边疆生活的必备品。这款厚重的牛仔工作裤采用双缝加固和防污技术,使其成为日复一日适合任何环境的可靠裤子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b61678bc-4b05-4b15-ba60-7fbe22a88caa",
+      "name": "Frontier 05 Pants Noble",
+      "nameZh": "弗龙捷05 裤子 贵族蓝",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_03_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's Frontier collection has been a staple of frontier living for centuries. These heavy denim workpants have double-stitched reinforcement and stainguard technology, making them dependable pants for any environment day in and day out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "几个世纪以来,丹宁牛仔的 Frontier 系列一直是边疆生活的必备品。这款厚重的牛仔工作裤采用双缝加固和防污技术,使其成为日复一日适合任何环境的可靠裤子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40d587f0-3929-4fef-b46b-4c3585f81a2e",
+      "name": "Frontier 05 Pants Classic",
+      "nameZh": "弗龙捷05 裤子 经典款",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's Frontier collection has been a staple of frontier living for centuries. These heavy denim workpants have double-stitched reinforcement and stainguard technology, making them dependable pants for any environment day in and day out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "几个世纪以来,丹宁牛仔的 Frontier 系列一直是边疆生活的必备品。这款厚重的牛仔工作裤采用双缝加固和防污技术,使其成为日复一日适合任何环境的可靠裤子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bb1acaec-70a1-487c-905a-e6ac5de1a680",
+      "name": "Frontier 05 Pants Harvest",
+      "nameZh": "弗龙捷05 裤子 收获黄",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_03_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "DMC's Frontier collection has been a staple of frontier living for centuries. These heavy denim workpants have double-stitched reinforcement and stainguard technology, making them dependable pants for any environment day in and day out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "几个世纪以来,丹宁牛仔的 Frontier 系列一直是边疆生活的必备品。这款厚重的牛仔工作裤采用双缝加固和防污技术,使其成为日复一日适合任何环境的可靠裤子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f1ab7f13-671a-47d2-8e74-28adf80cb0fa",
+      "name": "Frontier Pants (Modified)",
+      "nameZh": "弗龙捷裤子（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_03_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "This version of DMC's Frontier pants has been modified from its original form. DMC's Frontier collection has been a staple of frontier living for centuries. These heavy denim workpants have double-stitched reinforcement and stainguard technology, making them dependable pants for any environment day in and day out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这个版本的丹宁牛仔的 Frontier 裤子已从其原始形式进行了修改。丹宁牛仔的 Frontier 系列几个世纪以来一直是边疆生活的必备品。 这些厚重的牛仔工作裤采用双缝加固和防污技术,使其成为日复一日适合任何环境的可靠裤子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e3512eb5-cfae-476f-8096-35656ad7fdc5",
+      "name": "Falston Jumpsuit",
+      "nameZh": "弗斯顿 连体服",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ddc11ef9-51ed-4835-982c-a74b4893c684",
+      "name": "Falston Jumpsuit Orange",
+      "nameZh": "弗斯顿 连体服 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "55cbd999-778a-46d3-b17a-4972d036541b",
+      "name": "Falston Jumpsuit \"Cry-Astro Edition\"",
+      "nameZh": "弗斯顿 连体服 寒宇版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_11_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f887d87e-b904-4dc6-8f41-524ea2b9b8c6",
+      "name": "Falston Jumpsuit \"Hurston Edition\"",
+      "nameZh": "弗斯顿 连体服 赫斯顿版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_10_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "88e01754-d8bd-41ec-9ced-27c994630d53",
+      "name": "Falston Jumpsuit \"Red Wind Edition\"",
+      "nameZh": "弗斯顿 连体服 红风版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_06_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f8380897-7204-4268-8a8f-cbbfc8bc2a09",
+      "name": "Falston Jumpsuit \"ArcCorp Edition\"",
+      "nameZh": "弗斯顿 连体服 弧光版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_14_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "445c8d6a-4cab-4c4b-932a-227938a6d194",
+      "name": "Falston Jumpsuit \"Greycat Edition\"",
+      "nameZh": "弗斯顿 连体服 灰猫版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_15_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4d034751-c286-493e-a184-b6b4c24f633b",
+      "name": "Falston Jumpsuit \"Covalex Edition\"",
+      "nameZh": "弗斯顿 连体服 科瓦莱什版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_08_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "baaf7f61-0c81-4328-acce-fc54143e2114",
+      "name": "Falston Jumpsuit \"ASD Edition\"",
+      "nameZh": "弗斯顿 连体服 联科发版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_16_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.\n\nThe ASD Edition features the deep greens and reds associated with research company.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。\n\nASD 版以与研究公司相关的深绿色和红色为特色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2549e4d5-f716-4bfa-80fa-dad0c84c366e",
+      "name": "Falston Jumpsuit \"ASD Technician\"",
+      "nameZh": "弗斯顿 连体服 联科发技术员版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_16_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort. The ASD Technician version is white with green detailing.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。ASD 技术员版本为白色,带有绿色细节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "878571fb-09bd-4865-8ebd-e92f658ff83b",
+      "name": "Falston Jumpsuit \"Ling Edition\"",
+      "nameZh": "弗斯顿 连体服 玲家版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_03_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f8ffcbb6-f6ae-46af-a608-65a0102e78bc",
+      "name": "Falston Jumpsuit \"People's Alliance Edition\"",
+      "nameZh": "弗斯顿 连体服 人民联盟版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_17_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort. The People's Alliance edition features a dark green color with the People's Alliance logo on the back.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。人民联盟版采用深绿色,背面印有人民联盟标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d4d5f99-6258-4f27-bf5d-f787bf23b379",
+      "name": "Falston Jumpsuit \"Crusader Edition\"",
+      "nameZh": "弗斯顿 连体服 十字军版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_09_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2fa01652-f297-4c9d-a29c-078d369ccfdb",
+      "name": "Falston Jumpsuit \"Shubin Edition\"",
+      "nameZh": "弗斯顿 连体服 舒宾版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Shubin Interstellar",
+      "manufacturerZh": "舒宾星际",
+      "manufacturerCode": "SHIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f17f8ea-b1e3-4cf8-a85e-7696f1a3bdbc",
+      "name": "Falston Jumpsuit \"microTech Edition\"",
+      "nameZh": "弗斯顿 连体服 微科版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_13_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8a77dc2b-2bab-4245-960f-4a2dad5c419d",
+      "name": "Falston Jumpsuit \"Sakura Sun Edition\"",
+      "nameZh": "弗斯顿 连体服 樱日集团版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_12_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2ec8cf8a-3e20-4b4b-9168-be5e8cfdae05",
+      "name": "Falston Jumpsuit \"ITG Edition\"",
+      "nameZh": "弗斯顿 连体服 ITG版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_05_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "907758f6-a76c-40c1-8643-d62ac30fe30f",
+      "name": "Falston Jumpsuit \"TABA Edition\"",
+      "nameZh": "弗斯顿 连体服 TABA版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_04_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ad0e51c-4d18-4c47-ab64-f32e8bde18bd",
+      "name": "Falston Jumpsuit \"UDF Edition\"",
+      "nameZh": "弗斯顿 连体服 UDF版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_jumpsuit_01_07_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Falston jumpsuit has a high collar to guard against the elements, triple-reinforced stitching, and an extra soft interior lining because everyone deserves a bit of comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "弗斯顿连体服具有高领以抵御恶劣天气、三重加固缝线和超柔软的内衬,因为每个人都应该得到一点舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "57787f1a-4989-4ec1-8a6a-99c70dec9574",
+      "name": "Furtimo Pants",
+      "nameZh": "福提莫 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_pants_10_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Furtimo pants are sleek, elegant, and under-stated, suitable to both a busy day at the office or a fancy night out. Soft beyond the measure, these pants will make you feel as good as you look.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "500 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "福提莫 长裤时尚、优雅、低调,既适合忙碌的办公室一天,也适合华丽的夜晚外出。这款裤子柔软得超乎寻常,会让你感觉和你看起来一样好。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9203bbf7-3b55-48c5-9a5b-e7e60bc0280e",
+      "name": "Restored Pants Blue",
+      "nameZh": "复原 长裤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_pants_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "These pants may have seen better days, but they've got a lot of life left in them yet. Years of use have made them more comfortable than the day they were purchased.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这条裤子可能已经经历了更好的日子,但它们还有很多生命。多年的使用使它们比购买时更舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d205448c-45cd-4d71-a2bf-c303d94562bf",
+      "name": "Restored Pants Green",
+      "nameZh": "复原 长裤 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_pants_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "These pants may have seen better days, but they've got a lot of life left in them yet. Years of use have made them more comfortable than the day they were purchased.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这条裤子可能已经经历了更好的日子,但它们还有很多生命。多年的使用使它们比购买时更舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1495dd9c-14e1-41cc-a5a9-c8377fb1e873",
+      "name": "Restored Pants Brown",
+      "nameZh": "复原 长裤 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "These pants may have seen better days, but they've got a lot of life left in them yet. Years of use have made them more comfortable than the day they were purchased.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这条裤子可能已经经历了更好的日子,但它们还有很多生命。多年的使用使它们比购买时更舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46c44ce6-4522-4776-ba05-c569f5738b0a",
+      "name": "Galen Surgical Scrub Pants",
+      "nameZh": "盖伦 手术服 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_doctor_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "You can count on Code Blue Apparel to deliver professional and comfortable medical clothing. The Galen Surgical Scrub Pants feature ribbing around the knees, and are made with a special anti-bacterial fabric that's 99% effective while also being lightweight and wrinkle free.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "您可以信赖 Code Blue Apparel 提供专业且舒适的医疗服饰。盖伦 手术服 裤子 膝盖周围有罗纹,采用特殊抗菌面料制成,有效性 99%,同时重量轻且无皱纹。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "836cdbe4-601b-42ad-ad38-dd841ca07a07",
+      "name": "Galen Surgical Scrub Pants Honeycomb",
+      "nameZh": "盖伦 手术服 裤子 蜂窝",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_doctor_pants_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "You can count on Code Blue Apparel to deliver professional and comfortable medical clothing. The Galen Surgical Scrub Pants feature ribbing around the knees, and are made with a special anti-bacterial fabric that's 99% effective while also being lightweight and wrinkle free.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "您可以信赖 Code Blue Apparel 提供专业且舒适的医疗服饰。盖伦 手术服 裤子 膝盖周围有罗纹,采用特殊抗菌面料制成,有效性 99%,同时重量轻且无皱纹。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "215a8f06-b59d-4c5b-8b29-81a6e18dd2d7",
+      "name": "Galen Surgical Scrub Pants Primrose",
+      "nameZh": "盖伦 手术服 裤子 樱草",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_doctor_pants_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "You can count on Code Blue Apparel to deliver professional and comfortable medical clothing. The Galen Surgical Scrub Pants feature ribbing around the knees, and are made with a special anti-bacterial fabric that's 99% effective while also being lightweight and wrinkle free.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "您可以信赖 Code Blue Apparel 提供专业且舒适的医疗服饰。盖伦 手术服 裤子 膝盖周围有罗纹,采用特殊抗菌面料制成,有效性 99%,同时重量轻且无皱纹。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bb51768f-5a1f-4164-bfae-04d4e3ad60d1",
+      "name": "Galen Surgical Scrub Top",
+      "nameZh": "盖伦 手术服 上衣",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_doctor_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "You can count on Code Blue Apparel to deliver professional and comfortable medical clothing. The Galen Surgical Scrub Top features a large pocket and a wide wrap across the mid-section for a secure fit. Made with a special anti-bacterial fabric that's 99% effective while also being lightweight and wrinkle free.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "您可以信赖 Code Blue Apparel 提供专业且舒适的医疗服饰。盖伦 手术服 上衣 具有一个大口袋和横跨中间部分的宽包裹,确保牢固贴合。 采用特殊抗菌面料制成,有效性为 99%,同时重量轻且无皱纹。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "98593a28-e7bc-4ddc-8d9f-0350e73809fc",
+      "name": "Galen Surgical Scrub Top Honeycomb",
+      "nameZh": "盖伦 手术服 上衣 蜂窝",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_doctor_jacket_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "You can count on Code Blue Apparel to deliver professional and comfortable medical clothing. The Galen Surgical Scrub Top features a large pocket and a wide wrap across the mid-section for a secure fit. Made with a special anti-bacterial fabric that's 99% effective while also being lightweight and wrinkle free.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "您可以信赖 Code Blue Apparel 提供专业且舒适的医疗服饰。盖伦 手术服 上衣 具有一个大口袋和横跨中间部分的宽包裹,确保牢固贴合。 采用特殊抗菌面料制成,有效性为 99%,同时重量轻且无皱纹。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b7fdb295-0a31-453d-8cbc-c4daa116ac19",
+      "name": "Galen Surgical Scrub Top Primrose",
+      "nameZh": "盖伦 手术服 上衣 樱草",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_doctor_jacket_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "You can count on Code Blue Apparel to deliver professional and comfortable medical clothing. The Galen Surgical Scrub Top features a large pocket and a wide wrap across the mid-section for a secure fit. Made with a special anti-bacterial fabric that's 99% effective while also being lightweight and wrinkle free.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "您可以信赖 Code Blue Apparel 提供专业且舒适的医疗服饰。盖伦 手术服 上衣 具有一个大口袋和横跨中间部分的宽包裹,确保牢固贴合。 采用特殊抗菌面料制成,有效性为 99%,同时重量轻且无皱纹。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "357e2610-d4ed-4eaa-88a7-57e40d4b9eec",
+      "name": "Concept Shirt",
+      "nameZh": "概念系列 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c862e168-a597-4485-8db0-3ec9dc384205",
+      "name": "Concept Shirt",
+      "nameZh": "概念系列 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_tieSim_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e6cb0703-a25b-4adb-b51c-4799b6e55bf5",
+      "name": "Concept Shirt",
+      "nameZh": "概念系列 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_tieSim_shirt_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e68c18b9-c538-4e68-a875-5bb0cc60c132",
+      "name": "Concept Shirt Dark Red",
+      "nameZh": "概念系列 衬衫 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b5408369-a6af-4313-a063-4910695304aa",
+      "name": "Concept Shirt White",
+      "nameZh": "概念系列 衬衫 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "395d0b37-7379-409a-a8d9-16b40ad8518d",
+      "name": "Concept Shirt Orange",
+      "nameZh": "概念系列 衬衫 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7629ed50-7a3b-4e8b-83db-9f500961ca30",
+      "name": "Concept Shirt Imperial",
+      "nameZh": "概念系列 衬衫 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4357b059-b6cd-48d7-9ece-948308ecd101",
+      "name": "Concept Shirt Olive",
+      "nameZh": "概念系列 衬衫 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f15b6a9-c59f-4028-88a7-b28f8b564d05",
+      "name": "Concept Shirt Seagreen",
+      "nameZh": "概念系列 衬衫 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f4bc642d-fdce-4f7b-b7fa-cc0ce0e49208",
+      "name": "Concept Shirt Sienna",
+      "nameZh": "概念系列 衬衫 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "507718a6-f77f-4302-b637-ca3ccf90a5bb",
+      "name": "Concept Shirt Black",
+      "nameZh": "概念系列 衬衫 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ad2a1f4-46d7-431d-99cd-41212397483a",
+      "name": "Concept Shirt Red",
+      "nameZh": "概念系列 衬衫 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bbf09fe5-0c49-4269-beae-2ce1346f50cb",
+      "name": "Concept Shirt Red",
+      "nameZh": "概念系列 衬衫 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_tieSim_shirt_01_01_01_ultraLight",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1f6cd323-cdaf-4544-b66b-c5326dde79b1",
+      "name": "Concept Shirt Aqua",
+      "nameZh": "概念系列 衬衫 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3293c787-c3d2-41d9-9ecf-07bfd16621f9",
+      "name": "Concept Shirt Tan",
+      "nameZh": "概念系列 衬衫 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "880dd867-b169-4cc6-8391-774062ad71aa",
+      "name": "Concept Shirt Yellow",
+      "nameZh": "概念系列 衬衫 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11449a60-8066-4059-9932-50323bbcc897",
+      "name": "Concept Shirt Grey",
+      "nameZh": "概念系列 衬衫 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e2d0ddb-6969-41e3-83ef-07f49d4f044e",
+      "name": "Concept Shirt Blue",
+      "nameZh": "概念系列 衬衫 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ddb37221-84a0-4768-aa69-88ac1c40115d",
+      "name": "Concept Shirt Green",
+      "nameZh": "概念系列 衬衫 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff615419-6632-4e61-91b1-5043613252ad",
+      "name": "Concept Shirt Twilight",
+      "nameZh": "概念系列 衬衫 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8f63a459-3017-4ec8-aeea-48b271894df0",
+      "name": "Concept Shirt Dark Green",
+      "nameZh": "概念系列 衬衫 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4445c8b-24b5-4373-86b4-3f7b089a8744",
+      "name": "Concept Shirt Violet",
+      "nameZh": "概念系列 衬衫 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "349270a6-2bdc-4d13-85d3-fb11a702650d",
+      "name": "Concept Shirt Purple",
+      "nameZh": "概念系列 衬衫 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这款清爽、多功能的按钮-正面衬衫来自菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11c73427-0a60-41e2-a15d-0f5bf2e0b66f",
+      "name": "Concept Shirt (Modified)",
+      "nameZh": "概念系列 衬衫（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_01_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This version of Fiore's Concept shirt has been modified from its original form. This crisp, versatile button-front shirt from Fiore is made with cutting edge stain resistant and wrinkle-free technology, guaranteeing that you stay professional at all times.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "这个版本的 菲奥蕾 概念系列 衬衫已从其原始形式进行了修改。这款清爽、多功能的按钮-正面衬衫来自 菲奥蕾 采用尖端的防污和无皱技术制成,保证您始终保持专业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2219397c-3944-4975-b484-72dc84d23ca7",
+      "name": "Daredevil Jacket",
+      "nameZh": "敢死队 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Express your attitude with this ultramodern crash jacket from CBD. An asymmetrical front zipper, arm and shoulder straps help provide additional style for this unique piece.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "用这款来自 CBD 的超现代防撞夹克来表达您的态度。不对称的前拉链、手臂和肩带有助于为这款独特的单品提供额外的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "391e5896-3e33-42d6-992b-4096511fdced",
+      "name": "Clean and Clear Work Apron",
+      "nameZh": "干净整洁工作围裙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_apron_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.3916321,
+        "height": 1.109071,
+        "length": 0.3741031
+      },
+      "occupancyScu": 0.0143,
+      "description": "Don't let your clothes suffer when you're just doing your job. Designed to be waterproof, stain resistant and easy to clean, the Clean and Clear work apron is ideal protection for your clothes when your job requires getting down and dirty.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "不要让你的衣服在做你的合约时受到影响。这款干净整洁的工作围裙设计防水、防污且易于清洁,是当您的衣服时为您的衣服提供理想的保护 合约 需要弄脏。",
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "47f7b9e9-9b39-49f1-9bfc-69cba5cdc8ba",
+      "name": "IronBand Hard Hat",
+      "nameZh": "钢铁地带 安全帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_hat_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The IronBand is another in Stegman's award-winning line of safety wear. Built from top-grade impact resistant materials, the IronBand has undergone rigorous safety testing to provide maximum protection in the worst of conditions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "IronBand 是 Stegman 屡获殊荣的安全服装系列中的另一款产品。IronBand 采用顶级抗冲击材料制成,经过严格的安全测试,可在最恶劣的条件下提供最大的保护。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "691717bf-8019-4d69-8bf7-092f3d92439b",
+      "name": "Grappler Gloves Veritas",
+      "nameZh": "格斗家 手套 真理",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_gloves_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.\n\nThe Veritas edition is a bloody red, with black belts and leather straps.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "格斗家手套最初是为开放式顶篷赛车手设计的,因其多功能性和耐用性而受到人们的喜爱。它们混合了皮革和合成纤维,打造出轻便保暖的服装。 它们还具有可调节的肩带,以确保完美贴合,以及特殊的触觉指尖设计,因此佩戴者无需取下手套即可与屏幕互动。\n\nVeritas 版是血红色的,配有黑色腰带和皮革表带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ec71867-d197-4047-8d20-e6b32328c48e",
+      "name": "Grappler Gloves",
+      "nameZh": "格斗家手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "格斗家手套最初是为开放式顶篷赛车手设计的,因其多功能性和耐用性而受到人们的喜爱。它们混合了皮革和合成纤维,打造出轻便保暖的服装。 它们还具有可调节的肩带,以确保完美贴合,以及特殊的触觉指尖设计,因此佩戴者无需取下手套即可与屏幕互动。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a81af902-320b-4668-813e-47d76474b901",
+      "name": "Grappler Gloves Bone",
+      "nameZh": "格斗家手套 骨白",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_gloves_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "格斗家手套最初是为开放式顶篷赛车手设计的,因其多功能性和耐用性而受到人们的喜爱。它们混合了皮革和合成纤维,打造出轻便保暖的服装。 它们还具有可调节的肩带,以确保完美贴合,以及特殊的触觉指尖设计,因此佩戴者无需取下手套即可与屏幕互动。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9e7b253c-f2c4-4923-9cec-246a97fe6dbc",
+      "name": "Grappler Gloves Smoke",
+      "nameZh": "格斗家手套 烟灰",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_gloves_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "格斗家手套最初是为开放式顶篷赛车手设计的,因其多功能性和耐用性而受到人们的喜爱。它们混合了皮革和合成纤维,打造出轻便保暖的服装。 它们还具有可调节的肩带,以确保完美贴合,以及特殊的触觉指尖设计,因此佩戴者无需取下手套即可与屏幕互动。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b2bae259-e5c1-4a99-8ec0-3f6eb432778b",
+      "name": "Grammercy Food Service Pants",
+      "nameZh": "格拉梅西食品服务 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_chef_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Grammercy Food Service Pants are a standard food service accessory produced by Code Blue Apparel's professional division. Designed to merge style and functionality, the pants offer support for all members of a food service team and are constructed from a patented stain-resistant material that can be quickly cleaned.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "格拉梅西食品服务 长裤是 Code Blue Apparel 专业部门生产的标准餐饮服务配件。这款裤子旨在融合风格和功能,为餐饮服务团队的所有成员提供支持,并由可快速清洁的专利防污材料制成。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b06569c0-391f-4e1d-b796-d115092a8fc3",
+      "name": "Grammercy Food Service Jacket",
+      "nameZh": "格拉梅西食品服务夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_chef_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Grammercy Food Service Jacket is a standard food service accessory produced by Code Blue Apparel's professional division. The jacket, first adapted from one of the company's bespoke surgeons coats, is the modern standard for chefs and line cooks. The jacket is constructed from a patented stain-resistant material that can be quickly cleaned.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "格拉梅西食品服务夹克是 Code Blue Apparel 专业部门生产的标准食品服务配件。夹克最初改编自该公司的一件定制外科医生外套,是厨师和一线厨师的现代标准。 夹克由专利防污材料制成,可以快速清洁。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "07c40bb5-38d3-4859-954c-73612179c8a1",
+      "name": "Grammercy Food Service Cover",
+      "nameZh": "格拉梅西食品服务外套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_chef_hat_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Grammercy Food Service Cover is a standard food service accessory produced by Code Blue Apparel's professional division. Featuring a flexible one-size-fits-all form that expands or contracts firmly to the wearer's head, the hat design is both sleek and efficient.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "格拉梅西食品服务外套是 Code Blue Apparel 专业部门生产的标准餐饮服务配件。具有灵活的单一尺寸-适合所有人的形式,可以牢固地扩展或收缩到佩戴者的头部,帽子设计既时尚又高效。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3d53e2d3-ea0f-4ef5-ab1a-1fd94075ff2d",
+      "name": "Greenwater Shirt Olive",
+      "nameZh": "格林沃特 衬衫 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_shirt_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Greenwater is a long-sleeved shirt tailor-made to be worn underneath most standard sets of armor. Crafted with a durable mix of natural and synthetic fibers, it stands up to daily wear and tear without sacrificing comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "Greenwater 是一款长袖衬衫,专为穿着在大多数标准盔甲下而量身定制。它采用天然和合成纤维的耐用混合物制成,经得起日常磨损,同时又不牺牲舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4b81eda7-ceba-45a5-ae78-361bddf2e05e",
+      "name": "Greenwater Shirt Iron",
+      "nameZh": "格林沃特 衬衫 钢铁色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_shirt_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Greenwater is a long-sleeved shirt tailor-made to be worn underneath most standard sets of armor. Crafted with a durable mix of natural and synthetic fibers, it stands up to daily wear and tear without sacrificing comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "Greenwater 是一款长袖衬衫,专为穿着在大多数标准盔甲下而量身定制。它采用天然和合成纤维的耐用混合物制成,经得起日常磨损,同时又不牺牲舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1f48740-6129-4b33-b079-557d217d1d78",
+      "name": "Greenwater Shirt Walnut",
+      "nameZh": "格林沃特 衬衫 胡桃色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Greenwater is a long-sleeved shirt tailor-made to be worn underneath most standard sets of armor. Crafted with a durable mix of natural and synthetic fibers, it stands up to daily wear and tear without sacrificing comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 5,
+      "descriptionZh": "Greenwater 是一款长袖衬衫,专为穿着在大多数标准盔甲下而量身定制。它采用天然和合成纤维的耐用混合物制成,经得起日常磨损,同时又不牺牲舒适度。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

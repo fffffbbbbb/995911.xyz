@@ -1,0 +1,6826 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 18,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "a870e97f-75c7-4ba1-8ae0-7cd9ff975472",
+      "name": "TruBarrier Hazard Suit Hi-Vis Yellow",
+      "nameZh": "真实屏障 危害防护服 醒目黄",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d5c01391-1d1a-4403-ab99-760ac05a1a8a",
+      "name": "TruBarrier Hazard Suit Hi-Vis Biohazard",
+      "nameZh": "真实屏障 危害防护服 醒目生物危害色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_04_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1669abe8-5d5c-4a89-a747-e44f74f5fef6",
+      "name": "Tru Barrier Hazard Suit Cinnabar",
+      "nameZh": "真实屏障 危害防护服 朱砂红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "396f65bb-75cd-4788-b4d4-17cbd40d7328",
+      "name": "TruBarrier Hazard Suit Mask Dark Biohazard",
+      "nameZh": "真实屏障 危害防护面罩 暗生物危害色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c3399e8e-5235-4812-b05a-ca2f213f7001",
+      "name": "TruBarrier Hazard Suit Mask Cobalt",
+      "nameZh": "真实屏障 危害防护面罩 钴蓝",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "12bbf500-5f7c-437e-a317-11ff5bb677ad",
+      "name": "TruBarrier Hazard Suit Mask Warning",
+      "nameZh": "真实屏障 危害防护面罩 警告色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9abc859a-7140-4c82-9936-12a3351eae37",
+      "name": "TruBarrier Hazard Suit Mask Slate",
+      "nameZh": "真实屏障 危害防护面罩 蓝灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f2ad480-bcc0-4f0c-9c69-35b5ea316b42",
+      "name": "TruBarrier Hazard Suit Mask Moss",
+      "nameZh": "真实屏障 危害防护面罩 苔藓绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3fb9f0c7-cf6a-41e2-8981-0f6072eb9d7c",
+      "name": "TruBarrier Hazard Suit Mask Hi-Vis Yellow",
+      "nameZh": "真实屏障 危害防护面罩 醒目黄",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa8d386c-696b-4fef-bf64-0aef10190072",
+      "name": "TruBarrier Hazard Suit Mask Hi-Vis Biohazard",
+      "nameZh": "真实屏障 危害防护面罩 醒目生物危害色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_04_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3f5cfa2d-30f3-4ac2-96da-d42b16f22f53",
+      "name": "TruBarrier Hazard Suit Mask Cinnabar",
+      "nameZh": "真实屏障 危害防护面罩 朱砂红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_mask_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The TruBarrier Hazard Mask by Greycat Industrial helps its user face unexpected environmental hazards while keeping the most vulnerable parts of the head safe from damage. The encapsualted design provides full-body protection from direct contact with dangerous materials when worn with its accompanying jumpsuit.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 15 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "灰猫工业的 TruBarrier 危险面罩帮助其用户面对意想不到的环境危害,同时保护头部最脆弱的部件免受损坏。封装设计在与随附的连身衣一起佩戴时,提供完整的保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9e85fa88-ab74-4368-a59a-f519c79a3bf6",
+      "name": "Prim Shoes",
+      "nameZh": "正装 鞋子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "sc_fio_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "2fbff736-db29-4eda-9ac4-d7795f287b6c",
+      "name": "Prim Shoes Dark Red",
+      "nameZh": "正装 鞋子 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aae2b8ad-5f86-46dd-9d8f-7a146c8928b5",
+      "name": "Prim Shoes White",
+      "nameZh": "正装 鞋子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "af9c7aec-c85c-45db-b86b-44a694a8e92a",
+      "name": "Prim Shoes Orange",
+      "nameZh": "正装 鞋子 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e57ffb9-9189-4e9e-ba6a-08eb29004e6f",
+      "name": "Prim Shoes Imperial",
+      "nameZh": "正装 鞋子 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "404697e5-efac-4da8-9870-93166f942682",
+      "name": "Prim Shoes Olive",
+      "nameZh": "正装 鞋子 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fc6502c1-5639-4037-a53a-a173f8c5feee",
+      "name": "Prim Shoes Seagreen",
+      "nameZh": "正装 鞋子 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "02406d0f-eb4d-4976-8764-2cfff4c56745",
+      "name": "Prim Shoes Sienna",
+      "nameZh": "正装 鞋子 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2236ff93-0390-48ac-9a4b-7e88f719c924",
+      "name": "Prim Shoes Black",
+      "nameZh": "正装 鞋子 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6df991fa-cb82-4e1f-b74f-c6acdad6adf5",
+      "name": "Prim Shoes Red",
+      "nameZh": "正装 鞋子 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "366a829c-7bf8-455b-b411-9240047ecdb1",
+      "name": "Prim Shoes Aqua",
+      "nameZh": "正装 鞋子 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f967ac9-fd18-42ce-8002-9e86469cb7e1",
+      "name": "Prim Shoes Tan",
+      "nameZh": "正装 鞋子 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dfc67794-2b20-40e1-a18a-d8d4023647d5",
+      "name": "Prim Shoes Yellow",
+      "nameZh": "正装 鞋子 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "045a9c14-ad28-454d-ac98-843a983f9ec4",
+      "name": "Prim Shoes Grey",
+      "nameZh": "正装 鞋子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f01890f1-f376-49a1-a7e4-27a844379ff8",
+      "name": "Prim Shoes Blue",
+      "nameZh": "正装 鞋子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b15a41bc-8e63-4762-9781-92d290b0a78e",
+      "name": "Prim Shoes Green",
+      "nameZh": "正装 鞋子 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6a6f3e8f-8c0d-49c0-8813-d44072cd573a",
+      "name": "Prim Shoes Twilight",
+      "nameZh": "正装 鞋子 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cd1ecb82-8830-4a19-8a26-0e1361ebad79",
+      "name": "Prim Shoes Dark Green",
+      "nameZh": "正装 鞋子 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d23be257-e6f2-41bb-a296-16c213bf8bc5",
+      "name": "Prim Shoes Violet",
+      "nameZh": "正装 鞋子 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9deee6d1-b4b1-4f22-9d22-93f805250e51",
+      "name": "Prim Shoes Purple",
+      "nameZh": "正装 鞋子 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Prim 专业而休闲,采用尖端的合成结构,提供最大的舒适度和不会褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "938fdde8-45e6-479a-acc7-8c8c4694a2bf",
+      "name": "Prim Shoes (Modified)",
+      "nameZh": "正装 鞋子（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shoes_01_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "This version of Fiore's Prim shoes has been modified from its original form. Professional yet casual, the Prim utilizes cutting-edge synthetic construction to provide maximum comfort and a shine that won't fade.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这个版本的 菲奥蕾的 正装 鞋子已从其原始形式进行了修改。Prim 采用尖端的合成结构,专业而休闲,提供最大的舒适度和不褪色的光泽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f0479098-81ae-41bb-8004-bbe6febbbd2d",
+      "name": "Brace Mask",
+      "nameZh": "支撑面具",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "vpw_bouncer_mask_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Vaporwear",
+      "manufacturerZh": "雾装",
+      "manufacturerCode": "VPW",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Ever dream of standing out in a crowd while remaining completely anonymous? Vaporwear's Brace hood offer total facial coverage that keeps the wearer's identity hidden. Small optical sensors woven into the hood and run through a digital interface on the back provides the wearer with a perfect view of their surroundings.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "曾经梦想过在人群中脱颖而出,同时保持完全匿名?雾装的 Brace 兜帽提供全面覆盖面部,隐藏佩戴者的身份。 编织在引擎盖中的小型光学传感器并通过背面的数字接口运行,为佩戴者提供了周围环境的完美视野。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "737084cb-6bf5-463f-b964-136ab36b0cbb",
+      "name": "WorkLife Pants White",
+      "nameZh": "职业生涯 长裤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With Stegman's, you know you're getting clothes made for workers, by workers. Featuring multiple external pockets with easy access tabs, WorkLife pants are rugged, functional and professional. Just like you.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "有了 Stegman's,您就知道您正在为工人制作衣服,由工人制作。WorkLife 裤子具有多个带有易于取放的标签的外部口袋,坚固、实用且专业。 就像你一样。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4d74bedb-69e3-473f-bad8-7444355d73d1",
+      "name": "WorkLife Pants Straw",
+      "nameZh": "职业生涯 长裤 稻草黄",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With Stegman's, you know you're getting clothes made for workers, by workers. Featuring multiple external pockets with easy access tabs, WorkLife pants are rugged, functional and professional. Just like you.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "有了 Stegman's,您就知道您正在为工人制作衣服,由工人制作。WorkLife 裤子具有多个带有易于取放的标签的外部口袋,坚固、实用且专业。 就像你一样。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2ab42a6b-ba40-4783-bd77-e1538238032a",
+      "name": "WorkLife Pants Black",
+      "nameZh": "职业生涯 长裤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With Stegman's, you know you're getting clothes made for workers, by workers. Featuring multiple external pockets with easy access tabs, WorkLife pants are rugged, functional and professional. Just like you.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "有了 Stegman's,您就知道您正在为工人制作衣服,由工人制作。WorkLife 裤子具有多个带有易于取放的标签的外部口袋,坚固、实用且专业。 就像你一样。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33e97c30-96f4-4572-bfde-68958c24c3c7",
+      "name": "WorkLife Pants Tan",
+      "nameZh": "职业生涯 长裤 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With Stegman's, you know you're getting clothes made for workers, by workers. Featuring multiple external pockets with easy access tabs, WorkLife pants are rugged, functional and professional. Just like you.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "有了 Stegman's,您就知道您正在为工人制作衣服,由工人制作。WorkLife 裤子具有多个带有易于取放的标签的外部口袋,坚固、实用且专业。 就像你一样。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "644ae5ed-28fb-423e-9f4a-c8f362f3ebc9",
+      "name": "WorkLife Pants Blue",
+      "nameZh": "职业生涯 长裤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With Stegman's, you know you're getting clothes made for workers, by workers. Featuring multiple external pockets with easy access tabs, WorkLife pants are rugged, functional and professional. Just like you.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "有了 Stegman's,您就知道您正在为工人制作衣服,由工人制作。WorkLife 裤子具有多个带有易于取放的标签的外部口袋,坚固、实用且专业。 就像你一样。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1ef5ffb8-c584-47cd-8f23-e41e5f63eb8a",
+      "name": "Prestige Murray Cup Racing Jacket",
+      "nameZh": "至臻 穆雷杯 竞速夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_jacket_05_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Part of City Lights' stylish collection of racewear, the Prestige Origin Racing Jacket is high-quality, durable outerwear that features a colorful asymmetric design celebrating Origin's line of luxury racing vehicles.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "作为城市之光时尚赛车服系列的一部分,至臻 起源竞速夹克是高品质、耐用的外套,采用色彩缤纷的不对称设计,庆祝 Origin 的豪华赛车系列。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33aed3ba-e1c0-49c0-964e-840defe4f741",
+      "name": "Prestige Origin Racing Jacket",
+      "nameZh": "至臻 起源 竞速夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_jacket_05_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Part of City Lights' stylish collection of racewear, the Prestige Origin Racing Jacket is high-quality, durable outerwear that features a colorful asymmetric design celebrating Origin's line of luxury racing vehicles.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "作为城市之光时尚赛车服系列的一部分,至臻 起源竞速夹克是高品质、耐用的外套,采用色彩缤纷的不对称设计,庆祝 Origin 的豪华赛车系列。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "582d09b8-76df-4e87-8a57-f60a1fd0ec49",
+      "name": "Prestige MISC Racing Jacket",
+      "nameZh": "至臻 武藏 竞速夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_jacket_05_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Part of City Lights' stylish collection of racewear, the Prestige Origin Racing Jacket is high-quality, durable outerwear that features a colorful asymmetric design celebrating Origin's line of luxury racing vehicles.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1k µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "作为城市之光时尚赛车服系列的一部分,至臻 起源竞速夹克是高品质、耐用的外套,采用色彩缤纷的不对称设计,庆祝 Origin 的豪华赛车系列。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8f2d2cbb-767b-44e3-a4eb-f70ccce6ae1c",
+      "name": "Rustic Jacket Green",
+      "nameZh": "质朴 夹克 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_jacket_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Assembled from an old Dusters flag, salvaged armor, and derelict ship parts, this serviceable jacket is secured to its wearer via sturdy leather straps.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这款可维修的夹克由旧的嗜尘者旗帜、回收的盔甲和废弃的飞船部件组装而成,通过坚固的皮带固定在佩戴者身上。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "21ebb163-2a48-424a-9c2a-acdc2bb1c2e9",
+      "name": "Rustic Jacket Blue",
+      "nameZh": "质朴夹克 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_jacket_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Assembled from an old Dusters flag, salvaged armor, and derelict ship parts, this serviceable jacket is secured to its wearer via sturdy leather straps.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这款可维修的夹克由旧的嗜尘者旗帜、回收的盔甲和废弃的飞船部件组装而成,通过坚固的皮带固定在佩戴者身上。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3e4d3f71-f3ff-4ad5-8a39-97a9e71390ca",
+      "name": "Rustic Jacket Brown",
+      "nameZh": "质朴夹克 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Assembled from an old Dusters flag, salvaged armor, and derelict ship parts, this serviceable jacket is secured to its wearer via sturdy leather straps.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这款可维修的夹克由旧的嗜尘者旗帜、回收的盔甲和废弃的飞船部件组装而成,通过坚固的皮带固定在佩戴者身上。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d7bf624e-6c62-4a31-ab14-aba9254bfc55",
+      "name": "Adrift Shirt White",
+      "nameZh": "逐流 衬衫 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shirt_03_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Adrift mock neck sweater takes the idea of fashion as entertainment to the next level. This comfortable fiber blend material features a special vid-fabric depicting a dynamic space scene to ensure that people won't be able to keep their eyes off you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Adrift 高领毛衣将时尚作为娱乐的理念提升到了一个新的水平。这种舒适的纤维混纺材料采用特殊的视频面料,描绘了动态的太空场景,以确保人们无法将眼睛从你身上移开。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e2d17acd-f65b-47bd-9ad1-805d5c604b21",
+      "name": "Adrift Shirt Black",
+      "nameZh": "逐流 衬衫 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shirt_03_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Adrift mock neck sweater takes the idea of fashion as entertainment to the next level. This comfortable fiber blend material features a special vid-fabric depicting a dynamic space scene to ensure that people won't be able to keep their eyes off you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Adrift 高领毛衣将时尚作为娱乐的理念提升到了一个新的水平。这种舒适的纤维混纺材料采用特殊的视频面料,描绘了动态的太空场景,以确保人们无法将眼睛从你身上移开。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7bf6fbca-b47d-41ca-8ae9-9145c48315ae",
+      "name": "Adrift Shirt Dark Blue",
+      "nameZh": "逐流 衬衫 蓝黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shirt_03_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Adrift mock neck sweater takes the idea of fashion as entertainment to the next level. This comfortable fiber blend material features a special vid-fabric depicting a dynamic space scene to ensure that people won't be able to keep their eyes off you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Adrift 高领毛衣将时尚作为娱乐的理念提升到了一个新的水平。这种舒适的纤维混纺材料采用特殊的视频面料,描绘了动态的太空场景,以确保人们无法将眼睛从你身上移开。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2f622225-c03f-4c45-a829-171c42b1d32d",
+      "name": "Adrift Shirt Blue",
+      "nameZh": "逐流 衬衫 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shirt_03_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Adrift mock neck sweater takes the idea of fashion as entertainment to the next level. This comfortable fiber blend material features a special vid-fabric depicting a dynamic space scene to ensure that people won't be able to keep their eyes off you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Adrift 高领毛衣将时尚作为娱乐的理念提升到了一个新的水平。这种舒适的纤维混纺材料采用特殊的视频面料,描绘了动态的太空场景,以确保人们无法将眼睛从你身上移开。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b384d795-f260-4944-abb5-8d53052fd7b3",
+      "name": "Adrift Shirt Green",
+      "nameZh": "逐流 衬衫 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shirt_03_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Adrift mock neck sweater takes the idea of fashion as entertainment to the next level. This comfortable fiber blend material features a special vid-fabric depicting a dynamic space scene to ensure that people won't be able to keep their eyes off you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Adrift 高领毛衣将时尚作为娱乐的理念提升到了一个新的水平。这种舒适的纤维混纺材料采用特殊的视频面料,描绘了动态的太空场景,以确保人们无法将眼睛从你身上移开。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d87f341-023d-442e-afe8-c3d2c0911400",
+      "name": "Adrift Shirt Purple",
+      "nameZh": "逐流 衬衫 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shirt_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Adrift mock neck sweater takes the idea of fashion as entertainment to the next level. This comfortable fiber blend material features a special vid-fabric depicting a dynamic space scene to ensure that people won't be able to keep their eyes off you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Adrift 高领毛衣将时尚作为娱乐的理念提升到了一个新的水平。这种舒适的纤维混纺材料采用特殊的视频面料,描绘了动态的太空场景,以确保人们无法将眼睛从你身上移开。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "311d0c49-59f5-4004-94cb-caa234df753d",
+      "name": "ActiveWear Training Shorts",
+      "nameZh": "主动装备 训练短裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "sc_nvy_training_shorts_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0145,
+      "description": "Standard issue ActiveWear training shorts are constructed from four-way stretch fabric technology to allow for increased airflow and a larger range of motion while keeping you cool and dry during the most intensive training sessions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "标准问题主动装备训练短裤采用四向弹力面料技术制成,可增加气流和更大的运动范围,同时让您在最密集的训练课程中保持凉爽和干燥。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bbd8c0de-d106-4533-a028-cea52d999b40",
+      "name": "ActiveWear Training Shorts Khaki",
+      "nameZh": "主动装备 训练短裤 卡其色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "sc_nvy_training_shorts_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0145,
+      "description": "Standard issue ActiveWear training shorts are constructed from four-way stretch fabric technology to allow for increased airflow and a larger range of motion while keeping you cool and dry during the most intensive training sessions.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "标准问题主动装备训练短裤采用四向弹力面料技术制成,可增加气流和更大的运动范围,同时让您在最密集的训练课程中保持凉爽和干燥。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1bc4abfc-9c0d-4132-8c0a-90dfe2ab8c13",
+      "name": "Trace Pants",
+      "nameZh": "追踪裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_pants_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Make all the right connections with the Trace pants from City Lights. These denim blue pants are inlaid with a silver circuit pattern on the lower leg and double-breasted chap embellishment on the top.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "与追踪裤 建立所有正确的联系 城市之光。这款牛仔蓝色裤子的小腿上镶嵌着银色的电路图案,顶部镶嵌着双排扣的 chap 装饰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "80ba253b-3064-4167-b156-c89feaba4ca9",
+      "name": "Aster Gloves Twilight",
+      "nameZh": "紫苑手套 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_02_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "防滑 阿斯特手套 在寒冷或恶劣的条件下提供坚实的保护和持久的温暖,在保证双手安全的情况下,在寒冷或恶劣的条件下提供坚实的保护和持久的温暖。坚韧的合成皮革可以很好地磨合,可以经受多年的频繁使用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5d864483-2433-4c73-981a-9cd67ae980f8",
+      "name": "Aster Gloves Sand",
+      "nameZh": "紫苑手套 沙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "防滑 阿斯特手套 在寒冷或恶劣的条件下提供坚实的保护和持久的温暖,在保证双手安全的情况下,在寒冷或恶劣的条件下提供坚实的保护和持久的温暖。坚韧的合成皮革可以很好地磨合,可以经受多年的频繁使用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "56eca1fc-9e33-458e-b3ca-5a53e2655368",
+      "name": "Aster Gloves Moss",
+      "nameZh": "紫苑手套 苔绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_gloves_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "防滑 阿斯特手套 在寒冷或恶劣的条件下提供坚实的保护和持久的温暖,在保证双手安全的情况下,在寒冷或恶劣的条件下提供坚实的保护和持久的温暖。坚韧的合成皮革可以很好地磨合,可以经受多年的频繁使用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d000b52d-ceb8-4e5d-acea-e610b7f36359",
+      "name": "Faction Jacket White",
+      "nameZh": "宗派 夹克 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_jacket_05_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Whether you're coasting through outdoor adventures or cruising to exclusive afterparties, the Faction coat is sure to turn heads. Fusing sections of ultra-insulated brick quilting with 987's DuraBull ripstop reinforced fabric, you'll stay warm while still looking cool.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "无论您是畅游户外探险还是巡游参加独家余兴派对,Faction 外套一定会引人注目。 将超绝缘砖绗缝部分与 987 的 DuraBull 防撕裂加固面料融合在一起,您将在保持温暖的同时保持凉爽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6bdab5a8-e691-412a-ae64-96c1fc914920",
+      "name": "Faction Jacket Black",
+      "nameZh": "宗派 夹克 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_jacket_05_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Whether you're coasting through outdoor adventures or cruising to exclusive afterparties, the Faction coat is sure to turn heads. Fusing sections of ultra-insulated brick quilting with 987's DuraBull ripstop reinforced fabric, you'll stay warm while still looking cool.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "无论您是畅游户外探险还是巡游参加独家余兴派对,Faction 外套一定会引人注目。 将超绝缘砖绗缝部分与 987 的 DuraBull 防撕裂加固面料融合在一起,您将在保持温暖的同时保持凉爽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a737d3f7-dadb-4c60-b1cc-ba48a79376a9",
+      "name": "Faction Jacket Red",
+      "nameZh": "宗派 夹克 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_jacket_05_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Whether you're coasting through outdoor adventures or cruising to exclusive afterparties, the Faction coat is sure to turn heads. Fusing sections of ultra-insulated brick quilting with 987's DuraBull ripstop reinforced fabric, you'll stay warm while still looking cool.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "无论您是畅游户外探险还是巡游参加独家余兴派对,Faction 外套一定会引人注目。 将超绝缘砖绗缝部分与 987 的 DuraBull 防撕裂加固面料融合在一起,您将在保持温暖的同时保持凉爽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "abb98b3b-bca3-49f7-97e3-747cea55a284",
+      "name": "Faction Jacket Teal",
+      "nameZh": "宗派 夹克 蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_jacket_05_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Whether you're coasting through outdoor adventures or cruising to exclusive afterparties, the Faction coat is sure to turn heads. Fusing sections of ultra-insulated brick quilting with 987's DuraBull ripstop reinforced fabric, you'll stay warm while still looking cool.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "无论您是畅游户外探险还是巡游参加独家余兴派对,Faction 外套一定会引人注目。 将超绝缘砖绗缝部分与 987 的 DuraBull 防撕裂加固面料融合在一起,您将在保持温暖的同时保持凉爽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa3b2e59-f126-4ffe-a6a2-c08ed10eb8fa",
+      "name": "Faction Jacket Green",
+      "nameZh": "宗派 夹克 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_jacket_05_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Whether you're coasting through outdoor adventures or cruising to exclusive afterparties, the Faction coat is sure to turn heads. Fusing sections of ultra-insulated brick quilting with 987's DuraBull ripstop reinforced fabric, you'll stay warm while still looking cool.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "无论您是畅游户外探险还是巡游参加独家余兴派对,Faction 外套一定会引人注目。 将超绝缘砖绗缝部分与 987 的 DuraBull 防撕裂加固面料融合在一起,您将在保持温暖的同时保持凉爽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "afe865e8-c514-45e9-91c8-dad4e8d35a87",
+      "name": "Faction Jacket Purple",
+      "nameZh": "宗派 夹克 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_jacket_05_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Whether you're coasting through outdoor adventures or cruising to exclusive afterparties, the Faction coat is sure to turn heads. Fusing sections of ultra-insulated brick quilting with 987's DuraBull ripstop reinforced fabric, you'll stay warm while still looking cool.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "无论您是畅游户外探险还是巡游参加独家余兴派对,Faction 外套一定会引人注目。 将超绝缘砖绗缝部分与 987 的 DuraBull 防撕裂加固面料融合在一起,您将在保持温暖的同时保持凉爽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "223fb006-5deb-4350-9de8-43f39e23c9a6",
+      "name": "Curser T-Shirt",
+      "nameZh": "诅咒者 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_shirt_01_04_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Be crass and comfortable with this swearing skull shirt from CBD made from 100% ring-spun cotton.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这款由 100% 环锭纺棉制成的 CBD 发誓骷髅衬衫,让您既粗俗又舒适。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8f4d11af-2fd3-4c66-a36a-041caa2db90c",
+      "name": "Combat Readiness Uniform Trousers",
+      "nameZh": "作战准备制服",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "sc_nvy_bdu_trouser_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "United Empire of Earth Navy",
+      "manufacturerZh": "地球联合帝国海军",
+      "manufacturerCode": "NVY",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0145,
+      "description": "Made to military specification, the Combat Readiness Uniform pants are made from tough nylon synthetics to make them durable and comfortable enough for any kind of field operations. They also feature several multi-stitched pouches to keep small items secure, but accessible.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "战备制服裤子按照军用规格制造,由坚韧的尼龙合成材料制成,使其耐用且舒适,适合任何类型的野战行动。它们还具有几个多缝小袋,可确保小物品安全但易于取用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70122ec2-892f-48c6-a4b4-ee0bdae3e023",
+      "name": "BC-Grey Hat",
+      "nameZh": "BC-灰帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A comfortable grey cadet hat.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "舒适的灰色学员帽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c92e4f4-bd40-46e2-bef7-7f9284ce94cb",
+      "name": "BC-Grey Hat",
+      "nameZh": "BC-灰帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.5000758,
+        "height": 0.3106385,
+        "length": 0.504985
+      },
+      "occupancyScu": 0.0032,
+      "description": "A comfortable grey cadet hat.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "舒适的灰色学员帽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e52145a2-c49d-4a96-b55d-5c51dd1fadd9",
+      "name": "CS-L Pants",
+      "nameZh": "CS-L 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_pants_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Keep it CS-L with these soft, fleece-lined athletic pants from Escar Limited. These loose, relaxed pants provide supreme comfort whether on the move or unwinding.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "搭配这款柔软的羊毛衬里运动裤,保持 CS-L 埃斯卡有限公司。这些宽松、宽松的裤子无论是在移动还是放松时都能提供极致的舒适感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "26507c4f-2d1b-423b-8f1c-8fb8e4bee0f9",
+      "name": "DYL - jacket - name",
+      "nameZh": "DYL - 夹克 - 名称",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dyl_jacket_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Dyna Lei",
+      "manufacturerZh": "戴纳·蕾",
+      "manufacturerCode": "DYL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DYL - jacket - description",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "DYL - 夹克 - 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcc62706-c387-43b3-a8cf-83fbe36bbe9c",
+      "name": "EQ-B Pants",
+      "nameZh": "EQ-B 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_pants_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Keep it easy with EQ athletic pants from Escar Limited. Made with a sweat-wicking microweave and a subtle pleated design, the EQ are a comfortable and stylish choice for those days when you're looking to keep it cool.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "EQ 运动裤来自 埃斯卡有限公司.EQ 采用吸汗微编织和微妙的褶皱设计制成,是您想要保持凉爽的日子的舒适时尚选择。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e60ea44a-642d-4957-b6ea-38028b4879d1",
+      "name": "G-Loc T-Shirt",
+      "nameZh": "G-Loc T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_g-loc_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Raise a glass to the expert drink-slingers at the G-Loc Bar with this t-shirt. Area18's finest watering hole is known for their heavy pours on classic cocktails, like the Wingman's Hangover and Nick's Mistake. Snag this shirt to celebrate their generosity and help you remember where the night started.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "用这款 T 型衬衫在 G-Loc 酒吧向专业饮品者举杯。18区最好的酒吧以其大量倒酒的经典鸡尾酒而闻名,如 Wingman's Hangover 和 Nick's Mistake。 抓住这件衬衫来庆祝他们的慷慨,并帮助您记住夜晚从哪里开始。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "faf58736-b8a2-46d4-bc59-5c92deced973",
+      "name": "GME 240-15 Patient Slippers",
+      "nameZh": "GME 240-15 病号拖鞋",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_medical_slippers_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The standard GME 240-15 Patient Slippers offer necessary foot protection and comfort during a patient's visit to a medical facility. Constructed from the same antibacterial fabric as the GME 338-10 Medical Gown, the slippers feature an easy on/off design and an anti-slip coating on the sole.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "标准的 GME 240-15 病号拖鞋在患者就诊期间提供必要的足部保护和舒适感。 拖鞋采用与 GME 338-10 医疗长袍相同的抗菌面料制成,采用易于穿脱的设计,鞋底有防滑涂层。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a4c61f14-0d28-473a-a3b5-2aeeea391c08",
+      "name": "GME 240-15 Patient Slippers Honeycomb",
+      "nameZh": "GME 240-15 病号拖鞋 蜂窝",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_medical_slippers_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The standard GME 240-15 Patient Slippers offer necessary foot protection and comfort during a patient's visit to a medical facility. Constructed from the same antibacterial fabric as the GME 338-10 Medical Gown, the slippers feature an easy on/off design and an anti-slip coating on the sole.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "标准的 GME 240-15 病号拖鞋在患者就诊期间提供必要的足部保护和舒适感。 拖鞋采用与 GME 338-10 医疗长袍相同的抗菌面料制成,采用易于穿脱的设计,鞋底有防滑涂层。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "35610109-b8e8-4e69-a850-a14aff31a8da",
+      "name": "GME 240-15 Patient Slippers Primrose",
+      "nameZh": "GME 240-15 病号拖鞋 樱草",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_medical_slippers_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The standard GME 240-15 Patient Slippers offer necessary foot protection and comfort during a patient's visit to a medical facility. Constructed from the same antibacterial fabric as the GME 338-10 Medical Gown, the slippers feature an easy on/off design and an anti-slip coating on the sole.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "标准的 GME 240-15 病号拖鞋在患者就诊期间提供必要的足部保护和舒适感。 拖鞋采用与 GME 338-10 医疗长袍相同的抗菌面料制成,采用易于穿脱的设计,鞋底有防滑涂层。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7a8b13af-7de4-4569-ab59-ddaf36e695a9",
+      "name": "GME 338-10 Medical Gown",
+      "nameZh": "GME 338-10 医疗长袍",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_medical_gown_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The GME 338-10 Medical Gown is the de facto medical gown assigned to in-patients at hospitals and other care facilities across the Empire. This standard gown was designed so that patients could be dressed or undressed easily, and made with antibacterial fabric to help facilitate keeping wounds clean, lowering the risk of infection.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "GME 338-10 医疗长袍是分配给帝国各地医院和其他护理机构住院患者的事实上的医疗长袍。 这种标准防护服的设计使患者可以轻松穿衣或脱衣,并采用抗菌面料制成,有助于保持伤口清洁,降低感染风险。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "6515e7ed-b1c5-4585-a744-9257bc37171c",
+      "name": "GME 338-10 Medical Gown Honeycomb",
+      "nameZh": "GME 338-10 医疗长袍 蜂窝",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_medical_gown_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The GME 338-10 Medical Gown is the de facto medical gown assigned to in-patients at hospitals and other care facilities across the Empire. This standard gown was designed so that patients could be dressed or undressed easily, and made with antibacterial fabric to help facilitate keeping wounds clean, lowering the risk of infection.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "GME 338-10 医疗长袍是分配给帝国各地医院和其他护理机构住院患者的事实上的医疗长袍。 这种标准防护服的设计使患者可以轻松穿衣或脱衣,并采用抗菌面料制成,有助于保持伤口清洁,降低感染风险。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "07cdfeb5-cab1-49c1-9e86-754781bc437d",
+      "name": "GME 338-10 Medical Gown Primrose",
+      "nameZh": "GME 338-10 医疗长袍 樱草",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_medical_gown_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The GME 338-10 Medical Gown is the de facto medical gown assigned to in-patients at hospitals and other care facilities across the Empire. This standard gown was designed so that patients could be dressed or undressed easily, and made with antibacterial fabric to help facilitate keeping wounds clean, lowering the risk of infection.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "GME 338-10 医疗长袍是分配给帝国各地医院和其他护理机构住院患者的事实上的医疗长袍。 这种标准防护服的设计使患者可以轻松穿衣或脱衣,并采用抗菌面料制成,有助于保持伤口清洁,降低感染风险。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dc365f25-1357-44ff-8063-36aa7c265a11",
+      "name": "IAE 2950 Hat",
+      "nameZh": "IAE 2950 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_IAE2020",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Boast about attending the UEE's most prominent ship showcase with the official hat of the 2950 Intergalactic Aerospace Expo. This grey cadet hat has the logo across the front panel and as a pop of color on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "夸耀自己参加了地球联合帝国最著名的飞船展示会,与官方 帽子 2950星际航空航天博览会。这款灰色的学员帽子在前面板上有标志,背面有流行色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ba85dd2-d1ce-40e3-b8b7-d512d882912c",
+      "name": "IAE 2950 T-Shirt",
+      "nameZh": "IAE 2950 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_01_IAE2020",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "When Audrey Timmerman and friends gathered in 2670 to test her ship's experimental thrusters no one could have predicted the event would evolve into the Intergalactic Aerospace Expo. Nearly three centuries later, this grey t-shirt with white ribbing commemorates the 2950 IAE. Featuring the event's logo on the front and back, all proceeds from the shirt's sale will go to Simpods Pals, a charity founded by Timmerman to help underprivileged children learn to fly.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "当奥黛丽·蒂默曼和朋友们在 2670 年聚集在一起测试她的飞船的实验推进器时,没有人能预料到这一事件会演变成星际航空航天博览会。 近三个世纪后,这款带有白色罗纹的灰色 T 恤衫纪念了 2950 年的 IAE。 衬衫的正面和背面均印有活动标志,所有销售收益将捐给 Simpods Pals,这是一家由 Timmerman 创立的慈善机构,旨在帮助贫困儿童学习飞行。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61877a59-553f-495e-84a2-9655bcdd5a46",
+      "name": "IAE 2951 Hat White",
+      "nameZh": "IAE 2951 帽子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2021_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The official hat of the 2951 IAE carries the logo for the event on the front and a smaller version of it on the back right panel.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "官方帽子 2951 IAE 的正面带有该活动的标志,右后面板带有较小版本的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "71bdf45a-a250-4417-85c0-634185808d6a",
+      "name": "IAE 2951 T-Shirt White",
+      "nameZh": "IAE 2951 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2021_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "Commemorate the UEE's ultimate ship celebration with this white ringer t-shirt that features a large version of the 2951 logo on the front and a smaller version across the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这款白色铃钐 T 恤衫,正面印有大号 2951 标志,背面印有小号,以纪念地球联合帝国的终极飞船庆典。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d01bb888-e787-463a-8d9c-68fcaae49826",
+      "name": "IAE 2951 T-Shirt Blue",
+      "nameZh": "IAE 2951 T恤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2021_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "Commemorate the UEE's ultimate ship celebration with this blue ringer t-shirt that features a large version of the 2951 logo on the front and a smaller version across the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这款蓝色铃钐 T 恤衫,正面印有大号 2951 标志,背面印有小号,以纪念地球联合帝国的终极飞船庆典。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e8c8486-7a7e-433a-9c44-81e10f611370",
+      "name": "IAE 2951 Hat Blue",
+      "nameZh": "IAE 2951帽子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2021_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The official hat of the 2951 IAE carries the logo for the event on the front and a smaller version of it on the back right panel.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "官方帽子 2951 IAE 的正面带有该活动的标志,右后面板带有较小版本的标志。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "850439d1-2689-44d0-872f-86e06d437ff9",
+      "name": "IAE 2952 Hat Red",
+      "nameZh": "IAE 2952 帽子 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2022_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A red cadet hat celebrating the 2952 Intergalactic Aerospace Expo featuring the event's logo across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "红色的学员 帽子 庆祝 2952 星际航空航天博览会,正面印有该活动的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "934b6be5-af09-41bc-a804-c0857200548e",
+      "name": "IAE 2952 T-shirt Black",
+      "nameZh": "IAE 2952 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2022_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "Commemorate the 2952 Intergalactic Aerospace Expo with this black t-shirt featuring the event's logo across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "纪念 2952 星际航空航天博览会,这款黑色 T 恤衫正面印有该活动的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5d09f182-57a0-456f-a263-36634d76744d",
+      "name": "IAE 2952 T-shirt Red",
+      "nameZh": "IAE 2952 T恤 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2022_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "Commemorate the 2952 Intergalactic Aerospace Expo with this red t-shirt featuring the event's logo across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "纪念 2952 星际航空航天博览会,这款红色 T 恤衫正面印有该活动的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d385856-b8fc-46b7-b0e6-4a242c7c9c67",
+      "name": "IAE 2953 Hat White",
+      "nameZh": "IAE 2953 帽子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2023_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Celebrate the UEE's premier ship expo with the official hat of the 2953 Intergalactic Aerospace Expo. This white hat displays the IAE logo on the front and back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "庆祝地球联合帝国首屈一指的飞船博览会 官方帽子 2953星际航空航天博览会。这款白色帽子正面和背面均印有IAE标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46f648b2-d6a2-4c9c-82a4-9dd1ee5f516b",
+      "name": "IAE 2953 Hat Purple",
+      "nameZh": "IAE 2953 帽子紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2023_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Celebrate the UEE's premier ship expo with the official hat of the 2953 Intergalactic Aerospace Expo. This purple hat displays the IAE logo on the front and back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "庆祝地球联合帝国首屈一指的飞船博览会 官方帽子 2953星际航空航天博览会。这款紫色帽子正面和背面均印有IAE标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13f24921-b9c2-4d3d-9231-86e97bd95c01",
+      "name": "IAE 2953 Shirt White",
+      "nameZh": "IAE 2953 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2023_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "Commemorate the UEE's foremost celebration of ships with the official shirt of the 2953 Intergalactic Aerospace Expo. This white shirt features the IAE logo on the front, with a smaller version on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "以 2953 星际航空航天博览会的官方衬衫来纪念地球联合帝国最重要的船舶庆典。这款白色衬衫正面印有 IAE 标志,背面有较小版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "45823952-1cad-458f-a8a3-02cb83ad548d",
+      "name": "IAE 2953 Shirt Purple",
+      "nameZh": "IAE 2953 T恤 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2023_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "Commemorate the UEE's foremost celebration of ships with the official shirt of the 2953 Intergalactic Aerospace Expo. This purple shirt features the IAE logo on the front, with a smaller version on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "以 2953 星际航空航天博览会的官方衬衫来纪念地球联合帝国最重要的船舶庆典。这款紫色衬衫正面印有 IAE 标志,背面有较小版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "26887e82-4683-4ef2-b7e7-9e308911b069",
+      "name": "IAE 2954 Hat White",
+      "nameZh": "IAE 2954 帽子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2024_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The official hat of the 2954 Intergalactic Aerospace Expo is a crisp white with the logo across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "官方帽子 2954星际航空航天博览会 是清爽的白色,正面有标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "071b9a8a-0069-452e-af79-dee28f556a99",
+      "name": "IAE 2954 Hat Purple",
+      "nameZh": "IAE 2954 帽子紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_citcon2954prez_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The official hat of the 2954 Intergalactic Aerospace Expo is a vibrant purple with the logo across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "官方帽子 2954 星际航空航天博览会 是鲜艳的紫色,正面有标志。",
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "0fd7e49e-0141-4a0a-aefd-6b6de409d7b0",
+      "name": "IAE 2954 T-Shirt White",
+      "nameZh": "IAE 2954 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_citcon2954prez_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "The official shirt of the 2954 Intergalactic Aerospace Expo. This soft and supremely comfortable cotton t-shirt is a crisp white with the IAE logo on the front, \"The Next Frontier\" tagline across the back, and the year on the right sleeve.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "2954星际航空航天博览会的官方衬衫。 这款柔软舒适的棉质 T 恤衫为清爽的白色,正面印有 IAE 标志,背面印有\"The Next Frontier\"标语,右袖饰有年份。",
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "437d5974-713c-4384-bafd-8b2149f727ea",
+      "name": "IAE 2954 T-Shirt Purple",
+      "nameZh": "IAE 2954 T恤 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2024_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "The official shirt of the 2954 Intergalactic Aerospace Expo. This soft and supremely comfortable cotton t-shirt is a vibrant purple with the IAE logo on the front, \"The Next Frontier\" tagline across the back, and the year on the right sleeve.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "2954星际航空航天博览会的官方衬衫。 这款柔软舒适的棉质 T 恤衫是鲜艳的紫色,正面印有 IAE 标志,背面印有\"The Next Frontier\"标语,右袖饰有年份。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a194d548-ba3b-4670-b366-8a447f0de60f",
+      "name": "IAE 2955 Hat Black",
+      "nameZh": "IAE 2955 帽子 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2025_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The official hat of the 2955 Intergalactic Aerospace Expo features black fabric with the logo across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "官方帽子 2955 星际航空航天博览会采用黑色面料,正面有标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33703021-ec76-4a91-bb45-c7c4f8da0998",
+      "name": "IAE 2955 Hat Gray",
+      "nameZh": "IAE 2955 帽子灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2025_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The official hat of the 2955 Intergalactic Aerospace Expo features gray fabric with the logo across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "官方帽子 2955 星际航空航天博览会采用灰色面料,正面有徽标。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1cef6daf-6b4c-4811-9b47-960c7094d677",
+      "name": "IAE 2955 T-Shirt Black",
+      "nameZh": "IAE 2955 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2025_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The official shirt of the 2955 Intergalactic Aerospace Expo. This soft and supremely comfortable cotton t-shirt is black with the IAE logo on the front, the event's tagline across the back, and the year on the right sleeve.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "2955 星际航空航天博览会的官方衬衫。这款柔软舒适的棉质 T 恤衫为黑色,正面印有 IAE 标志,背面印有活动标语,右袖饰有年份。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f0e52b8-1e54-4107-aaaf-0ccea3732690",
+      "name": "IAE 2955 T-Shirt Gray",
+      "nameZh": "IAE 2955 T恤 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_iae2025_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The official shirt of the 2955 Intergalactic Aerospace Expo. This soft and supremely comfortable cotton t-shirt is gray with the IAE logo on the front, the event's tagline across the back, and the year on the right sleeve.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "2955 星际航空航天博览会的官方衬衫。这款柔软舒适的棉质 T 恤衫为灰色,正面印有 IAE 标志,背面印有活动标语,右袖饰有年份。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e8b102de-975e-4d83-a349-c70d3f0f9495",
+      "name": "IAE 2956 Hat",
+      "nameZh": "IAE 2956 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_iae2026_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Celebrate the UEE's premier ship expo with the official hat of the 2956 Intergalactic Aerospace Expo. This black hat features the event's logo and year across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "庆祝地球联合帝国首屈一指的飞船博览会 官方帽子 2956星际航空航天博览会。这款黑色帽子正面印有该活动的标志和年份。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6ad44dd0-bcff-4d6b-b2a6-826f7a767217",
+      "name": "IAE 2956 T-Shirt",
+      "nameZh": "IAE 2956 T型衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_10_iae2026_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The official shirt of the 2956 Intergalactic Aerospace Expo. This soft and supremely comfortable dark gray cotton t-shirt features the IAE logo against a bright blue background on the front and the show name and year on the reverse.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "2956 星际航空航天博览会的官方衬衫。这款柔软舒适的深灰色棉质 T 型衬衫,正面印有 IAE 标志,正面为亮蓝色背景,背面印有展会名称和年份。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0743319c-2ee2-4db3-b3ff-ce9cc5757242",
+      "name": "ITG Hat",
+      "nameZh": "ITG帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_itg_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A blue and black cadet hat with the Interstellar Transport Guild's name and logo emblazoned across the front and back panels.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "蓝色和黑色的学员帽,前后面板上印有星际运输公会的名称和标志。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

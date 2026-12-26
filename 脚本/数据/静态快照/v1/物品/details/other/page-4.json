@@ -1,0 +1,4497 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 4,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "76ef682c-c5b7-48c0-80da-3be7c7579584",
+      "name": "Bexalite",
+      "nameZh": "贝沙电气石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Bexalite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f63146d-c8e7-4e19-afd5-c05c0c19e995",
+      "name": "Bexalite",
+      "nameZh": "贝沙电气石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Mineral_Bexalite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0b3219f-f788-41e0-b134-64f1e0015d94",
+      "name": "Bexalite",
+      "nameZh": "贝沙电气石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Bexalite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b5f9f8ae-451d-4197-8081-6ca12f3d7196",
+      "name": "Bexalite",
+      "nameZh": "贝沙电气石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Bexalite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c5e32c49-6dbe-4b4c-aeb4-e9a546412abe",
+      "name": "Bexalite",
+      "nameZh": "贝沙电气石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Bexalite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "09dc9bcf-d779-47bf-aab7-e3ed2b4af523",
+      "name": "Bexalite (Raw)",
+      "nameZh": "贝沙电气石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Raw_Bexalite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1acfc253-e1d5-48f0-9930-ff8534155079",
+      "name": "Bexalite (Raw)",
+      "nameZh": "贝沙电气石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Raw_Bexalite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "25a68f9f-e350-4e9f-b8fd-e877e35974e3",
+      "name": "Bexalite (Raw)",
+      "nameZh": "贝沙电气石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Raw_Bexalite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "26d871db-8acf-4d2e-b35c-8f35a82009a3",
+      "name": "Bexalite (Raw)",
+      "nameZh": "贝沙电气石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Raw_Bexalite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0ce715e-18c8-43d6-9ebf-eb618496e245",
+      "name": "Bexalite (Raw)",
+      "nameZh": "贝沙电气石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Raw_Bexalite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8656f54-bc20-4ce2-8753-71b98760ad35",
+      "name": "Bexalite (Raw)",
+      "nameZh": "贝沙电气石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Raw_Bexalite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c1207800-352d-4d7e-b155-627c884b20f0",
+      "name": "Bexalite (Raw)",
+      "nameZh": "贝沙电气石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Raw_Bexalite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43b02152-357d-4ec6-ac98-5191bcd2d238",
+      "name": "Irradiated Kopion Horn",
+      "nameZh": "被辐射的寇骈犬角",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_KopionHorn_Irradiated",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "The horn of the kopion is made of a unique combination of bone and naturally-occurring carbon nanomaterials. When properly processed, it can be used to aid in bone regeneration with a far greater rate of success than lab-grown materials. This application has made it a valuable commodity.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "kopion 的角由骨骼和天然碳纳米材料的独特组合制成。如果处理得当,它可用于帮助骨骼重生,其成功率比实验室培养的材料要高得多。 该应用程序使其成为一种有价值的商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "50f42bfb-045d-486f-9820-cde0922572eb",
+      "name": "Irradiated Valakkar Statue",
+      "nameZh": "被辐射的瓦拉卡蠕虫 雕像",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Static_Diorama_worm_irradiated_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 50,
+      "dimensions": {
+        "width": 3.995,
+        "height": 2.99,
+        "length": 3.96
+      },
+      "occupancyScu": 47.3,
+      "description": "Face down the dangerous valakkar without risking your life with this exquisite statue. Irradiated by the toxic storms of Pyro I, this apex predator bursts forth from the ground ready to defend its young.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "用这座精美的雕像面对危险的瓦拉卡,不要冒着生命危险。在派罗 I 的有毒风暴的照射下,这种顶级掠食者从地面上迸发出来,准备保护它的幼崽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cb21d6fd-4599-4a65-bdba-da31d1470be6",
+      "name": "Irradiated Valakkar Egg",
+      "nameZh": "被辐射的瓦拉卡蠕虫蛋",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_2H_FL_Rdt_Vlk_Egg",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 1000,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0.25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 15000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "44ab70fa-e488-4aa7-b6db-202b0ac13af8",
+      "name": "Irradiated Valakkar Hide",
+      "nameZh": "被辐射的瓦拉卡蠕虫皮",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Mineable",
+      "subTypeZh": "可开采",
+      "className": "MineableRock_FPS_VlkIrradiatedMineablePearls",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "Thick skin that the grows over a forming valakkar pearl.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "厚厚的皮肤生长在形成的 valakkar 珍珠上。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "04075f35-2e63-4e35-a09a-5521a21909b4",
+      "name": "Irradiated Valakkar Fang (Adult)",
+      "nameZh": "被辐射的瓦拉卡蠕虫牙（成年）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_vlkAdultFang_irradiated",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.75,
+      "dimensions": {
+        "width": 0.05,
+        "height": 0.51,
+        "length": 0.21
+      },
+      "occupancyScu": 0.0029,
+      "description": "The valakkar continually sheds its teeth throughout its lifetime. As the animal burrows through the sand and catches prey, its teeth are frequently damaged. Once a new tooth finishes forming, it severs the connective tissue that was holding the old tooth in place, causing it to break off and fall to the ground. The fangs of the valakkar can also be extracted from the animal's mouth after its death. This fang was exposed to radiation over a long period of time and has developed unusual coloration.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡在其一生中不断脱落牙齿。当动物在沙子中挖洞并捕捉猎物时,它的牙齿经常受损。 一旦一颗新牙齿完成形成,它就会切断固定旧牙齿的结缔组织,导致它折断并掉到地上。瓦拉卡的獠牙也可以在动物死后从动物的嘴里拔出。 这种獠牙在很长一段时间内暴露在辐射下,并出现了不寻常的颜色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f8cb1253-585f-40fe-8359-6b5de284c47e",
+      "name": "Irradiated Valakkar Fang (Apex)",
+      "nameZh": "被辐射的瓦拉卡蠕虫牙（巅峰期）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_TBO_Creature_Trophy_vlkApexFang_irradiated",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 50,
+      "dimensions": {
+        "width": 1.5,
+        "height": 1.5,
+        "length": 5.6
+      },
+      "occupancyScu": 8.6385,
+      "description": "The valakkar continually sheds its teeth throughout its lifetime. As the animal burrows through the sand and catches prey, its teeth are frequently damaged. Once a new tooth finishes forming, it severs the connective tissue that was holding the old tooth in place, causing it to break off and fall to the ground. The fangs of the valakkar can also be extracted from the animal's mouth after its death. This fang was exposed to radiation over a long period of time and has developed unusual coloration.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡在其一生中不断脱落牙齿。当动物在沙子中挖洞并捕捉猎物时,它的牙齿经常受损。 一旦一颗新牙齿完成形成,它就会切断固定旧牙齿的结缔组织,导致它折断并掉到地上。瓦拉卡的獠牙也可以在动物死后从动物的嘴里拔出。 这种獠牙在很长一段时间内暴露在辐射下,并出现了不寻常的颜色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72eca4eb-23b8-43b0-94b0-72d31b6ba358",
+      "name": "Irradiated Valakkar Fang (Juvenile)",
+      "nameZh": "被辐射的瓦拉卡蠕虫牙（幼年）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_vlkJuvenileFang_irradiated",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.35,
+      "dimensions": {
+        "width": 0.05,
+        "height": 0.05,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "The valakkar continually sheds its teeth throughout its lifetime. As the animal burrows through the sand and catches prey, its teeth are frequently damaged. Once a new tooth finishes forming, it severs the connective tissue that was holding the old tooth in place, causing it to break off and fall to the ground. The fangs of the valakkar can also be extracted from the animal's mouth after its death. This fang was exposed to radiation over a long period of time and has developed unusual coloration.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡在其一生中不断脱落牙齿。当动物在沙子中挖洞并捕捉猎物时,它的牙齿经常受损。 一旦一颗新牙齿完成形成,它就会切断固定旧牙齿的结缔组织,导致它折断并掉到地上。瓦拉卡的獠牙也可以在动物死后从动物的嘴里拔出。 这种獠牙在很长一段时间内暴露在辐射下,并出现了不寻常的颜色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e738b605-8ef7-4238-8170-5db0c4f9c15d",
+      "name": "Irradiated Valakkar Pearl (Grade A)",
+      "nameZh": "被辐射的瓦拉卡蠕虫珍珠（A级）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_2H_FL_Vlk_Pearl_Irradiated_Medium_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 12,
+      "dimensions": {
+        "width": 0.19,
+        "height": 0.19,
+        "length": 0.19
+      },
+      "occupancyScu": 0.0029,
+      "description": "The valakkar pearl is harvested from the skin of the valakkar. As the valakkar moves through its environment, a large piece of grit will sometimes penetrate its thick hide. If the grit is unable to be expelled on its own, the valakkar's skin will grow to encase it. Layers of organic matter will then coat the piece of grit, isolating it from the valakkar's vulnerable dermis, thus ensuring that it will not cause infection. These \"pearls\" can become substantial in size over time. Because the valakkar that grew this pearl was exposed to radiation over a long period of time, it has developed unusual properties.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡珍珠是从 瓦拉卡的皮肤上采集的。当瓦拉卡在环境中移动时,一大块砂砾有时会穿透它厚厚的皮革。 如果砂砾无法自行排出,瓦拉卡的皮肤就会长出来包裹它。然后,一层层的有机物将覆盖在这块砂砾上,将其与瓦拉卡脆弱的真皮隔离开来,从而确保它不会引起感染。 这些\"珍珠\"可以变得很充实 尺寸 随着时间的推移。由于生长这种珍珠的瓦拉卡人长期暴露在辐射下,因此它产生了不寻常的特性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e738c605-8ef7-4238-8170-5db0c4c9c15d",
+      "name": "Irradiated Valakkar Pearl (Grade AA)",
+      "nameZh": "被辐射的瓦拉卡蠕虫珍珠（AA级）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_2H_FL_Vlk_Pearl_Irradiated_High_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 12,
+      "dimensions": {
+        "width": 0.21,
+        "height": 0.21,
+        "length": 0.21
+      },
+      "occupancyScu": 0.005,
+      "description": "The valakkar pearl is harvested from the skin of the valakkar. As the valakkar moves through its environment, a large piece of grit will sometimes penetrate its thick hide. If the grit is unable to be expelled on its own, the valakkar's skin will grow to encase it. Layers of organic matter will then coat the piece of grit, isolating it from the valakkar's vulnerable dermis, thus ensuring that it will not cause infection. These \"pearls\" can become substantial in size over time. Because the valakkar that grew this pearl was exposed to radiation over a long period of time, it has developed unusual properties.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡珍珠是从 瓦拉卡的皮肤上采集的。当瓦拉卡在环境中移动时,一大块砂砾有时会穿透它厚厚的皮革。 如果砂砾无法自行排出,瓦拉卡的皮肤就会长出来包裹它。然后,一层层的有机物将覆盖在这块砂砾上,将其与瓦拉卡脆弱的真皮隔离开来,从而确保它不会引起感染。 这些\"珍珠\"可以变得很充实 尺寸 随着时间的推移。由于生长这种珍珠的瓦拉卡人长期暴露在辐射下,因此它产生了不寻常的特性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e738c105-8ef7-4238-8170-5db0c4f9c15d",
+      "name": "Irradiated Valakkar Pearl (Grade AAA)",
+      "nameZh": "被辐射的瓦拉卡蠕虫珍珠（AAA级）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_2H_FL_Vlk_Pearl_Irradiated_Super_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 12,
+      "dimensions": {
+        "width": 0.25,
+        "height": 0.25,
+        "length": 0.25
+      },
+      "occupancyScu": 0.0091,
+      "description": "The valakkar pearl is harvested from the skin of the valakkar. As the valakkar moves through its environment, a large piece of grit will sometimes penetrate its thick hide. If the grit is unable to be expelled on its own, the valakkar's skin will grow to encase it. Layers of organic matter will then coat the piece of grit, isolating it from the valakkar's vulnerable dermis, thus ensuring that it will not cause infection. These \"pearls\" can become substantial in size over time. Because the valakkar that grew this pearl was exposed to radiation over a long period of time, it has developed unusual properties.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡珍珠是从 瓦拉卡的皮肤上采集的。当瓦拉卡在环境中移动时,一大块砂砾有时会穿透它厚厚的皮革。 如果砂砾无法自行排出,瓦拉卡的皮肤就会长出来包裹它。然后,一层层的有机物将覆盖在这块砂砾上,将其与瓦拉卡脆弱的真皮隔离开来,从而确保它不会引起感染。 这些\"珍珠\"可以变得很充实 尺寸 随着时间的推移。由于生长这种珍珠的瓦拉卡人长期暴露在辐射下,因此它产生了不寻常的特性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e738c605-8ef7-4238-8170-5ab0c4f9c15d",
+      "name": "Irradiated Valakkar Pearl (Grade B)",
+      "nameZh": "被辐射的瓦拉卡蠕虫珍珠（B级）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_2H_FL_Vlk_Pearl_Irradiated_Low_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 12,
+      "dimensions": {
+        "width": 0.16,
+        "height": 0.16,
+        "length": 0.16
+      },
+      "occupancyScu": 0.0021,
+      "description": "The valakkar pearl is harvested from the skin of the valakkar. As the valakkar moves through its environment, a large piece of grit will sometimes penetrate its thick hide. If the grit is unable to be expelled on its own, the valakkar's skin will grow to encase it. Layers of organic matter will then coat the piece of grit, isolating it from the valakkar's vulnerable dermis, thus ensuring that it will not cause infection. These \"pearls\" can become substantial in size over time. Because the valakkar that grew this pearl was exposed to radiation over a long period of time, it has developed unusual properties.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡珍珠是从 瓦拉卡的皮肤上采集的。当瓦拉卡在环境中移动时,一大块砂砾有时会穿透它厚厚的皮革。 如果砂砾无法自行排出,瓦拉卡的皮肤就会长出来包裹它。然后,一层层的有机物将覆盖在这块砂砾上,将其与瓦拉卡脆弱的真皮隔离开来,从而确保它不会引起感染。 这些\"珍珠\"可以变得很充实 尺寸 随着时间的推移。由于生长这种珍珠的瓦拉卡人长期暴露在辐射下,因此它产生了不寻常的特性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e738c625-8ef7-4238-8170-5db0c4f9c15d",
+      "name": "Irradiated Valakkar Pearl (Grade C)",
+      "nameZh": "被辐射的瓦拉卡蠕虫珍珠（C级）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_2H_FL_Vlk_Pearl_Irradiated_Common_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 12,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0016,
+      "description": "The valakkar pearl is harvested from the skin of the valakkar. As the valakkar moves through its environment, a large piece of grit will sometimes penetrate its thick hide. If the grit is unable to be expelled on its own, the valakkar's skin will grow to encase it. Layers of organic matter will then coat the piece of grit, isolating it from the valakkar's vulnerable dermis, thus ensuring that it will not cause infection. These \"pearls\" can become substantial in size over time. Because the valakkar that grew this pearl was exposed to radiation over a long period of time, it has developed unusual properties.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "瓦拉卡珍珠是从 瓦拉卡的皮肤上采集的。当瓦拉卡在环境中移动时,一大块砂砾有时会穿透它厚厚的皮革。 如果砂砾无法自行排出,瓦拉卡的皮肤就会长出来包裹它。然后,一层层的有机物将覆盖在这块砂砾上,将其与瓦拉卡脆弱的真皮隔离开来,从而确保它不会引起感染。 这些\"珍珠\"可以变得很充实 尺寸 随着时间的推移。由于生长这种珍珠的瓦拉卡人长期暴露在辐射下,因此它产生了不寻常的特性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be311419-6274-480a-8f65-c608ff39a3f1",
+      "name": "Boumbo Stew Omni Pack",
+      "nameZh": "奔奔炖菜 全能餐",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_omni_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Omni Packs use premium certified organic ingredients to create a complete balanced ready-to-eat meal with a premium taste.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "56",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic",
+          "unit": "",
+          "valueZh": "肥大、低代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "Omni Packs 使用优质的有机认证成分,打造出具有优质口味的完整均衡即食餐。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63b1731c-c74c-45c2-aaa4-5a90b76150d0",
+      "name": "Pips Energy T17",
+      "nameZh": "必事 能量 T17",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_pips_01_t17_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Heavily scientifically researched to provide optimal energy restoration and targeted thirst quenching, Pips is trusted the 'verse over. Pips T17 is specially formulated with immuno-balanced ingredients to keep you going longer.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "39",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "充满活力,增强认知能力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "Pips 经过大量科学研究,可提供最佳的能量恢复和有针对性的解渴效果,Pips 是值得信赖的。Pips T17 采用免疫平衡成分配制而成,让您保持更长久的活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70da6ba9-4982-4eac-b56b-ce2155b29a77",
+      "name": "Pips A20",
+      "nameZh": "必事 A20",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_crushable_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Heavily scientifically researched to provide optimal energy restoration and targeted thirst quenching, Pips is trusted the 'verse over. Pips A20 is specially formulated for long-haul pilots to provide sustained results.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "39",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "充满活力,增强认知能力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "Pips 经过大量科学研究,可提供最佳的能量恢复和有针对性的解渴效果,Pips 是值得信赖的。必事 A20 专为长途飞行员配制,可提供持续的结果。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "7d9be085-8c43-4b42-b71d-1dc94ce408ff",
+      "name": "Pips Q66",
+      "nameZh": "必事 Q66",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Can",
+      "subTypeZh": "罐装物",
+      "className": "Drink_can_pips_01_q66_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0741,
+        "height": 0.1139,
+        "length": 0.0741
+      },
+      "occupancyScu": 0.0006,
+      "description": "Heavily scientifically researched to provide optimal energy restoration and targeted thirst quenching, Pips is trusted the 'verse over. Pips Q66 is specially formulated for full body reinforcement during extended zero-G activity.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "39",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "充满活力,增强认知能力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 330,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "Pips 经过大量科学研究,可提供最佳的能量恢复和有针对性的解渴,Pips 是值得信赖的。必事 Q66 专为在长时间的零重力活动期间全面强化身体而配制。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a6b4604a-358b-4ee7-8c0f-f3f43427154d",
+      "name": "Adze",
+      "nameZh": "扁斧",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "COMP_WLOP_S00_Adze",
+      "size": null,
+      "grade": "A",
+      "manufacturer": "WillsOp",
+      "manufacturerZh": "威尔士Op",
+      "manufacturerCode": "WLOP",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "You can now experience the robust data processing of WillsOp in a mobile form factor with the Adze computing system.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Computer",
+          "unit": "",
+          "valueZh": "电脑"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "WillsOp",
+          "unit": "",
+          "valueZh": "威尔士Op"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "0",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Civilian",
+          "unit": "",
+          "valueZh": "平民"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "您现在可以通过 Adze 计算系统以移动形式体验威尔士Op 强大的数据处理。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4faf75e-5870-4aeb-815c-2c47e7c2e87e",
+      "name": "Cot",
+      "nameZh": "便携床",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Discount_Cot",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Catch a few Z's between flights with this stylish Star Citizen cot!",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "在航班之间搭乘这款时尚的星际公民婴儿床!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1bf1a665-fbe7-441c-ba44-a00fa0711e23",
+      "name": "Specimen Cache Access: Lazarus Complex",
+      "nameZh": "标本缓存访问：拉撒路综合体",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_KeyCard_StormBreaker_DoctorCredentials",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "Warning: These credentials will expire after a single use. If you need to access a restricted area, please report to the Security Office with your employee ID.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "警告： 这些凭证将在使用一次后过期。如果您需要访问管制区域,请携带您的员工 ID 向安全办公室报告。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8c12ca2b-3b21-4603-a34f-e60969c7ca98",
+      "name": "Emoto Dashbot",
+      "nameZh": "表达宝",
+      "category": "other",
+      "type": "Flair_Cockpit",
+      "typeZh": "驾驶舱装饰",
+      "subType": "Flair_Static",
+      "subTypeZh": "静态装饰",
+      "className": "Flair_Dashboard_Cockpit_Bot_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.078,
+        "height": 0.082,
+        "length": 0.093
+      },
+      "occupancyScu": 0.0006,
+      "description": "Made to sit neatly on your dashboard, this companion Dashbot reacts during your travels with a large range of humorous facial expressions. Whether it's happy to see you or silently judging your piloting skills, the Emoto Dashbot is sure to make your next flight a little more fun.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "这款伴侣 Dashbot 可以整齐地放在您的仪表板上,在您的旅行中以各种幽默的面部表情做出反应。无论是很高兴见到您还是默默地判断您的驾驶技能,这 表达宝 一定会让您的下一次飞行更加有趣。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "29a64ac3-ab64-4289-83ce-b32754f9f1ba",
+      "name": "Table",
+      "nameZh": "表格",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SimpleOpenableObject_HabModule_FoldingTable",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0424256a-8e7f-4cf6-b8b3-bfb0eb933b46",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_MarokPearl",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "1ed06f81-6b41-4107-84b1-18fa3c8c97c0",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_MarokPearl",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "29f0af65-70b5-40dc-a5d5-f99c1942133f",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_Pingala",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "349e934c-f869-40cd-adcc-ca25b2ea1e59",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_Pingala",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c16296a-196f-40f9-b369-fa250c476497",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Pingala",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7b8b1cac-5c2f-4acf-b137-ca0d2072a3f5",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_Pingala",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "83b9a312-59a5-43a0-b8bf-df5a7d774e08",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_Pingala",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "de90a7b4-47b8-4f70-83c1-b51ba2e52a27",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_Pingala",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ea165f19-e4a6-4ee4-86d3-a0364a6307bd",
+      "name": "Pingala Seeds",
+      "nameZh": "宾伽罗种子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Pingala",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1428,
+        "height": 0.0893,
+        "length": 0.0993
+      },
+      "occupancyScu": 0.0009,
+      "description": "Every aspect of the pingala follows the golden ratio resulting a visually arresting plant. This include its seeds which are highly sought after by plant collectors. Especially since attempts to cultivate the pingala in greenhouse environments has proven extremely difficult.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "pingala 的每个方面都遵循黄金比例,形成一种视觉上引人注目的植物。这包括它的种子,深受植物收藏家的追捧。 特别是因为在温室环境中种植 pingala 的尝试已被证明极其困难。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0eeaba20-45f7-4b9d-afe5-ce9dee006d86",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Beradom",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "38d7d7e9-819b-4351-a40e-7b764cb304e6",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Mineral_1H_Beradom",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e11d75e-70c4-408a-9aff-eb2af5d9317e",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Beradom",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7bf152c5-b916-4673-becc-b1ca9e8387b7",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Beradom",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8198cdbc-74da-40ac-96c2-baacf49b767b",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Beradom",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b71b394-94d4-46e7-9923-cf3f3a684898",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Beradom",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b0c44547-ebb1-4f0f-8bb1-72c02697b07a",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Beradom",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f73664ce-e225-4b39-bfd8-bf64ebda221e",
+      "name": "Beradom",
+      "nameZh": "冰蓝珀",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Beradom",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Formed when sap from the Beraber Fir is crystalized during forest fires, this transparent deep blue \"gemstone\" is often polished smooth and used in jewelry. While it can be manufactured by growing trees and then doing a controlled burn, the time investment for the trees to reach the proper maturity still make this a rare commodity.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "这种透明的深蓝色\"宝石\"是在森林火灾期间从 Beraber 冷杉的汁液结晶时形成的,通常被抛光光滑并用于珠宝。 虽然它可以通过种植树木然后进行受控燃烧来制造,但树木达到适当成熟的时间投入仍然使它成为一种稀有商品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "096c312d-616c-42cf-bc7f-f1c53d2920c8",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Mineable",
+      "subTypeZh": "可开采",
+      "className": "MineableRock_GroundVehicle_Glacosite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.125,
+        "height": 0.0781,
+        "length": 0.1116
+      },
+      "occupancyScu": 0.001,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "204cfa4f-2f57-4d09-8555-bd1c75fb6792",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Glacosite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "221cf92e-190e-4ab5-9cdb-65a0eb6ce957",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Glacosite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2bce3511-ca99-40f1-852e-387606c6151d",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Glacosite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "38a7c125-27ec-40c8-9bad-7e3621ebb63a",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Glacosite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "733e63a4-ff22-4a68-9f70-2575faaa1036",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Glacosite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae6d8d74-04fa-4d21-9991-4232f8eb2cfe",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Mineral_1H_Glacosite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "da9257f3-b8cf-480c-85f2-3adf3a130321",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Glacosite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eb83bd46-ce16-43ae-81c5-11d86b672a47",
+      "name": "Glacosite",
+      "nameZh": "冰碛棉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Glacosite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "As glaciers form, heavier mineral contents sink over time and are then crushed by the weight above as the ice deforms and flows. When the glacier recedes, Glacosite deposits are left behind. White and blue in color, the crystals form in long shiny strands that almost are cotton-like in appearance. Glacosite has found specialized commercial use since it is an extremely light and durable insulator.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "随着冰川的形成,较重的矿物质含量会随着时间的推移而下沉,然后随着冰的变形和流动,被上面的重量压碎。当冰川退去时,会留下冰川矿沉积物。 晶体呈白色和蓝色,形成长而闪亮的股线,外观几乎像棉花一样。Glacosite 已找到专门的商业用途,因为它是一种非常耐用的绝缘体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0abbd0a3-9d53-44c9-9542-518ec4d3c212",
+      "name": "Virus Cultures",
+      "nameZh": "病毒培养物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_VirusCultures",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "30211a91-e90c-45eb-8860-eb88f90c6b6b",
+      "name": "Borase (Ore)",
+      "nameZh": "波射矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Borase",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6d7833d1-86a3-49b6-8ec0-39342380fa4a",
+      "name": "Borase (Ore)",
+      "nameZh": "波射矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Borase",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "78099b08-6768-4dba-a27c-bc8d395d23b9",
+      "name": "Borase (Ore)",
+      "nameZh": "波射矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Borase",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81382380-d17d-4d56-8e4a-c4fd91134b1e",
+      "name": "Borase (Ore)",
+      "nameZh": "波射矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Borase",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d63d0db-2308-40fa-8659-389d8f6976a3",
+      "name": "Borase (Ore)",
+      "nameZh": "波射矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Borase",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0806527-f308-4fbe-b1ff-afe2e9360bb1",
+      "name": "Borase (Ore)",
+      "nameZh": "波射矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Borase",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b029b2b6-2099-44dc-9e85-2e801beaf6bb",
+      "name": "Borase (Ore)",
+      "nameZh": "波射矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Borase",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "16da1f95-596a-4c7e-8bd5-a9c790ce08e3",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Borase",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "36f7c60e-cbdf-4b2a-9fd0-ea33307a1d11",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Borase",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "52e2772a-2e58-4055-b497-a134a63e5e89",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Borase",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "937639ac-7e83-47fa-88db-8ff2298f6824",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Borase",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "95c0b5ed-d62b-49e6-ba9c-36d3a8cda435",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Borase",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0147acd-0011-4284-96ff-8f3007d9cfdf",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Borase",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be7081d2-3dcc-438c-b0ad-41a46864d86c",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Borase",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f21c2d5a-cd33-4264-869c-57b1acd3287a",
+      "name": "Borase",
+      "nameZh": "波射石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Borase",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "478ffd41-77dc-4239-a842-9fdf3d2072ac",
+      "name": "Waveshift",
+      "nameZh": "波移",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "Gadget",
+      "subTypeZh": "小工具",
+      "className": "Mining_Gadget_GRIN_WaveShift",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.5109016,
+        "height": 0.125,
+        "length": 0.175
+      },
+      "occupancyScu": 0.0102,
+      "description": "A unique chipset allows the WaveShift to keep instability in check while dramatically increasing the size of the optimal charge window. Though the optimal charge window will fill slower, the larger target area makes it easier to find the perfect spot to shatter a deposit. \n\nManufacturer Warning! Using more than one mining gadget per deposit can result in a catastrophic explosion.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Greycat Industrial",
+          "unit": "",
+          "valueZh": "灰猫工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Gadget",
+          "unit": "",
+          "valueZh": "采矿 Gadget"
+        },
+        {
+          "group": "物品参数",
+          "key": "Laser Instability",
+          "label": "激光不稳定性",
+          "value": "-35%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "+100%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Rate",
+          "label": "最佳充电窗口速率",
+          "value": "-30%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "独特的芯片组使 WaveShift 能够控制不稳定性,同时显着增加最佳充电窗口的尺寸。虽然最佳充电窗口的填充速度较慢,但更大的目标区域可以更轻松地找到粉碎沉积物的完美位置。\n\n制造商警告!使用多个 采矿 每次存款可能会导致灾难性的爆炸。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "06be9c06-120f-46d8-8179-e95ccd1f137a",
+      "name": "BoreMax",
+      "nameZh": "博尔马克斯",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "Gadget",
+      "subTypeZh": "小工具",
+      "className": "Mining_Gadget_THCN_BoreMax",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerZh": "铝热公司",
+      "manufacturerCode": "THCN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.5109016,
+        "height": 0.125,
+        "length": 0.175
+      },
+      "occupancyScu": 0.0102,
+      "description": "The BoreMax helps focus laser power to reduce instability significantly, while also keeping clusters of valuable deposits together upon shattering. While it does make it more difficult and time-consuming to bypass the deposit's resistance, most miners find the extra safety and increased yield worth the extra effort.\n\nManufacturer Warning! Using more than one mining gadget per deposit can result in a catastrophic explosion.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Thermyte Concern",
+          "unit": "",
+          "valueZh": "铝热公司"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Gadget",
+          "unit": "",
+          "valueZh": "采矿 Gadget"
+        },
+        {
+          "group": "物品参数",
+          "key": "Laser Instability",
+          "label": "激光不稳定性",
+          "value": "-70%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Cluster Modifier",
+          "label": "集束修正器",
+          "value": "30%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Resistance",
+          "label": "阻力",
+          "value": "10%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "BoreMax 有助于集中 激光能量 显着减少不稳定性,同时在破碎时将宝贵的沉积物聚集在一起。虽然绕过矿床的阻力确实变得更加困难和耗时,但大多数矿工发现额外的安全性和更高的产量值得付出额外的努力。\n\n制造商警告!使用多个 采矿 每次存款可能会导致灾难性的爆炸。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ef4f879-5817-4361-8101-e81e5122bad5",
+      "name": "Bologna Sandwich",
+      "nameZh": "博洛尼亚三明治",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_sandwich_twyns_01_bologna_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1327,
+        "height": 0.0304,
+        "length": 0.1386
+      },
+      "occupancyScu": 0.0002,
+      "description": "Artisanally crafted in the old-world tradition, our lightly smoked bologna is paired with a sharp mustard and layered between soft, buttery rice bread. At Twyn's, it's what's inside that counts.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "41",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 4,
+      "descriptionZh": "我们的轻烟熏博洛尼亚以旧世界的传统手工制作,搭配尖锐的芥末,并叠加在柔软的黄油米面包之间。在 Twyn's,里面的东西才是最重要的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "38711188-d80b-417c-9774-e06d8dea47db",
+      "name": "Bosco Weapon Display Rack",
+      "nameZh": "博斯科 武器展示架",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Weapon",
+      "subTypeZh": "武器",
+      "className": "PlayerDeco_Gunrack_4P_3R_lowtech_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 2.5,
+      "description": "Made for the weapon enthusiast who values their guns for more than just the amount of damage they can do. Complete with numerous display shelves for your favorite arms, as well as storage space for spare ammo and accessories, all in a stylish package that shows off your top picks.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "专为武器爱好者打造,他们看重枪支的价值不仅仅是它们所能造成的伤害。配备众多 显示器 为您最喜欢的 腕 架子,以及备用弹药和配件的存储空间,所有这些都在一个时尚的包装中,展示您的首选。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f6a1b89-8c13-452c-85c9-13aed12db06f",
+      "name": "Invictus Launch Week Coin",
+      "nameZh": "不败舰队启航周纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_SQ42_FW25",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "This collectible coin features the UEE logo emblazoned on one face and the Invictus Launch Week logo on the reverse.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "这枚收藏硬币的一面印有地球联合帝国标志,背面印有不败舰队启航周标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b84ce874-f4e9-4921-9c75-2e4a5855b186",
+      "name": "Invictus Patch Collection",
+      "nameZh": "不败舰队周收藏品集",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_FL_Patch_Case_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.44,
+        "height": 0.23,
+        "length": 0.17
+      },
+      "occupancyScu": 0.0172,
+      "description": "Mounted inside a beautiful display case, this collection features three patches honoring the naval bases used over the centuries to train recruits into the brave starmen who dedicate their lives to defending Humanity.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "该系列安装在一个漂亮的显示器外壳内,包含三个补丁,以纪念几个世纪以来用于训练新兵成为勇敢的星人,他们毕生致力于保卫人类。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0669e401-dd8c-448d-950b-2e5ca11067db",
+      "name": "Phoenix Insignia Display",
+      "nameZh": "不死鸟徽章展示",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Flair_RSI_Constellation_Phoenix_Sign_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.97,
+      "description": "Bring the classic aesthetic of this unforgettable ship straight to your home or hangar with this commemorative holographic display featuring the signature fiery insignia found aboard the RSI Constellation Phoenix's interior hull.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "将这款令人难忘的飞船的经典美学直接带到您的家或机库,这款具有 RSI 星座凤凰号内饰船体上的 信号 火热的徽章。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7a44a748-5f3d-47a0-ab93-111326a14118",
+      "name": "Fortune 2955 Auspicious Red Pig Livery",
+      "nameZh": "财运 2955吉祥红亥猪涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_2955RedFestival_Red_Gold_Pig",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Pig livery. Outfit your ship with this bold red base paint complemented by gold accents and a stylized graphic of a pig.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "在新的一年里,用吉祥的红猪涂装寻求和平与繁荣。用这种大胆的红色底漆装备你的飞船,辅以金色点缀和风格化的猪图形。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c1824f59-0810-4bc9-96b1-8b05ad5699b0",
+      "name": "Fortune 2955 Auspicious Red Snake Livery",
+      "nameZh": "财运 2955吉祥红巳蛇涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_2955RedFestival_Red_Gold_Snake",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Snake livery. Outfit your ship with this bold red base paint complemented by gold accents and a stylized graphic of a snake.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "在新的一年里,用吉祥的红蛇涂装寻求和平与繁荣。用这种大胆的红色底漆装备你的飞船,辅以金色点缀和蛇的风格化图形。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f2ed793-1795-4a85-aa3d-a0c359b80aae",
+      "name": "Fortune Iceberg Livery",
+      "nameZh": "财运 冰山涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Black_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Black and white paints juxtapose each other across the Iceberg livery, with a sleek blue finish around the Fortune's more shapely areas.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "黑白颜料在冰山涂装上相互并置,在财富更匀称的区域周围采用光滑的蓝色饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "421f6dfe-005b-4d32-bb83-f781b7295d05",
+      "name": "Fortune Lovestruck Livery",
+      "nameZh": "财运 痴情涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_pink_grey_black_iridescent",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Inspired by the colors of Coramor, the Lovestruck livery is a iridescent pink and black look for your Fortune.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "灵感来自科拉爱人节的颜色,Lovestruck 涂装是为您的财富打造的彩虹色粉色和黑色外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "51bfc345-7263-4db3-ba20-2e06c59dc7a0",
+      "name": "Fortune Hightide Livery",
+      "nameZh": "财运 高潮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Blue_Gray",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Oceanic blues drench the Hightide livery, with strong blacks and greys deepening the Fortune's impact further.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "海洋蓝色浸透了 Hightide 的涂装,强烈的黑色和灰色进一步加深了 Fortune 的影响。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff7896e4-c353-4cd2-a23f-6e65c907ffa3",
+      "name": "Fortune Highlander Livery",
+      "nameZh": "财运 高地人涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Green_Copper",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "A deep, earthen green dominates the Fortune Highlander livery, accompanied by a unique copper tinted cockpit.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "深邃的土绿色主导着 财运高地人涂装,伴随着独特的铜色驾驶舱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a20caf8-ca85-45a0-b81b-b6493c00066a",
+      "name": "Fortune Luminance Livery",
+      "nameZh": "财运 光亮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Yellow_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The cool white of the Fortune Luminance livery are offset by metallic greys and bright dashes of yellow.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "财运光亮涂装的冷白色被金属灰色和明亮的黄色冲刺所抵消。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4a0332d5-3e09-4784-a630-d4e158e63aaa",
+      "name": "Fortune Windfall Livery",
+      "nameZh": "财运 横财涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Copper_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make a lasting impression while sailing the stars in your Fortune with the Windfall livery's stunning copper finish.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "在航行时留下持久的印象 风落镇 涂装令人惊叹的铜色饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "00b42b0d-194b-4972-a43b-f1d40df02ac4",
+      "name": "Fortune Reserve Livery",
+      "nameZh": "财运 矜持涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Black_Tan",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "A subtle tan accent cuts through an otherwise all black appearance in the Fortune Reserve livery.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "微妙的棕褐色口音穿透了原本全黑的外观 财运 矜持涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f767019-5ac2-4b26-9c03-9b4b73770f0f",
+      "name": "Fortune Sunspot Livery",
+      "nameZh": "财运 太阳黑子涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Black_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The deep contrast of the warm orange against the cold black of the Sunspot livery highlights the distinctive profile of the Fortune.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "暖橙色与太阳黑子涂装的冷黑色形成鲜明对比,凸显了 Fortune 的独特轮廓。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "82f2f53e-763c-4733-be8d-db1e73334696",
+      "name": "Fortune Outcast Livery (Modified)",
+      "nameZh": "财运 逐亡者涂装（改）",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fortune_Scavengers_Black_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This version of the livery has been modified from its original form with the addition of graffiti. Embrace chaos with the Outcast livery. It features rough splashes of neon green against black to give the Fortune an aggressively chaotic appearance.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "这个版本的涂装已经从其原始形式进行了修改,并添加了涂鸦。用流放者涂装拥抱混乱。 它具有霓虹绿与黑色的粗犷飞溅,使 Fortune 具有侵略性的混乱外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f034b39f-4d86-4dbc-9d9a-4544041dde08",
+      "name": "Salvaged Skull 1 SCU Container",
+      "nameZh": "残颅 1 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_1SCU_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 600,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "It may be used to transport \"goods\", but this battered and scarred 1 SCU container is anything but thanks to its vivid skull markings.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "它可能被用来运输\"货物\",但这款破旧伤痕累累的 1 SCU 货柜却因其生动的骷髅头标记而绝非如此。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e8c3960-4f0f-496a-8a7a-8a308311d33b",
+      "name": "Salvaged Skull 2 SCU Container",
+      "nameZh": "残颅 2 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_2SCU_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1200,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "It may be used to transport \"goods\", but this battered and scarred 2 SCU container is anything but thanks to its vivid skull markings.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "它可能被用来运输\"货物\",但这款破旧伤痕累累的 2 SCU 货柜因其生动的骷髅头标记而绝非如此。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d4d304f-caf1-40d5-9c2d-74ad8af14cd0",
+      "name": "Salvaged Skull 4 SCU Container",
+      "nameZh": "残颅 4 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_4SCU_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2400,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "It may be used to transport \"goods\", but this battered and scarred 4 SCU container is anything but thanks to its vivid skull markings.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "它可能被用来运输\"货物\",但这款破旧伤痕累累的 4 SCU 货柜因其生动的骷髅头标记而绝非如此。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c0e750c-6c3a-4215-ad5b-3712e8d2dd97",
+      "name": "Salvaged Skull 8 SCU Container",
+      "nameZh": "残颅 8 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_8SCU_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4800,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "It may be used to transport \"goods\", but this battered and scarred 8 SCU container is anything but thanks to its vivid skull markings.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "它可能被用来运输\"货物\",但这款破旧伤痕累累的 8 SCU 货柜绝非其生动的骷髅头标记。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c483816f-1e03-4bf8-82a7-4dc63b928643",
+      "name": "Salvaged Skull Lounge Chair",
+      "nameZh": "残颅 休闲椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_DRAK_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.76,
+        "height": 1.56,
+        "length": 0.93
+      },
+      "occupancyScu": 1.1,
+      "description": "Ripped out of a busted ship and ready for lounging, this former cockpit seat has been tagged with a vivid skull print to make for an aggressive seating addition to your hideout.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "从破损的飞船中撕下来,准备闲逛,这款前驾驶舱 座椅 上面印有生动的骷髅图案,为您的藏身处增添侵略性的座椅。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46ff2753-58b2-472f-9466-add5512e971e",
+      "name": "Salvaged Skull Table",
+      "nameZh": "残颅 桌子",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Table_Improvised_Poker_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 50,
+      "dimensions": {
+        "width": 1.09,
+        "height": 0.81,
+        "length": 1
+      },
+      "occupancyScu": 0.89,
+      "description": "From planning your next heist to high-stakes card games, this salvaged table featuring a large skull marking is the perfect place for gathering with your last known associates.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "从计划您的下一次抢劫到高风险的纸牌游戏,这张带有大型骷髅标记的回收桌子是与您最后已知的伙伴聚会的理想场所。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "734a71b5-5c4a-48df-bfe7-0fe03cb9fa68",
+      "name": "Stash",
+      "nameZh": "藏匿",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Lootable_PreGenerated_Container_PrisonStash",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.5,
+        "height": 0.5,
+        "length": 0.5
+      },
+      "occupancyScu": 0.0977,
+      "description": "A hidden cache of various items.",
+      "properties": [],
+      "detailPage": 4,
+      "descriptionZh": "各种物品的隐藏缓存。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

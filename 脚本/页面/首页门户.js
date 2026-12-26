@@ -9,6 +9,7 @@ const TOOL_SEARCH_TERMS = {
     blueprints: ['蓝图', '制造', '配方', '材料品质', 'blueprint'],
     cargo: ['飞船', '船', '货舱', '货箱', '货物网格', 'scu', 'cargo'],
     ships: ['舰船查询', '舰船数据', '飞船信息', '船体耐久', '量子驱动器', 'ship', 'ships'],
+    items: ['物品查询', '防具', '护甲', '武器', '服饰', '舰船设备', 'item', 'items'],
     starmap: ['星图', '星系', '星球', '恒星', '地点', '位置', '地图', 'starmap', 'location'],
     citizen: ['玩家', '公民', 'handle', 'citizen'],
     exchange: ['汇率', '美元', '人民币', '外汇', 'exchange'],

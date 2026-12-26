@@ -1,0 +1,4459 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 20,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "c9540a47-4002-4dba-9c24-3658d4e850d8",
+      "name": "Hydrogen Fuel",
+      "nameZh": "氢燃料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_PlasmaFuel",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e6b14720-8dfc-4446-a080-621b981bfffa",
+      "name": "Hydrogen Fuel",
+      "nameZh": "氢燃料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_PlasmaFuel",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "55b325fb-b42c-4ada-a986-cbd2d3697cf8",
+      "name": "Fresh Garden Smoothie",
+      "nameZh": "清新花园冰沙",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_gg_01_garden_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "Garcia's Greens Fresh Garden Smoothie is a tasty rainbow picked from nature's finest and freshest ingredients.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "39",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "15",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Immune Boosting",
+          "unit": "",
+          "valueZh": "增强免疫力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "descriptionZh": "Garcia's Greens 清新花园冰沙是一道美味的彩虹,采用大自然最优质、最新鲜的食材采摘而成。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "405f24dc-0fbd-4b1a-acbe-000f27386ddd",
+      "name": "Dragonfly Overdrive Livery",
+      "nameZh": "蜻蜓 超速传动涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Racing_Red_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Blast past other racers in style on your Dragonfly with the Overdrive livery, which blends red and silver coloring.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "驾驶蜻蜓,搭配红色和银色混合的 Overdrive 涂装,以时尚的方式超越其他赛车手。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3d7cd9bc-a18e-40ff-834b-e54d576f2ed2",
+      "name": "Dragonfly Black Livery",
+      "nameZh": "蜻蜓 黑色涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Default",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Base livery for the Dragonfly Black.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "蜻蜓黑的基础涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fdc2ae04-54e4-49ab-b5a5-656bf4be1488",
+      "name": "Dragonfly Yellowjacket Livery",
+      "nameZh": "蜻蜓 黄胡蜂涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Base livery for the Dragonfly Yellowjacket.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "蜻蜓·黄蜂的基础涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0dd8db43-36aa-445b-99b4-d92c0c80ce9e",
+      "name": "Dragonfly Roustabout Livery (Modified)",
+      "nameZh": "蜻蜓 码头工号涂装（改）",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Citcon2953_Beige_Tan_Beige",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This version of the livery has been modified from its original form with the addition of graffiti. Released in 2893 to celebrate the 400th anniversary of Pyro's discovery, the Roustabout livery gets it look and name from the ship whose scans led to the discovery of the first jump point into the system. It also features the logo of Pyrotechnic Amalgamated, the now-defunct mining company that named the system.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "这个版本的涂装已经从其原始形式进行了修改,并添加了涂鸦。 Roustabout 涂装于 2893 年为庆祝派罗发现 400 周年而发布,其外观和名称来自飞船,其扫描导致发现了第一个跳跃点进入系统。 它还带有 Pyrotechnic Amalgamated 的标志,这家现已解散的 采矿公司 为该系统命名。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6aaf6389-4898-46a7-b1ef-af5db0af8231",
+      "name": "Dragonfly Coalfire Livery",
+      "nameZh": "蜻蜓 煤火涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Fleetweek_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Style and speed meet with the Dragonfly Coalfire livery that blends red and grey for an alluring look.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "风格和速度与蜻蜓 煤火涂装相结合,将红色和灰色混合在一起,打造迷人的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a04e569a-42da-46db-9718-e681f4f6eb30",
+      "name": "Dragonfly Ghoulish Green Livery",
+      "nameZh": "蜻蜓 食尸鬼绿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Ghoulish_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embrace Day of the Vara mischievousness and mayhem any time of the year with this custom Dragonfly livery. It combines metallic green and black for a striking look that highlights the holiday's classic colors.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "拥抱 瓦拉节 一年中的任何时候,这款定制的蜻蜓涂装都是顽皮和混乱。它结合了金属绿色和黑色,打造出引人注目的外观,突出了节日的经典色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d6a92c6-f6b7-4b40-ae26-f4050dc2c651",
+      "name": "Dragonfly Slipstream Livery",
+      "nameZh": "蜻蜓 尾流涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Racing_Blue_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Slipstream livery will have your Dragonfly ready and raring to race with this sleek blue and white paint scheme.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Slipstream 涂装将使您的蜻蜓准备好并渴望使用这种时尚的蓝白涂装方案进行比赛。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5bf6d083-453e-4c32-9bd3-2fe5c6354dc5",
+      "name": "Dragonfly Turbocharged Livery",
+      "nameZh": "蜻蜓 涡轮增压涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Racing_Purple_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Turbocharged is a distinct, purple racing livery for the Dragonfly that will make you stand out from the rest of the field.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Turbocharged 是蜻蜓独特的紫色赛车涂装,让您在赛场上脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d91d198c-e6f4-4f34-aaeb-86803ceb7b63",
+      "name": "Dragonfly Mistwalker Livery",
+      "nameZh": "蜻蜓 雾行者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Dragonfly_Fleetweek_Grey_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Become one with the clouds with the Dragonfly Mistwalker livery and its grey camo pattern.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "与云融为一体,蜻蜓 雾行者涂装及其灰色迷彩图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "835f06e0-e6fe-481f-8115-a592285e0bd6",
+      "name": "viVid Display",
+      "nameZh": "全息模型展示台",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_viVid_Display",
+      "size": 5,
+      "grade": "D",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "From microTech, the makers of mobiGlas and VI Specs, comes the latest generation multi-viewer, the viVid display, featuring full spectrum color-bleed and first-in-class holo-optics to bring a wide array of visuals to vivid life.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "来自 mobiGlas 和 VI Specs 制造商 microTech 推出了最新一代的多画面查看器, 全息模型展示台,具有全光谱渗色和一流的全息光学器件,将各种视觉效果带入生动的生活。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "97865c53-9c9a-4251-a093-61db72a79b87",
+      "name": "Holographic Vanduul Skull",
+      "nameZh": "全息剜度头骨",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_vanduul_skull_holo_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.2260615,
+        "height": 0.05902199,
+        "length": 0.223569
+      },
+      "occupancyScu": 0.0025,
+      "description": "Based on a real Vanduul killed during the Battle of Vega II, this hologram serves as a reminder of the horrors Humanity faced on that harrowing day.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "这张全息图以织女星 II 战役中阵亡的真实剜度为蓝本,提醒人们人类在那个悲惨的日子里所面临的恐怖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e44e773-d2ec-425c-82b3-e88f0d39ff6f",
+      "name": "Port Olisar - Stanton",
+      "nameZh": "全息展示台：奥丽莎空间站- 斯坦顿星系",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Model_Station_Port_Olisar_a",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Holographic representation of the Port Olisar Station.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "(PH) 奥丽莎空间站空间站的全息表示。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2b885fc-13d2-483d-a09a-a4f7d3d57b02",
+      "name": "ICC Probe - Stanton",
+      "nameZh": "全息展示台：帝国制图中心空间站 - 斯坦顿星系",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Model_Station_ICC_Probe_a",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Holographic representation of the ICC Probe Station.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "(PH) ICC 探测器的全息表示空间站。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "512a5b36-8b3f-4060-82e7-cfbc11f9137f",
+      "name": "Icarus-One - Sol",
+      "nameZh": "全息展示台：伊卡洛斯一号空间站 - 太阳系",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Model_Station_Icarus-One_a",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Holographic representation of the Icarus-One Station.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "(PH) 伊卡洛斯一号空间站的全息表示。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2699a1f8-60c6-4df8-b3ee-0348a39c73d9",
+      "name": "IMS Bolliver - Sol",
+      "nameZh": "全息展示台：IMS 波利弗空间站 - 太阳系",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Model_Station_IMS_Bolliver_a",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Holographic representation of the IMS Bolliver Station.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "(PH) IMS Bolliver 空间站的全息表示。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0409ccc7-821b-4d6e-bd45-37f1252e23a5",
+      "name": "ThermalFoam",
+      "nameZh": "热泡沫塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Thermalfoam",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "44cf366a-406a-48cd-be4f-196109f4adab",
+      "name": "ThermalFoam",
+      "nameZh": "热泡沫塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Thermalfoam",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4d490d39-e260-44a9-80c2-7bd407be0f81",
+      "name": "ThermalFoam",
+      "nameZh": "热泡沫塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Thermalfoam",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "62b5a361-0d9c-4527-ac9c-60e8f1bfb2b8",
+      "name": "ThermalFoam",
+      "nameZh": "热泡沫塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Thermalfoam",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7778dee3-f912-492b-ba04-ac0ea68f7a2b",
+      "name": "ThermalFoam",
+      "nameZh": "热泡沫塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Thermalfoam",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c79960e4-3bef-40cb-9919-698c2c8a1b40",
+      "name": "ThermalFoam",
+      "nameZh": "热泡沫塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Thermalfoam",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d27db453-268e-42a4-990c-79e7372f4045",
+      "name": "ThermalFoam",
+      "nameZh": "热泡沫塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Thermalfoam",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "172e5211-6eed-4dc7-8fa6-1e7cabd0460f",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_food_HumanFoodBars",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 45,
+      "dimensions": {
+        "width": 0.25,
+        "height": 0.25,
+        "length": 0.25
+      },
+      "occupancyScu": 0.0156,
+      "description": "Despite what the label on the packaging declares, the Banu manufactured \"Human Food Bars\" have been shown to contain multiple additives deemed unsafe for Human consumption.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "尽管包装上的标签上标明了这一点,但巴努制造的\"人类食品棒\"已被证明含有多种被认为对人类不安全的添加剂结核地。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "17c1cb45-9a33-449e-8790-bab68cc78ff8",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_HumanFoodBars",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "53b36fcd-3b37-4056-8d9e-b9b63869c3a2",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_HumanFoodBars",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "549af229-76ae-4c1e-b6ca-639b9e8a925e",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_HumanFoodBars",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "76651abc-35d8-420d-96bd-4ae246972cf4",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_HumanFoodBars",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "97d4cd78-6dde-4db5-960c-d0400282fac9",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_HumanFoodBars",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a12d5792-fcb2-45c2-8967-d7bcb4409903",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_HumanFoodBars",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f6c68f57-65a2-443e-9e07-507e330a1445",
+      "name": "Human Food Bars",
+      "nameZh": "人类食品棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_HumanFoodBars",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "169b534b-6d61-4cad-b275-694fc5a04574",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_AltruciaToxin",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6011dd41-b6c1-40fb-a7bf-c25210ebaff3",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_AltruciaToxin",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "93f88b44-1f93-4eb5-909b-0af007228490",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_AltruciaToxin",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9487ed1-c8ac-4db1-90ef-b0e7ff6f214a",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_drug_altruciatoxin_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1507,
+        "height": 0.0358,
+        "length": 0.1287
+      },
+      "occupancyScu": 0.0006,
+      "description": "Created by chemically processing the pollen of Revenant Tree (altrucia lacus), common effects of ingesting or smoking altruciatoxin include relaxing of the muscles, sensory enhancement, and lethargy. Heavy usage can cause staining of the tongue.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "通过化学处理亡灵树 (altrucia lacus) 的花粉制成,摄入或吸食 altruciatoxin 的常见影响包括肌肉放松、感觉增强和嗜睡。大量使用会导致舌头染色。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "bb2adc61-947d-49cb-93b8-97105f8603b5",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_AltruciaToxin",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd54bb5c-bee2-46c2-8028-c961675af228",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_AltruciaToxin",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f33385af-1229-4943-bb5b-7523a0dc95e5",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_drug_altruciatoxin_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5.9,
+      "dimensions": {
+        "width": 1.302002,
+        "height": 1.302002,
+        "length": 1.302002
+      },
+      "occupancyScu": 2.2072,
+      "description": "Created by chemically processing the pollen of Revenant Tree (altrucia lacus), common effects of ingesting or smoking altruciatoxin include relaxing of the muscles, sensory enhancement, and lethargy. Heavy usage can cause staining of the tongue.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "descriptionZh": "通过化学处理亡灵树 (altrucia lacus) 的花粉制成,摄入或吸食 altruciatoxin 的常见影响包括肌肉放松、感觉增强和嗜睡。大量使用会导致舌头染色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f44c878e-51d7-42d3-a0ac-a8acfb732517",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_AltruciaToxin",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f793a11e-cd2a-4d89-a935-87017f2e9cb4",
+      "name": "Altruciatoxin",
+      "nameZh": "仁木毒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_AltruciaToxin",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "05c4fbfc-df66-4f1a-9139-b449bc08df52",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_SunsetBerry",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "10ef9b65-529a-4644-9258-2e3de4587021",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_SunsetBerry",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "49572fb8-c079-4c61-a119-eff392f7e015",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_SunsetBerry",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ff792ae-ae11-4089-abd8-0d351e047a45",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_SunsetBerry",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7a751e90-5093-47de-be6b-4b4016d85226",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_SunsetBerry",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.2372,
+        "height": 0.1312,
+        "length": 0.1215
+      },
+      "occupancyScu": 0.0009,
+      "description": "These sunset-hued berries grow best in cold climates. They are toxic and not suitable for Human consumption. Eating them can result in symptoms such as vomiting and extreme cramping. Higher dosages have been known to be fatal. While the raw unprocessed berries are very bitter and tannic, once fermented, the resulting poisonous brew has a very sweet taste and is more commonly known as \"Death Wine.\" Recently, medical researchers are investigating if the toxin in sunset berries could be used to help treat nerve damage or neurological diseases.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "08",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "06",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effect",
+          "label": "效果",
+          "value": "Toxic",
+          "unit": "",
+          "valueZh": "有毒"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "descriptionZh": "这些日落色的浆果在寒冷的气候中生长最好。它们有毒,不适合人类结核地。 食用它们会导致呕吐和极度痉挛等症状。已知较高剂量是致命的。 虽然未加工的生浆果非常苦涩和单宁,但一旦发酵,由此产生的有毒啤酒具有非常甜的味道,通常被称为\"死亡酒\"。 最近,医学研究人员正在研究日落浆果中的毒素是否可用于帮助治疗神经损伤或神经系统疾病。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c6cd8c6-6d89-496b-a125-bc3c529b3a4f",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_SunsetBerry",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "88663c6c-4340-45e9-8822-972a2e6b17c2",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_SunsetBerry",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfb006f3-b068-406b-844d-0a7f7782e9fd",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_SunsetBerry",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d01d7265-1dc9-4faf-b0d8-34cbaa6a413a",
+      "name": "Sunset Berries",
+      "nameZh": "日落浆果",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_SunsetBerry",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f268b121-f301-4608-a8ed-391f424437f8",
+      "name": "Eclipse 2950 Best In Show Livery",
+      "nameZh": "日蚀 2950展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Eclipse_BIS2950",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Eclipse with this special 2950 Best in Show livery that is primarily white with gold accents.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "使用这款特殊的 2950 Best in Show 涂装定制您的 Eclipse,该涂装以白色为主,带有金色装饰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eb826dee-a085-481d-9498-24d1e94aa8b8",
+      "name": "Eclipse Ambush Camo Livery",
+      "nameZh": "日蚀 伏击迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Eclipse_IAE_2952_Blue_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make the Eclipse harder to spot with the Ambush Camo livery, featuring a camouflage pattern to help break up the visual perception.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "使用 Ambush Camo 涂装使 Eclipse 更难被发现,具有迷彩图案,有助于打破视觉感知。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "183eebbd-066f-4d88-b392-1407e9c5d8a1",
+      "name": "Eclipse Desmodus Livery",
+      "nameZh": "日蚀 吸血蝠涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Eclipse_Red_Red_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Complete with bright red veins and highlights along the surface of the ship's black wings, you can pay homage to horror with this Desmodus livery.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "飞船黑色翅膀表面有鲜红色的纹理和亮点,你可以用这款德斯莫德斯涂装向恐怖致敬。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "49bf2806-e520-43af-99a2-7e570b23cfc4",
+      "name": "Eclipse Nightbreak Livery",
+      "nameZh": "日蚀 夜影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Eclipse_Black_Black_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Discreetly soar through the night sky in the Eclipse with the Nightbreak livery, which is primarily black with red highlights.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "穿着夜蚀涂装在夜空中谨慎地翱翔,该涂装以黑色为主,带有红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e1e8ef2-964d-4868-9068-c759edcbc9cc",
+      "name": "Eclipse Knockout Livery",
+      "nameZh": "日蚀 终击涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Eclipse_IAE_2952_Green_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Knockout livery gives the Eclipse a green tint to make it less visible when in verdant landscapes.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Knockout 涂装赋予 Eclipse 绿色调,使其在青翠的景观中不那么明显。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fbbf5ded-3068-419b-ad25-adc5bf94910a",
+      "name": "Eclipse Meridian Livery",
+      "nameZh": "日蚀 子午线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Eclipse_PirateWeek_Black_Clear",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Meridian livery gives the Eclipse a simple yet stylish metallic silver finish.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Meridian 涂装赋予 Eclipse 简单而时尚的金属银色饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37bc36b8-3b35-461e-a553-3a83130fd2e7",
+      "name": "Meat Skewer",
+      "nameZh": "肉串",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Consumable",
+      "subTypeZh": "消耗品",
+      "className": "Food_Skewered_Mystery_Meat_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Chunks of what is most definitely meat that have been skewered and roasted.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "20",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Immune Suppressing",
+          "unit": "",
+          "valueZh": "免疫抑制"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "descriptionZh": "大块绝对是经过串烧和烤制的肉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0b233773-2179-4805-933b-865885cd574b",
+      "name": "Railen Uamchuai Livery",
+      "nameZh": "锐伦 尘沙金涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Railen_Gold_Grey_Grey_Stencil_1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Uamchuai edition breaks the mold with grey and sand-brown base, with flattering dusty gold highlights that flow down the ship's hull.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Uamchuai 版打破了常规,采用灰色和沙棕色底座,带有迷人的尘土飞扬的金色亮点,顺着飞船的船体流淌。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bbf2a8d1-d11f-4c03-997c-4d1c7016019f",
+      "name": "Railen Ch.iiing Livery",
+      "nameZh": "锐伦 驰银涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Railen_White_Grey_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Ch.iiing edition boasts a bold white base with eye-catching gold highlights that flow down the ship's hull.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Ch.iiing 版拥有大胆的白色底座,带有引人注目的金色亮点,顺着飞船的船体流淌。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7b02a630-7255-4788-9399-68491588a08a",
+      "name": "Railen Insularis Livery",
+      "nameZh": "锐伦 凫蓝蛇涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Railen_Bronze_Grey_Teal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Insularis livery adds a sleek, ethereal teal and patina metal finish to emphasize and celebrate the otherworldly nature of the Railen.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Insularis 涂装添加了时尚、空灵的青色和铜绿金属饰面,以强调和庆祝 Railen 的超凡脱俗的本质。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f25d6c16-78f5-4e2e-89d5-5a2892e8f64e",
+      "name": "Railen Malachitus Livery",
+      "nameZh": "锐伦 孔雀石涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Railen_Black_Black_Black_Stencil_2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Malachitus edition features an iridescent green, wave-like pattern over it's black base, which gives off a mesmerizing glow in the light of the stars.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Malachitus 版本在其黑色底座上印有彩虹色的绿色波浪状图案,在星星的照灯中散发出迷人的光芒。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3dfe9809-cef4-4105-9ed1-07cebc6a1b1b",
+      "name": "Railen Hyaotan Livery",
+      "nameZh": "锐伦 霄天涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Railen_Black_Black_Black_Stencil_1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Hyaotan edition features a subtle dark grey, wave-like pattern over its light grey base, with embedded blue lights unique to this edition to give off that otherworldly shine.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Hyaotan 版在其浅灰色底座上采用微妙的深灰色波浪状图案,并嵌入了该版本独有的蓝色灯光,散发出超凡脱俗的光芒。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c03b9ab6-1e58-440e-a216-62834144eeda",
+      "name": "Railen Agapanthia Livery",
+      "nameZh": "锐伦 玄天牛涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Railen_Grey_Grey_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Agapanthia edition bears a sleek black base with subtle dark gold highlights that flow down the ship's hull.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Agapanthia 版本采用光滑的黑色底座,带有微妙的深金色亮点,顺着飞船的船体流淌。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d539a485-4a68-4426-8678-2cff115e6051",
+      "name": "Sabir",
+      "nameZh": "萨比尔",
+      "category": "other",
+      "type": "Gadget",
+      "typeZh": "小工具",
+      "subType": "Gadget",
+      "subTypeZh": "小工具",
+      "className": "Mining_Gadget_SHIN_Sabir",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Shubin Interstellar",
+      "manufacturerZh": "舒宾星际",
+      "manufacturerCode": "SHIN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.5109016,
+        "height": 0.125,
+        "length": 0.175
+      },
+      "occupancyScu": 0.0102,
+      "description": "Make that tough deposit easier to crack with the Sabir. It uses a special sensor to modulate laser power and adjust it to that particular deposit. The effect increases instability but also provides a dramatic drop in resistance and an increased optimal charge window to make mining it easier. \n\nManufacturer Warning! Using more than one mining gadget per deposit can result in a catastrophic explosion.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Shubin Interstellar",
+          "unit": "",
+          "valueZh": "舒宾星际"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Mining Gadget",
+          "unit": "",
+          "valueZh": "采矿 Gadget"
+        },
+        {
+          "group": "物品参数",
+          "key": "Optimal Charge Window Size",
+          "label": "最佳充能窗口大小",
+          "value": "+50%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Resistance",
+          "label": "阻力",
+          "value": "-50%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Instability",
+          "label": "不稳定",
+          "value": "+15%",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "descriptionZh": "使用 Sabir 使坚硬的沉积物更容易破解。它使用一个特殊的传感器来调节 激光能量 并将其调整到该特定的沉积物。 这种效果增加了不稳定性,但也提供了电阻的显着下降和增加的最佳充电窗口,使 采矿 它更容易。\n\n制造商警告!使用多个 采矿 每次存款可能会导致灾难性的爆炸。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "21ff77df-951a-42a8-a9d9-d80c4f845f68",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Sadaryx",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4027bc86-ac10-4243-8336-b8535c7084a5",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Sadaryx",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4444061f-61e0-4247-987e-855f65fa118a",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Sadaryx",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "51b456cd-e73e-42a8-b36e-0bf6fbe29ce6",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Mineral_1H_Sadaryx",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1339,
+        "height": 0.1588,
+        "length": 0.0858
+      },
+      "occupancyScu": 0.001,
+      "description": "A durable crystal, sadaryx is commonly used in the production of industrial focal lenses in laser applications.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "sadaryx 是一种耐用的晶体,通常用于激光应用中工业聚焦透镜的生产。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60b2ec83-8cd7-4b1e-adb6-ce2a417249ea",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Sadaryx",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "67697086-ae7b-42d4-b7a2-2e1d47d2cf1d",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Sadaryx",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "869ee2cd-bfe3-4026-b35a-1d3385832552",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Sadaryx",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8dd145a-3259-42a0-8cdb-b81e521303f4",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Sadaryx",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ddeee909-6bfd-4dd9-a731-64123ce90296",
+      "name": "Sadaryx",
+      "nameZh": "萨达瑞晶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Mineable",
+      "subTypeZh": "可开采",
+      "className": "MineableRock_FPS_Sadaryx",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.1339,
+        "height": 0.1588,
+        "length": 0.0858
+      },
+      "occupancyScu": 0.001,
+      "description": "A durable crystal, sadaryx is commonly used in the production of industrial focal lenses in laser applications.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "sadaryx 是一种耐用的晶体,通常用于激光应用中工业聚焦透镜的生产。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff07c63e-3963-4733-8497-22956cbf2fbc",
+      "name": "Sag Paneer Combat Ration",
+      "nameZh": "萨格芝士战斗口粮",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_uee_01_paneer_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "A single serving combat ration specially formulated to provide complete high-performance nutrition for UEE Army personnel.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "64",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "肥大、低代谢、认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "descriptionZh": "一种专门配制的单份战斗口粮,为地球联合帝国陆军人员提供完整的高性能营养。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61b9eda7-c250-4fb1-a714-248176ae5fd9",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Savrilium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "812ee08c-5df1-40e2-a0fa-31cc9a42a755",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Savrilium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9e5087b2-6011-4d9e-84e2-cec0acae409c",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Savrilium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cc37f091-7707-47c8-b2bc-4e29bac2ae4e",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Savrilium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e6876bf2-5675-4f62-b692-26a94113d962",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Savrilium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f2e4ecc6-7c58-443d-9ace-5205e2a1edbe",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Savrilium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f473f1b1-d3c2-48dc-bc9c-8e736a418a1f",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Savrilium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fae442fb-a321-4def-b27e-f6a7425ba317",
+      "name": "Savrilium",
+      "nameZh": "萨维里金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Savrilium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c5b557e-d25c-44c3-a0ea-5f57463d866d",
+      "name": "Savrilium (Ore)",
+      "nameZh": "萨维里金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Savrilium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1bfd2f9c-e133-471c-a0f4-f508f1710011",
+      "name": "Savrilium (Ore)",
+      "nameZh": "萨维里金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Savrilium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ed0b502-4054-4d56-837b-ed0a38b450f1",
+      "name": "Savrilium (Ore)",
+      "nameZh": "萨维里金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Savrilium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5af40118-749d-441d-a51c-b95428ce26e3",
+      "name": "Savrilium (Ore)",
+      "nameZh": "萨维里金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Savrilium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a49d25de-345d-4dfd-af85-3c12540723a7",
+      "name": "Savrilium (Ore)",
+      "nameZh": "萨维里金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Savrilium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d1e63ab5-399e-4e9f-aa38-b066283253fd",
+      "name": "Savrilium (Ore)",
+      "nameZh": "萨维里金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Savrilium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e96ab334-82bc-4438-bf03-a21dd738719d",
+      "name": "Savrilium (Ore)",
+      "nameZh": "萨维里金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Savrilium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6d950c5f-66a6-442c-aa69-a0993e5f3b2e",
+      "name": "San'tok.yai Harmony Livery",
+      "nameZh": "桑托起亚 和谐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SanTokYai_AlienWeek_Teal_Pink",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aopoa",
+      "manufacturerZh": "奥波亚",
+      "manufacturerCode": "XNAA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Harmony livery is meant to showcase Humanity's peaceful relationship with alien species with a semi-pearlescent blue main coat marked with organic reflective red to suggest the coming together of disparate species and cultures. The Harmony livery has been designed and produced by the UEE's Diplomatic Corps and freely licensed to all spacecraft manufacturers. Now Aopoa San'tok.yai owners can celebrate the UEE's intentions of working toward a peaceful galaxy.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Harmony 涂装旨在展示人类与外来物种的和平关系,半珠光蓝色的主要外套标有有机反光红色,以暗示不同物种和文化的融合。 Harmony 涂装由地球联合帝国的外交使团设计和生产,并免费授权给所有航天器制造商。现在,奥波亚 San'tok.yai 的所有者可以庆祝地球联合帝国为和平银河系而努力的意图。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be03db26-d0ec-42db-8bee-a919bbf27ddc",
+      "name": "San'tok.yai Tuiping Livery",
+      "nameZh": "桑托起亚 褪萍涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SanTokYai_White_White_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aopoa",
+      "manufacturerZh": "奥波亚",
+      "manufacturerCode": "XNAA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make the San'tok.yai pristine white with red trim with the Tuiping livery.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "让 San'tok.yai 的纯白色搭配红色饰边,搭配 Tuiping 涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6138951f-5e23-43ba-ab57-30b42d6f38ac",
+      "name": "San'tok.yai Xua'cha Livery",
+      "nameZh": "桑托起亚 煊煞涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SanTokYai_Red_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aopoa",
+      "manufacturerZh": "奥波亚",
+      "manufacturerCode": "XNAA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Outfit the San'tok.yai in fiery red and black trim with the Xua'cha livery.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "将 San'tok.yai 装上火红色和黑色饰边,并涂上 Xua'cha 制服。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0de8a47-6cc4-4aae-b615-b00f55f25f2a",
+      "name": "San'tok.yai Ocellus Livery",
+      "nameZh": "桑托起亚 眼纹涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SanTokYai_AlienWeek_Teal_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aopoa",
+      "manufacturerZh": "奥波亚",
+      "manufacturerCode": "XNAA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Ocellus livery adapts and updates the iconic colors and design used on some Tevarin ships to bring a striking new look to the San'tok.yai. The livery adds a distinct red pattern to the fuselage while shimmering green covers the rest of the ship. Grey lines swoop across the entire ship to help break up its silhouette.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Ocellus 涂装调整并更新了一些 Tevarin 船只上使用的标志性颜色和设计,为 San'tok.yai 带来了引人注目的新外观。涂装为机身增添了独特的红色图案,而闪闪发光的绿色覆盖了飞船的其余部分。 灰色的线条俯冲在整个飞船上,以帮助打破它的轮廓。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "172c6e96-db0d-43f1-83c2-8f0c795a56d4",
+      "name": "San'tok.yai Yilen Livery",
+      "nameZh": "桑托起亚 亦能涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_SanTokYai_Black_Black_Black_Tiger",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aopoa",
+      "manufacturerZh": "奥波亚",
+      "manufacturerCode": "XNAA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The shimmering iridescence of the Yilen livery delivers a distinct look for the San'tok.yai.",
+      "properties": [],
+      "detailPage": 20,
+      "descriptionZh": "Yilen 涂装的闪闪发光的虹彩为 San'tok.yai 提供了独特的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "272fbab3-c6db-495d-9642-15667ca937f3",
+      "name": "Sarilus",
+      "nameZh": "沙鲁斯",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Sarilus",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "51e100c1-58ae-4cc9-8c66-3b46893ac3f5",
+      "name": "Sarilus",
+      "nameZh": "沙鲁斯",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Sarilus",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5acebe0d-6af4-404b-85f4-9fee6c06f556",
+      "name": "Sarilus",
+      "nameZh": "沙鲁斯",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Sarilus",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9414e01-4f3a-4b7e-bbc4-9fae96e27b39",
+      "name": "Sarilus",
+      "nameZh": "沙鲁斯",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Sarilus",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba271a13-765b-4f9e-b646-db2678a79d13",
+      "name": "Sarilus",
+      "nameZh": "沙鲁斯",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Sarilus",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 20,
+      "sourceRecordCount": 1
+    }
+  ]
+}

@@ -1,0 +1,4356 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 18,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "dbdc6487-28d6-476f-8512-309b2d17e612",
+      "name": "Molina Mold",
+      "nameZh": "莫利纳霉菌",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_MolinaMold",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "This aggressive fungus was first discovered growing within faulty air filters installed in Levski. The spores, when inhaled in high enough concentrations, can make Humans fatally ill.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "这种侵略性真菌最初被发现生长在安装在有缺陷的空气过滤器中 列夫斯基.当以足够高的浓度吸入时,会使人类患病。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1388b62d-d96f-4d29-81b1-bc227512c39b",
+      "name": "Molina Mold Samples",
+      "nameZh": "莫利纳霉菌样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_MoldSample",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Samples of the deadly Molina Mold securely sealed in biohazard containers to ensure its toxic fungal spores can't get airborne.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "致命的莫利纳霉菌样本被安全地密封在生物危害容器中,以确保其有毒的真菌孢子不会在空气中传播。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15c2a907-118a-40d1-a3e4-374d7bc6a53f",
+      "name": "Molina Mold Samples",
+      "nameZh": "莫利纳霉菌样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_MoldSample",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Samples of the deadly Molina Mold securely sealed in biohazard containers to ensure its toxic fungal spores can't get airborne.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "致命的莫利纳霉菌样本被安全地密封在生物危害容器中,以确保其有毒的真菌孢子不会在空气中传播。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "444eb565-f2d3-4dbf-8872-5d66190bcffe",
+      "name": "Molina Mold Samples",
+      "nameZh": "莫利纳霉菌样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_MoldSample",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Samples of the deadly Molina Mold securely sealed in biohazard containers to ensure its toxic fungal spores can't get airborne.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "致命的莫利纳霉菌样本被安全地密封在生物危害容器中,以确保其有毒的真菌孢子不会在空气中传播。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b0fe2485-f189-482a-88a0-9bc66dce3f1f",
+      "name": "Molina Mold Samples",
+      "nameZh": "莫利纳霉菌样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_MoldSample",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Samples of the deadly Molina Mold securely sealed in biohazard containers to ensure its toxic fungal spores can't get airborne.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "致命的莫利纳霉菌样本被安全地密封在生物危害容器中,以确保其有毒的真菌孢子不会在空气中传播。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e0a84819-775b-445f-90f5-13d6f0dfad71",
+      "name": "Molina Mold Samples",
+      "nameZh": "莫利纳霉菌样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_MoldSample",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Samples of the deadly Molina Mold securely sealed in biohazard containers to ensure its toxic fungal spores can't get airborne.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "致命的莫利纳霉菌样本被安全地密封在生物危害容器中,以确保其有毒的真菌孢子不会在空气中传播。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7ffb7f6-a91f-46d1-8b96-4d33cf60dee4",
+      "name": "Molina Mold Samples",
+      "nameZh": "莫利纳霉菌样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_MoldSample",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Samples of the deadly Molina Mold securely sealed in biohazard containers to ensure its toxic fungal spores can't get airborne.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "致命的莫利纳霉菌样本被安全地密封在生物危害容器中,以确保其有毒的真菌孢子不会在空气中传播。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fc02c7e6-c09e-4129-9098-5639d4a0513a",
+      "name": "Molina Mold Samples",
+      "nameZh": "莫利纳霉菌样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_MoldSample",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Samples of the deadly Molina Mold securely sealed in biohazard containers to ensure its toxic fungal spores can't get airborne.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "致命的莫利纳霉菌样本被安全地密封在生物危害容器中,以确保其有毒的真菌孢子不会在空气中传播。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1a6cf9f3-18b7-4cf0-9e62-38ab19c127e9",
+      "name": "Molina Mold Treatment",
+      "nameZh": "莫利纳霉菌治疗用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_MoldTreatment",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "A lifesaving treatment for those suffering from exposure to Molina Mold.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "为那些接触莫利纳霉菌的人提供挽救生命的治疗方法。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac5f042f-935a-43bc-9af4-1d4230f9765c",
+      "name": "Molina Mold Treatment",
+      "nameZh": "莫利纳霉菌治疗用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_MoldTreatment",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "A lifesaving treatment for those suffering from exposure to Molina Mold.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "为那些接触莫利纳霉菌的人提供挽救生命的治疗方法。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c550cc01-9191-4276-8a0b-b421d30094c7",
+      "name": "Molina Mold Treatment",
+      "nameZh": "莫利纳霉菌治疗用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_MoldTreatment",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "A lifesaving treatment for those suffering from exposure to Molina Mold.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "为那些接触莫利纳霉菌的人提供挽救生命的治疗方法。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e1307ad1-2dc6-4585-8b16-950bd15f7ea3",
+      "name": "Molina Mold Treatment",
+      "nameZh": "莫利纳霉菌治疗用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_MoldTreatment",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "A lifesaving treatment for those suffering from exposure to Molina Mold.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "为那些接触莫利纳霉菌的人提供挽救生命的治疗方法。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e3b39bb9-6bc7-4a24-8198-839402f34236",
+      "name": "Molina Mold Treatment",
+      "nameZh": "莫利纳霉菌治疗用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_MoldTreatment",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "A lifesaving treatment for those suffering from exposure to Molina Mold.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "为那些接触莫利纳霉菌的人提供挽救生命的治疗方法。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "edd8e509-a5bf-4f23-8b37-b4b6ce8a78d4",
+      "name": "Molina Mold Treatment",
+      "nameZh": "莫利纳霉菌治疗用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_MoldTreatment",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "A lifesaving treatment for those suffering from exposure to Molina Mold.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "为那些接触莫利纳霉菌的人提供挽救生命的治疗方法。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ef2e0da7-c4b5-4359-bd44-a65c17118b1d",
+      "name": "Molina Mold Treatment",
+      "nameZh": "莫利纳霉菌治疗用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_MoldTreatment",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "A lifesaving treatment for those suffering from exposure to Molina Mold.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "为那些接触莫利纳霉菌的人提供挽救生命的治疗方法。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "02784a2a-8a4b-49ad-94b3-7bff0dcc064e",
+      "name": "Molina Ventilation Filters",
+      "nameZh": "莫利纳通风过滤器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_VentFilters",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Special filters developed by Gyson to replace faulty units and purify the air of Molina Mold spores.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Gyson 开发的特殊过滤器,用于更换故障装置并净化莫利纳霉菌孢子的空气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "03520054-e973-4c31-8e8d-4b86e4d8a98f",
+      "name": "Molina Ventilation Filters",
+      "nameZh": "莫利纳通风过滤器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_VentFilters",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Special filters developed by Gyson to replace faulty units and purify the air of Molina Mold spores.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Gyson 开发的特殊过滤器,用于更换故障装置并净化莫利纳霉菌孢子的空气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13e5bd40-c16d-4194-9b36-4cbb6b010ee6",
+      "name": "Molina Ventilation Filters",
+      "nameZh": "莫利纳通风过滤器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_VentFilters",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Special filters developed by Gyson to replace faulty units and purify the air of Molina Mold spores.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Gyson 开发的特殊过滤器,用于更换故障装置并净化莫利纳霉菌孢子的空气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2b111c84-5828-481a-9d50-0acebcc3b4b7",
+      "name": "Molina Ventilation Filters",
+      "nameZh": "莫利纳通风过滤器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_VentFilters",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Special filters developed by Gyson to replace faulty units and purify the air of Molina Mold spores.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Gyson 开发的特殊过滤器,用于更换故障装置并净化莫利纳霉菌孢子的空气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d297211-f4f8-43ed-a7a1-19c8ee8d1d19",
+      "name": "Molina Ventilation Filters",
+      "nameZh": "莫利纳通风过滤器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_VentFilters",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Special filters developed by Gyson to replace faulty units and purify the air of Molina Mold spores.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Gyson 开发的特殊过滤器,用于更换故障装置并净化莫利纳霉菌孢子的空气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b0ada17a-16e9-438f-8eb7-71ff17647e9b",
+      "name": "Molina Ventilation Filters",
+      "nameZh": "莫利纳通风过滤器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_VentFilters",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Special filters developed by Gyson to replace faulty units and purify the air of Molina Mold spores.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Gyson 开发的特殊过滤器,用于更换故障装置并净化莫利纳霉菌孢子的空气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bb9bcd36-e351-4206-9a59-fad9f1fc21ce",
+      "name": "Molina Ventilation Filters",
+      "nameZh": "莫利纳通风过滤器",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_VentFilters",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Special filters developed by Gyson to replace faulty units and purify the air of Molina Mold spores.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "Gyson 开发的特殊过滤器,用于更换故障装置并净化莫利纳霉菌孢子的空气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e4b52fb2-c14c-4763-95d5-42ea8d1911d8",
+      "name": "Mercury Star Runner 2951 Best in Show Livery",
+      "nameZh": "墨丘利 星际快运船 2951展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_BIS2951",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the Star Runner being voted a Best in Show finalist for 2951 with this special blue and black livery.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "庆祝 Star 配送员被选为 2951 年度最佳展会决赛入围者,穿着这款特殊的蓝色和黑色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2f6fbf38-ec6c-457c-b6ca-66c606b6f2f9",
+      "name": "Mercury Star Runner Equinox Livery",
+      "nameZh": "墨丘利 星际快运船 晨昏涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_Equinox_Orange_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Mercury Star Runner Equinox livery blends orange and black for a paint scheme highlighting the unique look of this asymmetrical ship.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "墨丘利 星际快运船 晨昏涂装 混合了橙色和黑色,设计出突出了这款不对称飞船的独特外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70bcbdcb-6969-4bfc-932e-13d146a88f61",
+      "name": "Mercury Star Runner Foundation Guide Livery",
+      "nameZh": "墨丘利 星际快运船 奠基节指导涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_Blue_Turquoise",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "180927dc-55d8-4dc8-9b93-561dec31402b",
+      "name": "Mercury Star Runner Blackguard Livery",
+      "nameZh": "墨丘利 星际快运船 恶棍涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_Blackguard_Black_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring a blue left wing and highlights, the Blackguard livery will make your Mercury Star Runner stand out from the crowd.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "Blackguard 涂装采用蓝色左翼和亮点,将使您的墨丘利 星际快运船 在人群中脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "deb67c9b-b026-4160-8d2c-37aeebf8f161",
+      "name": "Mercury Star Runner Fortuna Livery",
+      "nameZh": "墨丘利 星际快运船 福尔图娜涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_StPatricks2951",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make luck your co-pilot. Boldly set your sights on the stars and adventure forth in style with the Fortuna livery. This Stella Fortuna themed paint scheme is primarily green with grey accents.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "让幸运成为您的副驾驶。大胆地将目光投向星星,并穿着 Fortuna 涂装以时尚的方式冒险。 这个幸运星节主题的油漆方案主要是绿色和灰色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "719676e2-9baa-409b-b4b8-62bc93b92284",
+      "name": "Mercury Star Runner Red Alert Livery",
+      "nameZh": "墨丘利 星际快运船 红色警戒涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_BIS2952_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Stand out from the crowd of conventional courier ships with the Red Alert livery, which makes the Mercury Star Runner metallic red and black.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "从传统的邮递船群中脱颖而出,采用红色警戒涂装,使墨丘利星际快运船呈红色和黑色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d10065b5-1b2f-4490-8f4e-cc0aa75c8d66",
+      "name": "Mercury Star Runner Polar Camo Livery",
+      "nameZh": "墨丘利 星际快运船 极地迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_IAE2950_Grey_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Star Runner with this white and grey camo livery specifically designed for the 2950 IAE event on microTech.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "改装您的 Star 配送员 使用专为 microTech 的 2950 IAE 活动设计的白色和灰色迷彩涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d872613-7823-4889-9eb1-41fb5b9f97d3",
+      "name": "Mercury Star Runner Skyrider Livery",
+      "nameZh": "墨丘利 星际快运船 天空骑士涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_Skyrider_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Stylishly stay ahead of schedule, trouble, and the competition with this custom livery featuring a smoky blue and black paint scheme with bright blue accents for the Mercury Star Runner.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "这款定制涂装采用烟蓝色和黑色油漆方案,并带有亮蓝色调,时尚地领先于计划、麻烦和竞争,适合墨丘利 星际快运船。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "90a87603-95e6-4024-b111-1b19507562ae",
+      "name": "Mercury Star Runner Nightrunner Livery",
+      "nameZh": "墨丘利 星际快运船 夜行者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_Night_Runner",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Meld into the pitch-dark expanse of space with this livery featuring a black paint scheme with gold accents for your Mercury Star Runner.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "这款涂装采用黑色油漆方案和金色点缀,融入漆黑的广阔空间,适合您的墨丘利 星际快运船。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "daeea277-f1d1-4a81-ab17-4753eb7cc11a",
+      "name": "Mercury Star Runner Silver Spark Livery",
+      "nameZh": "墨丘利 星际快运船 银色火花涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_Silver_Spark_Grey_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Emphasize the special shape of the Mercury Star Runner with the Silver Spark livery featuring yellow highlights expertly integrated into the grey and black paint scheme.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "强调墨丘利 星际快运船的特殊形状,银色火花涂装采用黄色亮点,巧妙地融入灰色和黑色油漆方案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "26932086-0a8f-4a38-b357-a254ca2e09c8",
+      "name": "Mercury Star Runner Meridian Livery",
+      "nameZh": "墨丘利 星际快运船 子午线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Star_Runner_PirateWeek_Black_Clear",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Meridian livery gives the Mercury Star Runner a simple yet stylish metallic silver finish.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "Meridian 涂装赋予墨丘利 星际快运船 简单而时尚的金属银色饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f7ea96f-c501-4a35-b3e5-2066c3de469b",
+      "name": "Tilapia Verde Burrito",
+      "nameZh": "墨西哥青辣酱罗非鱼卷饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burrito_02_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.0753,
+        "height": 0.0595,
+        "length": 0.169
+      },
+      "occupancyScu": 0.0008,
+      "description": "This healthy and light burrito features a tortilla wrapper filled with flakey fish in a bright herbal sauce.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "45",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic",
+          "unit": "",
+          "valueZh": "肥大、低代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这款健康的照灯卷饼采用玉米饼皮,里面装满了片状的鱼和明亮的草本酱汁。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f2529d86-4c31-42be-b249-583784b724bc",
+      "name": "Café Musain Sign",
+      "nameZh": "缪尚咖啡馆标志",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "PlayerDeco_Flair_CafeMusain_Sign_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.33,
+        "height": 0.6,
+        "length": 1.26
+      },
+      "occupancyScu": 0.25,
+      "description": "Show off your rebellious streak with this replica Café Musain bar sign. Originally a communal living area for the first settlers of Levski, over time this spot evolved into a performance space, an art gallery, and eventually a bar.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "用这个复制品的 Café Musain 酒吧标志炫耀你的叛逆倾向。最初是第一批定居者的公共生活区 列夫斯基,随着时间的推移,这个地方演变成一个表演空间、一个艺术画廊,并最终变成了一个酒吧。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "afb8a520-7bd4-42ee-9f5e-a20611825291",
+      "name": "RAFT Lovestruck Livery",
+      "nameZh": "木筏 痴情涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_Lovestruck_Pink_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Inspired by the colors of Coramor, the Lovestruck livery is a stylish metallic pink and black look for your RAFT.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "灵感来自科拉爱人节的颜色,Lovestruck 涂装是适合您的 RAFT 的时尚金属粉色和黑色外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2e53c623-fc47-4a9b-8c76-171ada174078",
+      "name": "RAFT Anchor Livery",
+      "nameZh": "木筏 船锚涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_Grey_LightGrey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Anchor livery for the Argo RAFT gets it great look by blending various shades of grey with green undertones.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "南船座 木筏 的 Anchor 涂装通过将各种深浅不一的灰色与绿色底色混合在一起,使其看起来很棒。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7190c568-8bae-4419-9f47-91cb01413d55",
+      "name": "RAFT Hurston Livery",
+      "nameZh": "木筏 赫斯顿动力涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_GoblinG_H_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Hurston livery for the RAFT features the company's logo atop a grey base paint with yellow highlights.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "RAFT 的 Hurston 涂装在带有黄色亮点的灰色底漆上印有该公司的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "adf07b12-f8d6-4baa-ab12-c5788e43e68a",
+      "name": "RAFT ArcCorp Livery",
+      "nameZh": "木筏 弧光集团涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_GoblinG_A_Red_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The ArcCorp livery for the RAFT features the company's logo atop a maroon base paint with black and yellow highlights.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "RAFT 的 ArcCorp 涂装在带有黑色和黄色亮点的栗色底漆上印有该公司的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79fbf83a-af86-4ace-a29d-1eb8cd91b81b",
+      "name": "RAFT Polar Livery",
+      "nameZh": "木筏 极地涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_IAE2951_Grey_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your RAFT with this white and grey livery specifically designed for the 2951 IAE.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "用专为 2951 IAE 设计的白色和灰色涂装改装您的 RAFT。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "851436c4-faf2-458d-8d0e-c05a1a2216a6",
+      "name": "RAFT Crusader Livery",
+      "nameZh": "木筏 十字军工业涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_GoblinG_C_Blue_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Crusader livery for the RAFT features the company's logo atop a light blue base paint with black and white highlights.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "RAFT 的十字军涂装在带有黑白亮点的蓝色底漆上印有该公司的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ca68467f-43ef-4b34-8764-17a1373deeab",
+      "name": "RAFT Hazard Livery",
+      "nameZh": "木筏 危险黄涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Black with yellow highlights, the Hazard is another great livery option for the Argo RAFT.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "黑色和黄色亮点,Hazard 是南船座 木筏的另一个绝佳涂装选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e318f10-454c-4631-bbf8-09f632342635",
+      "name": "RAFT microTech Livery",
+      "nameZh": "木筏 微科公司涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_GoblinG_M_White_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The microTech livery for the RAFT features the company's logo atop a white base paint with light blue and grey highlights.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "RAFT 的 microTech 涂装在白色底漆上印有该公司的标志,并带有蓝色和灰色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e28322f4-3fc1-415c-870f-4acac52e607a",
+      "name": "RAFT Alliance Aid Green Livery",
+      "nameZh": "木筏 援助联盟绿色涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_Clean_Air_Green_Green_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Showcase your dedication to helping Alliance Aid assist the people of Levski during their time of need with this green livery with yellow accents.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "展示您对帮助的奉献精神 援助联盟 在人们需要的时候帮助他们 用这种带有黄色点缀的绿色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "84c2b1ce-377e-4915-ab39-06864e0aa2bb",
+      "name": "RAFT Keystone Livery",
+      "nameZh": "木筏基石涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RAFT_White_Blue_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Crisp white with blue accents, the Keystone livery celebrates the workers whose mining, refining, hauling, salvaging, and more have made the empire what it is today.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "清爽的白色和蓝色点缀,Keystone 涂装庆祝了工人,他们的采矿、炼油、运输、打捞等使帝国成为今天的样子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e3c2c886-3fea-4480-954b-3c1d4a10596f",
+      "name": "Crypt Keycard",
+      "nameZh": "墓室 钥匙卡",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_HackingChip_Gold_Access_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "The best rewards are worth fighting for!",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "最好的奖励值得为之奋斗!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a4ca069-db0b-4f54-bbdc-087c488d87b8",
+      "name": "Musaka Burrito",
+      "nameZh": "穆萨卡卷饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burrito_01_musaka_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.0753,
+        "height": 0.0595,
+        "length": 0.169
+      },
+      "occupancyScu": 0.0008,
+      "description": "This satisfying burrito features a tortilla wrapper filled with spiced vegetables and lentils in a creamy sauce.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "34",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating",
+          "unit": "",
+          "valueZh": "脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "这道令人满意的卷饼的特点是玉米饼皮,里面装满了五香蔬菜和扁豆,配上奶油酱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "22bfac5b-dd4a-403b-a35e-740da4661b24",
+      "name": "Lastaprene",
+      "nameZh": "耐用橡胶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Lastaprene",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "616ae8b4-3adc-4339-aa5c-08aba015adf3",
+      "name": "Lastaprene",
+      "nameZh": "耐用橡胶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Lastaprene",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "76f7d848-ce5d-46ee-89ab-bdc8b6c46c15",
+      "name": "Lastaprene",
+      "nameZh": "耐用橡胶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Lastaprene",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7b218719-e278-4174-902e-4e004391899d",
+      "name": "Lastaprene",
+      "nameZh": "耐用橡胶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Lastaprene",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8621467b-12fd-4d84-a2d1-e846be942f7f",
+      "name": "Lastaprene",
+      "nameZh": "耐用橡胶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Lastaprene",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9107ca52-d38e-4fc1-acfa-ab8af47905ad",
+      "name": "Lastaprene",
+      "nameZh": "耐用橡胶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Lastaprene",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f06d372b-5bfb-4575-90d8-9c55f0741bb8",
+      "name": "Lastaprene",
+      "nameZh": "耐用橡胶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Lastaprene",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f4aebc6d-ab66-4b7a-93ce-69bdd928ca99",
+      "name": "Argo Ore Pod",
+      "nameZh": "南船座 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_Mole",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "/图片/蓝图成品/a0aa90571d8dbec9b6092b39.avif",
+      "mass": 200,
+      "dimensions": {
+        "width": 0.75,
+        "height": 0.75,
+        "length": 0.75
+      },
+      "occupancyScu": 8,
+      "description": "Featuring a simple yet sturdy construction that ensures the easy flow of materials into and out of the container, the Argo Ore Pod is an industry standard designed to work with any compatible mining ship.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "12 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "南船座 矿石吊舱 具有简单而坚固的结构,确保材料轻松进出货柜,是行业标准,旨在与任何兼容的采矿飞船配合使用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "59206c7a-a29c-462a-b318-b86f43c30fa9",
+      "name": "Lengua Sandwich",
+      "nameZh": "牛舌三明治",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_sandwich_01_lengua_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1327,
+        "height": 0.0304,
+        "length": 0.1386
+      },
+      "occupancyScu": 0.0002,
+      "description": "Pickled, smoked tongue and mustard on rye bread.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "descriptionZh": "腌制、烟熏舌头和芥末放在黑麦面包上。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0df31f11-c659-4e7b-ad8b-d15106ed339e",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_AgriculturalSupplies",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "282e0a66-c9e0-4140-95c8-56a511ba2399",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_AgriculturalSupplies",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "491919c3-3003-499e-b540-f9105fdf936d",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_AgriculturalSupplies",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e9e8d41-2b26-41ef-ad34-40511ee253da",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_AgriculturalSupplies",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7be15085-be27-4bc0-9508-85b1aea19b09",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_AgriculturalSupplies",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9bdf3f41-951d-4419-b35d-3230b3060634",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_AgriculturalSupplies",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9c0a567e-0c44-48c1-80a6-87fd28ece6c6",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_AgriculturalSupplies",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae596ace-fb95-43b4-8ad7-e299a771c033",
+      "name": "Agricultural Supplies",
+      "nameZh": "农业用品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_agricultural_supplies_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 74.5,
+      "dimensions": {
+        "width": 0.5018359,
+        "height": 0.5018359,
+        "length": 0.5018359
+      },
+      "occupancyScu": 0.1264,
+      "description": "Items required for agricultural production. Includes fertilizers, feed, and pesticides.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "农业生产所需的物品。包括化肥、饲料和杀虫剂。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7d5de3f3-47be-4e2a-af46-40cc2abecf8c",
+      "name": "Valkyrie 2950 Best In Show Livery",
+      "nameZh": "女武神 2950展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Valkyrie_BIS2950",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Valkyrie with this special 2950 Best in Show livery that is white with grey and gold accents.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "用这款特殊的 2950 Best in Show 涂装定制您的 Valkyrie,该涂装是白色的,带有灰色和金色的点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f90232a-2a34-45d4-bf47-1985139de61d",
+      "name": "Valkyrie Foundation Guide Livery",
+      "nameZh": "女武神 奠基节指导涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Valkyrie_Blue_Turquoise",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "972a37f2-e4b2-4ae2-8e56-e2d43692eb0e",
+      "name": "Valkyrie Light Grey Livery",
+      "nameZh": "女武神 浅灰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Valkyrie_Invictus_Light_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Valkyrie with this livery featuring a light grey color scheme with dark, bold patterns.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "用这款涂装定制您的女武神,该涂装采用浅灰色配色方案和深色、大胆的图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a144a4b6-ad84-489c-8607-313b614350d7",
+      "name": "Valkyrie Sage Livery",
+      "nameZh": "女武神 鼠尾草涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Valkyrie_Invictus_Sage",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Valkyrie with this light green livery.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "用这款照灯绿色涂装定制您的女武神。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e7e359cc-abb6-4efb-8c92-2fdc1bdbdcb3",
+      "name": "Valkyrie Splinter Livery",
+      "nameZh": "女武神 碎片涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Valkyrie_Invictus_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Valkyrie with this fragmented green livery.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "用这种支离破碎的绿色涂装定制你的女武神。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "503de749-36bf-4d79-a161-f83b748a2f2b",
+      "name": "Ophelia Vine Plant",
+      "nameZh": "欧菲利亚藤植物",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Glowing_Vine",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "012b4a4e-2e87-4593-a287-fdc611634038",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Nonmetal_Ouratite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 17250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a7b989c-7111-4d1a-a932-169197adc02a",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Nonmetal_Ouratite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 27223,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "42a04270-7c74-43f7-a64b-80a2b014acfe",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Nonmetal_Ouratite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4313,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "54ae2031-7b7e-47a3-8d38-b02b68c10373",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Nonmetal_Ouratite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8625,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "57a8a123-afcf-4769-9190-86016a14ff68",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Nonmetal_Ouratite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7e084c2c-bdef-40e4-af4f-3308785a23bf",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Nonmetal_Ouratite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 34500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "860b8fb9-0ba3-4f04-9ab8-6f722bff28c0",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Nonmetal_Ouratite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2156,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a52c99f4-f270-4ac2-bbb0-57f67f0345f5",
+      "name": "Ouratite",
+      "nameZh": "欧拉特烃",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Nonmetal_Ouratite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1078,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "25da498c-5cbc-49e9-b351-c5db6bf588b9",
+      "name": "Raw Ouratite",
+      "nameZh": "欧拉特烃原料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Nonmetal_RawOuratite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2156,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7e56f77f-cf29-4631-9bbb-2b8ef039f29f",
+      "name": "Raw Ouratite",
+      "nameZh": "欧拉特烃原料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Nonmetal_RawOuratite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 27223,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c22ff291-0b40-48dc-9a25-9667b3177148",
+      "name": "Raw Ouratite",
+      "nameZh": "欧拉特烃原料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Nonmetal_RawOuratite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1078,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4819160-1cff-4d59-963b-305b95fa70f8",
+      "name": "Raw Ouratite",
+      "nameZh": "欧拉特烃原料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Nonmetal_RawOuratite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4313,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "da08c30f-b989-4417-bb80-06850166207b",
+      "name": "Raw Ouratite",
+      "nameZh": "欧拉特烃原料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Nonmetal_RawOuratite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8625,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e41f195f-5e2c-477c-a95b-7542cde5ce9f",
+      "name": "Raw Ouratite",
+      "nameZh": "欧拉特烃原料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Nonmetal_RawOuratite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 34500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e98a8d9e-9ba2-495a-a3af-4a6b52f6f05f",
+      "name": "Raw Ouratite",
+      "nameZh": "欧拉特烃原料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Nonmetal_RawOuratite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 17250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "735314ca-3b49-4767-9d5b-fab00fd38091",
+      "name": "Partillium",
+      "nameZh": "帕缇利气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Gas_Partiullium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 680,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f84fe1d-2f18-45d6-b62b-82fac27936d4",
+      "name": "Partillium",
+      "nameZh": "帕缇利气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Gas_Partiullium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 25755,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "825081a5-0511-44f3-8219-3e9c363c2ef1",
+      "name": "Partillium",
+      "nameZh": "帕缇利气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Gas_Partiullium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 11000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8cbc82ee-6bd0-44d0-9ec7-3669e56a3968",
+      "name": "Partillium",
+      "nameZh": "帕缇利气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Gas_Partiullium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d74869b-b825-4065-a43b-57a3e7760563",
+      "name": "Partillium",
+      "nameZh": "帕缇利气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Gas_Partiullium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1360,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ed99ca32-048b-429b-8efb-b7a20279583a",
+      "name": "Partillium",
+      "nameZh": "帕缇利气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Gas_Partiullium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fb917ea5-b354-451a-a77b-9c14dc6c6987",
+      "name": "Partillium",
+      "nameZh": "帕缇利气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Gas_Partiullium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5450,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 18,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63a2bf81-28e3-42ce-b4da-055749b6fa79",
+      "name": "Prowler Darkrift Livery",
+      "nameZh": "徘徊者 暗隙涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Silver_Steel_Gunmetal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Slyly drift through darkened skies with the Darkrift livery, which tampers the luster of its metal finishes to make it less conspicuous.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "使用 Darkrift 涂装在黑暗的天空中狡猾地漂移,它篡改了其金属饰面的光泽,使其不那么显眼。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "98b7b00b-086a-4504-92c7-bb5bc8ee8ac9",
+      "name": "Prowler Panthera Livery",
+      "nameZh": "徘徊者 飞豹涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Orange_Gray_Lightgray",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Panthera livery brings bright orange and black highlights to the Prowler.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "Panthera 涂装为徘徊者带来了明亮的橙色和黑色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "28450c13-4f89-4dfa-b571-c25c9ec3f32c",
+      "name": "Prowler Stormbringer Livery",
+      "nameZh": "徘徊者 风暴使者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_IAE2950_Grey_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This custom Prowler livery was created to celebrate the 2950 IAE on microTech. It integrates black and electric blue accents to give the ship a cool new look.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "这款定制的徘徊者涂装是为了庆祝 microTech 的 2950 IAE。它集成了黑色和电蓝色的点缀,赋予飞船酷炫的新外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e5215a48-7a6d-4dd2-9f38-38b20708ba40",
+      "name": "Prowler Luminary Livery",
+      "nameZh": "徘徊者 光辉涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_AlienWeek_Green_Brown_Brown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Luminary livery gives the Prowler a glossy green base paint with brown highlights for a dazzlingly beautiful and complex design.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "Luminary 涂装为 Prowler 提供了带有棕色亮点的光滑绿色底漆,打造出令人眼花缭乱的美丽和复杂的设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e6720b13-ea37-44bd-ac16-418d1b879fbc",
+      "name": "Prowler Harmony Livery",
+      "nameZh": "徘徊者 和谐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Teal_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Harmony livery is meant to showcase Humanity's peaceful relationship with aliens with a semi-pearlescent blue main coat marked with organic reflective red to suggest the coming together of disparate species and cultures. The Harmony livery has been designed and produced by the UEE's Diplomatic Corps and freely licensed to all spacecraft manufacturers. Now Esperia Prowler owners can celebrate the UEE's intentions of working toward a peaceful galaxy.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "Harmony 涂装旨在展示人类与外星人的和平关系,半珠光蓝色的主要外套标有有机反光红色,以暗示不同物种和文化的融合。 Harmony 涂装由地球联合帝国的外交使团设计和生产,并免费授权给所有航天器制造商。现在,埃斯佩里亚 徘徊者 所有者可以庆祝地球联合帝国为和平银河系而努力的意图。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c32bebb4-4519-439e-800c-604f7c902250",
+      "name": "Prowler Torchbearer Livery",
+      "nameZh": "徘徊者 火炬手涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_Orange_Gray_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "A special shimmering finish makes the Torchbearer livery either orange or red depending on the angle your viewing the Prowler.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "特殊的闪光饰面使火炬手涂装为橙色或红色,具体取决于您观看徘徊者的角度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bc001bf6-fecb-4b0b-8d93-96c594b3025d",
+      "name": "Prowler Polar Camo Livery",
+      "nameZh": "徘徊者 极地迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_IAE2950_Grey_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Prowler with this white and grey camo livery specifically designed for the 2950 IAE event on microTech.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "用这款专为 microTech 的 2950 IAE 活动设计的白色和灰色迷彩涂装改装您的徘徊者。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f171609e-962c-482f-93b4-1752b36c39fb",
+      "name": "Prowler Elysian Livery",
+      "nameZh": "徘徊者 极乐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Prowler_IcySilver_Titanium_Titanium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Beautiful blues swirl together with the Elysian livery to bring a truly special look to the Prowler.",
+      "properties": [],
+      "detailPage": 18,
+      "descriptionZh": "美丽的蓝色与极乐世界涂装一起旋转,为徘徊者带来真正特别的外观。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

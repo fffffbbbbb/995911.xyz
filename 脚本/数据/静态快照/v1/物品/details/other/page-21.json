@@ -1,0 +1,3990 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 21,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "ce3db476-5196-45cd-864e-8e61807b9b01",
+      "name": "Sarilus",
+      "nameZh": "沙鲁斯",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Sarilus",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fab3f02c-f973-4d29-a45e-6dcf8e2ea0f8",
+      "name": "Sarilus",
+      "nameZh": "沙鲁斯",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Sarilus",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b3f97a24-b941-4551-ba4b-161b5af139e8",
+      "name": "Desert Quasi Grazer Egg",
+      "nameZh": "沙漠故夕食草兽蛋",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_QuasigrazerEgg",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "A gourmet egg that is renowned for its complex flavor, it is always in demand from restauranteurs and gourmands alike. The flavor of the egg can vary depending on diet and environment. After the eggs are laid, their shells chemically bond to specialized pouches located on the Quasi grazer's belly, where they are carried until they hatch.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "一种以其复杂风味而闻名的美食鸡蛋,总是受到餐厅老板和美食家的需求。鸡蛋的味道会因饮食和环境而异。 卵产下后,它们的壳与位于准放牧动物腹部的特殊袋子化学结合,在那里它们被携带到孵化。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5446ba64-63da-4e7c-9a2b-64f844575a50",
+      "name": "Sand Nomad Plant Pot",
+      "nameZh": "沙漠游牧盆栽",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Static_Pot_Col_Medium_1_Flair_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 1,
+      "description": "Inspired by traditional sand nomad pottery, the desert hues of this plant pot are evocative of the immense dunes of Leir III.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款花盆的灵感来自传统的沙游牧陶器,其沙漠色调让人联想到莱尔三世的巨大沙丘。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1502ef65-babc-4156-a98b-7da764fb8641",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Feynmaline",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1a132c08-28d1-48bf-8e5e-19cc644fedf0",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Mineable",
+      "subTypeZh": "可开采",
+      "className": "MineableRock_GroundVehicle_Carinite_large",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.125,
+        "height": 0.0781,
+        "length": 0.1116
+      },
+      "occupancyScu": 0.001,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "2fab375a-d5ac-4db2-8825-02ec1192acac",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Feynmaline",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "71e93d63-49a2-47fd-aa44-08b0f69ef9c5",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Feynmaline",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79780cfa-8c03-4ec4-b222-a152a03e00c7",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Feynmaline",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f11d2ec-c6ef-4808-b57d-d9d9aae17225",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Feynmaline",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d7a21cac-3c2b-4695-95b7-2042d8f5755e",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Mineral_1H_Feynmaline",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e0acc152-438c-45d0-b34e-2965870b97e4",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Feynmaline",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff8ce1a3-5b62-4715-b207-7a6efd7167bf",
+      "name": "Feynmaline",
+      "nameZh": "熵瞬晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Feynmaline",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "The paramorphic crystalline structure of this mineral is extremely volatile. When extra energy is introduced, as is typical with modern mining, the ore will often explosively degrade into the more stably structured Janalite. This instability makes Feynamline very dangerous to acquire but also extremely valuable as an industrial anti-matter precursor if it can be properly harvested.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这种矿物的副晶型晶体结构极易挥发。当引入额外的能量时,就像现代采矿一样,矿石通常会爆炸性地降解成结构更稳定的 Janalite。 这种不稳定性使得 Feynamline 的获取非常危险,但如果能够正确采伐,它作为工业反物质前体也非常有价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "246a120c-7f2d-483f-8724-511379b505ac",
+      "name": "Ginger Five-Spice Kacho",
+      "nameZh": "生姜五香卡乔面",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Box",
+      "subTypeZh": "盒子",
+      "className": "Food_box_bbk_01_ginger_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1498,
+        "height": 0.0422,
+        "length": 0.1497
+      },
+      "occupancyScu": 0.0008,
+      "description": "Big Benny's kacho is based on traditional family recipes straight from Corel, combining springy noodles and a rich, warm broth to create a taste enjoyed the 'verse over. The Ginger Five-Spice flavor is bright and zesty with a sweet and spicy edge.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "30",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "Big Benny's kacho 以直接来自 Corel 的传统家庭食谱为基础,结合了弹力面条和浓郁、温暖的肉汤,创造出一种令人愉悦的味道。姜五香口味明亮而辛辣,带有甜辣味。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0093bd3b-83cf-4187-a815-052c94416a4d",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_LifeCureMedsticks",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0dbe4f25-b0a7-4ec8-be91-d062ead3cc3d",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_counterfeit_LifeCureMedsticks",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9.3,
+      "dimensions": {
+        "width": 0.4998961,
+        "height": 0.4998961,
+        "length": 0.4998961
+      },
+      "occupancyScu": 0.1249,
+      "description": "The use of these imitation CureLife Medpens has resulted in numerous deaths.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "使用这些仿制药生公司 Medpens 已导致无数人死亡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "167443f4-7211-4e0d-8184-5d7b4b756da0",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_LifeCureMedsticks",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e487854-0134-4864-bd5d-6c423ee387af",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_LifeCureMedsticks",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a2888d5-bfd2-4428-bfd3-5e3ba02d5af8",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_LifeCureMedsticks",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6ad69c48-e535-4d10-8d1a-17036dbd26f4",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_LifeCureMedsticks",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8355ea3e-879b-49d6-a6ef-8a593970b6ab",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_LifeCureMedsticks",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b88f3e8c-e900-4b32-9be0-66a5d32da938",
+      "name": "LifeCure Medsticks",
+      "nameZh": "生疗医疗棒",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_LifeCureMedsticks",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "19ec701c-3273-4e36-8ade-8a469f9134e6",
+      "name": "Bioplastic",
+      "nameZh": "生物塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Bioplastic",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "39fab6e1-8a33-4846-9b5c-d454136ef69e",
+      "name": "Bioplastic",
+      "nameZh": "生物塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Bioplastic",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "44132f93-eb40-40ef-ae7b-991b2455cb9b",
+      "name": "Bioplastic",
+      "nameZh": "生物塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Bioplastic",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "65a1e21f-d7e2-4284-b45c-0a7c3f2bdb73",
+      "name": "Bioplastic",
+      "nameZh": "生物塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Bioplastic",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a6115aec-a72a-418e-aae2-a595d85b0a37",
+      "name": "Bioplastic",
+      "nameZh": "生物塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Bioplastic",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b72e635a-6b17-45a8-b93a-3909a9df41e0",
+      "name": "Bioplastic",
+      "nameZh": "生物塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Bioplastic",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9ce965d-8d90-431b-b312-3bc0859bc6c3",
+      "name": "Bioplastic",
+      "nameZh": "生物塑料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Bioplastic",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1bca935f-85f0-493e-bdf1-208a82b0c936",
+      "name": "Biological Samples",
+      "nameZh": "生物样本",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_BiologicalSamples",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "38e76271-9294-4074-82e0-6eb0cd4bc122",
+      "name": "Holiday Tree",
+      "nameZh": "圣诞树",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_Holiday_Tree",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Holiday Tree Description",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "(PH) 圣诞树 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0b8040e6-1fae-48b5-9e23-597c5949baf5",
+      "name": "Aegis Hammerhead Schematic \"Best in Show Finalist 2949\"",
+      "nameZh": "圣盾 锤头鲨 结构图“2949展会最佳版 决赛参与者”",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Aegs_Hammerhead",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Schematic: Aegis Hammerhead Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Schematic",
+          "label": "原理图",
+          "value": "Aegis Hammerhead Description",
+          "unit": "",
+          "valueZh": "圣盾 锤头鲨 描述"
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "示意图:圣盾 锤头鲨 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "05b6c076-0e6e-4fe8-9ec7-336c7671878f",
+      "name": "Aegis Reclaimer Schematic \"Best in Show Finalist 2949\"",
+      "nameZh": "圣盾 回收者 结构图“2949展会最佳版 决赛参与者”",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Aegs_Reclaimer",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Schematic: Aegis Reclaimer Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Schematic",
+          "label": "原理图",
+          "value": "Aegis Reclaimer Description",
+          "unit": "",
+          "valueZh": "圣盾 回收者 描述"
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "原理图:圣盾 回收者 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ca5401a4-d0f6-46d2-839a-53f6557ccc14",
+      "name": "Aegis Idris-M Model",
+      "nameZh": "圣盾 伊德里斯-M 型号",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Flair_Aegis_Idris_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 4.63,
+      "description": "A faithful recreation of an iconic spacecraft, the Aegis Idris is lovingly recreated by Taketsu Starship Models for display on your hangar floor. One of the most favored frigates by the UEE Navy, this large-scale model highlights the Idris-M's imposing hull, wide range of turrets, and powerful engines.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "圣盾 伊德里斯 忠实地再现了标志性的航天器,由 Taketsu Starship Models 精心再现,用于显示器 在你的机库 地板上。 作为 UEE海军 最喜欢的护卫舰之一,这款大型模型突出了伊德里斯-M雄伟的船体、广泛的炮塔和强大的发动机。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cf22e114-9a98-474c-8da7-41eb3de33441",
+      "name": "Paladin Downstream Livery",
+      "nameZh": "圣骑士 暗流涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Paladin_blue_black_black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Downstream livery features subtle shades of blue and black to help the Paladin discreetly reach drop zones.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "下游涂装采用微妙的蓝色和黑色色调,帮助圣骑士谨慎地到达降落区。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba0b1daa-a560-4894-ac5f-2845f5eda326",
+      "name": "Paladin Steadfast Livery",
+      "nameZh": "圣骑士 坚定涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Paladin_grey_black_green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Bring a grey base paint with green highlights to the Paladin with the Steadfast livery.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "为带有绿色亮点的灰色底漆与坚定涂装的圣骑士一起。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c507205-7599-4e75-add1-3b51b8b993dd",
+      "name": "Paladin Carmine Livery",
+      "nameZh": "圣骑士 绛红涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Paladin_grey_black_red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip the Carmine livery with its bold red highlights atop a grey base paint to make the Paladin easier to spot amidst the fog the war.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "在灰色底漆上装备胭脂红涂装,使其在大胆的红色亮点上,使圣骑士在战争中的迷雾中更容易被发现。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f08c0ec-5e54-4bf6-a32d-5fc103459a3e",
+      "name": "Paladin Solaris Livery",
+      "nameZh": "圣骑士 日耀涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Paladin_cream_yellow_green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Showcasing the Paladin's powerful design, the wild greens, beige, and yellow of the Solaris livery demonstrate that this is not a ship to be trifled with.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "Solaris 涂装的狂野绿色、米色和黄色展示了 Paladin 强大的设计,表明这不是一艘可以轻视的飞船。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6ee86b45-0502-4c86-88f5-32c6b573e0ad",
+      "name": "Paladin Galahad Livery",
+      "nameZh": "圣骑士 圣洁涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Paladin_white_black_grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Blend into the clouds until ready to strike with the Galahad livery for the Paladin, which features a white base paint with black and grey highlights.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "融入云层,直到准备好穿上圣骑士的加拉哈德涂装,该涂装采用白色底漆,带有黑色和灰色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d408a0a-cfbd-4c76-ba56-14a69fe60dce",
+      "name": "Paladin Shadowfall Livery",
+      "nameZh": "圣骑士 影陨涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Paladin_black_black_black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Slip under the radar using this foreboding collection of blacks and greys, featured in the Shadowfall livery.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "使用这个不祥的黑色和灰色系列,在雷达下溜走,以影落镇涂装为特色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ea3c4eb8-a906-4ad5-8b4c-553f608b202a",
+      "name": "Paladin Alliance Aid Camo Livery",
+      "nameZh": "圣骑士 援助联盟迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Paladin_Clean_Air_Black_Grey_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Showcase your dedication to helping Alliance Aid assist the people of Levski during their time of need with this grey camo livery.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "展示您对帮助的奉献精神 援助联盟 在人们需要的时候帮助他们 这件灰色迷彩涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "50fe5604-31dd-4391-8213-1ba23ef51f7d",
+      "name": "Crusader Accent Chair",
+      "nameZh": "十字军 休闲椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_CRUS_template",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 1.11,
+        "height": 1.56,
+        "length": 1.23
+      },
+      "occupancyScu": 2.14,
+      "description": "Styled after the seats aboard the Crusader Starlifter, this grey and white accent chair is fantastic way to show your love of space travel even when staying at home.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款灰色和白色的椅子仿照十字军 Starlifter 上的座椅设计,即使在家里也能展示您对太空旅行的热爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9dd39148-3939-4c8a-8b0d-82a25b5de3bf",
+      "name": "Crusader Accent Chair",
+      "nameZh": "十字军 休闲椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_CRUS_starlifter_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.51,
+        "height": 1.12,
+        "length": 0.66
+      },
+      "occupancyScu": 0.38,
+      "description": "Styled after the seats aboard the Crusader Starlifter, this grey and white accent chair is fantastic way to show your love of space travel even when staying at home.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款灰色和白色的椅子仿照十字军 Starlifter 上的座椅设计,即使在家里也能展示您对太空旅行的热爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f6b8a64a-86e0-4b7a-b914-41635a8c6b86",
+      "name": "Crusader White Pawn",
+      "nameZh": "十字军白兵",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_pawn_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist white chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的白色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b29a3c09-396c-4fb3-8eb9-1e500c480f78",
+      "name": "Crusader White Rook",
+      "nameZh": "十字军白车",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_rook_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist white chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的白色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "695bc8fd-cc2d-4712-bf05-802b45084cec",
+      "name": "Crusader White Queen",
+      "nameZh": "十字军白后",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_queen_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist white chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的白色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "78f9d8ca-a005-4756-9b9e-e748db77893b",
+      "name": "Crusader White Knight",
+      "nameZh": "十字军白马",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_knight_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist white chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的白色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7c88505-5865-4198-945e-6850e7cc1b16",
+      "name": "Crusader White King",
+      "nameZh": "十字军白王",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_king_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist white chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的白色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13a84550-dd2f-487e-a2b8-8e58b03f3acb",
+      "name": "Crusader White Bishop",
+      "nameZh": "十字军白象",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_bishop_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist white chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的白色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13693c31-305c-4aba-8e29-152237abfdd3",
+      "name": "Crusader Black Pawn",
+      "nameZh": "十字军黑兵",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_pawn_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist black chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的黑色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a205e53a-33b9-42bb-9929-a444bb45ea68",
+      "name": "Crusader Black Rook",
+      "nameZh": "十字军黑车",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_rook_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist black chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的黑色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c460458-c9dc-4663-848e-7ef9525e6681",
+      "name": "Crusader Black Queen",
+      "nameZh": "十字军黑后",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_queen_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist black chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的黑色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d8addd7a-0920-4030-89a5-6e1a7a366a93",
+      "name": "Crusader Black Knight",
+      "nameZh": "十字军黑马",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_knight_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist black chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的黑色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a53de68b-2840-4866-b772-f1fc8d24618b",
+      "name": "Crusader Black King",
+      "nameZh": "十字军黑王",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_king_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist black chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的黑色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c76d7240-d73f-435c-8073-ff4c7287ea9e",
+      "name": "Crusader Black Bishop",
+      "nameZh": "十字军黑象",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_game_chess_1_bishop_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Included with the Mercury Star Runner from Crusader Industries, this minimalist black chess piece has a marble base.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款极简主义的黑色棋子包含在十字军工业的墨丘利星际快运船中,具有大理石底座。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3321d5b3-f91b-4eef-9781-b3c6454e2153",
+      "name": "Rock Slab",
+      "nameZh": "石板",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Mineable",
+      "subTypeZh": "可开采",
+      "className": "MinableRock_FPS_GameplayObstacle_RCD",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.1027,
+        "height": 0.1213,
+        "length": 0.1256
+      },
+      "occupancyScu": 0.001,
+      "description": "A thin, natural formation of rock.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "一种薄薄的自然岩石。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8f326db5-64e8-4399-be7d-16bdde99e05e",
+      "name": "Rock Slab",
+      "nameZh": "石板",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Mineable",
+      "subTypeZh": "可开采",
+      "className": "MinableRock_FPS_GameplayObstacle_RCD_ice",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 0.1027,
+        "height": 0.1213,
+        "length": 0.1256
+      },
+      "occupancyScu": 0.001,
+      "description": "A thin, natural formation of rock.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "一种薄薄的自然岩石。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63cd8bfe-1b58-45aa-9e92-93271ecdbdee",
+      "name": "Stone Bug Shell",
+      "nameZh": "石虫壳",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Stonebug",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0325,
+      "description": "Known to curl into a tight ball when threatened, the stone bug is sought after for its tough shell, which can be removed and used as a durable material that has even been utilized in certain armor composites.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "众所周知,石虫在受到威胁时会卷曲成一个紧密的球,因其坚韧的外壳而受到追捧,可以将其移除并用作耐用材料,甚至已用于某些装甲复合材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b765ff3-4cea-403c-8dda-fab783eaf73b",
+      "name": "Stone Bug Shell",
+      "nameZh": "石虫壳",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_CY_harvestable_stonebug_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0325,
+      "description": "Known to curl into a tight ball when threatened, the stone bug is sought after for its tough shell, which can be removed and used as a durable material that has even been utilized in certain armor composites.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "众所周知,石虫在受到威胁时会卷曲成一个紧密的球,因其坚韧的外壳而受到追捧,可以将其移除并用作耐用材料,甚至已用于某些装甲复合材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "778b4ee1-4dbb-4656-899b-afc3d8f8b9be",
+      "name": "Amiant Pod",
+      "nameZh": "石棉荚",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Amiant",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8788316d-ccdb-4ca3-a1e0-9e6e11a0496f",
+      "name": "Amiant Pod",
+      "nameZh": "石棉荚",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Amiant",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "Harvested from the amiant tree, the fibrous husks of these seed pods are used to make heat resistant textiles. Once removed, the husks must first be soaked in a chemical solution before the fibers can be separated out.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这些种子荚的纤维壳是从阿米安特树上收获的,用于制造耐热纺织品。一旦去除,必须先将外壳浸泡在化学溶液中,然后才能分离出纤维。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3a160f92-022f-4514-b986-5b7e50306b9c",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Quartz",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43a33d46-7c6e-4324-9a99-ccce709339ab",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Quartz",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "90f1dbab-f814-41fa-ad18-e4e232246d92",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Quartz",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "91b33006-bc9c-45eb-8cb6-b4de57940a5c",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_minerals_quartz_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.4992052,
+        "height": 0.4992052,
+        "length": 0.4992052
+      },
+      "occupancyScu": 0.1244,
+      "description": "A chiral crystal composed of silicon and oxygen that can be found in a wide variety of forms and colors.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "一种由硅和氧气组成的手性晶体,有多种形式和颜色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "92e4fdd4-e6a4-4ad0-bbb9-8c912691112c",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Mineral_Quartz",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ab76b57c-692c-4de5-a917-eefd2ea4ccbd",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Quartz",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c00b5099-21bc-45b5-afdd-6710b37d2a91",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Quartz",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c1a66029-7e8d-4209-8e9e-e54a0902ef08",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Quartz",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fbb353b5-058d-4929-aece-dba5f395b848",
+      "name": "Quartz",
+      "nameZh": "石英",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Quartz",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4a85671f-e17b-4792-af89-9b1f352645e1",
+      "name": "Quartz (Raw)",
+      "nameZh": "石英（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Raw_Quartz",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "77ad9677-5f61-474e-a9f2-3115d73488fb",
+      "name": "Quartz (Raw)",
+      "nameZh": "石英（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Raw_Quartz",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "967202d0-e6fb-4762-96d0-1f9b3ce0d803",
+      "name": "Quartz (Raw)",
+      "nameZh": "石英（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Raw_Quartz",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae26a947-0af4-4d0b-b708-649ed6ba73f1",
+      "name": "Quartz (Raw)",
+      "nameZh": "石英（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Raw_Quartz",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bea67b68-1ef9-4932-b596-7d632201eee2",
+      "name": "Quartz (Raw)",
+      "nameZh": "石英（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Raw_Quartz",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ca89daa9-c5e5-453a-a6cd-17136105d8f7",
+      "name": "Quartz (Raw)",
+      "nameZh": "石英（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Raw_Quartz",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ed4d01fe-f49b-47d1-a3b5-96d3d020b455",
+      "name": "Quartz (Raw)",
+      "nameZh": "石英（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Raw_Quartz",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d2c4d4b2-5d1a-4d03-a3ac-ebf70f60c55d",
+      "name": "Centennial Bloom Plant",
+      "nameZh": "世纪花植物",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Xian_Plant",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d913a94-17c0-4309-9e92-bad80dfb593f",
+      "name": "Drake Caterpillar Schematic",
+      "nameZh": "示意图：德雷克 毛虫",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Drak_Caterpillar",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Try not to get lost in the detailed schematic for Drake's massive cargo ship, the Caterpillar. These blueprints are a part of Esperia's \"Masters of Design\" series, which shares classic ship schematics from their massive archive.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "尽量不要迷失在德雷克的大型货物飞船的详细原理图中,卡特彼勒。这些蓝图是埃斯佩里亚的\"设计大师\"系列的一部分,该系列分享了经典的 飞船 来自他们庞大的档案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a039ab20-5484-4211-972b-facfa59f5233",
+      "name": "Drake Caterpillar Schematic \"Best in Show Champion 2949\"",
+      "nameZh": "示意图：德雷克 毛虫 “2949展会最佳版 冠军”",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Drak_Caterpillar_2",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Schematic: Drake Caterpillar 2 Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Schematic",
+          "label": "原理图",
+          "value": "Drake Caterpillar 2 Description",
+          "unit": "",
+          "valueZh": "德雷克 毛虫 2 描述"
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "示意图:德雷克 毛虫 2 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c1052271-934d-469f-83de-220de01ec8d5",
+      "name": "Drake Dragonfly Schematic",
+      "nameZh": "示意图：德雷克 蜻蜓",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Drak_Dragonfly",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Check out how Drake packed everything into the compact, open-canopy Dragonfly space bike with this schematic, which is the final entry into Esperia's \"Masters of Design\" series.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "看看 Drake 如何用这个原理图将所有东西装进紧凑的开放式顶篷蜻蜓太空自行车中,这是埃斯佩里亚\"设计大师\"系列的最后一个作品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "867024e7-5448-458e-8b2d-af09ab78fb02",
+      "name": "Drake Cutlass Schematic \"Best in Show Finalist 2949\"",
+      "nameZh": "示意图：德雷克 弯刀 “2949展会最佳版 决赛参与者”",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Drak_Cutlass",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Schematic: Drake Cutlass Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Schematic",
+          "label": "原理图",
+          "value": "Drake Cutlass Description",
+          "unit": "",
+          "valueZh": "Drake 弯刀描述"
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "示意图:Drake Cutlass 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e24792f-7f27-47b5-bced-2b6fda637dc4",
+      "name": "Drake Herald Schematic",
+      "nameZh": "示意图：德雷克 信使",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Drak_Herald",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "This schematic, faithfully restored and displayed as part of Esperia's \"Masters of Design\" series, exposes the secrets that make the speedy Drake Herald an excellent data runner.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这张示意图被忠实地修复并作为埃斯佩里亚的\"设计大师\"系列的一部分展示,揭示了使快速的秘密 德雷克 信使 成为一名出色的数据配送员。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f12be0e-97a6-4596-9c4e-e9f995b50e36",
+      "name": "Origin 85X Schematic",
+      "nameZh": "示意图：起源 85X",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Orig_85X",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "PH Schematic: Get to know every inch of the Origin 85X with the schematics for this agile and luxurious racer from Origin.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Schematic",
+          "label": "原理图",
+          "value": "Get to know every inch of the Origin 85X with the schematics for this agile and luxurious racer from Origin",
+          "unit": "",
+          "valueZh": "通过这款来自 Origin 的敏捷豪华赛车手的原理图,了解 Origin 85X 的每一寸"
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "PH 原理图: 通过这款敏捷豪华的 Origin 赛车手的原理图了解 Origin 85X 的每一寸。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "066d0236-8894-411e-bbb1-1eb301fd78e4",
+      "name": "Aegis Sabre Schematic",
+      "nameZh": "示意图：圣盾 军刀",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Aegs_Vindicator",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "PH Schematic: This schematic reveals the design Aegis used to allow the Sabre to be both a rapid responder and a deadly dogfighter.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Schematic",
+          "label": "原理图",
+          "value": "This schematic reveals the design Aegis used to allow the Sabre to be both a rapid responder and a deadly dogfighter",
+          "unit": "",
+          "valueZh": "该示意图揭示了宙斯盾用于使军刀既能成为快速反应者又能成为致命的斗士的设计"
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "PH 示意图: 该示意图揭示了宙斯盾用于使军刀既能成为快速反应者又能成为致命的战斗机的设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6cacdf9c-2fb0-457d-ac7f-4f9eee580f3c",
+      "name": "Aegis Vanguard Hoplite Schematic",
+      "nameZh": "示意图：圣盾 先锋 重装兵",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Aegs_Vanguard_Hoplite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Thanks to Esperia's \"Masters of Design\" series, you can examine the schematics for the Vanguard Hoplite to see what Aegis did to convert this deep space fighter into a dedicated boarding ship.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "感谢埃斯佩里亚的\"设计大师\"系列,您可以检查先锋重装兵的原理图,看看宙斯盾如何将这架深空战斗机改装成专用的登船飞船。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "75ce606e-4407-46a1-bed2-06adad2766b0",
+      "name": "Anvil Hurricane Schematic",
+      "nameZh": "示意图：铁砧 飓风",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Anvl_Hurricane",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "See how Anvil engineers modernized the Hurricane's classic design by Casse Aerospace with this official schematic generously donated by Anvil Aerospace, which is a part of Esperia's \"Masters of Design\" series.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "看看 Anvil 工程师如何通过 Casse Aerospace 慷慨捐赠的官方原理图对 Hurricane 的经典设计进行现代化改造,这是埃斯佩里亚\"设计大师\"系列的一部分。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0ce42122-6d95-4890-816b-cba4192d43ea",
+      "name": "Anvil Terrapin Schematic",
+      "nameZh": "示意图：铁砧 水龟",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Argo_Mpuv",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "This schematic penetrates the layers of armor protecting the Terrapin to show what makes this scanning ship one tough nut to crack. This is thanks to Esperia's \"Masters of Design\" series, which shares classic ship schematics from their extensive archive.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这张示意图穿透了保护水龟的装甲层,展示了是什么让它 扫描中 飞船 一个难以破解的难题。这要归功于 埃斯佩里亚的\"设计大师\"系列,该系列分享了经典的 飞船 来自其广泛档案的示意图。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "891bd240-88e9-4dbf-9b50-743cf7c2c5b1",
+      "name": "Mirai Razor Schematic",
+      "nameZh": "示意图：未来 剃刀",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Misc_Razor",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "The schematic for this endurance racer shows off the distinctly Xi'an engines and thrusters used by the Mirai Razor. It's a welcome addition to Esperia's \"Masters of Design\" series, as the ship beautifully blends both Human and Xi'an technology.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "这款耐力赛车手的示意图展示了未来剃刀使用的明显西安发动机和推进器。 这是 欢迎光临 埃斯佩里亚的\"设计大师\"系列的补充,因为飞船完美地融合了人类和西安技术。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfbe828e-a85a-4fc8-8230-2451029278d6",
+      "name": "MISC Prospector Schematic",
+      "nameZh": "示意图：武藏 勘探者",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Misc_Prospector",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Dig behind the hull of the MISC Prospector, one of the UEE's preeminent solo mining vessels, with this detailed schematic. Esperia's \"Masters of Design\" official blueprint, faithfully reproduced from the original MISC archive, goes under the panels to show all the systems of this durable worker.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "挖掘武藏勘探者号的船体后面,这是地球联合帝国杰出的单人采矿船,并附上这张详细的示意图。 埃斯佩里亚的\"设计大师\"官方蓝图忠实地复制了原始的 MISC 档案,在面板下方展示了这位耐用工人的所有系统。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ddfe03ee-7235-45ea-a413-1ab77ca5000a",
+      "name": "RSI Polaris Schematic",
+      "nameZh": "示意图：RSI 北极星",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Schematic_Rsi_Polaris",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Next in the \"Masters of Design\" series from Esperia are schematics for RSI's latest Corvette-class capital ship which has quickly become popular with both the military and militias for its aggressive torpedo loadout.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "埃斯佩里亚的\"设计大师\"系列的下一个是 RSI 最新护卫舰级资本飞船的示意图,该舰因其激进的鱼雷装载而迅速受到军队和民兵的欢迎。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "14cafc40-4ee4-41c6-bda8-c9e26edca389",
+      "name": "Audio-Visual Equipment",
+      "nameZh": "视听设备",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_ElectronicsEquipment",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "531183c0-0859-4c47-832f-82796185ee3b",
+      "name": "Audio-Visual Equipment",
+      "nameZh": "视听设备",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_ElectronicsEquipment",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "601ef496-22d0-403f-9de3-d9a1869ac4dc",
+      "name": "Audio-Visual Equipment",
+      "nameZh": "视听设备",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_ElectronicsEquipment",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "66a48bdc-e86c-4ff8-959a-b447e4403049",
+      "name": "Audio-Visual Equipment",
+      "nameZh": "视听设备",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ElectronicsEquipment",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0a8302c4-881e-4492-b8f5-f38341e86660",
+      "name": "Handmade Glazed Mug",
+      "nameZh": "手工琉璃杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_mug_frontier_stoneware_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "This slab-built pottery mug with ridged detailing was crafted by hand and finished with a speckled glaze.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 564,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 21,
+      "descriptionZh": "这款带有脊状细节的板式陶杯是手工制作的,并涂有斑点釉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "08c615d0-3d09-4070-81d1-030414317fa5",
+      "name": "Guardian Whiteout Livery",
+      "nameZh": "守护者 白盲涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_White_White_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring a dramatically stark all-white finish, the Whiteout livery highlights the powerful form of the Guardian.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "Whiteout 涂装采用极其鲜明的全白色饰面,突出了守护者的强大外形。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5149f401-4438-4674-b7a5-46647bfe4edf",
+      "name": "Guardian Peninsula Livery",
+      "nameZh": "守护者 半岛涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_MX_Tan_Green_Tan",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Shades of stony tans and earthen browns create a grounded look for the Peninsula livery.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "石棕褐色和土棕色的色调为半岛涂装营造出接地气的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "de52e8a4-f5b9-4cc6-b7d8-7b2214949cab",
+      "name": "Guardian Red Skies Livery",
+      "nameZh": "守护者 赤霄涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_Red_Grey_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Soar into the setting sun with this sharp collection of reds and whites in the Guardian Red Skies livery.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "在守护者赤霄涂装中,带着这套鲜明的红色和白色系列翱翔在夕阳中。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f0a22a74-8e12-4142-bf0e-cd6710e1b6e5",
+      "name": "Guardian Harlequin Livery",
+      "nameZh": "守护者 丑角涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_MX_Green_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Primarily a sharp green with black accents, the Harlequin livery proudly displays the Mirai name and logo.",
+      "properties": [],
+      "detailPage": 21,
+      "descriptionZh": "Harlequin 涂装主要是带有黑色点缀的锐绿色,自豪地展示了 未来的名字和标志。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

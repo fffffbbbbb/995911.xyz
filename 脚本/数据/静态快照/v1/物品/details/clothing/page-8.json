@@ -1,0 +1,6937 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 8,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "c841b95c-1b80-4738-9516-f06d2b4cf787",
+      "name": "Cardona Jacket Yellow",
+      "nameZh": "卡多纳 夹克 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_06_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Cardona 是一款实用夹克,专为在寒冷天气环境中的性能而设计。具有高领,可提供更好的防风保护,并设有多个口袋,可存放任何生存必需品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b8d7a88-96b4-49fd-b135-5532c72f8ee0",
+      "name": "Cardona Jacket Blue",
+      "nameZh": "卡多纳 夹克 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_06_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Cardona 是一款实用夹克,专为在寒冷天气环境中的性能而设计。具有高领,可提供更好的防风保护,并设有多个口袋,可存放任何生存必需品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37d289d8-c7f9-4b04-96d3-647465eb4146",
+      "name": "Cardona Jacket Sand",
+      "nameZh": "卡多纳 夹克 沙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_06_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Cardona 是一款实用夹克,专为在寒冷天气环境中的性能而设计。具有高领,可提供更好的防风保护,并设有多个口袋,可存放任何生存必需品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a8a85c8-aa4f-423d-bb89-4348ecfcf736",
+      "name": "Cardona Jacket Carmine",
+      "nameZh": "卡多纳 夹克 胭脂红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_06_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Cardona is a utility jacket designed for performance in cold weather environments. Featuring a high collar for better wind protection and numerous pockets to store any survival essentials.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Cardona 是一款实用夹克,专为在寒冷天气环境中的性能而设计。具有高领,可提供更好的防风保护,并设有多个口袋,可存放任何生存必需品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d9b967ca-5f23-4a0b-a601-49bb98ed18ab",
+      "name": "Carragio Jacket Charcoal",
+      "nameZh": "卡拉乔洛 夹克 炭灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_06_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This charcoal jacket is sure to turn heads with its felted, forest green accented sleeves and tails, geometric graphic inlay, and metallic collar accents. The finishing touch to complete the look is a deep burgundy pocket square.\n\nWomen's sizes currently not available.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这款木炭夹克的毛毡、森林绿色的袖子和尾巴、几何图形镶嵌和金属衣领装饰一定会吸引眼球。完成外观的点睛之笔是深酒红色口袋方巾。\n\n目前没有女装尺码。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "abf5bbf0-7ae5-4d35-a608-5a8591350edb",
+      "name": "Carragio Jacket Grey",
+      "nameZh": "卡拉乔洛夹克 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_06_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This light grey jacket is sure to turn heads with its diamond accented sleeves and tails, geometric graphic inlay, and metallic collar accents. The finishing touch to complete the look is a deep burgundy pocket square.\n\nWomen's sizes currently not available.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这款浅灰色夹克的菱形袖子和尾巴、几何图形镶嵌和金属衣领装饰一定会吸引眼球。完成外观的点睛之笔是深酒红色口袋方巾。\n\n目前没有女装尺码。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fc251db0-c0ef-4df9-acf1-f5ee28b2f18f",
+      "name": "Calister Jacket Shuttle Gray",
+      "nameZh": "卡利斯特 夹克 灰色班车",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_09_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Calister Jacket by Habidash is made with thick synthetic fabric intended to ensure full body coverage. The cross-body panel that shapes the silhouette of the design provides additional insulation in harsher conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡利斯特夹克 by 哈比达什 由厚实的合成织物制成,旨在确保全面覆盖身体。塑造设计轮廓的交叉身体面板在更恶劣的条件下提供额外的隔热效果。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c0a76c89-7b05-4f94-9c15-0fc31ecfdfc1",
+      "name": "Calister Jacket Armadillo",
+      "nameZh": "卡利斯特 夹克 犰狳",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_09_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Calister Jacket by Habidash is made with thick synthetic fabric intended to ensure full body coverage. The cross-body panel that shapes the silhouette of the design provides additional insulation in harsher conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡利斯特夹克 by 哈比达什 由厚实的合成织物制成,旨在确保全面覆盖身体。塑造设计轮廓的交叉身体面板在更恶劣的条件下提供额外的隔热效果。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61850441-da29-45fc-a443-7ab5d527746f",
+      "name": "Calister Jacket Tosca",
+      "nameZh": "卡利斯特 夹克 托斯卡",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_09_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Calister Jacket by Habidash is made with thick synthetic fabric intended to ensure full body coverage. The cross-body panel that shapes the silhouette of the design provides additional insulation in harsher conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡利斯特夹克 by 哈比达什 由厚实的合成织物制成,旨在确保全面覆盖身体。塑造设计轮廓的交叉身体面板在更恶劣的条件下提供额外的隔热效果。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d9ab1663-805a-433c-b6c2-a4223ecba75d",
+      "name": "Calister Jacket Westar",
+      "nameZh": "卡利斯特 夹克 西塔",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_09_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Calister Jacket by Habidash is made with thick synthetic fabric intended to ensure full body coverage. The cross-body panel that shapes the silhouette of the design provides additional insulation in harsher conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡利斯特夹克 by 哈比达什 由厚实的合成织物制成,旨在确保全面覆盖身体。塑造设计轮廓的交叉身体面板在更恶劣的条件下提供额外的隔热效果。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "90f48522-b1b5-4afe-b672-b03d6f296c80",
+      "name": "Calister Pants",
+      "nameZh": "卡利斯特 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Calister Pants by Habidash are made with thick synthetic fabric intended to ensure coverage of the wearer's legs even in adverse environmental conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "卡利斯特 裤子 by 哈比达什 采用厚合成织物制成,即使在不利的环境条件下也能确保覆盖佩戴者的腿部。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "73639b78-2bf1-40cf-9470-74335a3fe53f",
+      "name": "Calister Pants Shuttle Gray",
+      "nameZh": "卡利斯特 裤子 灰色班车",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_04_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Calister Pants by Habidash are made with thick synthetic fabric intended to ensure coverage of the wearer's legs even in adverse environmental conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "卡利斯特 裤子 by 哈比达什 采用厚合成织物制成,即使在不利的环境条件下也能确保覆盖佩戴者的腿部。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5de8da89-6384-41b3-a3d8-9487768b9b6c",
+      "name": "Calister Pants Armadillo",
+      "nameZh": "卡利斯特 裤子 犰狳",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_04_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Calister Pants by Habidash are made with thick synthetic fabric intended to ensure coverage of the wearer's legs even in adverse environmental conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "卡利斯特 裤子 by 哈比达什 采用厚合成织物制成,即使在不利的环境条件下也能确保覆盖佩戴者的腿部。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a3b0ef25-c188-49f4-9a70-30efad2b0818",
+      "name": "Calister Pants Tosca",
+      "nameZh": "卡利斯特 裤子 托斯卡",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_04_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Calister Pants by Habidash are made with thick synthetic fabric intended to ensure coverage of the wearer's legs even in adverse environmental conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "卡利斯特 裤子 by 哈比达什 采用厚合成织物制成,即使在不利的环境条件下也能确保覆盖佩戴者的腿部。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a92cab3c-d2a6-4a4c-8940-8ee722edeca9",
+      "name": "Calister Pants Westar",
+      "nameZh": "卡利斯特 裤子 西塔",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_04_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Calister Pants by Habidash are made with thick synthetic fabric intended to ensure coverage of the wearer's legs even in adverse environmental conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "卡利斯特 裤子 by 哈比达什 采用厚合成织物制成,即使在不利的环境条件下也能确保覆盖佩戴者的腿部。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4465e84b-3244-4f8a-bb7e-0f84cf2d9a02",
+      "name": "Calister Jacket",
+      "nameZh": "卡利斯特夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_09_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Calister Jacket by Habidash is made with thick synthetic fabric intended to ensure full body coverage. The cross-body panel that shapes the silhouette of the design provides additional insulation in harsher conditions.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡利斯特夹克 by 哈比达什 由厚实的合成织物制成,旨在确保全面覆盖身体。塑造设计轮廓的交叉身体面板在更恶劣的条件下提供额外的隔热效果。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "16c9511b-cbcd-4ce5-887b-a0c5d2ec2777",
+      "name": "Kamar Jacket",
+      "nameZh": "卡马尔 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jacket_02_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Kamar is a modern update on a classic style featuring a truly unique design and silhouette. Centered around an ultra-soft velvet front panel, it features a fitted collar, wide pleated waistband, and bishop sleeves cinched by extra long cuffs. The result is a formal top that's bold yet timeless.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Kamar 是经典款式的现代更新,具有真正独特的设计和廓形。它以超柔软的天鹅绒前面板为中心,采用合身衣领、宽褶皱腰带和由超长袖口收紧的主教袖。 结果是一款大胆而永恒的正式上衣。",
+      "sourceRecordCount": 5
+    },
+    {
+      "id": "da7ee8bc-5cd0-4701-b628-ae4feb79af6c",
+      "name": "Kamar Jacket White and Turquoise",
+      "nameZh": "卡马尔 夹克 白色/绿松石色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jacket_02_06_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Kamar is a modern update on a classic style featuring a truly unique design and silhouette. Centered around an ultra-soft velvet front panel, it features a fitted collar, wide pleated waistband, and bishop sleeves cinched by extra long cuffs. The result is a formal top that's bold yet timeless.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Kamar 是经典款式的现代更新,具有真正独特的设计和廓形。它以超柔软的天鹅绒前面板为中心,采用合身衣领、宽褶皱腰带和由超长袖口收紧的主教袖。 结果是一款大胆而永恒的正式上衣。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f258f27c-84ea-431f-b111-b1c783132702",
+      "name": "Kamar Jacket Light Blue",
+      "nameZh": "卡马尔 夹克 淡蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jacket_02_04_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Kamar is a modern update on a classic style featuring a truly unique design and silhouette. Centered around an ultra-soft velvet front panel, it features a fitted collar, wide pleated waistband, and bishop sleeves cinched by extra long cuffs. The result is a formal top that's bold yet timeless.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Kamar 是经典款式的现代更新,具有真正独特的设计和廓形。它以超柔软的天鹅绒前面板为中心,采用合身衣领、宽褶皱腰带和由超长袖口收紧的主教袖。 结果是一款大胆而永恒的正式上衣。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4d9c3a76-9f7c-439a-b893-fedf0fe87a35",
+      "name": "Kamar Jacket Blue Striped",
+      "nameZh": "卡马尔 夹克 蓝色细条纹",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jacket_02_05_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Kamar is a modern update on a classic style featuring a truly unique design and silhouette. Centered around an ultra-soft velvet front panel, it features a fitted collar, wide pleated waistband, and bishop sleeves cinched by extra long cuffs. The result is a formal top that's bold yet timeless.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Kamar 是经典款式的现代更新,具有真正独特的设计和廓形。它以超柔软的天鹅绒前面板为中心,采用合身衣领、宽褶皱腰带和由超长袖口收紧的主教袖。 结果是一款大胆而永恒的正式上衣。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "08f8f4a5-ff76-4449-add2-373e36853fd6",
+      "name": "Camion Jacket",
+      "nameZh": "卡米翁 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_12_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Come prepared with the Camion. This button up blue jacket delivers on style with complimentary dark brown synthetic leather around the neck, shoulders, and arms. A cross-shoulder sling bag and integrated utility belt allows you to carry plenty of gear and keep it organized.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -8,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "准备好 Camion。这款按钮 蓝色夹克 在脖子、肩膀和手臂上搭配免费的 暗棕色 合成皮革。 交叉肩吊带和集成实用腰带可让您携带大量装备并保持井井有条。",
+      "sourceRecordCount": 5
+    },
+    {
+      "id": "6f717280-b04d-46ea-943d-af33c8c0e009",
+      "name": "Canelo Pants Rosewood",
+      "nameZh": "卡内罗 裤子 红木",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_03_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Whether you need them for work, play, or rest, the adaptable Canelo Pants from Habidash are guaranteed to fit the bill. Its convenient pockets allow you to carry all your essentials, and its stain-resistant fabric is comfortable enough to be worn for hours.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "无论您需要工作、娱乐还是休息,适应性强的 Canelo 裤子 哈比达什 保证满足您的要求。其方便的口袋可让您携带所有必需品,其防污面料足够舒适,可以佩戴数小时。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6a7f3a81-fe02-4ba7-b7be-67ae0630a285",
+      "name": "Canelo Pants Twilight",
+      "nameZh": "卡内罗 裤子 暮光",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_03_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Whether you need them for work, play, or rest, the adaptable Canelo Pants from Habidash are guaranteed to fit the bill. Its convenient pockets allow you to carry all your essentials, and its stain-resistant fabric is comfortable enough to be worn for hours.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "无论您需要工作、娱乐还是休息,适应性强的 Canelo 裤子 哈比达什 保证满足您的要求。其方便的口袋可让您携带所有必需品,其防污面料足够舒适,可以佩戴数小时。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "657869b4-8c4f-489f-93c5-7a0a945f22d2",
+      "name": "Canelo Pants Marigold",
+      "nameZh": "卡内罗 裤子 万寿菊",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Whether you need them for work, play, or rest, the adaptable Canelo Pants from Habidash are guaranteed to fit the bill. Its convenient pockets allow you to carry all your essentials, and its stain-resistant fabric is comfortable enough to be worn for hours.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "无论您需要工作、娱乐还是休息,适应性强的 Canelo 裤子 哈比达什 保证满足您的要求。其方便的口袋可让您携带所有必需品,其防污面料足够舒适,可以佩戴数小时。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "09772217-9340-4f3c-996e-5de87983aa8e",
+      "name": "Canelo Pants Snow",
+      "nameZh": "卡内罗 裤子 雪白",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_03_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Whether you need them for work, play, or rest, the adaptable Canelo Pants from Habidash are guaranteed to fit the bill. Its convenient pockets allow you to carry all your essentials, and its stain-resistant fabric is comfortable enough to be worn for hours.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "无论您需要工作、娱乐还是休息,适应性强的 Canelo 裤子 哈比达什 保证满足您的要求。其方便的口袋可让您携带所有必需品,其防污面料足够舒适,可以佩戴数小时。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fb22581f-3d5a-4672-aea7-d50509fd4d35",
+      "name": "Canelo Pants Laurel",
+      "nameZh": "卡内罗 裤子 月桂",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_03_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Whether you need them for work, play, or rest, the adaptable Canelo Pants from Habidash are guaranteed to fit the bill. Its convenient pockets allow you to carry all your essentials, and its stain-resistant fabric is comfortable enough to be worn for hours.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "无论您需要工作、娱乐还是休息,适应性强的 Canelo 裤子 哈比达什 保证满足您的要求。其方便的口袋可让您携带所有必需品,其防污面料足够舒适,可以佩戴数小时。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c486008a-c2d0-4833-8faf-ffac44aaa55d",
+      "name": "Caret Pants Dark Grey",
+      "nameZh": "卡瑞特 长裤 暗灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With the fortitude of workwear and the comfort of khakis, the Caret pants are sure to become your standard go-to for tough jobs. Built with strong fabric and quality stitching so you can focus on what needs to be done.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "凭借工作服的坚韧和卡其裤的舒适性,Caret 裤子一定会成为您艰苦工作的标准选择。采用坚固的面料和优质缝线制成,因此您可以专注于需要做的事情。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9e7dc8ce-7b74-42f3-b0ed-b279a3013a54",
+      "name": "Caret Pants Navy Blue",
+      "nameZh": "卡瑞特 长裤 海军蓝",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_04_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With the fortitude of workwear and the comfort of khakis, the Caret pants are sure to become your standard go-to for tough jobs. Built with strong fabric and quality stitching so you can focus on what needs to be done.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "凭借工作服的坚韧和卡其裤的舒适性,Caret 裤子一定会成为您艰苦工作的标准选择。采用坚固的面料和优质缝线制成,因此您可以专注于需要做的事情。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "058b7b1d-0c7f-4f9b-a890-008844e8ca81",
+      "name": "Caret Pants Army Green",
+      "nameZh": "卡瑞特 长裤 军绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_04_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With the fortitude of workwear and the comfort of khakis, the Caret pants are sure to become your standard go-to for tough jobs. Built with strong fabric and quality stitching so you can focus on what needs to be done.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "凭借工作服的坚韧和卡其裤的舒适性,Caret 裤子一定会成为您艰苦工作的标准选择。采用坚固的面料和优质缝线制成,因此您可以专注于需要做的事情。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4d8e26b3-c838-4b7c-9c80-f458558e6c61",
+      "name": "Caret Pants Light Grey",
+      "nameZh": "卡瑞特 长裤 浅灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_04_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With the fortitude of workwear and the comfort of khakis, the Caret pants are sure to become your standard go-to for tough jobs. Built with strong fabric and quality stitching so you can focus on what needs to be done.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "凭借工作服的坚韧和卡其裤的舒适性,Caret 裤子一定会成为您艰苦工作的标准选择。采用坚固的面料和优质缝线制成,因此您可以专注于需要做的事情。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1ad936cf-cb78-4e94-acd0-80d1c098aa6c",
+      "name": "Caret Pants Charcoal",
+      "nameZh": "卡瑞特 长裤 炭灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_04_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "With the fortitude of workwear and the comfort of khakis, the Caret pants are sure to become your standard go-to for tough jobs. Built with strong fabric and quality stitching so you can focus on what needs to be done.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "凭借工作服的坚韧和卡其裤的舒适性,Caret 裤子一定会成为您艰苦工作的标准选择。采用坚固的面料和优质缝线制成,因此您可以专注于需要做的事情。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f2c5162c-e026-469c-beca-bacc7bec4a38",
+      "name": "Castillo Jacket Fog",
+      "nameZh": "卡斯蒂罗夹克 薄雾",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "spv_jacket_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Spar Van Miles",
+      "manufacturerZh": "斯帕·范·迈尔斯",
+      "manufacturerCode": "SPV",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Refined enough for day, but ready for night, this jacket is essential for any young professional's collection. Notched lapels and a center back seam provide a tailored look at the Spar Van Miles price.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这款夹克足够精致,适合白天,但又可以为夜晚做好准备,对于任何年轻专业人士的收藏来说都是必不可少的。凹口翻领和后接缝提供量身定制的外观 斯帕·范·迈尔斯 价格。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "27d687db-101b-489d-839d-7d5199fb4753",
+      "name": "Castillo Jacket Ocean",
+      "nameZh": "卡斯蒂罗夹克 海洋",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "spv_jacket_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Spar Van Miles",
+      "manufacturerZh": "斯帕·范·迈尔斯",
+      "manufacturerCode": "SPV",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Refined enough for day, but ready for night, this jacket is essential for any young professional's collection. Notched lapels and a center back seam provide a tailored look at the Spar Van Miles price.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这款夹克足够精致,适合白天,但又可以为夜晚做好准备,对于任何年轻专业人士的收藏来说都是必不可少的。凹口翻领和后接缝提供量身定制的外观 斯帕·范·迈尔斯 价格。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7e320fe2-8d67-4aef-999d-bace4e6e38d7",
+      "name": "Castillo Jacket Formal",
+      "nameZh": "卡斯蒂罗夹克 正装",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "spv_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Spar Van Miles",
+      "manufacturerZh": "斯帕·范·迈尔斯",
+      "manufacturerCode": "SPV",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Refined enough for day, but ready for night, this jacket is essential for any young professional's collection. Notched lapels and a center back seam provide a tailored look at the Spar Van Miles price.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这款夹克足够精致,适合白天,但又可以为夜晚做好准备,对于任何年轻专业人士的收藏来说都是必不可少的。凹口翻领和后接缝提供量身定制的外观 斯帕·范·迈尔斯 价格。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0f45272-8dcd-45b7-850a-ed4160d435c6",
+      "name": "Kaswal Jacket Iron",
+      "nameZh": "卡斯瓦尔 夹克 钢铁色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_07_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Kaswal is a cold-weather jacket designed with additional lining throughout the chest and sleeves for added warmth and comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Kaswal 是一款寒冷天气夹克,整个胸部和袖子都有额外的衬里,以增加温暖和舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "80056f51-1cbc-4339-90b1-ce8826bd6751",
+      "name": "Kaswal Jacket Taupe",
+      "nameZh": "卡斯瓦尔 夹克 褐灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_07_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Kaswal is a cold-weather jacket designed with additional lining throughout the chest and sleeves for added warmth and comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Kaswal 是一款寒冷天气夹克,整个胸部和袖子都有额外的衬里,以增加温暖和舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b364b092-7cd2-4f4e-96a9-819bd9d6690c",
+      "name": "Kaswal Jacket Sand",
+      "nameZh": "卡斯瓦尔 夹克 沙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_07_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Kaswal is a cold-weather jacket designed with additional lining throughout the chest and sleeves for added warmth and comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Kaswal 是一款寒冷天气夹克,整个胸部和袖子都有额外的衬里,以增加温暖和舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a4dbc3a2-4294-4c90-b496-87ca955837f9",
+      "name": "Kaswal Jacket Pine",
+      "nameZh": "卡斯瓦尔 夹克 松木色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_07_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Kaswal is a cold-weather jacket designed with additional lining throughout the chest and sleeves for added warmth and comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Kaswal 是一款寒冷天气夹克,整个胸部和袖子都有额外的衬里,以增加温暖和舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "05b4566e-8979-4269-ae7f-37babd08889d",
+      "name": "Kaswal Jacket Brick",
+      "nameZh": "卡斯瓦尔 夹克 砖红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_07_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Kaswal is a cold-weather jacket designed with additional lining throughout the chest and sleeves for added warmth and comfort.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "丹宁牛仔的 Kaswal 是一款寒冷天气夹克,整个胸部和袖子都有额外的衬里,以增加温暖和舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2f5fb647-7770-44f2-904b-c5bf101ea524",
+      "name": "Katla Mask",
+      "nameZh": "卡特拉 面罩",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_mask_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡特拉 面罩 提供全脸覆盖,免受恶劣天气或窥探眼睛。超大眼睛提供广阔的视野,内置空气过滤器可帮助您轻松呼吸。 请注意,这款口罩不是空间等级,只能在自然透气的环境中佩戴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f2b5d03c-2637-471b-a7c4-fee89d98a33d",
+      "name": "Katla Mask Yellow",
+      "nameZh": "卡特拉 面罩 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_mask_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡特拉 面罩 提供全脸覆盖,免受恶劣天气或窥探眼睛。超大眼睛提供广阔的视野,内置空气过滤器可帮助您轻松呼吸。 请注意,这款口罩不是空间等级,只能在自然透气的环境中佩戴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8b97d1a-8933-4547-a428-5fe2ef7de5e6",
+      "name": "Katla Mask Blue",
+      "nameZh": "卡特拉 面罩 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_mask_02_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡特拉 面罩 提供全脸覆盖,免受恶劣天气或窥探眼睛。超大眼睛提供广阔的视野,内置空气过滤器可帮助您轻松呼吸。 请注意,这款口罩不是空间等级,只能在自然透气的环境中佩戴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cd0972ef-156d-4be6-9037-d8ded9810855",
+      "name": "Katla Mask Green",
+      "nameZh": "卡特拉 面罩 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_mask_02_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡特拉 面罩 提供全脸覆盖,免受恶劣天气或窥探眼睛。超大眼睛提供广阔的视野,内置空气过滤器可帮助您轻松呼吸。 请注意,这款口罩不是空间等级,只能在自然透气的环境中佩戴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e6c279ca-4f3d-4f3e-a85f-4b761c1fe084",
+      "name": "Katla Mask Crimson",
+      "nameZh": "卡特拉 面罩 猩红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_mask_02_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Katla mask provides full face coverage from the elements or prying eyes. Oversized eyes provide a wide field of vision and a built-in air filter helps you breathe easy. Please note that this mask is not space-rated and should only be worn in naturally breathable environs.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 卡特拉 面罩 提供全脸覆盖,免受恶劣天气或窥探眼睛。超大眼睛提供广阔的视野,内置空气过滤器可帮助您轻松呼吸。 请注意,这款口罩不是空间等级,只能在自然透气的环境中佩戴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "41483b87-d5af-4c7e-a0ca-e8db21e86131",
+      "name": "Kavir Pants",
+      "nameZh": "卡维尔 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_06_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Blending Habidash style and ingenuity, the Kavir pants feature fashionable flourishes alongside practical perks ideal for managing extreme environments. Several fabric pieces are sewn directly into a thick, integrated belt that divides the pants between a large elastic waistband and looser, breathable cotton blend fabric through the legs. There are also two bands of fabric that ring the shins to keep dirt and other elements out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "融合了哈比达什的风格和独创性, 卡维尔 裤子具有时尚的装饰以及非常适合管理极端环境的实用福利。 几块织物直接缝成一条厚实的一体式腰带,通过腿部将裤子分为一条大弹性腰带和更宽松、透气的棉混纺面料。还有两条织物带环绕在小腿上,以防止污垢和其他元素进入。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "89b497f7-3228-4c5e-95ed-f87d0e880dbd",
+      "name": "Kavir Pants Olive",
+      "nameZh": "卡维尔 裤子 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_06_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Blending Habidash style and ingenuity, the Kavir pants feature fashionable flourishes alongside practical perks ideal for managing extreme environments. Several fabric pieces are sewn directly into a thick, integrated belt that divides the pants between a large elastic waistband and looser, breathable cotton blend fabric through the legs. There are also two bands of fabric that ring the shins to keep dirt and other elements out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "融合了哈比达什的风格和独创性, 卡维尔 裤子具有时尚的装饰以及非常适合管理极端环境的实用福利。 几块织物直接缝成一条厚实的一体式腰带,通过腿部将裤子分为一条大弹性腰带和更宽松、透气的棉混纺面料。还有两条织物带环绕在小腿上,以防止污垢和其他元素进入。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ff255a1-c4a8-438e-b809-f45a51dd4493",
+      "name": "Kavir Pants Redwood",
+      "nameZh": "卡维尔 裤子 红杉",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_06_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Blending Habidash style and ingenuity, the Kavir pants feature fashionable flourishes alongside practical perks ideal for managing extreme environments. Several fabric pieces are sewn directly into a thick, integrated belt that divides the pants between a large elastic waistband and looser, breathable cotton blend fabric through the legs. There are also two bands of fabric that ring the shins to keep dirt and other elements out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "融合了哈比达什的风格和独创性, 卡维尔 裤子具有时尚的装饰以及非常适合管理极端环境的实用福利。 几块织物直接缝成一条厚实的一体式腰带,通过腿部将裤子分为一条大弹性腰带和更宽松、透气的棉混纺面料。还有两条织物带环绕在小腿上,以防止污垢和其他元素进入。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b874ec01-5f07-4e53-93f2-aa0b095c7c32",
+      "name": "Kavir Pants Spruce",
+      "nameZh": "卡维尔 裤子 云杉木",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_06_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Blending Habidash style and ingenuity, the Kavir pants feature fashionable flourishes alongside practical perks ideal for managing extreme environments. Several fabric pieces are sewn directly into a thick, integrated belt that divides the pants between a large elastic waistband and looser, breathable cotton blend fabric through the legs. There are also two bands of fabric that ring the shins to keep dirt and other elements out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "融合了哈比达什的风格和独创性, 卡维尔 裤子具有时尚的装饰以及非常适合管理极端环境的实用福利。 几块织物直接缝成一条厚实的一体式腰带,通过腿部将裤子分为一条大弹性腰带和更宽松、透气的棉混纺面料。还有两条织物带环绕在小腿上,以防止污垢和其他元素进入。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "979da10e-c04c-45c6-8663-59fb6b3ae729",
+      "name": "Kavir Pants Conifer",
+      "nameZh": "卡维尔 裤子 针叶树",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_06_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Blending Habidash style and ingenuity, the Kavir pants feature fashionable flourishes alongside practical perks ideal for managing extreme environments. Several fabric pieces are sewn directly into a thick, integrated belt that divides the pants between a large elastic waistband and looser, breathable cotton blend fabric through the legs. There are also two bands of fabric that ring the shins to keep dirt and other elements out.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "融合了哈比达什的风格和独创性, 卡维尔 裤子具有时尚的装饰以及非常适合管理极端环境的实用福利。 几块织物直接缝成一条厚实的一体式腰带,通过腿部将裤子分为一条大弹性腰带和更宽松、透气的棉混纺面料。还有两条织物带环绕在小腿上,以防止污垢和其他元素进入。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0819eba5-1055-48e4-96b4-0844e8e73fb5",
+      "name": "Cassidy Shirt",
+      "nameZh": "卡西迪 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_06_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Cassidy short-sleeved henley t-shirt features a lightweight, breathable fabric blend paired with a neck covering and separated arm sleeves for a stylish look that remains practical in dustier climates.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "哈比达什的 Cassidy 短袖亨利 T 恤衫采用轻盈、透气的面料混纺面料,搭配颈部覆盖物和独立臂袖,打造时尚外观,在尘土飞扬的气候下仍然实用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a1b7348b-5208-448f-9f25-91a87a5ae0ac",
+      "name": "Cassidy Shirt Finch",
+      "nameZh": "卡西迪 衬衫 芬奇",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_06_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Cassidy short-sleeved henley t-shirt features a lightweight, breathable fabric blend paired with a neck covering and separated arm sleeves for a stylish look that remains practical in dustier climates.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "哈比达什的 Cassidy 短袖亨利 T 恤衫采用轻盈、透气的面料混纺面料,搭配颈部覆盖物和独立臂袖,打造时尚外观,在尘土飞扬的气候下仍然实用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60eceb13-cf4e-49ae-8814-4a793fb38f38",
+      "name": "Cassidy Shirt Cloudcover",
+      "nameZh": "卡西迪 衬衫 精装",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_06_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Cassidy short-sleeved henley t-shirt features a lightweight, breathable fabric blend paired with a neck covering and separated arm sleeves for a stylish look that remains practical in dustier climates.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "哈比达什的 Cassidy 短袖亨利 T 恤衫采用轻盈、透气的面料混纺面料,搭配颈部覆盖物和独立臂袖,打造时尚外观,在尘土飞扬的气候下仍然实用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a6adc5eb-0e87-4b35-a917-cc8c75f9e7eb",
+      "name": "Cassidy Shirt Daylight",
+      "nameZh": "卡西迪 衬衫 日光",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_06_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Cassidy short-sleeved henley t-shirt features a lightweight, breathable fabric blend paired with a neck covering and separated arm sleeves for a stylish look that remains practical in dustier climates.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "哈比达什的 Cassidy 短袖亨利 T 恤衫采用轻盈、透气的面料混纺面料,搭配颈部覆盖物和独立臂袖,打造时尚外观,在尘土飞扬的气候下仍然实用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4934d321-650b-43e7-85b0-8472b24b93fe",
+      "name": "Cassidy Shirt Stonewall",
+      "nameZh": "卡西迪 衬衫 石墙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_06_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Habidash's Cassidy short-sleeved henley t-shirt features a lightweight, breathable fabric blend paired with a neck covering and separated arm sleeves for a stylish look that remains practical in dustier climates.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "哈比达什的 Cassidy 短袖亨利 T 恤衫采用轻盈、透气的面料混纺面料,搭配颈部覆盖物和独立臂袖,打造时尚外观,在尘土飞扬的气候下仍然实用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b7c1bbdb-93bf-49fb-bb9e-ea73bdaffbc9",
+      "name": "Ketchum Beanie",
+      "nameZh": "凯彻姆 便帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c546f921-2a4c-4fd7-8e47-3f119a7f9bb8",
+      "name": "Ketchum Beanie Dark Red",
+      "nameZh": "凯彻姆 便帽 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eec3094a-3af5-4771-b969-ac6ff48ffb45",
+      "name": "Ketchum Beanie White",
+      "nameZh": "凯彻姆 便帽 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "71019193-981b-4fd2-8bff-11afc1924bee",
+      "name": "Ketchum Beanie Orange",
+      "nameZh": "凯彻姆 便帽 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f993309d-6a69-4d7e-bd9e-cee0b93b1243",
+      "name": "Ketchum Beanie Imperial",
+      "nameZh": "凯彻姆 便帽 帝国",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "32a8a688-a5f5-41df-ad00-e7c42f95d544",
+      "name": "Ketchum Beanie Olive",
+      "nameZh": "凯彻姆 便帽 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bc050f2b-b0a3-48f0-8891-926536346507",
+      "name": "Ketchum Beanie Seagreen",
+      "nameZh": "凯彻姆 便帽 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b62eedeb-b03e-4a76-b115-a40dd33b2c59",
+      "name": "Ketchum Beanie Sienna",
+      "nameZh": "凯彻姆 便帽 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8defaafe-7b61-42f0-baf0-d18581beb366",
+      "name": "Ketchum Beanie Black",
+      "nameZh": "凯彻姆 便帽 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bef9a1d6-a8d9-4975-89af-899d833f52ed",
+      "name": "Ketchum Beanie Red",
+      "nameZh": "凯彻姆 便帽 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "163e5edf-fc57-4ee7-a90a-6a93864c005b",
+      "name": "Ketchum Beanie Aqua",
+      "nameZh": "凯彻姆 便帽 湖绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ec992f2a-4316-4a4d-93cb-45e1e37d594c",
+      "name": "Ketchum Beanie Tan",
+      "nameZh": "凯彻姆 便帽 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fbe1f014-022e-496d-ac0e-e754851cbf54",
+      "name": "Ketchum Beanie Yellow",
+      "nameZh": "凯彻姆 便帽 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a5ee22fd-009a-4a6a-9f47-a3e4ddc09167",
+      "name": "Ketchum Beanie Grey",
+      "nameZh": "凯彻姆 便帽 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d785d10e-4b77-4a3a-a35f-fba6510b5b95",
+      "name": "Ketchum Beanie Blue",
+      "nameZh": "凯彻姆 便帽 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "53e54022-e45c-48bd-9161-55881219a4c7",
+      "name": "Ketchum Beanie Green",
+      "nameZh": "凯彻姆 便帽 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee9048f4-0dd9-4945-ae5d-155d370683fe",
+      "name": "Ketchum Beanie Twilight",
+      "nameZh": "凯彻姆 便帽 暮光",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2490c899-b38c-410e-8869-4894d79ccf97",
+      "name": "Ketchum Beanie Dark Green",
+      "nameZh": "凯彻姆 便帽 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3eb44d12-1489-4838-9a3f-a1b255b0d501",
+      "name": "Ketchum Beanie Violet",
+      "nameZh": "凯彻姆 便帽 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ad9f23dd-8107-410d-ba4c-77cb95319e4d",
+      "name": "Ketchum Beanie Purple",
+      "nameZh": "凯彻姆 便帽 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_hat_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Complete your cool-weather wardrobe with the classic Ketchum beanie from Alejo Brothers.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "用经典的凯彻姆 便帽 阿莱霍兄弟,完善你的凉爽天气衣橱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "da5db419-0a58-40e3-9bce-67623e065b19",
+      "name": "Campo Shoes",
+      "nameZh": "坎波鞋",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "穿上坎波鞋,它具有支撑性中底、缓冲鞋床和模制防滑外底,让您倍感舒适。这些脚踝高脚套穿鞋采用两条带金属扣的可调节肩带,提供理想的贴合感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "29beec77-1546-4334-833b-8f828dde21ee",
+      "name": "Campo Shoes Viridian",
+      "nameZh": "坎波鞋 铬绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_04_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "穿上坎波鞋,它具有支撑性中底、缓冲鞋床和模制防滑外底,让您倍感舒适。这些脚踝高脚套穿鞋采用两条带金属扣的可调节肩带,提供理想的贴合感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "49403491-b488-4fce-8008-aff53c725ba7",
+      "name": "Campo Shoes Slate",
+      "nameZh": "坎波鞋 蓝灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_04_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "穿上坎波鞋,它具有支撑性中底、缓冲鞋床和模制防滑外底,让您倍感舒适。这些脚踝高脚套穿鞋采用两条带金属扣的可调节肩带,提供理想的贴合感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2d2bf13c-4f72-4679-a9ec-368898082193",
+      "name": "Campo Shoes Moss",
+      "nameZh": "坎波鞋 苔绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_04_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "穿上坎波鞋,它具有支撑性中底、缓冲鞋床和模制防滑外底,让您倍感舒适。这些脚踝高脚套穿鞋采用两条带金属扣的可调节肩带,提供理想的贴合感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "baecfe80-30a7-4e69-8c60-84ce0dd20e20",
+      "name": "Campo Shoes Brick",
+      "nameZh": "坎波鞋 砖红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_shoes_04_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Slip into comfort with the Campo shoes, which have a supportive midsole, cushioned footbed, and a molded, slip-resistant outsole. These ankle high slip-ons deliver an ideal fit thanks to two adjustable straps with metal clasps.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "穿上坎波鞋,它具有支撑性中底、缓冲鞋床和模制防滑外底,让您倍感舒适。这些脚踝高脚套穿鞋采用两条带金属扣的可调节肩带,提供理想的贴合感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "64f30d23-994f-41a0-9774-cc13d9093270",
+      "name": "Corsti Boots",
+      "nameZh": "柯蒂斯 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_frontier_boots_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Made with hardy and adaptable materials, the Corsti boots are suitable for any conditions, whether you're taking a day-long hike on a well-worn road or exploring a strange landscape on an untamed world.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "柯蒂斯鞋子采用坚固且适应性强的材料制成,适合任何条件,无论您是在破旧的道路上徒步旅行一天,还是在未驯服的世界中探索陌生的风景。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9f31f63-c5d2-422e-b8d6-cc4ad5dec708",
+      "name": "Corsti Boots CFP",
+      "nameZh": "柯蒂斯 靴子 繁荣公民",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_frontier_boots_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Made with hardy and adaptable materials, the Corsti boots are suitable for any conditions, whether you're taking a day-long hike on a well-worn road or exploring a strange landscape on an untamed world.\n\nThe CFP edition is a deep fjord blue with black vamp detailing.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "柯蒂斯鞋子采用坚固且适应性强的材料制成,适合任何条件,无论您是在破旧的道路上徒步旅行一天,还是在未驯服的世界中探索陌生的风景。\n\nCFP 版是深峡湾蓝色,带有黑色鞋面细节。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "80e5cf8b-b704-4e2c-ad4f-daf13490ba55",
+      "name": "Cody Gloves",
+      "nameZh": "科迪 手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "rmb_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Rambler",
+      "manufacturerZh": "漫步者",
+      "manufacturerCode": "RMB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Cody gloves are pros at keeping hands warm whether you're holding a multi-tool in a mine or an ice-cold drink at the bar. Made for frigid environments but stylish enough to be worn anywhere.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "这 科迪 手套 无论您是在矿井中拿着多功能工具还是在酒吧喝冰镇饮料,都是保持双手温暖的优点。专为寒冷的环境而设计,但足够时尚,可以在任何地方佩戴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8656b5d0-0202-4bc6-846b-a0a55b2e5ea0",
+      "name": "Koal Pants",
+      "nameZh": "科尔 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dyl_pants_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Dyna Lei",
+      "manufacturerZh": "戴纳·蕾",
+      "manufacturerCode": "DYL",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Dyna Lei updates an old classic with the Koal black leather pants that feature metallic trim along each leg for a thoroughly modern, dynamic look.\n\nMen's sizes currently not available.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "戴纳·蕾 (戴纳·蕾) 更新了旧经典,推出 Koal 黑色皮裤,每条腿均采用金属饰边,打造出完全现代、动感的外观。\n\n男士尺码目前不可用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "828bc5b0-222a-4e09-891e-f83a7c793b6b",
+      "name": "Cordimon Jacket",
+      "nameZh": "科尔迪曼 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_microtech",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f56608d1-856b-4521-bc04-e2ff7264c013",
+      "name": "Cordimon Jacket",
+      "nameZh": "科尔迪曼 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8d54600-ab59-48a1-bfc7-745e721e7f2c",
+      "name": "Cordimon Jacket \"Voyager\"",
+      "nameZh": "科尔迪曼 夹克 “旅行者”",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_centurion",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. The exclusive Voyager edition blends red and black with gold highlights to provide a stylish edge, making the Cordimon tough, durable, and perfect to wear anytime, anywhere.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。独家 Voyager 版将红色和黑色与金色亮点融为一体,打造时尚气息,使 Cordimon 坚固耐用,适合随时随地佩戴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "acef051e-a77e-4ece-9322-a7d3ac36e348",
+      "name": "Cordimon Jacket Dark Red",
+      "nameZh": "科尔迪曼 夹克 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ce7e28fc-8a07-434f-8c9e-9a696c092417",
+      "name": "Cordimon Jacket White",
+      "nameZh": "科尔迪曼 夹克 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "66ad0738-dcfe-45ad-85c9-b848338fffa1",
+      "name": "Cordimon Jacket Orange",
+      "nameZh": "科尔迪曼 夹克 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a6a304e9-d2ea-4b5c-a0d4-3da1a375795c",
+      "name": "Cordimon Jacket Imperial",
+      "nameZh": "科尔迪曼 夹克 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ff0a0dd-b739-45e6-a9f6-28b1fa4ab1d8",
+      "name": "Cordimon Jacket Olive",
+      "nameZh": "科尔迪曼 夹克 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "78ca8397-b4ab-41c2-85af-ddf40360b0c9",
+      "name": "Cordimon Jacket Seagreen",
+      "nameZh": "科尔迪曼 夹克 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4315904e-81f3-439e-89c4-a840ffbc780b",
+      "name": "Cordimon Jacket Sienna",
+      "nameZh": "科尔迪曼 夹克 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa614324-b210-44c6-8945-ad05b51e76c5",
+      "name": "Cordimon Jacket Black",
+      "nameZh": "科尔迪曼 夹克 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "00b6bb1c-664e-402f-a1c3-2f41b8e20a07",
+      "name": "Cordimon Jacket Red",
+      "nameZh": "科尔迪曼 夹克 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9df3d60a-0708-4b9b-857b-85714c7af870",
+      "name": "Cordimon Jacket Aqua",
+      "nameZh": "科尔迪曼 夹克 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4876ca38-84d4-4913-83d7-4253426e26bb",
+      "name": "Cordimon Jacket Tan",
+      "nameZh": "科尔迪曼 夹克 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "910f0fcb-e480-4196-9288-77117c8eb4de",
+      "name": "Cordimon Jacket Yellow",
+      "nameZh": "科尔迪曼 夹克 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6eae10ef-fa05-4426-b6fa-af8e7904a428",
+      "name": "Cordimon Jacket Grey",
+      "nameZh": "科尔迪曼 夹克 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9fa091a-13fd-4721-b23e-8a534c4daf56",
+      "name": "Cordimon Jacket Blue",
+      "nameZh": "科尔迪曼 夹克 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_03_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's classic worker's jacket has been a staple of job sites for over seventy years. This duotone pattern is cut from the toughest material meaning you can wear it anywhere, anytime. It may not be armor, but it damn sure feels like it.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 8,
+      "descriptionZh": "Stegman 的经典工人夹克 七十多年来一直是 合约 网站。这种双色调图案由最坚韧的材料制成,这意味着您可以随时随地佩戴它。 它可能不是盔甲,但它确实有这样的感觉。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

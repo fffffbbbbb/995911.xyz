@@ -1,0 +1,6782 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 12,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "11b2f120-6abc-416b-94ab-17a742cd7d9e",
+      "name": "Edgewear Pants Yellow",
+      "nameZh": "耐磨工装裤 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c563262d-6c34-481e-bf39-0e82a76930bc",
+      "name": "Edgewear Pants Grey",
+      "nameZh": "耐磨工装裤 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "98385d8b-5d09-4195-9b44-e6c850fe4651",
+      "name": "Edgewear Pants Blue",
+      "nameZh": "耐磨工装裤 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3faada6d-35f7-4372-9f34-f5b8e111f32f",
+      "name": "Edgewear Pants Green",
+      "nameZh": "耐磨工装裤 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "417d11b3-3d1d-4700-ad57-1ebe612abbbe",
+      "name": "Edgewear Pants Twilight",
+      "nameZh": "耐磨工装裤 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "934ffc4e-2499-4c5b-a3b5-816bf0436ffc",
+      "name": "Edgewear Pants Dark Green",
+      "nameZh": "耐磨工装裤 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7472c418-104b-4ef3-8cf7-f6541e6e8efe",
+      "name": "Edgewear Pants Violet",
+      "nameZh": "耐磨工装裤 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a35606af-38cb-4abc-a4c0-73db74ef0b88",
+      "name": "Edgewear Pants Purple",
+      "nameZh": "耐磨工装裤 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_pants_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Stegman's Edgewear utility clothes are made from reinforced nylon weaves and lined with temperature-rated quilted technology to provide you with a little extra protection while on the jobsite. Double knees, reinforced joint pads and extra pockets add comfort and durability to this field-tested and worker-approved clothing line.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "4K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Stegman's Edgewear 实用服装由增强尼龙编织制成,内衬有恒温绗缝技术,可在工作现场为您提供一些额外的保护。 双膝、加固的关节垫和额外的口袋为这个经过现场测试和工人认可的服饰系列增加了舒适性和耐用性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9b4ae63f-1fc5-4551-8345-a04a45dcb916",
+      "name": "Argo Hat Slate",
+      "nameZh": "南船帽子 蓝灰",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_fleetweek2025_argo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "This dark gray cadet hat features a stylized, understated version of Argo's logo on the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这款深灰色学员帽 正面印有 Argo 标志的风格化、低调版本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c3f6350-4c77-4fee-a3ef-f6e64d8c5cf0",
+      "name": "Argo T-Shirt Slate",
+      "nameZh": "南船座 T恤 蓝灰",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_fleetweek2025_argo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This dark gray cadet hat features a simple version of Argo's logo on the front, representing company with understated style.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这款深灰色学员帽 正面印有 Argo 标志的简单版本,代表着低调风格的公司。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8515df3e-3f3a-4765-b858-935bab92ba7c",
+      "name": "Argo Astronautics Hat",
+      "nameZh": "南船座宇航 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_argo_01_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Spacecraft manufacturer Argo Astronautics has been around for centuries. Support this indispensable UEE industrial brand by wearing this burnt orange hat bearing their name across the front.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "航天器制造商 阿尔戈宇航 已经存在了几个世纪。支持这个不可或缺的地球联合帝国工业品牌,佩戴这款带有他们名字的烧橙色帽子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c500142-0254-4507-a8ea-0da7f4ed6f61",
+      "name": "Argo Astronautics T-Shirt",
+      "nameZh": "南船座宇航 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_argo_02_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This orange shirt features the logo of Argo Astronautics. Before changing their name, the company was known as AR-GO Technologies with the 'AR' referencing founder Alana Redmond.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这款橙色衬衫印有阿尔戈宇航的标志。在更名之前,该公司被称为 AR-GO Technologies,\"AR\"参考创始人 Alana Redmond。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a675654f-7da7-420d-a829-a8e6d87016e5",
+      "name": "Worthy Journey T-Shirt White",
+      "nameZh": "难忘之旅 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Whether you're piloting or simply enjoying the ride, a Crusader ship makes it a journey worth taking. This shirt celebrates that spirit by featuring a fleet of Crusader ships plus their iconic logo and tagline.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "无论您是驾驶还是只是享受骑行,十字军飞船都会让它成为一次值得一去的旅程。这款衬衫通过以十字军舰队及其标志性徽标和标语为特色来庆祝这种精神。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c5df0679-9088-4265-a724-68fee184979f",
+      "name": "Worthy Journey T-Shirt Black",
+      "nameZh": "难忘之旅 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus03_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Whether you're piloting or simply enjoying the ride, a Crusader ship makes it a journey worth taking. This shirt celebrates that spirit by featuring a fleet of Crusader ships plus their iconic logo and tagline.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "无论您是驾驶还是只是享受骑行,十字军飞船都会让它成为一次值得一去的旅程。这款衬衫通过以十字军舰队及其标志性徽标和标语为特色来庆祝这种精神。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "029d431e-d0a6-4a17-a8b9-f528b01d0d33",
+      "name": "Nyman Jacket",
+      "nameZh": "尼曼 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "2673f6cb-3092-41f9-97e5-bc76637499d1",
+      "name": "Nyman Jacket Dark Red",
+      "nameZh": "尼曼 夹克 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c3880dcd-c3ec-4973-a3d6-edb923485c0a",
+      "name": "Nyman Jacket White",
+      "nameZh": "尼曼 夹克 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e2275ae2-6087-40ab-b3d2-69cb9d575498",
+      "name": "Nyman Jacket Orange",
+      "nameZh": "尼曼 夹克 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "25ce3f6c-1743-4bac-a6fa-9a01495ab245",
+      "name": "Nyman Jacket Imperial",
+      "nameZh": "尼曼 夹克 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fc085f89-a0ad-403e-a06f-8484a0af99bf",
+      "name": "Nyman Jacket Olive",
+      "nameZh": "尼曼 夹克 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "65cd71c1-30da-4eed-8509-aa9af53fa775",
+      "name": "Nyman Jacket Seagreen",
+      "nameZh": "尼曼 夹克 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "89c498b0-7154-4f28-885c-28b3300892a5",
+      "name": "Nyman Jacket Sienna",
+      "nameZh": "尼曼 夹克 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c0fe4313-db92-49c4-96d9-ffd10937ce4c",
+      "name": "Nyman Jacket Black",
+      "nameZh": "尼曼 夹克 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b35cec4-11d7-4d89-8aab-263102d0ee44",
+      "name": "Nyman Jacket Red",
+      "nameZh": "尼曼 夹克 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfad8c46-2b62-4a61-9219-8910b210aa6b",
+      "name": "Nyman Jacket Aqua",
+      "nameZh": "尼曼 夹克 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d3a17668-90c2-481a-9bf2-28b2a3966319",
+      "name": "Nyman Jacket Tan",
+      "nameZh": "尼曼 夹克 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4dd8dee2-4019-4a4a-b320-fb4e7665b4c5",
+      "name": "Nyman Jacket Yellow",
+      "nameZh": "尼曼 夹克 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "de5a222c-66b2-4fee-baca-30fa53011c75",
+      "name": "Nyman Jacket Grey",
+      "nameZh": "尼曼 夹克 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7fa687ac-50b2-4db0-886e-b0e4d7e7bccc",
+      "name": "Nyman Jacket Blue",
+      "nameZh": "尼曼 夹克 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b7c7a5e4-702a-4368-8564-9ca677d3e199",
+      "name": "Nyman Jacket Green",
+      "nameZh": "尼曼 夹克 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15b94cf3-80f5-45e2-a34e-f3b9d75f9ec0",
+      "name": "Nyman Jacket Twilight",
+      "nameZh": "尼曼 夹克 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "45058ef0-f8f3-43dc-a237-9eb118dfd5ed",
+      "name": "Nyman Jacket Dark Green",
+      "nameZh": "尼曼 夹克 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5c599276-b05c-45df-a449-5a7243c70478",
+      "name": "Nyman Jacket Violet",
+      "nameZh": "尼曼 夹克 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c438ac68-6b55-4e20-be3d-f37d41a39ec5",
+      "name": "Nyman Jacket Purple",
+      "nameZh": "尼曼 夹克 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_jacket_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "OpalSky's Nyman light pullover is perfect to have on hand when lounging poolside or on those chilly nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "欧珀空的 Nyman 照灯套头衫非常适合在泳池边闲逛或寒冷的夜晚随身携带。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e812753-7ef7-4241-aea3-adbfae4390bf",
+      "name": "Nivala Shoes",
+      "nameZh": "尼瓦拉 鞋子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Alejo Brothers expertly engineered the Nivala shoes to provide high ankle support while remaining lightweight. The shoes mix the company's patented FullFlex rubber with synthetic nubuck leather for flexible yet strategic support, and feature cushioning on the heels and balls of the feet for supreme comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "阿莱霍兄弟 专业设计 尼瓦拉 鞋子 提供高脚踝支撑,同时保持轻便。 该鞋将该公司获得专利的 FullFlex 橡胶与合成正绒面革混合在一起,提供灵活而战略性的支撑,并在脚后跟和脚掌上提供缓冲,提供极致的舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "722e7191-5e99-4499-bae5-2ab817c8de17",
+      "name": "Nivala Shoes Arctic",
+      "nameZh": "尼瓦拉 鞋子 北极",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shoes_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Alejo Brothers expertly engineered the Nivala shoes to provide high ankle support while remaining lightweight. The shoes mix the company's patented FullFlex rubber with synthetic nubuck leather for flexible yet strategic support, and feature cushioning on the heels and balls of the feet for supreme comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "阿莱霍兄弟 专业设计 尼瓦拉 鞋子 提供高脚踝支撑,同时保持轻便。 该鞋将该公司获得专利的 FullFlex 橡胶与合成正绒面革混合在一起,提供灵活而战略性的支撑,并在脚后跟和脚掌上提供缓冲,提供极致的舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0b9fb0aa-2489-4c5c-90ec-615efdcb0e88",
+      "name": "Nivala Shoes Ash",
+      "nameZh": "尼瓦拉 鞋子 灰烬",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shoes_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Alejo Brothers expertly engineered the Nivala shoes to provide high ankle support while remaining lightweight. The shoes mix the company's patented FullFlex rubber with synthetic nubuck leather for flexible yet strategic support, and feature cushioning on the heels and balls of the feet for supreme comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "阿莱霍兄弟 专业设计 尼瓦拉 鞋子 提供高脚踝支撑,同时保持轻便。 该鞋将该公司获得专利的 FullFlex 橡胶与合成正绒面革混合在一起,提供灵活而战略性的支撑,并在脚后跟和脚掌上提供缓冲,提供极致的舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5d477e72-320b-4024-a226-89f48602b7a7",
+      "name": "Nivala Shoes Crimson",
+      "nameZh": "尼瓦拉 鞋子 猩红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shoes_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Alejo Brothers expertly engineered the Nivala shoes to provide high ankle support while remaining lightweight. The shoes mix the company's patented FullFlex rubber with synthetic nubuck leather for flexible yet strategic support, and feature cushioning on the heels and balls of the feet for supreme comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "阿莱霍兄弟 专业设计 尼瓦拉 鞋子 提供高脚踝支撑,同时保持轻便。 该鞋将该公司获得专利的 FullFlex 橡胶与合成正绒面革混合在一起,提供灵活而战略性的支撑,并在脚后跟和脚掌上提供缓冲,提供极致的舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "66242a93-b551-4966-a73c-10d1360e3590",
+      "name": "Nivala Shoes Tactical",
+      "nameZh": "尼瓦拉 鞋子 战术",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shoes_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Alejo Brothers expertly engineered the Nivala shoes to provide high ankle support while remaining lightweight. The shoes mix the company's patented FullFlex rubber with synthetic nubuck leather for flexible yet strategic support, and feature cushioning on the heels and balls of the feet for supreme comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "阿莱霍兄弟 专业设计 尼瓦拉 鞋子 提供高脚踝支撑,同时保持轻便。 该鞋将该公司获得专利的 FullFlex 橡胶与合成正绒面革混合在一起,提供灵活而战略性的支撑,并在脚后跟和脚掌上提供缓冲,提供极致的舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7a2b3ce7-6daa-44d7-9410-b0265c1371ab",
+      "name": "Oxhorn Service Sweater InterSec",
+      "nameZh": "牛角 服役毛衣 互安",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "A favored piece by many serving aboard drafty starships, this military-green InterSec sweater is designed to provide comfort, insulation, and instill a sense of professionalism. This version features InterSec Defense Solutions branding and is often worn by their employees and contractors.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这款军绿色 InterSec 毛衣是许多在通风良好的星际飞船上服役的人的青睐单品,旨在提供舒适、隔热并灌输专业感。该版本具有互安防务品牌,经常由其员工和承包商穿着。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "390de0a3-b247-4ab3-a236-bf32cfbc0f22",
+      "name": "Valkyrie T-Shirt",
+      "nameZh": "女武神 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_01_valkyrie",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Built for the battlefield, the Valkyrie bravely dives into the kind of danger that other ships avoid. Its ability to deploy ground troops and vehicles swiftly has made it a military favorite for decades. Now popular in the civilian market, this black t-shirt does the Valkyrie justice with a dynamic design across the front and the ship's name on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Valkyrie 专为战场而建造,勇敢地潜入其他船只避免的那种危险。它能够快速部署地面部队和车辆,这使其成为几十年来军队的最爱。 现在在平民市场上很受欢迎,这款黑色 T 恤衫正面采用动感设计,背面印有飞船名称,彰显了 Valkyrie 的正义。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "300d5e23-c623-42f4-8ea3-1349d5777d5b",
+      "name": "Parvat Jacket Frozen Spring",
+      "nameZh": "帕尔瓦特夹克 冰封春意",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "69d17a6c-0338-4f06-a42e-4c6bb2e3bca2",
+      "name": "Parvat Jacket Backdraft",
+      "nameZh": "帕尔瓦特夹克 回火",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "de57616d-0fbd-47b2-a264-dcdfec6bb51a",
+      "name": "Parvat Jacket Mosaic Marble",
+      "nameZh": "帕尔瓦特夹克 嵌大理石",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa80fd9b-8209-4eb7-a84e-f328db6dff54",
+      "name": "Parvat Jacket Autumn Amber",
+      "nameZh": "帕尔瓦特夹克 秋琥珀",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3a580346-3e9e-4f69-815b-b2d6d0e6eb7f",
+      "name": "Parvat Jacket Forest Shade",
+      "nameZh": "帕尔瓦特夹克 森林暗影",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8918f8f-4862-4eec-8b1a-243d9b0c7d6b",
+      "name": "Parvat Jacket Stony Brae",
+      "nameZh": "帕尔瓦特夹克 石布雷",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c005c021-af84-4e63-a29f-f45d0869398f",
+      "name": "Parvat Jacket Summer Cedar",
+      "nameZh": "帕尔瓦特夹克 夏日雪松",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "44becf27-6e0a-48dd-b339-70764b668d9f",
+      "name": "Parvat Jacket Swirling Ash",
+      "nameZh": "帕尔瓦特夹克 旋流灰烬",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7680edb9-a9f1-4595-8c0e-8fe355963510",
+      "name": "Parvat Jacket Snow Hearth",
+      "nameZh": "帕尔瓦特夹克 雪炉",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_03_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Weather the cold with this waterproof and insulated jacket from Escar Limited. Featuring a stylish design and unique dual-layer collar, the Parvat will keep you warm when you need it most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用这款防水绝缘夹克抵御寒冷 埃斯卡有限公司.Parvat 采用时尚的设计和独特的双层衣领,可在您最需要的时候保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a5cfa010-ee34-4fab-b77a-ce6a92247e00",
+      "name": "Paradan Boots",
+      "nameZh": "帕拉丹 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_boots_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Built to last, the Paradan boots from Habidash are simple, sturdy, and reliable. The outer layer of the boots is made from a thick synthetic material that will protect the wearer from water, sand, or snow, while the inside features a pliable foam that ensures the boots will remain comfortable for years to come.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "帕拉丹 靴子经久耐用,哈比达什 简单、坚固、可靠。 靴子的外层由厚实的合成材料制成,可以保护穿着者免受水、沙子或雪的伤害,而内层则采用柔韧的泡沫,确保靴子在未来几年内保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "feae9249-75e3-4b7f-9437-4596fd88c496",
+      "name": "Pacifica Hat",
+      "nameZh": "帕奇菲卡 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_hat_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Pacifica is a white wide-brimmed sun hat featuring a large decorative flower and striped hat band secured by a gold clasp.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Pacifica 是一款白色宽边太阳帽,带有一朵大装饰花和条纹 帽子 由金扣固定。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eb34de82-ec46-4d5d-90db-f34318c2e8cd",
+      "name": "Perth Pants",
+      "nameZh": "帕斯 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "These straight-leg pants from City Lights are essential for everyday work and play. Both the front and back pockets feature metallic button accents to provide that perfect amount of flair.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这些直筒裤来自 城市之光 是日常工作和娱乐的必备品。前袋和后袋均配有金属按钮 强调提供完美的装饰。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81b7daa5-7ce5-401f-aa74-021aef0e31b8",
+      "name": "Perth Pants Maroon",
+      "nameZh": "帕斯 长裤 栗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_pants_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "These straight-leg pants from City Lights are essential for everyday work and play. Both the front and back pockets feature metallic button accents to provide that perfect amount of flair.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 31,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这些直筒裤来自 城市之光 是日常工作和娱乐的必备品。前袋和后袋均配有金属按钮 强调提供完美的装饰。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "31e87ff5-9256-41c7-91ff-d0471b93b2fa",
+      "name": "Parway Gloves",
+      "nameZh": "帕伟 手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Whether engaged in work or play, the Parway gloves provide protection and the perfect fit. Synthetic leather cuffs overlap with a lightweight metal plate to offer protection from impacts. The fingers and palm mix fleece and a special perforated polymer to keep your hands dry and cool while still being able to interact with touchscreens.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -65,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "无论是工作还是娱乐,帕伟 手套都能提供保护和完美贴合。合成皮革袖口与轻质金属板重叠,提供防撞击保护。 手指和手掌混合了羊毛和特殊的穿孔聚合物,让您的双手保持干燥凉爽,同时仍然能够与触摸屏互动。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4cf1eda3-ab29-4ab0-b51d-a3a0d4634437",
+      "name": "Pyro Crab T-Shirt",
+      "nameZh": "派罗蟹 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_banu07_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Pyro may be a dangerous system but worth a visit to see their famous whip crabs. The shirt was created by a Banu souli as part of a series dedicated to the cute creature found in Human space.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "派罗可能是一个危险的系统,但值得一游,看看他们著名的鞭蟹。衬衫是由 巴努 souli 作为致力于人类空间中发现的可爱生物的系列的一部分。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b3ae128b-1c8a-467a-b1da-b1882c1c4ab9",
+      "name": "Renegade Racing Vest (Modified)",
+      "nameZh": "叛逆狂飙马甲（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "tmbl_vest_racing_01_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This version of the Renegade Racing vest has been modified from its original form. The Renegade Racing vest provides protection against road rash without adding to your lap time. Graphene-based nanocomposite plating makes the vest extremely light yet ultra-durable. Ideal for everything from idyllic rides to heart pounding last laps.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "此版本的 Renegade Racing 背心已从其原始形式进行了修改。Renegade Racing 背心提供防止道路皮疹的保护,而不会增加您的单圈时间。 基于石墨烯的纳米复合材料电镀使背心非常 照灯 但又超耐用。非常适合从田园诗般的骑行到最后几圈的心跳。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "316dc5d5-e3a6-4659-83e1-42983b3e1dd9",
+      "name": "Renegade Vest Cargo",
+      "nameZh": "叛逆马甲 货物",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "tmbl_vest_cargo_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Enjoy the open road and courier goods with the Renegade Cargo vest. A special synthetic weave bestows the vest with incredible tensile strength that can support the custom 0.375 SCU pannier, while reinforced straps keep it secured to your back even while traversing rugged terrain.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "享受开阔的道路和邮递货物,穿上叛徒货物背心。 特殊的合成编织赋予背心令人难以置信的拉伸强度,可以支撑定制的 0.375 SCU 包,而加固的肩带即使在穿越崎岖的地形时也能将其固定在背部。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c5244c19-41d0-44b8-bbb2-efe33b2a2264",
+      "name": "Renegade Cut Vest",
+      "nameZh": "叛逆马甲 伤口",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "tmbl_vest_biker_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Reveal your inner rebel with the Renegade Cut vest, featuring a wide notched lapel and metal studs on the left shoulder. High quality synthetic leather and an insulated lining give the vest both comfort and style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "用叛逆马甲 伤口展现你内心的叛逆,左肩采用宽阔的凹口翻领和金属铆钉。高品质合成皮革和绝缘衬里赋予背心舒适和时尚。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8c9c0667-4820-4966-8eeb-a797ab7952fc",
+      "name": "Renegade Vest Racing",
+      "nameZh": "叛逆马甲-狂飙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "tmbl_vest_racing_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The Renegade Racing vest provides protection against road rash without adding to your lap time. Graphene-based nanocomposite plating makes the vest extremely light yet ultra-durable. Ideal for everything from idyllic rides to heart pounding last laps.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Renegade Racing 背心提供防止道路皮疹的保护,而不会增加您的单圈时间。基于石墨烯的纳米复合材料电镀使背心非常 照 但又超耐用。 非常适合从田园诗般的骑行到最后几圈的心跳加速。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e9231761-516a-43f2-a06b-03a167cbcd3a",
+      "name": "Renegade Cut Vest (Modified)",
+      "nameZh": "叛逆伤口马甲（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "tmbl_vest_biker_01_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This version of the Renegade Cut vest has been modified from its original form. Reveal your inner rebel with the Renegade Cut vest, featuring a wide notched lapel and metal studs on the left shoulder. High quality synthetic leather and an insulated lining give the vest both comfort and style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这个版本的叛逆马甲 伤口是从其原始形式修改而来的。用叛逆马甲 伤口展现你内心的叛逆,它有一个宽阔的凹口翻领和左肩上的金属铆钉。 高品质合成皮革和绝缘衬里赋予背心舒适和时尚。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15456f3d-5b7b-40ef-a750-cb5b5a8d669a",
+      "name": "Pampero Boots Yellow",
+      "nameZh": "滂沛罗冷风 靴子 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_boots_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Pampero 是一款时尚的及踝高筒靴,采用轻巧耐用的鞋底,即使在最恶劣的地形上徒步旅行,也能让您感觉就像在云端行走。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9c07f97-d02f-4b11-9c93-c8c1dba063e8",
+      "name": "Pampero Boots Teal",
+      "nameZh": "滂沛罗冷风 靴子 蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_boots_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Pampero 是一款时尚的及踝高筒靴,采用轻巧耐用的鞋底,即使在最恶劣的地形上徒步旅行,也能让您感觉就像在云端行走。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c099e0e2-2bc3-4fe2-9e01-61f6f3875b3a",
+      "name": "Pampero Boots Maroon",
+      "nameZh": "滂沛罗冷风 靴子 栗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_boots_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Pampero 是一款时尚的及踝高筒靴,采用轻巧耐用的鞋底,即使在最恶劣的地形上徒步旅行,也能让您感觉就像在云端行走。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c2c61b4-99b3-46f2-9b4e-a595ce082dd7",
+      "name": "Pampero Boots Green",
+      "nameZh": "滂沛罗冷风 靴子 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_boots_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Pampero 是一款时尚的及踝高筒靴,采用轻巧耐用的鞋底,即使在最恶劣的地形上徒步旅行,也能让您感觉就像在云端行走。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "061dd6f4-adf6-4ec0-b667-0278807063ec",
+      "name": "Pampero Boots Purple",
+      "nameZh": "滂沛罗冷风 靴子 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_boots_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Pampero 是一款时尚的及踝高筒靴,采用轻巧耐用的鞋底,即使在最恶劣的地形上徒步旅行,也能让您感觉就像在云端行走。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "903c737a-9cda-4967-a72e-f47f8040d110",
+      "name": "Pampero Boots Brown",
+      "nameZh": "滂沛罗冷风 靴子 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_boots_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "The Pampero are sleek ankle high boots feature lightweight yet durable soles to make it feel like you're walking on clouds even when trekking across the most unforgiving terrain.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Pampero 是一款时尚的及踝高筒靴,采用轻巧耐用的鞋底,即使在最恶劣的地形上徒步旅行,也能让您感觉就像在云端行走。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cea7e7ae-9531-48c7-82cb-7b8deee62a57",
+      "name": "Piconalia Sweater",
+      "nameZh": "皮可欢庆 毛衣",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_lum02_07",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Light up the night this Luminalia with a little help from Pico the Penguin. Designed by MuyMuy in collaboration with microTech, the Piconalia Sweater was made with a blend of wools optimized to create long-lasting softness while preventing wear and tear.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "照灯 这个夜晚 光灯节 在企鹅皮科的帮助下。由 MuyMuy 与 microTech 合作设计,皮可欢庆 毛衣采用经过优化的羊毛混纺制成,可创造持久的柔软度,同时防止磨损。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "691ef8f1-9a82-4073-80c2-9d319fe7a9ed",
+      "name": "Piconalia Sweater Tannenbaum",
+      "nameZh": "皮可欢庆 毛衣 光灯树",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_lum02_16",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Light up the night this Luminalia with a little help from Pico the Penguin. Designed by MuyMuy in collaboration with microTech, the Piconalia Sweater was made with a blend of wools optimized to create long-lasting softness while preventing wear and tear.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "照灯 这个夜晚 光灯节 在企鹅皮科的帮助下。由 MuyMuy 与 microTech 合作设计,皮可欢庆 毛衣采用经过优化的羊毛混纺制成,可创造持久的柔软度,同时防止磨损。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "030268df-bb52-401a-b2d7-117b7006a95a",
+      "name": "Pite",
+      "nameZh": "皮特",
+      "category": "clothing",
+      "type": "Char_Head_Piercings",
+      "typeZh": "头部穿刺饰品",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "pcg_pite_l_ear",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 12,
+      "sourceRecordCount": 25
+    },
+    {
+      "id": "e6866305-a37e-4e63-b49f-56a29547e17b",
+      "name": "Wanderer Boots Redline",
+      "nameZh": "漂泊者 靴子 红线",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's Wanderer line is an all-purpose boot designed to take any punishment you throw at it.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Grindstone 的 Wanderer 系列是一款万能靴子,旨在承受您对它的任何惩罚。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dac65e4a-9b35-41dd-8941-b9f9df71c2fc",
+      "name": "Wanderer Boots Forest",
+      "nameZh": "漂泊者 靴子 森林",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's Wanderer line is an all-purpose boot designed to take any punishment you throw at it.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Grindstone 的 Wanderer 系列是一款万能靴子,旨在承受您对它的任何惩罚。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ceb4434a-0c5d-41fc-bfa4-07bd68bd8a30",
+      "name": "Wanderer Boots Rocky",
+      "nameZh": "漂泊者 靴子 岩地",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's Wanderer line is an all-purpose boot designed to take any punishment you throw at it.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Grindstone 的 Wanderer 系列是一款万能靴子,旨在承受您对它的任何惩罚。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "14e008ab-b58b-4149-9892-d7c909ae331f",
+      "name": "Wanderer Boots Nomad",
+      "nameZh": "漂泊者 靴子 游牧者",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's Wanderer line is an all-purpose boot designed to take any punishment you throw at it.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Grindstone 的 Wanderer 系列是一款万能靴子,旨在承受您对它的任何惩罚。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c9e29740-b5cf-40d8-8e3c-90c8871daba8",
+      "name": "Ponos Boots",
+      "nameZh": "珀诺斯 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f50e99c9-0806-4fdc-b981-a640afe19bbe",
+      "name": "Ponos Boots Dark Red",
+      "nameZh": "珀诺斯 靴子 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b9815ab-1500-4858-b9f1-38fd92b2121b",
+      "name": "Ponos Boots White",
+      "nameZh": "珀诺斯 靴子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "83127ccc-80ff-4e38-8e92-59bf6cd2167a",
+      "name": "Ponos Boots Orange",
+      "nameZh": "珀诺斯 靴子 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6b15415e-fd25-4b68-a64c-fd92687fb0db",
+      "name": "Ponos Boots Imperial",
+      "nameZh": "珀诺斯 靴子 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b5f12620-8f8f-44ad-9880-943be43b1a1a",
+      "name": "Ponos Boots Seagreen",
+      "nameZh": "珀诺斯 靴子 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fc28e016-acc5-4b50-b732-0e843fb132a6",
+      "name": "Ponos Boots Sienna",
+      "nameZh": "珀诺斯 靴子 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "94dadfef-0c9f-47cc-96f6-9fa81fe6de12",
+      "name": "Ponos Boots Black",
+      "nameZh": "珀诺斯 靴子 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b0e2153f-190c-4ae8-981e-2de0096cd6d4",
+      "name": "Ponos Boots Red",
+      "nameZh": "珀诺斯 靴子 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "879b619e-05e1-4f2c-9f37-f6158fa7321b",
+      "name": "Ponos Boots Aqua",
+      "nameZh": "珀诺斯 靴子 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "71a869a5-74ec-4fd8-85a6-e1a5813615fc",
+      "name": "Ponos Boots Tan",
+      "nameZh": "珀诺斯 靴子 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3f4af48b-5d66-4e7d-a208-13b0670307db",
+      "name": "Ponos Boots Yellow",
+      "nameZh": "珀诺斯 靴子 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a5c7bb2-13a6-481e-bb0a-03513ea6426f",
+      "name": "Ponos Boots Grey",
+      "nameZh": "珀诺斯 靴子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "494e01b3-f990-4c73-b0fa-b7cb98d7dea1",
+      "name": "Ponos Boots Blue",
+      "nameZh": "珀诺斯 靴子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac0dee23-9ba5-4a44-aaf5-d06df4bf0213",
+      "name": "Ponos Boots Green",
+      "nameZh": "珀诺斯 靴子 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f73d6208-6df7-4100-9736-0e6269f4529e",
+      "name": "Ponos Boots Twilight",
+      "nameZh": "珀诺斯 靴子 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "98114206-c54f-4157-90c9-7e1781fdc10d",
+      "name": "Ponos Boots Desert",
+      "nameZh": "珀诺斯 靴子 沙漠",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "846fc398-dbb0-4af7-98e3-f9d4aed7f371",
+      "name": "Ponos Boots Dark Green",
+      "nameZh": "珀诺斯 靴子 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a0e34e1-472f-4d94-a8ef-673be7d4cc53",
+      "name": "Ponos Boots Violet",
+      "nameZh": "珀诺斯 靴子 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40dc3e8d-eccf-4baf-b605-07b27749c862",
+      "name": "Ponos Boots Purple",
+      "nameZh": "珀诺斯 靴子 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_boots_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Quite simply, R6 Pro's Ponos boots were built for backbreaking work. Constructed out of Thermosulate technology, these waterproof and insulated workboots are rated for sub-arctic environments while the composite outsole ignores hazards to maintain traction when you need it most.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "很简单,R6 Pro 的 珀诺斯 靴子是为艰苦的工作而打造的。 这些防水绝缘工作靴采用 Thermosulate 技术制成,适用于亚北极环境,而复合外底则忽略危险,在您最需要的时候保持牵引力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee484573-758e-4dae-a069-17565ee46371",
+      "name": "Thrasher T-Shirt",
+      "nameZh": "破坏者 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_shirt_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This thrash-tacular tee from CBD rocks Gutterwash's infamous half-human, half-Vanduul logo, and also features leather straps sewn into the shoulder slope seam.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这款来自 CBD 的 thrash-tacular T 恤印有 Gutterwash 臭名昭著的半人半剜度标志,肩部斜缝处还缝有皮革带子。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5b5d8165-6147-49bb-830d-2aaaa345aa40",
+      "name": "Liar T-Shirt",
+      "nameZh": "欺诈者 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Most may believe in Admiral Bishop, but you're not most people. You prefer to address him as Admiral Bullsh*t, so flaunt your intellectual independence with this shirt from CBD.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "大多数人可能相信毕晓普海军上将,但你不是大多数人。你更喜欢称呼他为\"废话海军上将\",所以用这款来自 CBD 的衬衫来炫耀你的知识独立性。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "06cb7683-3ce9-4500-846a-4cfd1526ea72",
+      "name": "Origin Jumpworks Hat",
+      "nameZh": "起源跃动 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_origin_01_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "This light grey hat featuring Origin's name and signature logo is a perennial best seller at their showroom in New Austin.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "这款带有 Origin 名称和 信号 标志是他们位于新奥斯汀的陈列室的常年畅销产品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a88c528-7062-4abe-a240-089a0cf08de8",
+      "name": "Origin Jumpworks T-Shirt",
+      "nameZh": "起源跃动 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_origin_02_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Origin Jumpworks ships have been described as a symphony in motion. That elegant aesthetic extends to the circular logo gracing the front of this light grey t-shirt.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "起源:跃动船被描述为运动中的交响乐。这种优雅的美学延伸到了这款浅灰色 T 恤衫正面的圆形标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6b17edf9-fff3-45bb-bf43-c41ecada9e53",
+      "name": "Builders of Tomorrow T-Shirt White",
+      "nameZh": "砌筑未来之士 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus05_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Crusader strives to be the builders of tomorrow through aerospace innovations and an unwavering commitment to philanthropy. Signal your support for Crusader's future-focused initiative with this shirt featuring the company logo and a cloudy Orison vista.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Crusader 致力于通过航空航天创新和对慈善事业的坚定承诺,成为明天的建设者。用这款带有公司徽标和多云的 O里森 远景的衬衫来表达您对 Crusader 着眼于未来的计划的支持。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "52351b58-5caf-4b49-af13-7c78f9c24ec1",
+      "name": "Builders of Tomorrow T-Shirt Black",
+      "nameZh": "砌筑未来之士 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus05_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Crusader strives to be the builders of tomorrow through aerospace innovations and an unwavering commitment to philanthropy. Signal your support for Crusader's future-focused initiative with this shirt featuring the company logo and a cloudy Orison vista.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 12,
+      "descriptionZh": "Crusader 致力于通过航空航天创新和对慈善事业的坚定承诺,成为明天的建设者。用这款带有公司徽标和多云的 O里森 远景的衬衫来表达您对 Crusader 着眼于未来的计划的支持。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

@@ -1,0 +1,6699 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 3,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "ecce4867-8598-46c6-9de9-5180a8127dcf",
+      "name": "Brocius Waist Apron Stonewall",
+      "nameZh": "布罗修防护围裙 石墙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_10_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Habidash's Brocius Waist Apron features a quilted front panel paired with side skirting to protect the wearer from any overspills or other dirtying work while still providing freedom of movement.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "哈比达什的 布罗修防护围裙 采用绗缝前面板和侧踢脚线,可保护穿着者免受任何溢出或其他脏污工作的影响,同时仍提供活动自由。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e87b0230-efaf-4719-a8ac-de98b3b7c576",
+      "name": "Horde Jacket",
+      "nameZh": "部落夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_jacket_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Complementary pieces come together to form the Horde. This striking jacket from 987 features a strong asymmetrical design with a high-lo hem and aggressive detailing on the sleeves. \n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "互补的部件组合在一起形成部落。这款引人注目的夹克 来自 987,采用强烈的不对称设计,采用高低下摆和袖子上的激进细节。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5825831c-7158-4300-81da-6520e384bd06",
+      "name": "Hardy Boots",
+      "nameZh": "糙汉 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_boots_04_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Walk to the ends of the earth with DMC's Hardy line of rugged all-terrain boots. Featuring increased ankle support and waterproof materials, you can trudge through desert or mountain in comfort.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "穿上丹宁牛仔的 Hardy 系列坚固的全地形靴,漫步到天涯海角。采用增强的脚踝支撑和防水材料,您可以舒适地穿越沙漠或山区。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2d6415ba-097f-49d2-922c-ae86e77e3194",
+      "name": "Stratus Jacket Yellow",
+      "nameZh": "层云 夹克 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_jacket_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Even though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-20 / 20 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -20,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "尽管它的额定可以承受北极条件,但您不希望任何积雪在这款独特而耀眼的夹克上。Stratus 凭借其高领和精确分层的单品,让您从脖子到膝盖都保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d63caeed-4086-4964-9f3c-b36f1c2b237b",
+      "name": "Stratus Jacket Teal",
+      "nameZh": "层云 夹克 蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_jacket_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Even though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-20 / 20 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -20,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "尽管它的额定可以承受北极条件,但您不希望任何积雪在这款独特而耀眼的夹克上。Stratus 凭借其高领和精确分层的单品,让您从脖子到膝盖都保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "324425a0-c8a9-44d3-adb6-9e15373f2279",
+      "name": "Stratus Jacket Maroon",
+      "nameZh": "层云 夹克 栗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_jacket_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Even though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-20 / 20 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -20,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "尽管它的额定可以承受北极条件,但您不希望任何积雪在这款独特而耀眼的夹克上。Stratus 凭借其高领和精确分层的单品,让您从脖子到膝盖都保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "53b5ba64-da21-4edc-b73c-ed3095a45699",
+      "name": "Stratus Jacket Green",
+      "nameZh": "层云 夹克 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_jacket_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Even though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-20 / 20 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -20,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "尽管它的额定可以承受北极条件,但您不希望任何积雪在这款独特而耀眼的夹克上。Stratus 凭借其高领和精确分层的单品,让您从脖子到膝盖都保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "94cecfcb-7e58-433d-adf1-ad8fcaa92218",
+      "name": "Stratus Jacket Purple",
+      "nameZh": "层云 夹克 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_jacket_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Even though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-20 / 20 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -20,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "尽管它的额定可以承受北极条件,但您不希望任何积雪在这款独特而耀眼的夹克上。Stratus 凭借其高领和精确分层的单品,让您从脖子到膝盖都保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "539f7797-f5fc-4793-ae35-0142f3522936",
+      "name": "Stratus Jacket Brown",
+      "nameZh": "层云 夹克 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_jacket_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Even though it's rated to withstand arctic conditions, you won't want any snow accumulating on this distinct and dazzling jacket. The Stratus will keep you warm from neck to knees thanks to its high collar and precisely layered pieces.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-20 / 20 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "3K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -20,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "尽管它的额定可以承受北极条件,但您不希望任何积雪在这款独特而耀眼的夹克上。Stratus 凭借其高领和精确分层的单品,让您从脖子到膝盖都保持温暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8a31caa9-41b9-482c-bfd3-3f89876b12a9",
+      "name": "Stratus Pants Yellow",
+      "nameZh": "层云 裤子 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_pants_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Casual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "休闲舒适,您可以在任何地方穿着。Stratus 裤子采用柔软舒适的腰带,完美贴合您的臀部,以及独特的加固镶板,确保长时间穿着和至高无上的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5259937d-54bf-454c-9fa5-44ff6bddaeb8",
+      "name": "Stratus Pants Teal",
+      "nameZh": "层云 裤子 蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_pants_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Casual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "休闲舒适,您可以在任何地方穿着。Stratus 裤子采用柔软舒适的腰带,完美贴合您的臀部,以及独特的加固镶板,确保长时间穿着和至高无上的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "34927b3d-ca77-48d1-8fee-04fbaa598f5a",
+      "name": "Stratus Pants Maroon",
+      "nameZh": "层云 裤子 栗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_pants_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Casual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "休闲舒适,您可以在任何地方穿着。Stratus 裤子采用柔软舒适的腰带,完美贴合您的臀部,以及独特的加固镶板,确保长时间穿着和至高无上的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7911e8b2-06b3-4d81-a2f4-11ef40269f19",
+      "name": "Stratus Pants Green",
+      "nameZh": "层云 裤子 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_pants_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Casual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "休闲舒适,您可以在任何地方穿着。Stratus 裤子采用柔软舒适的腰带,完美贴合您的臀部,以及独特的加固镶板,确保长时间穿着和至高无上的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9901cce1-5d50-4a4f-8b14-d47816ac4fae",
+      "name": "Stratus Pants Purple",
+      "nameZh": "层云 裤子 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_pants_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Casual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "休闲舒适,您可以在任何地方穿着。Stratus 裤子采用柔软舒适的腰带,完美贴合您的臀部,以及独特的加固镶板,确保长时间穿着和至高无上的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cc3ce841-eb78-476c-bcee-1b000fe464b6",
+      "name": "Stratus Pants Brown",
+      "nameZh": "层云 裤子 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_pants_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Casual comfort that you can wear anywhere. The Stratus pants feature a soft comfort waistband that perfectly embraces your hips, and distinct reinforced paneling to ensure long wear and supreme style.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "休闲舒适,您可以在任何地方穿着。Stratus 裤子采用柔软舒适的腰带,完美贴合您的臀部,以及独特的加固镶板,确保长时间穿着和至高无上的风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6464cb5f-7e3d-4d1c-a1cb-aba8fd957f8f",
+      "name": "Chada Collar and Panniers Olive",
+      "nameZh": "查担背包 橄榄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_07_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Need extra inventory? We've got you covered. Designed for hands-free carrying, the Chada Panniers by Habidash come with an adjustable strap that lets you securely attach them around your hips. Each set of panniers comes with a fashionable steel and leather gorget.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "需要额外的库存?我们已经为您准备好了。 专为免提携带而设计,Chada Panniers by 哈比达什 配有可调节肩带,可让您将它们牢固地固定在臀部上。每套驮包都配有时尚的钢制和皮革手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "55865d5b-53cc-4335-9b49-aaac69519a28",
+      "name": "Chada Collar and Panniers Sandalwood",
+      "nameZh": "查担背包 檀香木色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_07_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Need extra inventory? We've got you covered. Designed for hands-free carrying, the Chada Panniers by Habidash come with an adjustable strap that lets you securely attach them around your hips. Each set of panniers comes with a fashionable steel and leather gorget.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "需要额外的库存?我们已经为您准备好了。 专为免提携带而设计,Chada Panniers by 哈比达什 配有可调节肩带,可让您将它们牢固地固定在臀部上。每套驮包都配有时尚的钢制和皮革手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "882aafdd-ed2c-4ca0-bbbd-698265bc2afc",
+      "name": "Chada Collar and Panniers Mahogany",
+      "nameZh": "查担背包 桃花芯木色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_07_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Need extra inventory? We've got you covered. Designed for hands-free carrying, the Chada Panniers by Habidash come with an adjustable strap that lets you securely attach them around your hips. Each set of panniers comes with a fashionable steel and leather gorget.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "需要额外的库存?我们已经为您准备好了。 专为免提携带而设计,Chada Panniers by 哈比达什 配有可调节肩带,可让您将它们牢固地固定在臀部上。每套驮包都配有时尚的钢制和皮革手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13b52b98-c02e-4be3-9e3e-1427c5bb479b",
+      "name": "Chada Collar and Panniers Shale",
+      "nameZh": "查担背包 页岩色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_07_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Need extra inventory? We've got you covered. Designed for hands-free carrying, the Chada Panniers by Habidash come with an adjustable strap that lets you securely attach them around your hips. Each set of panniers comes with a fashionable steel and leather gorget.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "需要额外的库存?我们已经为您准备好了。 专为免提携带而设计,Chada Panniers by 哈比达什 配有可调节肩带,可让您将它们牢固地固定在臀部上。每套驮包都配有时尚的钢制和皮革手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "278abb41-ff29-4ade-a6f8-2cf34b40bb03",
+      "name": "Chada Collar and Panniers Spruce",
+      "nameZh": "查担背包 云杉木色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_jacket_07_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Need extra inventory? We've got you covered. Designed for hands-free carrying, the Chada Panniers by Habidash come with an adjustable strap that lets you securely attach them around your hips. Each set of panniers comes with a fashionable steel and leather gorget.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "400 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "需要额外的库存?我们已经为您准备好了。 专为免提携带而设计,Chada Panniers by 哈比达什 配有可调节肩带,可让您将它们牢固地固定在臀部上。每套驮包都配有时尚的钢制和皮革手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "06bcc9c3-1137-4f72-aabd-efa5aa3ea5f0",
+      "name": "Chamar Pants",
+      "nameZh": "查马尔 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_pants_08_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Decades of design experience helped DMC make the Chamar pants ready for any adventure. The pants utilize a unique seam design to deliver durability while maintaining flexibility. A built-in belt ensures an ideal fit, while leather front pockets and a padded back-panel provide rugged reinforcement where needed most.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "数十年的设计经验帮助丹宁牛仔使查马尔 裤子为任何冒险做好了准备。这款裤子采用独特的接缝设计,在保持灵活性的同时提供耐用性。 内置腰带确保理想贴合,而皮革前袋和带衬垫的背板在最需要的地方提供坚固的加固。",
+      "sourceRecordCount": 5
+    },
+    {
+      "id": "acb69739-1688-498b-a4fb-41e3ae669a7a",
+      "name": "Hyper Vanguard Force T-Shirt",
+      "nameZh": "超先锋之力 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The battle against pirate captain Balthazar jumps from the arcade to this animated t-shirt. Special fabric scrolls graphics from 'Hyper Vanguard Force IV' to celebrate this arcade classic from Original System.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "与海盗船长巴尔萨泽的战斗从街机跳到这款动画 T 恤衫。来自\"Hyper Vanguard Force IV\"的特殊织物卷轴图形,以庆祝这款来自 Original System 的街机经典游戏。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7ae1654-4eae-4627-a276-169fa67d40aa",
+      "name": "Hi&Tight Shoes",
+      "nameZh": "趁足 鞋子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Take your next step in these versatile high-tops from NorthStar. The Hi&Tight's cut an intriguing profile by blending nylon and microweave fabric with a vulcanized rubber soul, padded collar, and cross foot fastening strap.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "穿上这些百搭的高帮鞋,迈出下一步来自北极之星。Hi&Tight 将尼龙和微编织面料与硫化橡胶魂、软垫衣领和交叉脚固定带混纺,打造出迷人的轮廓。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7d15dcc0-a97e-428e-8657-c9e8f3cfb3d1",
+      "name": "UrbEx Boots Dark Purple",
+      "nameZh": "城市探险 靴子 暗紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shoes_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "From bustling backstreets to crowded clubs, the UrbEx boots will make your next step a bold one. The boots blend a stylish design with reinforced high ankle support and ultra durable outsoles.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "从熙熙攘攘的后街到拥挤的俱乐部,UrbEx 靴子将使您的下一步成为大胆的一步。这款靴子将时尚设计与加固的高脚踝支撑和超耐用的外底融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "35630f33-308d-42f2-8e2b-268759ad1166",
+      "name": "UrbEx Boots Emerald",
+      "nameZh": "城市探险 靴子 翡翠",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shoes_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "From bustling backstreets to crowded clubs, the UrbEx boots will make your next step a bold one. The boots blend a stylish design with reinforced high ankle support and ultra durable outsoles.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "从熙熙攘攘的后街到拥挤的俱乐部,UrbEx 靴子将使您的下一步成为大胆的一步。这款靴子将时尚设计与加固的高脚踝支撑和超耐用的外底融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d69c8927-4518-4848-9727-21d3303429c8",
+      "name": "UrbEx Boots Grey",
+      "nameZh": "城市探险 靴子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "From bustling backstreets to crowded clubs, the UrbEx boots will make your next step a bold one. The boots blend a stylish design with reinforced high ankle support and ultra durable outsoles.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "从熙熙攘攘的后街到拥挤的俱乐部,UrbEx 靴子将使您的下一步成为大胆的一步。这款靴子将时尚设计与加固的高脚踝支撑和超耐用的外底融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bc842c39-1fbd-4a65-b466-351f6ec72069",
+      "name": "UrbEx Boots Dawn",
+      "nameZh": "城市探险 靴子 黎明",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shoes_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "From bustling backstreets to crowded clubs, the UrbEx boots will make your next step a bold one. The boots blend a stylish design with reinforced high ankle support and ultra durable outsoles.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "从熙熙攘攘的后街到拥挤的俱乐部,UrbEx 靴子将使您的下一步成为大胆的一步。这款靴子将时尚设计与加固的高脚踝支撑和超耐用的外底融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b509215c-58f2-4754-b86e-9da5431f321e",
+      "name": "UrbEx Boots Dark Blue",
+      "nameZh": "城市探险 靴子 深蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shoes_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "From bustling backstreets to crowded clubs, the UrbEx boots will make your next step a bold one. The boots blend a stylish design with reinforced high ankle support and ultra durable outsoles.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "从熙熙攘攘的后街到拥挤的俱乐部,UrbEx 靴子将使您的下一步成为大胆的一步。这款靴子将时尚设计与加固的高脚踝支撑和超耐用的外底融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13dc5de5-7e9a-49cf-9473-627c26ec5db5",
+      "name": "UrbEx Boots Scarlet",
+      "nameZh": "城市探险 靴子 猩红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "987_shoes_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "987",
+      "manufacturerZh": "987",
+      "manufacturerCode": "987",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "From bustling backstreets to crowded clubs, the UrbEx boots will make your next step a bold one. The boots blend a stylish design with reinforced high ankle support and ultra durable outsoles.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "从熙熙攘攘的后街到拥挤的俱乐部,UrbEx 靴子将使您的下一步成为大胆的一步。这款靴子将时尚设计与加固的高脚踝支撑和超耐用的外底融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2a10efe-30bb-4a6d-ab78-e86d0de2ee15",
+      "name": "Trekker Boots",
+      "nameZh": "陲客 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_shoes_05_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Designed for unfamiliar terrain, these boots are made with our SureFire grip technology and feature ankle support and steel-reinforced lacing to ensure stability on unfamiliar ground. Guaranteed to fit comfortably, even when worn with armor.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -65,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "这些靴子专为陌生地形设计,采用我们的 SureFire 握把技术制成,并具有脚踝支撑和钢筋系带,以确保在陌生地面上的稳定性。保证舒适贴合,即使与盔甲一起穿着。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "22ee1aa7-4e3c-4f25-8c76-1b1c3e7ddae1",
+      "name": "Good Enough Shirt Blue",
+      "nameZh": "凑合事 衬衫 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_shirt_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0097,
+      "description": "This shirt from an unknown manufacturer has been mended and refashioned to give it a second life. Half of the right sleeve was beyond repair, so the rest of it was turned into an elbow cuff.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "这款来自 未知 制造商的衬衫经过修补和改造,赋予它第二次生命。右袖的一半无法修复,所以剩下的部分变成了肘袖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a82ef92b-84d6-4605-9bd3-faf472339907",
+      "name": "Good Enough Shirt Green",
+      "nameZh": "凑合事 衬衫 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_shirt_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0097,
+      "description": "This shirt from an unknown manufacturer has been mended and refashioned to give it a second life. Half of the right sleeve was beyond repair, so the rest of it was turned into an elbow cuff.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "这款来自 未知 制造商的衬衫经过修补和改造,赋予它第二次生命。右袖的一半无法修复,所以剩下的部分变成了肘袖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "20bceacc-3353-4009-a575-fdd2a75da905",
+      "name": "Good Enough Shirt Brown",
+      "nameZh": "凑合事 衬衫 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "srvl_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Unknown",
+      "manufacturerZh": "未知",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0097,
+      "description": "This shirt from an unknown manufacturer has been mended and refashioned to give it a second life. Half of the right sleeve was beyond repair, so the rest of it was turned into an elbow cuff.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "这款来自 未知 制造商的衬衫经过修补和改造,赋予它第二次生命。右袖的一半无法修复,所以剩下的部分变成了肘袖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "78b9ad7b-461c-480f-b624-aef33dc8013e",
+      "name": "Big Barrys T-Shirt",
+      "nameZh": "大巴尼 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_banu06_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Humans can't get enough of Big Barrys grab and go kacho. This shirt made by a Banu souli is for all Humans that love eating noodles so hot that they turn your eyes red!",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "人类对 Big Barrys grab and go kacho 爱不释手。这款由 巴努 souli 制作的衬衫适合所有喜欢吃热面条的人,以至于他们会让你的眼睛变红!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7fda157c-fe3a-4b81-8747-35dbb072aa8e",
+      "name": "Big Benny's T-Shirt",
+      "nameZh": "大本尼 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_big_bennys_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This Big Benny's shirt embodies the joy of dining on their delicious kacho with an animated image that rotates between two versions of the brand's iconic logo. Wearing it is bound to remind everyone to grab and eat this tasty treat.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "这款 Big Benny's 衬衫体现了享用美味 kacho 的乐趣,其动画图像在品牌标志性的标志的两个版本之间旋转。佩戴它一定会提醒每个人抓住并享用这种美味佳肴。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "52c9cd37-feb3-4ec8-a6d5-254399d07dcf",
+      "name": "RipTops Shoes",
+      "nameZh": "大地撕裂 鞋子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nrs_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NorthStar",
+      "manufacturerZh": "北极之星",
+      "manufacturerCode": "NRS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Fun and funky. That was the directive NorthStar designers were given when tasked with creating a new sneaker. The result? NorthStar's RipTop line of all-purpose footwear. Mission accomplished.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "有趣又时髦。这是 北极之星 设计师在负责创造一款新运动鞋时得到的指示。 结果?北极之星的 RipTop 系列多用途鞋。 任务完成。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f60a05d0-609f-4446-8a49-310bc6a777a6",
+      "name": "Hercules Starlifter Flight Jacket",
+      "nameZh": "大力神 星际运输船 飞行夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_04_starlifter01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "A flight jacket dedicated to the Hercules Starlifter and its ability to handle more than twelve labors. Made from synthetic leather, the jacket is styled with two front pockets, a ribbed waistband and cuffs to guarantee a good fit. The front features a Crusader logo while the back sports the ship serenely soaring through the clouds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "一个飞行夹克 致力于 大力神 星际运输船及其处理超过十二项劳动的能力。夹克由合成皮革制成,配有两个前袋、一个罗纹腰带和袖口,以确保良好的合身性。 正面印有十字军标志,背面则印有飞船在云层中宁静翱翔。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5602b501-84c8-492d-bf59-a1b7f5ade010",
+      "name": "Big Winner T-Shirt",
+      "nameZh": "大赢家 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_01_subfeb25",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.357669,
+        "height": 0.574548,
+        "length": 0.1979019
+      },
+      "occupancyScu": 0.0094,
+      "description": "Featuring a stylized, neon-green X on the front and the phrase \"Big winner!\" on the back, when you wear this T-shirt, everyone will know that you're going places.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "正面饰有风格化的霓虹绿色 X,背面印有\"Big winner!\"字样,当您穿着这款 T 恤衫时,每个人都会知道您要去的地方。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "836a167c-2da3-4742-b528-186e22f8132e",
+      "name": "Davlos Shirt Mustard",
+      "nameZh": "戴弗洛 衬衫 芥末绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "MuyMuy",
+      "manufacturerZh": "穆伊穆伊",
+      "manufacturerCode": "MYM",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Live in comfort with MuyMuy's Davlos line of cotton-synthetic shirts. The durable, yet soft, fabric contains a patented SweatGuard technology that not only whisks away perspiration but helps prevent stains.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "使用 MuyMuy 的 Davlos 系列棉合成衬衫,让您过上舒适的生活。这种耐用而柔软的面料含有专利的 SweatGuard 技术,不仅可以吸走汗水,还有助于防止污渍。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "88a78346-b2b5-4ef4-a908-a710d6164ca8",
+      "name": "Davlos Shirt Chestnut",
+      "nameZh": "戴弗洛 衬衫 栗色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "MuyMuy",
+      "manufacturerZh": "穆伊穆伊",
+      "manufacturerCode": "MYM",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Live in comfort with MuyMuy's Davlos line of cotton-synthetic shirts. The durable, yet soft, fabric contains a patented SweatGuard technology that not only whisks away perspiration but helps prevent stains.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "使用 MuyMuy 的 Davlos 系列棉合成衬衫,让您过上舒适的生活。这种耐用而柔软的面料含有专利的 SweatGuard 技术,不仅可以吸走汗水,还有助于防止污渍。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "023d292b-e2f5-402b-85f5-8a48cf1f458a",
+      "name": "Davlos Shirt Charcoal",
+      "nameZh": "戴弗洛 衬衫 炭灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "MuyMuy",
+      "manufacturerZh": "穆伊穆伊",
+      "manufacturerCode": "MYM",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Live in comfort with MuyMuy's Davlos line of cotton-synthetic shirts. The durable, yet soft, fabric contains a patented SweatGuard technology that not only whisks away perspiration but helps prevent stains.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "使用 MuyMuy 的 Davlos 系列棉合成衬衫,让您过上舒适的生活。这种耐用而柔软的面料含有专利的 SweatGuard 技术,不仅可以吸走汗水,还有助于防止污渍。",
+      "sourceRecordCount": 17
+    },
+    {
+      "id": "961a54ff-afea-4132-9e03-f1efeb162e76",
+      "name": "Davlos Shirt Night",
+      "nameZh": "戴弗洛 衬衫 夜色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "MuyMuy",
+      "manufacturerZh": "穆伊穆伊",
+      "manufacturerCode": "MYM",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Live in comfort with MuyMuy's Davlos line of cotton-synthetic shirts. The durable, yet soft, fabric contains a patented SweatGuard technology that not only whisks away perspiration but helps prevent stains.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "使用 MuyMuy 的 Davlos 系列棉合成衬衫,让您过上舒适的生活。这种耐用而柔软的面料含有专利的 SweatGuard 技术,不仅可以吸走汗水,还有助于防止污渍。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "09fab038-872d-4c36-97dd-8220be31f328",
+      "name": "Davlos Shirt Steel",
+      "nameZh": "戴弗洛 衬衫 银钢",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "mym_shirt_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "MuyMuy",
+      "manufacturerZh": "穆伊穆伊",
+      "manufacturerCode": "MYM",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Live in comfort with MuyMuy's Davlos line of cotton-synthetic shirts. The durable, yet soft, fabric contains a patented SweatGuard technology that not only whisks away perspiration but helps prevent stains.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "使用 MuyMuy 的 Davlos 系列棉合成衬衫,让您过上舒适的生活。这种耐用而柔软的面料含有专利的 SweatGuard 技术,不仅可以吸走汗水,还有助于防止污渍。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4521f35f-eeba-4f82-98cc-662940b48af0",
+      "name": "Davin Work Gloves",
+      "nameZh": "戴文 工作手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e2f1546d-04e1-4c5b-ad36-f995cf9df2f1",
+      "name": "Davin Work Gloves",
+      "nameZh": "戴文 工作手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_microtech",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "24578cff-1bec-4d44-9b15-42638ab6a552",
+      "name": "Davin Work Gloves \"Pathfinder\"",
+      "nameZh": "戴文 工作手套 “寻路者”",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_imperator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Toss out your old boring work gloves and replace them with the Davin Pathfinder edition. These special work gloves combine Stegman's classic, sturdy construction with a supremely comfortable lining and a striking silver color.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "扔掉你旧的无聊工作手套,换上 Davin Pathfinder 版。这些特殊的工作手套将 Stegman 经典、坚固的结构与极其舒适的衬里和醒目的银色相结合。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "74d6db6e-8847-402b-bb4e-54b2d2fee164",
+      "name": "Davin Work Gloves Dark Red",
+      "nameZh": "戴文 工作手套 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "30c53751-2056-49c8-aa8c-2684809e530a",
+      "name": "Davin Work Gloves White",
+      "nameZh": "戴文 工作手套 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ab2bb0f4-e868-4df0-aeb1-b27099fdef22",
+      "name": "Davin Work Gloves Orange",
+      "nameZh": "戴文 工作手套 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "489147fe-ea6f-4bfc-825d-d49ad7a1b374",
+      "name": "Davin Work Gloves Imperial",
+      "nameZh": "戴文 工作手套 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5affd21e-97eb-4c79-a3d6-3a59a5069788",
+      "name": "Davin Work Gloves Olive",
+      "nameZh": "戴文 工作手套 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4db78881-0a98-45d9-bfd2-5071fbb49cfa",
+      "name": "Davin Work Gloves Seagreen",
+      "nameZh": "戴文 工作手套 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a521a843-3068-4160-a5cb-772501b751bc",
+      "name": "Davin Work Gloves Sienna",
+      "nameZh": "戴文 工作手套 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e1ba640-6953-4609-b2bc-2e8002c64fcc",
+      "name": "Davin Work Gloves Black",
+      "nameZh": "戴文 工作手套 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15e4ed95-27fc-40f4-9809-6b75f79a5247",
+      "name": "Davin Work Gloves Red",
+      "nameZh": "戴文 工作手套 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1da13ad2-4f9c-464a-b2ea-54734316ebbe",
+      "name": "Davin Work Gloves Aqua",
+      "nameZh": "戴文 工作手套 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1db2bfce-918b-4e66-b9d5-8819d2003128",
+      "name": "Davin Work Gloves Tan",
+      "nameZh": "戴文 工作手套 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "31a2094c-7849-4836-b52d-169cfe1b4a12",
+      "name": "Davin Work Gloves Yellow",
+      "nameZh": "戴文 工作手套 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e414eb17-bc8c-45f4-ac36-daf2ac606383",
+      "name": "Davin Work Gloves Grey",
+      "nameZh": "戴文 工作手套 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11751f17-95f8-414f-b5e4-071cceaf568a",
+      "name": "Davin Work Gloves Blue",
+      "nameZh": "戴文 工作手套 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4c9243b7-c464-46a3-8b83-53d8ae6d9726",
+      "name": "Davin Work Gloves Green",
+      "nameZh": "戴文 工作手套 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "14a85a12-6635-45d2-a7aa-cf9a52ad2a1c",
+      "name": "Davin Work Gloves Twilight",
+      "nameZh": "戴文 工作手套 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f87be5e-875e-4174-8c8b-6d2d3ff8c2a3",
+      "name": "Davin Work Gloves Dark Green",
+      "nameZh": "戴文 工作手套 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ca371bf3-e9cd-4469-bf69-bc9b297c859a",
+      "name": "Davin Work Gloves Violet",
+      "nameZh": "戴文 工作手套 紫罗兰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c748ae44-143b-4673-b87e-d4e47fc83147",
+      "name": "Davin Work Gloves Purple",
+      "nameZh": "戴文 工作手套 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_gloves_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "经过五十多年的现场测试,您可以在帝国各地的众多地点和船只找到戴文 工作手套。Stegman 坚固的结构和舒适的衬里使它们成为客户的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8bdbbce9-500e-4fa9-ae9e-4541670dfe27",
+      "name": "2Tuf Gloves",
+      "nameZh": "得劲儿手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "vpw_bouncer_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Vaporwear",
+      "manufacturerZh": "雾装",
+      "manufacturerCode": "VPW",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.000001,
+      "description": "The 2Tuf features an ultrasoft cloth lining paired with a durable lab-grown leather exterior for comfort and unrestricted mobility. Thanks to a simple design with reinforced stitching, the glove can survive a rough night on the streets and still be ready for elegant evening out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "2Tuf 采用超柔软的布衬里,搭配耐用的实验室培育皮革外层,带来舒适和不受限制的活动性。由于采用简单的设计和加固缝线,这款手套可以在街上度过一个艰难的夜晚,并且仍然可以为优雅的夜晚做好准备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfcbf96e-8634-40ab-b6b1-beea1b4bce90",
+      "name": "De Leon Shoes Black",
+      "nameZh": "德莱昂 鞋子 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hwk_shoes_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Hawksworth's",
+      "manufacturerZh": "哈克沃斯鞋业",
+      "manufacturerCode": "HWK",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Hawksworth's De Leon take the classic cap toed Oxford design but incorporate a laceless slip-on design to create an exciting new addition to the world of formal footwear.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "哈克沃斯鞋业 De Leon 采用经典的帽趾牛津设计,但融入了无系带套穿设计,为正式鞋履世界创造了令人兴奋的新成员。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8e32536-61af-420b-be89-11cacc341da0",
+      "name": "Drake Hat Red Logo",
+      "nameZh": "德雷克 帽子 红色标志",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_drake_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Embody the boldness of Drake Interplanetary by wearing this black hat with the company's name in strong red lettering.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "体现大胆 德雷克行星际 穿着这款黑色帽子,上面印有公司名称,带有强烈的红色字体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "95b716b0-d87c-4ed0-9ced-ea723a5dff92",
+      "name": "Drake Hat Yellow Logo",
+      "nameZh": "德雷克 帽子 黄色标志",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_drake_02_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "Embody the boldness of Drake Interplanetary by wearing this black hat with the company's name in strong yellow lettering.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "体现大胆 德雷克行星际 穿上这款黑色帽子,上面印有公司名称的强烈黄色字体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ad08cdd6-01e1-4a4b-a5d7-7368e6737b87",
+      "name": "Drake T-Shirt Red Logo",
+      "nameZh": "德雷克 T恤 红色标志",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_drake_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Drake Interplanetary's designs have caught the public's imagination. From the Kraken to the Cutlass, share your love for their ships with this comfortable black and red shirt, featuring the company's logo.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "德雷克行星际的设计引起了公众的想象力。从 Kraken 到 Cutlass,用这款舒适的黑色和红色衬衫分享您对他们船只的热爱,上面印有公司标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f965bfdf-024b-4099-ae79-67514ea963ed",
+      "name": "Drake T-Shirt Yellow Logo",
+      "nameZh": "德雷克 T恤 黄色标志",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_drake_03_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The success of Drake Interplanetary has gone a long way to bring legitimate business back to the Magnus system. Support the scrappy manufacturer of affordable, utilitarian ships with this black shirt emblazoned with the company name in yellow.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "的成功 德雷克行星际 在将合法业务带回 Magnus 系统方面取得了长足的进步。用这款印有黄色公司名称的黑色衬衫来支持这家经济实惠、实用的船舶制造商。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e10688f1-e657-4583-a08d-4679f88a17c5",
+      "name": "Deri Gloves",
+      "nameZh": "德里 手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "保持世界的触觉,同时保持双手安全和干燥 Deri 无指手套。具有舒适的内衬、手背的轻质镀层和防滑手掌衬垫, 德里 手套是各种任务的理想选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4a202cdb-394a-471b-a772-dc46cd33541e",
+      "name": "Deri Gloves Arctic",
+      "nameZh": "德里 手套 北极",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "保持世界的触觉,同时保持双手安全和干燥 Deri 无指手套。具有舒适的内衬、手背的轻质镀层和防滑手掌衬垫, 德里 手套是各种任务的理想选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f5f518e-1438-43a8-9feb-0fae2d2b48f7",
+      "name": "Deri Gloves Ash",
+      "nameZh": "德里 手套 灰烬",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "保持世界的触觉,同时保持双手安全和干燥 Deri 无指手套。具有舒适的内衬、手背的轻质镀层和防滑手掌衬垫, 德里 手套是各种任务的理想选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3a9c9fac-d4d4-47a6-b268-bc71f3cf6cfe",
+      "name": "Deri Gloves Crimson",
+      "nameZh": "德里 手套 猩红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "保持世界的触觉,同时保持双手安全和干燥 Deri 无指手套。具有舒适的内衬、手背的轻质镀层和防滑手掌衬垫, 德里 手套是各种任务的理想选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d3bcfe2-80c3-4ed1-a864-3f5100a6bd73",
+      "name": "Deri Gloves Tactical",
+      "nameZh": "德里 手套 战术",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_gloves_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "保持世界的触觉,同时保持双手安全和干燥 Deri 无指手套。具有舒适的内衬、手背的轻质镀层和防滑手掌衬垫, 德里 手套是各种任务的理想选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f0a14e29-c9a5-4b47-b682-1e2dc204b2bf",
+      "name": "Devereaux Pants",
+      "nameZh": "德维尔科斯 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ops_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "OpalSky",
+      "manufacturerZh": "欧珀空",
+      "manufacturerCode": "OPS",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "From modern work environments to casual gatherings, OpalSky's Devereaux slacks have been a consistent member of everyday wardrobe.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "从现代工作环境到休闲聚会,欧珀空的 Devereaux 休闲裤一直是日常衣橱的一贯成员。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "05fee1e8-7a26-42a7-8462-f497fa9ddf7c",
+      "name": "Debnam Gloves",
+      "nameZh": "迪博南 手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a22fde95-6b3e-44b5-8bb1-ccebe8916ad3",
+      "name": "Debnam Gloves Dark Red",
+      "nameZh": "迪博南 手套 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "99352ead-13f6-4c87-a27c-79835077989d",
+      "name": "Debnam Gloves White",
+      "nameZh": "迪博南 手套 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b702cb56-c153-4d3d-bd1f-919bc4e908e7",
+      "name": "Debnam Gloves Orange",
+      "nameZh": "迪博南 手套 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d218b2b0-a4ba-47c1-9ebc-9ff87032cb55",
+      "name": "Debnam Gloves Imperial",
+      "nameZh": "迪博南 手套 帝国",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2d1536b0-1757-45af-b1a9-d82e854a97b9",
+      "name": "Debnam Gloves Olive",
+      "nameZh": "迪博南 手套 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "852a72e1-d37d-4845-8960-94a74758a58d",
+      "name": "Debnam Gloves Seagreen",
+      "nameZh": "迪博南 手套 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "565946ca-0722-4545-b882-0b6563eea3f8",
+      "name": "Debnam Gloves Sienna",
+      "nameZh": "迪博南 手套 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "257b1282-0d72-4795-8f32-fe05a8fd7f4a",
+      "name": "Debnam Gloves Black",
+      "nameZh": "迪博南 手套 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b60125c7-ce19-4f38-92d3-e39300642510",
+      "name": "Debnam Gloves Red",
+      "nameZh": "迪博南 手套 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "65d8cbde-ba26-45c1-8da3-5bc5dc199e20",
+      "name": "Debnam Gloves Aqua",
+      "nameZh": "迪博南 手套 湖绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd14f975-4b73-4551-80d5-f1aa32babcd0",
+      "name": "Debnam Gloves Tan",
+      "nameZh": "迪博南 手套 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "913ec563-307f-4e5a-88f5-05fe04a4dd6b",
+      "name": "Debnam Gloves Yellow",
+      "nameZh": "迪博南 手套 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5513c5e9-b4e8-47d8-831f-97f35b7d7c2b",
+      "name": "Debnam Gloves Grey",
+      "nameZh": "迪博南 手套 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81719bc1-39d2-4343-9d62-cd0c10b7aecc",
+      "name": "Debnam Gloves Blue",
+      "nameZh": "迪博南 手套 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e1ed489d-ece8-4b2f-b44f-37654fbc2ca7",
+      "name": "Debnam Gloves Green",
+      "nameZh": "迪博南 手套 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "af97fead-bd65-4aff-b43d-7622bdb71945",
+      "name": "Debnam Gloves Twilight",
+      "nameZh": "迪博南 手套 暮光",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1a5da75-67bb-417f-85bd-7f97102afa68",
+      "name": "Debnam Gloves Dark Green",
+      "nameZh": "迪博南 手套 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9c6305c4-cff5-4b65-b4ff-2c699c481e25",
+      "name": "Debnam Gloves Violet",
+      "nameZh": "迪博南 手套 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7c53896-fc72-4c78-bc84-6a5916cfdcf1",
+      "name": "Debnam Gloves Purple",
+      "nameZh": "迪博南 手套 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "以有影响力的人族裁缝的名字命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "334d3f18-e18c-45dd-9209-aaa7c6f1f23a",
+      "name": "Debnam Gloves (Modified)",
+      "nameZh": "迪博南 手套（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_gloves_01_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "This version of Derion's Debnam gloves has been modified from its original form. Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "这个版本的 德隆 迪博南 手套 已从其原始形式进行了修改。以有影响力的人族裁缝命名, 迪博南 手套 融合了这位著名裁缝的经典设计,让您的双手在寒冷的温度下保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a15ab92a-927e-4da8-b195-26880be50343",
+      "name": "Deo Shirt",
+      "nameZh": "迪欧 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Fiore's Deo is a slim cut work shirt that's as practical as it is timeless. Featuring a high collar and metal neck clasp, the Deo has been a mainstay in business attire.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "菲奥蕾的 Deo 是一款修身剪裁的工作衬衫,既实用又永恒。Deo 采用高领和金属颈扣,一直是商务着装的中流砥柱。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4b633779-56b5-4e81-8206-a7a068e6a31b",
+      "name": "Deo Shirt Dark Red",
+      "nameZh": "迪欧 衬衫 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "fio_shirt_02_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Fiore",
+      "manufacturerZh": "菲奥蕾",
+      "manufacturerCode": "FIO",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Fiore's Deo is a slim cut work shirt that's as practical as it is timeless. Featuring a high collar and metal neck clasp, the Deo has been a mainstay in business attire.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 3,
+      "descriptionZh": "菲奥蕾的 Deo 是一款修身剪裁的工作衬衫,既实用又永恒。Deo 采用高领和金属颈扣,一直是商务着装的中流砥柱。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

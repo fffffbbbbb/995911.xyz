@@ -1,0 +1,7794 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "ship",
+  "page": 7,
+  "pageSize": 100,
+  "total": 1546,
+  "items": [
+    {
+      "id": "3a8bdcea-bb0e-4bf1-b32f-67636cc19055",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorPanel_NEW_Keycard_Kaboos",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "NYX_A",
+      "manufacturerZh": "尼克斯_A",
+      "manufacturerCode": "NYX_A",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "3e16a1fd-ed27-46ab-a96a-f5b1193c7f86",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_MISC_Fury_Blastshield",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "435bded3-95e6-4698-9e1a-823f1c12a40e",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Station_DockingDoor_B",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 7
+    },
+    {
+      "id": "498d6ce9-a04d-06be-3ed2-e53bd71ea197",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_MRAI_Guardian_MX_Blastshield",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4b81b30e-1377-4039-9ddd-83875cd03786",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORIG_100i_Cooler_Door_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4c83dbe8-4a89-44c5-8ab5-03ca86fc7331",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_CRUS_Starlifter_Front_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 31500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "56f4b741-7aea-4c38-87f6-78f3d2273ef7",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Constellation_Elevator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 7
+    },
+    {
+      "id": "58141363-7ffc-4df5-8f68-a62a66e3afad",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ESPR_Prowler_Door_Rear_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 6000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5959fabe-0575-4133-a796-982f1534337c",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_MISC_Starfarer_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 9500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e4ec5a9-6a5e-4e67-98f4-43b397345f99",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_Hull_C_Exterior_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 12000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "627efc4c-20f6-4b1b-8e7f-b799b2be7f1f",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Single_AEGS_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63cd0c8c-de5c-4722-b0bc-407543aefa83",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_MISC_Hull_C_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 18000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "696aab71-18a7-4d95-8b77-a1aadf4f8712",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_CRUS_Starlifter_Rear_Ramp_A2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 43600,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6a123d95-0a4c-4b0e-91d4-9b4e79713651",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_ORIG_890_Hangar_Elevator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "77f45e8a-4e2c-45c4-ad54-9f5f2e7b2e51",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_ORIG_890Jump_Entrance",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "8068f7a9-2df4-4b4b-9d4d-9cb031961763",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_Idris_Front_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 20000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "82e3fef6-d6b2-413c-ac7d-ef592ba9b3cc",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Corsair_Automatic_Door_Elevator_Rails",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "89a0da73-cc36-4bd6-b619-f519fbfff9bd",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_AEGS_Reclaimer_Cargo_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 15000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8bce26e2-f80b-4c9b-ab95-b2e5a6900880",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_ORIG_600i_Garage_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 13000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "926571fa-bffa-443d-b765-f06e5810a5aa",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "DockingAnimator",
+      "typeZh": "对接动画师",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Constellation_Merlin_Docking_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9140cda-2dd0-416d-b164-b636aa8207fb",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_CRUS_Starlifter_Elevator_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ab99c564-cff0-4174-8d29-336d5c5a82e6",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_ORIG_600i_Droplift",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 8700,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae0a3f13-e088-4f3f-aeec-8627cc9fdfcd",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORIG_100i_Cooler_Door_Left",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 20,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b01ff27b-62e6-4565-a2b9-3c61fc27312b",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_CRUS_Star_Runner_Rear_Ramp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be0cc73b-9ba7-4cab-b023-7b7386a26fdc",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_ORIG_890Jump_Hangar",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d06527ec-58c1-4160-bf71-a5964531dc48",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "ControlPanel",
+      "typeZh": "控制面板",
+      "subType": "DoorPart",
+      "subTypeZh": "门零件",
+      "className": "ControlPanel_Screen_DoorControl_9x16_Small_Elevator_MRAI",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d2497c30-4729-4e8c-b334-ed74218af967",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_Hull_C_Rear_Airlock",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 18000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e1ee703a-773b-433a-9c3e-66faa882c0e6",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_AEGS_Hammerhead_Cargo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 56000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e858fced-b414-4ad4-8b68-e4a14a486a14",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_ARGO_MOLE_Elevator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee20a1e4-064d-40b7-9819-d3088685f107",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "BANU_Defender_Door_Exterior",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eee22d9d-1d59-4506-bc41-ff3a9e5a2b4c",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORIG_100i_Jump_Door",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "ef3d9d07-1150-431f-8065-f4cfe59c08e1",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_Ship_Exterior_ARGO_SRV_Fuelport",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f3cf2919-3ae1-4ff2-9ef8-60d136371a97",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "ship",
+      "type": "Door",
+      "typeZh": "门",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ESPR_Prowler_Door_Ladder_Int",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d018aa87-d395-4935-8660-af9bda648b03",
+      "name": "Tigerstrike T-19P",
+      "nameZh": "猛虎 T-19P",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "KRIG_BallisticGatling_S2",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "/图片/蓝图成品/81dfa8e578c3524399171e4c.avif",
+      "mass": 26.7,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 0.801895,
+        "length": 3.316511
+      },
+      "occupancyScu": 0.252,
+      "description": "A custom variant on Kruger Intergalactic's Tigerstrike line of rotary cannons, this powerful gun was designed in conjunction with the team working on the P-52 Merlin to ensure that it fit seamlessly with the graceful lines of light fighter's hull while still rapidly delivering round after round with the dependability that one expects from a Kruger weapon.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Kruger Intergalactic",
+          "unit": "",
+          "valueZh": "克鲁格星际"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Ballistic Gatling",
+          "unit": "",
+          "valueZh": "弹道加特林"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "8f192685-2019-49dc-81af-bf0c45d3f514",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1345.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.61,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 2166,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 22.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 4626,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 4626,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.08,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.08,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 850,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 2166,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 1200,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 4626,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "FireMode",
+          "label": "开火模式",
+          "value": "Rapid",
+          "unit": "",
+          "valueZh": "快速"
+        },
+        {
+          "group": "武器",
+          "key": "Sustained",
+          "label": "持续",
+          "value": 379.3,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Burst",
+          "label": "爆发",
+          "value": 450,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "AlphaTotal",
+          "label": "阿尔法总计",
+          "value": 22.5,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "DpsTotal",
+          "label": "总 DPS",
+          "value": 450,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "作为克鲁格星际 Tigerstrike 系列旋转加农炮的定制变体,这款强大的舰炮是与 P-52 Merlin 团队共同设计的,以确保它与轻型战斗机船体的优美线条无缝契合,同时仍能快速交付一轮又一轮的火箭,并具有人们期望从克鲁格武器获得的可靠性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e1659bcf-0595-43ad-9376-386e4ca875e0",
+      "name": "Raptor IV Missile",
+      "nameZh": "猛禽 IV 导弹",
+      "category": "ship",
+      "type": "Missile",
+      "typeZh": "导弹",
+      "subType": "Missile",
+      "subTypeZh": "导弹",
+      "className": "MISL_S04_EM_TALN_Raptor",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Talon Weapons Systems",
+      "manufacturerZh": "利爪武器系统 武器系统",
+      "manufacturerCode": "TALN",
+      "image": "",
+      "mass": 221,
+      "dimensions": {
+        "width": 1,
+        "height": 1,
+        "length": 4
+      },
+      "occupancyScu": 1,
+      "description": "Utilizing advanced electromagnetic tracking and balanced precision flight, the Talon Raptor strike missile is a fierce addition to any ship's arsenal.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Talon",
+          "unit": "",
+          "valueZh": "利爪武器系统"
+        },
+        {
+          "group": "物品参数",
+          "key": "Tracking Signal",
+          "label": "跟踪信号",
+          "value": "Electromagnetic",
+          "unit": "",
+          "valueZh": "电磁"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "4",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 25,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "RequiresLauncher",
+          "label": "需要启动器",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "EnableLifetime",
+          "label": "启用生命周期",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "MaxLifetime",
+          "label": "最长寿命",
+          "value": 45,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "ArmTime",
+          "label": "布阵时间",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "IgniteTime",
+          "label": "点燃时间",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "CollisionDelayTime",
+          "label": "碰撞延迟时间",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "ExplosionSafetyDistance",
+          "label": "爆炸安全距离",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "ProjectileProximity",
+          "label": "近炸距离",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Distance",
+          "label": "距离",
+          "value": 30870,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "IsDumbMissile",
+          "label": "是否为无制导导弹",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LinearSpeed",
+          "label": "线速度",
+          "value": 686,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "BoostPhaseDuration",
+          "label": "升压阶段持续时间",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalPhaseEngagementTime",
+          "label": "末端制导持续时间",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalPhaseEngagementAngle",
+          "label": "末端制导角度",
+          "value": 45,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "FuelTankSize",
+          "label": "燃料箱容量",
+          "value": 55,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "BoostSpeed",
+          "label": "加速速度",
+          "value": 165,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "BoostRotationAcceleration",
+          "label": "助推转向加速度",
+          "value": 105,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "InterceptSpeed",
+          "label": "拦截速度",
+          "value": 400,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "InterceptRotationAcceleration",
+          "label": "拦截旋转加速",
+          "value": 550,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalSpeed",
+          "label": "终端速度",
+          "value": 475,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TerminalRotationAcceleration",
+          "label": "终端旋转加速度",
+          "value": 775,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "IsCluster",
+          "label": "是否为集束弹药",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "TrackingSignalType",
+          "label": "跟踪信号类型",
+          "value": "Electromagnetic",
+          "unit": "",
+          "valueZh": "电磁"
+        },
+        {
+          "group": "导弹",
+          "key": "TrackingSignalMin",
+          "label": "跟踪信号最小值",
+          "value": 40.9,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockSignalAmplifier",
+          "label": "锁定信号增益",
+          "value": 2.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockTime",
+          "label": "锁定时间",
+          "value": 1.7,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockingAngle",
+          "label": "锁定角度",
+          "value": 45,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "MinRatioForLock",
+          "label": "锁定的最小比率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockIncreaseRate",
+          "label": "锁增加率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockDecreaseRate",
+          "label": "锁定减少率",
+          "value": 9999,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockRangeMin",
+          "label": "锁定范围最小值",
+          "value": 2000,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockRangeMax",
+          "label": "锁定范围最大",
+          "value": 25000,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockResolutionRadius",
+          "label": "锁定分辨率半径",
+          "value": 700,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "LockResolutionFalloffPower",
+          "label": "锁定分辨率衰减功率",
+          "value": 4.5,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "SignalResilienceMin",
+          "label": "信号抗干扰下限",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "SignalResilienceMax",
+          "label": "信号抗干扰上限",
+          "value": 1.7,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "AllowDumbFiring",
+          "label": "允许无锁定发射",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 5750,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "导弹",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "利爪武器系统 猛禽打击 导弹 利用先进的电磁跟踪和平衡的精确飞行,是任何 飞船 武器库的有力补充。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "32e241cf-130e-4b00-8752-0da67e98a40f",
+      "name": "Veil",
+      "nameZh": "面纱",
+      "category": "ship",
+      "type": "Shield",
+      "typeZh": "护盾发生器",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SHLD_ASAS_S01_Veil_SCItem",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Ascension Astro",
+      "manufacturerZh": "上升航天",
+      "manufacturerCode": "ASAS",
+      "image": "/图片/蓝图成品/6aacb8b90e30c52b6d77c5bf.avif",
+      "mass": 63,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "An advanced cooling system significantly reduces the heat produced by the Veil stealth shield generator. No other component in its class even comes close to rivaling its heat suppression technology.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Shield Generator",
+          "unit": "",
+          "valueZh": "护盾生成器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Ascension Astro",
+          "unit": "",
+          "valueZh": "上升航天"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "B",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Stealth",
+          "unit": "",
+          "valueZh": "隐身"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 150,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MaxShieldHealth",
+          "label": "护盾最大值",
+          "value": 2244,
+          "unit": "HP"
+        },
+        {
+          "group": "护盾",
+          "key": "MaxShieldRegen",
+          "label": "护盾恢复速率",
+          "value": 449,
+          "unit": "HP/s"
+        },
+        {
+          "group": "护盾",
+          "key": "DecayRatio",
+          "label": "衰减率",
+          "value": 0.25,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolInitialHealthRatio",
+          "label": "储备池初始生命值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolMaxHealthRatio",
+          "label": "储备池最大生命值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolRegenRateRatio",
+          "label": "储备池再生率比率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolDrainRateRatio",
+          "label": "储备池流失率比率",
+          "value": 2.5,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "DownedDelay",
+          "label": "下降延迟",
+          "value": 6.36,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "DamagedDelay",
+          "label": "损坏的延迟",
+          "value": 3.18,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ElectricalChargeDamageResistance",
+          "label": "电荷损伤抗性",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MinAlphaDamageRatio",
+          "label": "单发伤害下限比例",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MaxAlphaDamageRatio",
+          "label": "单发伤害上限比例",
+          "value": 0.15,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MinStunTime",
+          "label": "最小眩晕时间",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MaxStunTime",
+          "label": "最大眩晕时间",
+          "value": 12,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "RegenerationTime",
+          "label": "护盾恢复时间",
+          "value": 5,
+          "unit": "秒"
+        },
+        {
+          "group": "护盾",
+          "key": "MaxShieldRegen",
+          "label": "护盾恢复速率",
+          "value": 1122.5,
+          "unit": "HP/s"
+        },
+        {
+          "group": "护盾",
+          "key": "RegenerationTime",
+          "label": "护盾恢复时间",
+          "value": 2,
+          "unit": "秒"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "先进的冷却系统显着降低了 Veil 隐形 护盾生成器 产生的热量。同类产品中没有其他组件可以与其热抑制技术相媲美。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "68e9b393-0b32-457b-901b-bee326c88b00",
+      "name": "Tyche",
+      "nameZh": "命运女神",
+      "category": "ship",
+      "type": "QuantumDrive",
+      "typeZh": "量子引擎",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "QDRV_RSI_S03_Tyche_SCItem",
+      "size": 3,
+      "grade": "B",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "/图片/蓝图成品/4cb3becdaa497ba6391ab71a.avif",
+      "mass": 1900,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "The Tyche quantum drive harmoniously balances performance, durability, and stealth to create a well-rounded component capable of adeptly handling a variety of situations.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Quantum Drive",
+          "unit": "",
+          "valueZh": "量子驱动器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Roberts Space Industries",
+          "unit": "",
+          "valueZh": "罗伯茨太空工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "3",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "B",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Civilian",
+          "unit": "",
+          "valueZh": "平民"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1300,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "QuantumFuelRequirement",
+          "label": "量子燃料需求",
+          "value": 0.054096,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "JumpRange",
+          "label": "跳跃距离",
+          "value": 3.402823e+38,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DisconnectRange",
+          "label": "断开连接范围",
+          "value": 73206,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRate",
+          "label": "燃料消耗率",
+          "value": 5.4096e-8,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 532468700,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 16.2,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 3513881,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 4884413,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "EngageSpeed",
+          "label": "参与速度",
+          "value": 190000000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationRate",
+          "label": "校准率",
+          "value": 1000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MinCalibrationRequirement",
+          "label": "最小校准要求",
+          "value": 5000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "MaxCalibrationRequirement",
+          "label": "最大校准要求",
+          "value": 10000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationProcessAngleLimit",
+          "label": "校准过程角度限制",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationWarningAngleLimit",
+          "label": "校准警告角度限制",
+          "value": 8,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CalibrationDelayInSeconds",
+          "label": "校准延迟(以秒为单位)",
+          "value": 1.5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 8.1,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "DriveSpeed",
+          "label": "驱动速度",
+          "value": 400000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "CooldownTime",
+          "label": "冷却时间",
+          "value": 9.1,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageOneAccelRate",
+          "label": "第一阶段加速率",
+          "value": 250,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "StageTwoAccelRate",
+          "label": "第二阶段加速率",
+          "value": 50000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "EngageSpeed",
+          "label": "参与速度",
+          "value": 1500,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InterdictionEffectTime",
+          "label": "拦截效果时间",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "SpoolUpTime",
+          "label": "卷轴启动时间",
+          "value": 7,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PreRampUpThermalEnergyDraw",
+          "label": "预提升热能消耗",
+          "value": 13000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampUpThermalEnergyDraw",
+          "label": "增加热能消耗",
+          "value": 13000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "InFlightThermalEnergyDraw",
+          "label": "飞行中的热能消耗",
+          "value": 13000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "RampDownThermalEnergyDraw",
+          "label": "降低热能消耗",
+          "value": 13000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "PostRampDownThermalEnergyDraw",
+          "label": "后斜坡下降热能消耗",
+          "value": 13000,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelConsumptionSCUPerGM",
+          "label": "量子燃料消耗",
+          "value": 0.00007324374183872215,
+          "unit": "SCU/Gm"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelEfficiencyGMPerSCU",
+          "label": "量子燃料效率",
+          "value": 13653.04,
+          "unit": "Gm/SCU"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "FuelRequirement10GM",
+          "label": "10 Gm 燃料需求",
+          "value": 0.39,
+          "unit": ""
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GMSeconds",
+          "label": "10 Gm 航行时间",
+          "value": 104,
+          "unit": "秒"
+        },
+        {
+          "group": "量子驱动器",
+          "key": "TravelTime10GM",
+          "label": "10 Gm 航行时间",
+          "value": "1:43",
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "Tyche 量子驱动器 和谐地平衡了性能、耐用性和隐蔽性,打造了一个能够熟练处理各种情况的全面组件。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ed951ee5-0873-45e8-92b2-586a277f4ba6",
+      "name": "Attrition-1 Repeater",
+      "nameZh": "磨损-1 能量速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "HRST_LaserRepeater_S1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Hurston Dynamics",
+      "manufacturerZh": "赫斯顿动力",
+      "manufacturerCode": "HRST",
+      "image": "/图片/蓝图成品/872243664968d1bbeb2346e4.avif",
+      "mass": 24,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 1.105504,
+        "length": 0.801895
+      },
+      "occupancyScu": 0.084,
+      "description": "The Attrition-1 laser repeater features Hurston Dynamics' unique cascade technology which provides increased performance while sustained laser fire is maintained. The result is a size one weapon that rewards a deft operator.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Hurston Dynamics",
+          "unit": "",
+          "valueZh": "赫斯顿动力"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Repeater",
+          "unit": "",
+          "valueZh": "激光中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "95144397-efb5-4935-9784-0c4a8ae885d9",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1500,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.07,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 1605,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 0.07,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 524,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 1605,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 349,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 2155,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 12932,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 0.66,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 37,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "磨损-1 激光中继器采用 赫斯顿动力 独特的级联技术,可在保持持续激光发射的同时提供更高的性能。 结果是 尺寸 一个 武器 奖励灵巧的操作员。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ea6b4297-83a4-476f-aee0-9d4f87168cf7",
+      "name": "Attrition-2 Repeater",
+      "nameZh": "磨损-2 能量速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "HRST_LaserRepeater_S2",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "Hurston Dynamics",
+      "manufacturerZh": "赫斯顿动力",
+      "manufacturerCode": "HRST",
+      "image": "/图片/蓝图成品/872243664968d1bbeb2346e4.avif",
+      "mass": 60,
+      "dimensions": {
+        "width": 0.4466009,
+        "height": 0.801895,
+        "length": 3.316511
+      },
+      "occupancyScu": 0.252,
+      "description": "When the battle is heating up, that's when Hurston Dynamics' cascade laser technology really shines. With the size two Attrition-2 repeater, an operator can utilize sustained bursts of laser fire in order to translate excess heat into greater weapon performance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Hurston Dynamics",
+          "unit": "",
+          "valueZh": "赫斯顿动力"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Repeater",
+          "unit": "",
+          "valueZh": "激光中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "2",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "2d2fd6dd-ce00-4cde-b5d9-857a9d380958",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1495,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.16,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 1734,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 55,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 0.075,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 850,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 1734,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 3232,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 19390,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 0.693,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 55.4,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "当战斗白热化时,赫斯顿动力 的级联激光技术才真正大放异彩。 使用 尺寸 两个 磨损-2 能量速射炮,操作员可以利用持续的激光射击,将多余的热量转化为更高的 武器 性能。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c526f686-a3da-48fa-b9c3-d58fb8e31dc5",
+      "name": "Attrition-3 Repeater",
+      "nameZh": "磨损-3 能量速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "HRST_LaserRepeater_S3",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "Hurston Dynamics",
+      "manufacturerZh": "赫斯顿动力",
+      "manufacturerCode": "HRST",
+      "image": "/图片/蓝图成品/872243664968d1bbeb2346e4.avif",
+      "mass": 150,
+      "dimensions": {
+        "width": 0.6699014,
+        "height": 1.202842,
+        "length": 4.422015
+      },
+      "occupancyScu": 0.756,
+      "description": "Rather than limiting their weapon's performance to increase stability, Hurston Dynamics' cascade technology allows the operator to decide. While overheating is a risk, longer periods of sustained fire with the Attrition-3 laser repeater will increase performance as excess heat is translated into greater energy output.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Hurston Dynamics",
+          "unit": "",
+          "valueZh": "赫斯顿动力"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Repeater",
+          "unit": "",
+          "valueZh": "激光中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "3",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "342b5db3-09d0-4f45-8a60-872dd068b9dc",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1480,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.3,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 1924,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 86,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 0.085,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1024,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 1924,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 346,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 4853,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 29120,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 0.727,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 84,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "赫斯顿动力 的级联技术允许操作员做出决定,而不是限制其 武器 的性能以提高稳定性。 虽然过热是一种风险,但使用 磨损-3 激光中继器长时间持续射击将提高性能,因为多余的热量会转化为更大的能量输出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7bd374e9-9d2f-4659-94cf-840e79d23b34",
+      "name": "Attrition-4 Repeater",
+      "nameZh": "磨损-4 能量速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "HRST_LaserRepeater_S4_Turret",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Hurston Dynamics",
+      "manufacturerZh": "赫斯顿动力",
+      "manufacturerCode": "HRST",
+      "image": "",
+      "mass": 375,
+      "dimensions": {
+        "width": 0.8932018,
+        "height": 1.60379,
+        "length": 6.633023
+      },
+      "occupancyScu": 2.1,
+      "description": "Hurston Dynamics has fully integrated it's cascade laser technology into their Attrition-line of repeaters. The size four Attrition-4 is no exception, operating at peak performance when near its maximum thermal capacity.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Hurston Dynamics",
+          "unit": "",
+          "valueZh": "赫斯顿动力"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Repeater",
+          "unit": "",
+          "valueZh": "激光中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "4",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "999b3481-2797-42cb-8090-2d64fc565bc7",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1440,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.56,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 2246,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 150,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 0.24,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1650,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 4,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 2246,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 240,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 3000,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 30000,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 0.764,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "赫斯顿动力 已将其级联激光技术完全集成到其损耗系列中继器中。尺寸 四个 磨损-4 也不例外,在接近其最大热容量时以最佳性能运行。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d868b78-eccd-4ba5-a4a5-57e2f20bdc35",
+      "name": "Attrition-4 Repeater",
+      "nameZh": "磨损-4 能量速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "HRST_LaserRepeater_S4",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Hurston Dynamics",
+      "manufacturerZh": "赫斯顿动力",
+      "manufacturerCode": "HRST",
+      "image": "/图片/蓝图成品/1a986ea635a78a2305c7545f.avif",
+      "mass": 375,
+      "dimensions": {
+        "width": 0.8932018,
+        "height": 1.60379,
+        "length": 6.633023
+      },
+      "occupancyScu": 2.1,
+      "description": "Hurston Dynamics has fully integrated it's cascade laser technology into their Attrition-line of repeaters. The size four Attrition-4 is no exception, operating at peak performance when near its maximum thermal capacity.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Hurston Dynamics",
+          "unit": "",
+          "valueZh": "赫斯顿动力"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Repeater",
+          "unit": "",
+          "valueZh": "激光中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "4",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "49f729a5-ba5e-4a1f-b9aa-5b1e60761990",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1440,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 1.56,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 2246,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 100,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 0.24,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1650,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 4,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 2246,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 7280,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 43680,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 0.764,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 124.8,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "赫斯顿动力 已将其级联激光技术完全集成到其损耗系列中继器中。尺寸 四个 磨损-4 也不例外,在接近其最大热容量时以最佳性能运行。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2c9b3880-a108-4746-a6cd-7e2b04feee36",
+      "name": "Attrition-5 Repeater",
+      "nameZh": "磨损-5 能量速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "HRST_LaserRepeater_S5",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Hurston Dynamics",
+      "manufacturerZh": "赫斯顿动力",
+      "manufacturerCode": "HRST",
+      "image": "/图片/蓝图成品/1a986ea635a78a2305c7545f.avif",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.116502,
+        "height": 2.004737,
+        "length": 8.84403
+      },
+      "occupancyScu": 4.2,
+      "description": "More than a simple size five laser repeater, the Attrition-5 from Hurston Dynamics features advanced cascade technology to allow the weapon significant performance improvements the longer it sustains its energy output.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Hurston Dynamics",
+          "unit": "",
+          "valueZh": "赫斯顿动力"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Repeater",
+          "unit": "",
+          "valueZh": "激光中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "29b47e6c-114f-4ee7-8bde-f8e3c114ef32",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1390,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 2.3,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 3197,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 150,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 0.25,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2640,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 3197,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 10914,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 65485,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 0.802,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 187.1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "赫斯顿动力 的 磨损-5 不仅仅是一个简单的 尺寸 五激光中继器,它还采用先进的级联技术,使 武器 的性能得到显着提高,其能量输出的维持时间越长。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f02c1934-9ebb-413c-9f3e-cbcb262f25de",
+      "name": "Attrition-6 Repeater",
+      "nameZh": "磨损-6 能量速射炮",
+      "category": "ship",
+      "type": "WeaponGun",
+      "typeZh": "舰载武器",
+      "subType": "Gun",
+      "subTypeZh": "舰炮",
+      "className": "HRST_LaserRepeater_S6",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "Hurston Dynamics",
+      "manufacturerZh": "赫斯顿动力",
+      "manufacturerCode": "HRST",
+      "image": "/图片/蓝图成品/1a986ea635a78a2305c7545f.avif",
+      "mass": 2340,
+      "dimensions": {
+        "width": 1.339803,
+        "height": 2.405685,
+        "length": 11.05504
+      },
+      "occupancyScu": 7.56,
+      "description": "With Hurston Dynamics' cascade technology, the Attrition-6 laser repeater maximizes it's combat potential. It's common for weapons to heat up when used heavily in combat, but what sets this size six repeater apart is that thermal energy is translating directly into increased offensive strength.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Hurston Dynamics",
+          "unit": "",
+          "valueZh": "赫斯顿动力"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Laser Repeater",
+          "unit": "",
+          "valueZh": "激光中继器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "6",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "UUID",
+          "label": "UUID",
+          "value": "5f9ff72d-0cd8-4ab4-9b10-5f2fbb78b759",
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Type",
+          "label": "种类",
+          "value": "AmmoParams",
+          "unit": "",
+          "valueZh": "弹参数 AmmoParams"
+        },
+        {
+          "group": "弹药",
+          "key": "Speed",
+          "label": "速度",
+          "value": 1350,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 3.56,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Range",
+          "label": "范围",
+          "value": 4806,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 505.35,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "InitialCapacity",
+          "label": "初始容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel1",
+          "label": "伤害衰减等级 1",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel2",
+          "label": "伤害衰减等级2",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DamageFalloffLevel3",
+          "label": "伤害衰减等级 3",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "MaxPenetrationThickness",
+          "label": "最大穿透厚度",
+          "value": 0.5,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Pierceability",
+          "label": "可穿透性",
+          "value": 14,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Mass",
+          "label": "质量",
+          "value": 0.01,
+          "unit": "kg"
+        },
+        {
+          "group": "弹药",
+          "key": "ImpulseScale",
+          "label": "冲量倍率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BulletType",
+          "label": "子弹 种类",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Radius",
+          "label": "半径",
+          "value": 0.1,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Thickness",
+          "label": "厚度",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "Length",
+          "label": "长度",
+          "value": 0.005,
+          "unit": "m"
+        },
+        {
+          "group": "弹药",
+          "key": "AirResistance",
+          "label": "空气阻力",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "DisableGravity",
+          "label": "禁用重力",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "BasePenetrationDistance",
+          "label": "基地穿透距离",
+          "value": 0.27,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "NearRadius",
+          "label": "近半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "FarRadius",
+          "label": "远半径",
+          "value": 0.01,
+          "unit": ""
+        },
+        {
+          "group": "弹药",
+          "key": "ConversionRateMicroScu",
+          "label": "微 SCU 转换率",
+          "value": 129,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4224,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Size",
+          "label": "尺寸",
+          "value": 6,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "WeaponType",
+          "label": "武器类型",
+          "value": "WeaponGun",
+          "unit": "",
+          "valueZh": "武器枪"
+        },
+        {
+          "group": "武器",
+          "key": "WeaponClass",
+          "label": "武器类别",
+          "value": "Gun",
+          "unit": "",
+          "valueZh": "舰炮"
+        },
+        {
+          "group": "武器",
+          "key": "EffectiveRange",
+          "label": "有效范围",
+          "value": 4806,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RateOfFire",
+          "label": "射速",
+          "value": 350,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Capacity",
+          "label": "容量",
+          "value": 349,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "InitialRegenPerSec",
+          "label": "每秒初始再生",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedRegenPerSec",
+          "label": "每秒请求的再生",
+          "value": 16377,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "RequestedAmmoLoad",
+          "label": "请求的弹药装载量",
+          "value": 98262,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "Cooldown",
+          "label": "冷却时间",
+          "value": 0.842,
+          "unit": ""
+        },
+        {
+          "group": "武器",
+          "key": "CostPerBullet",
+          "label": "每颗子弹的成本",
+          "value": 280.8,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "凭借 赫斯顿动力 的级联技术,磨损-6 激光中继器最大限度地发挥了其战斗潜力。 武器在战斗中大量使用时发热是很常见的,但这款 尺寸 六中继器的与众不同之处在于,热能直接转化为进攻强度的增强。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8c5f88da-465a-4e58-b44b-e001b527edef",
+      "name": "Golem",
+      "nameZh": "魔像",
+      "category": "ship",
+      "type": "SeatAccess",
+      "typeZh": "座位使用权",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Golem_OX_SeatAccess_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "920c89a5-30e2-403a-88bf-9e3d33a3f8f9",
+      "name": "Mercury Dual S3 Nose Mount",
+      "nameZh": "墨丘利 双S3 机鼻挂点",
+      "category": "ship",
+      "type": "Turret",
+      "typeZh": "炮塔",
+      "subType": "BallTurret",
+      "subTypeZh": "球形炮塔",
+      "className": "MISC_Hull_A_Nose_Turret_S5",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": 300,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "This pilot-controlled, dual-linked weapon mount is bespoke to the Mercury Star Runner and outfitted with two size-3 laser repeaters ready to help keep your flight path clear.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Weapon Mount",
+          "unit": "",
+          "valueZh": "武器 安装"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Crusader Industries",
+          "unit": "",
+          "valueZh": "十字军工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "3",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 2160,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 2500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "炮塔",
+          "key": "RotationStyle",
+          "label": "旋转样式",
+          "value": "SingleAxis",
+          "unit": "",
+          "valueZh": "单轴"
+        },
+        {
+          "group": "炮塔",
+          "key": "ForceAlignSubgimbalsDuringPipAiming",
+          "label": "PIP 瞄准时强制对齐副万向节",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "这款飞行员控制的双联 武器 支架是为 墨丘利 星际快运船 定制的,并配备了两个 尺寸-3 激光中继器,可帮助您保持飞行路径畅通。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bb009a7b-bbce-4f41-a8d5-6cb0a80f7182",
+      "name": "Mercury Dual S3 Nose Mount",
+      "nameZh": "墨丘利 双S3 机鼻挂点",
+      "category": "ship",
+      "type": "Turret",
+      "typeZh": "炮塔",
+      "subType": "BallTurret",
+      "subTypeZh": "球形炮塔",
+      "className": "CRUS_Star_Runner_Nose_Turret_S5",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": 3000,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "This pilot-controlled, dual-linked weapon mount is bespoke to the Mercury Star Runner and outfitted with two size-3 laser repeaters ready to help keep your flight path clear.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Weapon Mount",
+          "unit": "",
+          "valueZh": "武器 安装"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Crusader Industries",
+          "unit": "",
+          "valueZh": "十字军工业"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "3",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 2160,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "炮塔",
+          "key": "RotationStyle",
+          "label": "旋转样式",
+          "value": "SingleAxis",
+          "unit": "",
+          "valueZh": "单轴"
+        },
+        {
+          "group": "炮塔",
+          "key": "ForceAlignSubgimbalsDuringPipAiming",
+          "label": "PIP 瞄准时强制对齐副万向节",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "这款飞行员控制的双联 武器 支架是为 墨丘利 星际快运船 定制的,并配备了两个 尺寸-3 激光中继器,可帮助您保持飞行路径畅通。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4323ef0d-778f-4e8f-89e8-bbe3d33f5f08",
+      "name": "INK",
+      "nameZh": "墨水",
+      "category": "ship",
+      "type": "Shield",
+      "typeZh": "护盾发生器",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SHLD_SECO_S01_INK_SCItem",
+      "size": 1,
+      "grade": "D",
+      "manufacturer": "Seal Corporation",
+      "manufacturerZh": "密封公司",
+      "manufacturerCode": "SECO",
+      "image": "/图片/蓝图成品/f8571d4bdf57242a6ec9c31f.avif",
+      "mass": 110,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "When you're looking for a dependable shield, why not trust the company that's been doing it longer than anyone else? Seal Corporation's original INK shield generator has been a staple around the Empire for generations.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Shield Generator",
+          "unit": "",
+          "valueZh": "护盾生成器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Seal Corporation",
+          "unit": "",
+          "valueZh": "密封公司"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "D",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Civilian",
+          "unit": "",
+          "valueZh": "平民"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 130,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MaxShieldHealth",
+          "label": "护盾最大值",
+          "value": 2160,
+          "unit": "HP"
+        },
+        {
+          "group": "护盾",
+          "key": "MaxShieldRegen",
+          "label": "护盾恢复速率",
+          "value": 389,
+          "unit": "HP/s"
+        },
+        {
+          "group": "护盾",
+          "key": "DecayRatio",
+          "label": "衰减率",
+          "value": 0.25,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolInitialHealthRatio",
+          "label": "储备池初始生命值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolMaxHealthRatio",
+          "label": "储备池最大生命值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolRegenRateRatio",
+          "label": "储备池再生率比率",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ReservePoolDrainRateRatio",
+          "label": "储备池流失率比率",
+          "value": 2.5,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "DownedDelay",
+          "label": "下降延迟",
+          "value": 11,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "DamagedDelay",
+          "label": "损坏的延迟",
+          "value": 5.5,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "ElectricalChargeDamageResistance",
+          "label": "电荷损伤抗性",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MinAlphaDamageRatio",
+          "label": "单发伤害下限比例",
+          "value": 0.005,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MaxAlphaDamageRatio",
+          "label": "单发伤害上限比例",
+          "value": 0.15,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MinStunTime",
+          "label": "最小眩晕时间",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "MaxStunTime",
+          "label": "最大眩晕时间",
+          "value": 12,
+          "unit": ""
+        },
+        {
+          "group": "护盾",
+          "key": "RegenerationTime",
+          "label": "护盾恢复时间",
+          "value": 5.55,
+          "unit": "秒"
+        },
+        {
+          "group": "护盾",
+          "key": "MaxShieldRegen",
+          "label": "护盾恢复速率",
+          "value": 972.5,
+          "unit": "HP/s"
+        },
+        {
+          "group": "护盾",
+          "key": "RegenerationTime",
+          "label": "护盾恢复时间",
+          "value": 2.22,
+          "unit": "秒"
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "当您正在寻找可靠的盾牌时,为什么不相信这家比其他任何人都做得更久的公司呢?密封公司 的原始 INK 护盾生成器 几代人以来一直是帝国的主食。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "620a5db4-92c8-4841-984e-1dc9e81f8e67",
+      "name": "TARGET SELECTOR",
+      "nameZh": "目标选择",
+      "category": "ship",
+      "type": "TargetSelector",
+      "typeZh": "目标选择",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Controller_TargetSelector",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "002a4bf9-2aea-4d70-ac1c-d0d69ab6d17f",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ESPR_Prowler_Utility_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 25
+    },
+    {
+      "id": "0090ab73-a4d5-4321-bab8-236e5c525ec8",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "MISC_Hull_B_Pilot_Seat",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 14
+    },
+    {
+      "id": "01887b31-6f63-4500-91a9-b60f03bd624c",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Constellation_SCItem_Seat_Pilot_MFD",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 23
+    },
+    {
+      "id": "01cb781b-9e46-4c12-93e9-aea749092570",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Cutlass_Blue_Prison_Pod_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 25
+    },
+    {
+      "id": "01e269e1-d188-412a-a296-b5c6e9be74af",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Galaxy_Pilot_SeatDashboard",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 34
+    },
+    {
+      "id": "01f2c81a-4a78-46e1-951a-ff4a060b40c0",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ARGO_MPUV_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 10
+    },
+    {
+      "id": "01fbf1d1-8c72-443f-9d44-1d1e11194094",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Marauder_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 12
+    },
+    {
+      "id": "02e461f4-6f2a-449a-bd34-b1dca7d92d18",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ANVL_Carrack_SCItem_Seat_CoPilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 34
+    },
+    {
+      "id": "050b35f9-a41c-48f2-98c7-4ec18313138e",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "BANU_Defender_Seat_Right",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "079b3c36-793a-42a3-8947-ea4a4eca399a",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "AEGS_Hammerhead_GS_SeatDashboard_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 10
+    },
+    {
+      "id": "08c4f5aa-f808-498a-9122-46d438bcf0c9",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "AEGS_Sabre_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 14
+    },
+    {
+      "id": "0a2baf41-9569-4575-8311-6dff75d6b48c",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GAMA_Railen_Seat_TractorLeft",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 10
+    },
+    {
+      "id": "12516294-990d-4d00-87a0-e5280e5fef26",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GRIN_Greycat_SCItem_Seat_Driver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "12839e0d-c06a-4103-a380-f1a1e82cc3e4",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORIG_X1_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "139cbec1-97c1-48df-976b-7ae57bdb455e",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "XIAN_Nox_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aopoa",
+      "manufacturerZh": "奥波亚",
+      "manufacturerCode": "XNAA",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "16948c42-d793-486a-94fc-94a2ba5510ef",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ARGO_CSV_Seat_Driver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1234,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "19b03394-564f-4111-b8da-fbefe8938ce1",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Ironclad_SCItem_SeatDashboard_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 7
+    },
+    {
+      "id": "2224702e-8c6a-49aa-a7ee-14f7329be8e3",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GRIN_MTC_SCItem_SeatDashboard_Support",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "23402e26-90a4-4e7e-a59f-191ef906ad9a",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ORIG_85X_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 9
+    },
+    {
+      "id": "2352a96d-30df-4918-9b73-27fbe4cbe978",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "MISC_Fury_LX_SCItem_SeatDashboard",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "2f9a285d-9949-4f5e-98a7-e1200b3a1a14",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "TMBL_Storm_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 7
+    },
+    {
+      "id": "33f75729-8c86-4ac0-ba67-be042ad8cf8b",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "MISC_Starlite_SCItem_SeatDashboard",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "39f8eead-4c71-4f40-82ab-6a34f7fad866",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ANVL_Ballista_SCItem_SeatDashboard_Gunner",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "4b46925c-f76f-433c-9b27-8b18541a97cb",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "VNCL_Blade_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Vanduul Clans",
+      "manufacturerZh": "凡杜尔氏族",
+      "manufacturerCode": "VNCL",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4ce0c141-2c44-4dd4-a4c6-5092648e13b0",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GRIN_UTV_Seat_Passenger",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "57ae1d22-766d-49c4-8693-dd3b3b1f759b",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GLSN_Shiv_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grey's Market",
+      "manufacturerZh": "格雷黑市",
+      "manufacturerCode": "GLSN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "774bd021-1710-4bf9-8110-c1a6f3cf4fe6",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CNOU_Nomad_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consolidated Outland",
+      "manufacturerZh": "联合外域",
+      "manufacturerCode": "CNOU",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "80ab6c74-b84a-45b2-bd8f-9a1fb2aa804d",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Dragonfly_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "8bc29759-775e-47be-97d6-3a69b4d6639a",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Dragonfly_SCItem_Seat_CoPilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "9d8a5584-6691-412b-b279-56ab2e6d8be2",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GLSN_Basher_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grey's Market",
+      "manufacturerZh": "格雷黑市",
+      "manufacturerCode": "GLSN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a962a30e-dbcb-4d78-9eee-29388338e39b",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "MISC_Razor_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aeeda675-3fa0-4bbc-b3ba-0f96eb32dbbe",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "MRAI_Pulse_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b149dd6b-207f-4e5b-8130-200a53133b91",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "KRIG_P72_Archimedes_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "bd7ebaab-43ad-4fa9-95e7-f235e6fee293",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CNOU_HoverQuad_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consolidated Outland",
+      "manufacturerZh": "联合外域",
+      "manufacturerCode": "CNOU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d19c7678-8de0-42b8-8240-9d6c59c3d84b",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_Star_Runner_Seat_Scanning",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": 4,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "da44c54e-9b10-4205-926d-c28319d48690",
+      "name": "TRGT. STATUS",
+      "nameZh": "目标状态",
+      "category": "ship",
+      "type": "Seat",
+      "typeZh": "座椅",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ANVL_Carrack_SCItem_Seat_Pilot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 800000,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "49d355d9-b5a5-454a-a6e8-dedb4bdffa02",
+      "name": "Endurance",
+      "nameZh": "耐力",
+      "category": "ship",
+      "type": "PowerPlant",
+      "typeZh": "发电机",
+      "subType": "Power",
+      "subTypeZh": "电源管理",
+      "className": "POWR_JUST_S01_Endurance_SCItem",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Juno Starwerk",
+      "manufacturerZh": "朱诺星际工厂",
+      "manufacturerCode": "JUST",
+      "image": "/图片/蓝图成品/f921926838318b13761caed2.avif",
+      "mass": 280,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "Juno Starwerk's Endurance has been in service since the 26th century. This industrial strength, utilitarian power plant is a favorite of mechanics since spare parts are easily acquired.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Power Plant",
+          "unit": "",
+          "valueZh": "发电机"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Juno Starwerk",
+          "unit": "",
+          "valueZh": "朱诺星际工厂"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "1",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Grade",
+          "label": "等级",
+          "value": "B",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Class",
+          "label": "类",
+          "value": "Industrial",
+          "unit": "",
+          "valueZh": "工业"
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 270,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "朱诺星际工厂 的 Endurance 自 26 世纪以来一直在服役。这种工业实力、实用的 发电机 是机械师的最爱,因为备用 部件 很容易获得。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bcef221a-2493-48e4-b737-0c006415038a",
+      "name": "Argo MOTH Missile Launcher",
+      "nameZh": "南船座 飞蛾 导弹发射器",
+      "category": "ship",
+      "type": "MissileLauncher",
+      "typeZh": "导弹发射器",
+      "subType": "MissileRack",
+      "subTypeZh": "导弹架",
+      "className": "MRCK_S04_ARGO_MOTH_16_S02",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 1.339803,
+        "height": 2.405685,
+        "length": 11.05504
+      },
+      "occupancyScu": 7.56,
+      "description": "This bespoke missile launcher holds sixteen S2 missiles to help protect the MOTH while on salvage operations.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Missile Launcher",
+          "unit": "",
+          "valueZh": "导弹 发射器"
+        },
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Argo Astronautics",
+          "unit": "",
+          "valueZh": "阿尔戈宇航"
+        },
+        {
+          "group": "物品参数",
+          "key": "Missiles",
+          "label": "导弹",
+          "value": "16xS2",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 7,
+      "descriptionZh": "这款定制的 导弹 发射器可容纳 16 枚 S2 导弹,以帮助在打捞行动中保护飞蛾。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "007d5c66-e6e3-45b4-871d-da8e65663e0a",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "QuantumFuelTank",
+      "typeZh": "量子燃料箱",
+      "subType": "QuantumFuel",
+      "subTypeZh": "量子燃料",
+      "className": "QTNK_ORIG_m80",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 112
+    },
+    {
+      "id": "0125e83a-4657-4712-9d76-3ebaede08e28",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "FuelTank",
+      "typeZh": "燃料箱",
+      "subType": "Fuel",
+      "subTypeZh": "燃料",
+      "className": "HTNK_ORIG_85x",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 151
+    },
+    {
+      "id": "052aef31-e406-40fc-bdab-929a80cd121b",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "FuelTank",
+      "typeZh": "燃料箱",
+      "subType": "Fuel",
+      "subTypeZh": "燃料",
+      "className": "HTNK_RSI_Skylark",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "101ad1f1-79e6-4b76-9d7d-bbb909cc64b8",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "QuantumFuelTank",
+      "typeZh": "量子燃料箱",
+      "subType": "QuantumFuel",
+      "subTypeZh": "量子燃料",
+      "className": "QTNK_DRAK_Ironclad_Assault",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 21
+    },
+    {
+      "id": "2172b5da-1125-4fed-918c-0b2930bc4baa",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "QuantumFuelTank",
+      "typeZh": "量子燃料箱",
+      "subType": "QuantumFuel",
+      "subTypeZh": "量子燃料",
+      "className": "QTNK_GAMA_Hyun",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 11
+    },
+    {
+      "id": "23d1a8ad-de94-4be0-9502-e24d81847cf0",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "QuantumFuelTank",
+      "typeZh": "量子燃料箱",
+      "subType": "QuantumFuel",
+      "subTypeZh": "量子燃料",
+      "className": "QTNK_ANVL_Liberator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "307a6531-2a98-4984-bec5-e4e95e4a718c",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "FuelTank",
+      "typeZh": "燃料箱",
+      "subType": "Fuel",
+      "subTypeZh": "燃料",
+      "className": "HTNK_BANU_Defender",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ce1932c-13b3-4469-8dc9-8445245142e9",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "FuelTank",
+      "typeZh": "燃料箱",
+      "subType": "Fuel",
+      "subTypeZh": "燃料",
+      "className": "HTNK_CNOU_HoverQuad",
+      "size": null,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ecf1e1e-bde7-4185-a955-020673128d8e",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "QuantumFuelTank",
+      "typeZh": "量子燃料箱",
+      "subType": "QuantumFuel",
+      "subTypeZh": "量子燃料",
+      "className": "QTNK_RSI_Apollo_Medivac",
+      "size": 2,
+      "grade": "B",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "3f37ef4f-6f84-45f0-bd88-23a85de09351",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "QuantumFuelTank",
+      "typeZh": "量子燃料箱",
+      "subType": "QuantumFuel",
+      "subTypeZh": "量子燃料",
+      "className": "QTNK_RSI_Galaxy",
+      "size": 3,
+      "grade": "C",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 1.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "44a9a6fd-cb6d-4e5f-bc22-5f17f4e8b096",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "FuelTank",
+      "typeZh": "燃料箱",
+      "subType": "Fuel",
+      "subTypeZh": "燃料",
+      "className": "HTNK_AEGS_Hammerhead",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "45ff1a15-d526-6991-84ae-e74dd075509f",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "FuelTank",
+      "typeZh": "燃料箱",
+      "subType": "Fuel",
+      "subTypeZh": "燃料",
+      "className": "HTNK_RSI_Hermes",
+      "size": 2,
+      "grade": "B",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "47a979af-9553-42bd-97be-5d4d25700223",
+      "name": "Internal Tank",
+      "nameZh": "内部水箱",
+      "category": "ship",
+      "type": "FuelTank",
+      "typeZh": "燃料箱",
+      "subType": "Fuel",
+      "subTypeZh": "燃料",
+      "className": "HTNK_RSI_Zeus",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 7,
+      "sourceRecordCount": 2
+    }
+  ]
+}

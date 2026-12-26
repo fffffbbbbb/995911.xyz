@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 35,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "8307759d-b418-49c9-b161-44dec27f2386",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_consumer_goods_Procyon_canister_time",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 28.8,
+      "dimensions": {
+        "width": 0.25,
+        "height": 0.25,
+        "length": 0.25
+      },
+      "occupancyScu": 0.0156,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0.4,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 45,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 35,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "92c98bd5-803b-4c4a-9d9f-858e186067ac",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ProcyonCanister_Time",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 75,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 35,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a5f201ce-1745-4049-9d06-493bf2336d7e",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_consumer_goods_Procyon_canister_time_DeliveryMission",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 28.8,
+      "dimensions": {
+        "width": 0.749604,
+        "height": 0.749604,
+        "length": 0.749604
+      },
+      "occupancyScu": 0.4212,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0.4,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 45,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 35,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be9dfde4-55e4-421b-8d00-2274082f91cb",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_consumer_goods_Procyon_canister_time_ZeroG",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 28.8,
+      "dimensions": {
+        "width": 0.7525982,
+        "height": 0.7525982,
+        "length": 0.7525982
+      },
+      "occupancyScu": 0.4263,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 0.4,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 45,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 35,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcc6046c-c2de-42f2-8bcb-fd9cc94a27b7",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_ProcyonCanister_Time",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 215,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 35,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e22b7b9d-36ef-49bf-bf4f-ca1933cc7c99",
+      "name": "Zeta-Prolanide",
+      "nameZh": "Z-普罗兰化合物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_ProcyonCanister_Time",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "This chemical is an industrial reactant that has found widespread use neutralizing irradiated materials. Because of how volatile it is, it must be kept in an electrically charged state or else a rapid exothermic reaction may occur before desired.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 250,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 35,
+      "descriptionZh": "这种化学品是一种工业反应物,已广泛用于中和受辐射的材料。由于它的挥发性很强,它必须保持带电状态,否则可能会在需要之前发生快速放热反应。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

@@ -1,0 +1,4463 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 9,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "a6a89f84-dfc6-4bd3-bbfc-a654b73f8bc2",
+      "name": "DynaFlex",
+      "nameZh": "高韧材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Dynaflex",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "04915f7f-acfc-4d16-bf0a-42268f5bfa61",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "12e50dde-2747-4d2e-b92b-e05f188ecf6d",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Ice that has been purified and compressed to transparent by restricting natural expansion. This allows for more efficient transport in bulk.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "通过限制自然膨胀而净化和压缩至透明的冰。这允许更高效的散装运输。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2817bd3d-30af-4c2e-9dcb-640f041b2c94",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7a9583c4-5661-4a61-8527-efeba876cef9",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7b7f7d1a-bac5-490f-b4da-fa2f61acbd9f",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Ice that has been purified and compressed to transparent by restricting natural expansion. This allows for more efficient transport in bulk.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "通过限制自然膨胀而净化和压缩至透明的冰。这允许更高效的散装运输。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfef1221-4c45-476a-b2f4-2e388279df58",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Ice that has been purified and compressed to transparent by restricting natural expansion. This allows for more efficient transport in bulk.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "通过限制自然膨胀而净化和压缩至透明的冰。这允许更高效的散装运输。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e3b726e0-904d-4e1d-a099-b27086b5a4af",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e78a76ea-4e7e-4fd4-afb2-7faaa99f2c87",
+      "name": "Pressurized Ice",
+      "nameZh": "高压冰",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Pressurized_Ice",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "010883b6-2f92-4ef0-8e3f-22d6e75bb68b",
+      "name": "Personal Storage",
+      "nameZh": "个人存储",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "PersonalStorage_Cutter_Rambler",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 17
+    },
+    {
+      "id": "08375f4f-bc84-4212-abdb-42ddab4224ac",
+      "name": "Personal Storage",
+      "nameZh": "个人存储",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "PersonalStorage_ANVL_Terrapin",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 48
+    },
+    {
+      "id": "66348bb4-20d0-4c9c-9b1f-bbdaac133dae",
+      "name": "Personal Storage",
+      "nameZh": "个人存储",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "PersonalStorage_TMBL_Storm",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9612dbaa-fec6-4d99-88ab-bd0067b30048",
+      "name": "Personal Storage",
+      "nameZh": "个人存储",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "PersonalStorage_CRUS_Starlifter",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2c14324-8a9d-4330-90a6-ceafb3d882fc",
+      "name": "Personal Storage",
+      "nameZh": "个人存储",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "PersonalStorage_RSI_Constellation_GS",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b68f5190-0f78-455e-bd5b-006f9d12eb2f",
+      "name": "Personal Storage",
+      "nameZh": "个人存储",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "PersonalStorage_MISC_Fury_MX",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "f58600be-bdc0-4e04-888b-daff8dc6c7ab",
+      "name": "Personal Storage",
+      "nameZh": "个人存储",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "PersonalStorage_ORIG_X1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e81351d-b2c6-4230-b75a-490d3ec75804",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_deodorant_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0964,
+        "height": 0.1258,
+        "length": 0.0964
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0eec5c2c-a089-4909-b208-69d5d691c84f",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_tube_3_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.041,
+        "height": 0.0887,
+        "length": 0.0455
+      },
+      "occupancyScu": 0.0001,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37f6dae0-2e96-40fd-aff7-d0c477f8226e",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_tube_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1242,
+        "height": 0.2441,
+        "length": 0.0442
+      },
+      "occupancyScu": 0.0009,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "591fb76f-04ed-428f-857b-81883442d901",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_hairwax_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0623,
+        "height": 0.0299,
+        "length": 0.0627
+      },
+      "occupancyScu": 0.00008,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "80f7fdea-0e00-48ca-8ef7-3ff1f3dfd1ed",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_deodorant_1_a_Triggerfish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2.5,
+      "dimensions": {
+        "width": 0.0964,
+        "height": 0.1258,
+        "length": 0.0964
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8352efea-ea3a-4d88-9a38-bafe1b25db78",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ht_spa_shampoo_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1162,
+        "height": 0.216,
+        "length": 0.0473
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "be581bc4-608a-4108-baf2-de5b60ddca92",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_facescrub_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.125,
+        "height": 0.0274,
+        "length": 0.125
+      },
+      "occupancyScu": 0.0003,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "ea7de9d5-715d-46ac-b2ce-ba174ea4cc31",
+      "name": "Personal Care Product",
+      "nameZh": "个人护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_shaving_cream_1_a_Triggerfish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2.5,
+      "dimensions": {
+        "width": 0.1162,
+        "height": 0.216,
+        "length": 0.0473
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c0d58072-8a49-4482-b416-f735ae58b215",
+      "name": "Utility Grav-Cart",
+      "nameZh": "工具 悬浮推车",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "ActorMovable_Trolley_Hover_cargo_2_a_ugf",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Thanks to grav-lev, this utility hand truck makes carting heavy loads much easier.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 50,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "由于重力悬浮,这款多功能手推车使推车重物变得更加容易。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c450bd4d-5325-45dc-8447-c53bb9a5fb56",
+      "name": "Utility Grav-Cart",
+      "nameZh": "工具 悬浮推车",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "ActorMovable_Trolley_Hover_cargo_large_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Thanks to grav-lev, this utility hand truck makes carting heavy loads much easier.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 50,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "由于重力悬浮,这款多功能手推车使推车重物变得更加容易。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "3896b36b-dcce-43a1-a530-ab7549655520",
+      "name": "Workbench",
+      "nameZh": "工作台",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Flair_Floor_WallAligned",
+      "subTypeZh": "地面 / 墙面贴附装饰",
+      "className": "Flair_Workbench",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "This workbench is the standard across UEE space. Get yours today and never borrow your neighbor's tools again!",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "这个工作台是整个地球联合帝国空间的标准。今天就购买你的工具,再也不会借用你邻居的工具了!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5075adb4-7170-4751-a30a-38a4e87a5e30",
+      "name": "CitizenCon '54 Coin",
+      "nameZh": "公民控 '54 纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_t",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "Remember the 2954 CitizenCon with this collectable coin featuring the UEE logo on one side and the conference logo on the reverse.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "记住 2954 公民控 这枚具有收藏价值的硬币,一面印有地球联合帝国标志,背面印有会议标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "142ee4a3-ab0e-4447-9c4e-e9fe32f1020d",
+      "name": "CitizenCon 2018 Knife Display",
+      "nameZh": "公民控 2018 匕首展示台",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Weapon_Knife_CitizenCon2018",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) CitizenCon 2018 Knife Display Description",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "(PH) 公民控 2018 匕首展示台 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f4e436a5-2418-4cff-b172-1dbdfe4537ed",
+      "name": "CitizenCon 2948 Trophy",
+      "nameZh": "公民控 2948 奖杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_trophy_citizencon2948",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1909,
+        "height": 0.1339,
+        "length": 0.3993
+      },
+      "occupancyScu": 0.0066,
+      "description": "The trophy for CitizenCon 2948 melds the physical and digital. A curvy red and grey base projects a hologram of the event's logo above it.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "公民控 2948 的奖杯融合了实体和数字。弯曲的红色和灰色底座在其上方投射出活动标志的全息图。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ab9943d9-acb9-4e38-b729-cb907c36ef9c",
+      "name": "CitizenCon 2948 Special Edition Trophy",
+      "nameZh": "公民控 2948 特别版奖杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_trophy_citizencon2948_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1909,
+        "height": 0.1339,
+        "length": 0.3993
+      },
+      "occupancyScu": 0.0066,
+      "description": "Citizencon 2948's trophy melds the physical and digital with a curvy red and grey base projects a rotating hologram of the event's logo above it.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "公民控 2948 的奖杯融合了实体和数字,弯曲的红色和灰色底座在其上方投射出活动标志的旋转全息图。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b22e117-2163-4682-a712-3069cdaf7c55",
+      "name": "CitizenCon 2949 Trophy",
+      "nameZh": "公民控 2949 奖杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_trophy_citizencon2949_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1.75,
+      "dimensions": {
+        "width": 0.1511,
+        "height": 0.3794,
+        "length": 0.1027
+      },
+      "occupancyScu": 0.0029,
+      "description": "A commemorative trophy celebrating CitizenCon 2949. It features a holographic projection of the logo and the event's name and year engraved into its metal base.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "庆祝公民控 2949 的纪念奖杯。它的金属底座上刻有徽标和活动名称和年份的全息投影。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee7cb1c6-cc2b-4b31-ad8a-8e8c959ad3a9",
+      "name": "CitizenCon 2951 Trophy",
+      "nameZh": "公民控 2951 奖杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Magazine",
+      "subTypeZh": "弹匣",
+      "className": "Carryable_1H_CY_trophy_citizencon2951_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1511,
+        "height": 0.3794,
+        "length": 0.1027
+      },
+      "occupancyScu": 0.0029,
+      "description": "Commemorate CitizenCon 2951 with this unique trophy. A gold and silver metallic casing holds a piece of green marble with the year and CitizenCon logo intricately etched into it.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "用这个独特的奖杯来纪念公民控 2951。金色和银色的金属外壳上装有一块绿色大理石,上面刻有年份和 公民控 标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33a52ab8-c96f-4eac-9609-5cfa3b8d6f81",
+      "name": "CitizenCon 2953 Trophy",
+      "nameZh": "公民控 2953 奖杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Magazine",
+      "subTypeZh": "弹匣",
+      "className": "Carryable_1H_CY_trophy_citizencon2953_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.276,
+        "height": 0.39,
+        "length": 0.276
+      },
+      "occupancyScu": 0.0297,
+      "description": "Commemorate CitizenCon 2953 with a trip to the dark side with this unique trophy fashioned from debris extracted from the dangerous Pyro system.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "纪念公民控 2953 用这个独特的奖杯,用从危险的派罗系统中提取的残骸制成,前往黑暗面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f997c5ec-51a7-4f5b-8e42-d3ec66d8db5a",
+      "name": "CitizenCon 2954 Storage Chest",
+      "nameZh": "公民控 2954 储物箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Lootable_PU_Container_Citizencon2954",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 60,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 2,
+      "description": "Bring home too many keepsakes and memorabilia from the 2954 CitizenCon? Then this functional chest featuring the blue event logo is the perfect storage solution for your hab or hangar.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "带回家太多 2954 公民控的纪念品和纪念品?那么这款带有蓝色活动标志的功能性箱子是您的 hab 或 机库.",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f4adefef-7616-453e-a7a3-74eda64f80b1",
+      "name": "CitizenCon 2954 Trophy",
+      "nameZh": "公民控 2954 奖杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Magazine",
+      "subTypeZh": "弹匣",
+      "className": "Carryable_1H_CY_trophy_citizencon2954_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.246,
+        "height": 0.31,
+        "length": 0.031
+      },
+      "occupancyScu": 0.0024,
+      "description": "The trophy for CitizenCon 2954 embraces the spirit of building a better empire with bold chevrons and construction-themed styling that reveals a holographic event logo.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "公民控 2954 奖杯体现了建设更美好帝国的精神,采用大胆的 V 形图案和建筑主题的造型,并显示全息活动标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bd136ff1-a816-422c-9fb6-f566bbe44eb0",
+      "name": "CitizenCon 2954 Double Bed",
+      "nameZh": "公民控 2954 双人床",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_DoubleBed_Flair_Citizencon2954",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 72,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2,
+        "length": 2.51
+      },
+      "occupancyScu": 11.9,
+      "description": "It's never too early to start dreaming about next year's CitizenCon with this supremely comfortable double bed with two-toned blue CitizenCon linens and duvet.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "开始梦想明年的 公民控 这张极其舒适的双人床和双色蓝色 公民控 床单和羽绒被。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "88f0530e-44de-4df5-a722-a615d1c3de9f",
+      "name": "CitizenCon 2955 Trophy",
+      "nameZh": "公民控 2955 奖杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Magazine",
+      "subTypeZh": "弹匣",
+      "className": "Carryable_1H_CY_trophy_citizencon2955_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1909,
+        "height": 0.1339,
+        "length": 0.3993
+      },
+      "occupancyScu": 0.0126,
+      "description": "Constructed from a core sample of rock extracted from the asteroid Delamar in Nyx, this commemorative CitizenCon 2955 trophy features a carved center inspired by Levski's signature borehole.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "这款纪念性公民控 2955 奖杯由从尼克斯小行星德拉玛提取的岩心样本制成,其中心雕刻灵感来自列夫斯基的 信号 钻孔。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f343cd34-ccd8-48cd-9843-4b1891a24e84",
+      "name": "Year of the Dog Coin",
+      "nameZh": "狗年 纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_g",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "A gilded red coin celebrating the Year of the Dog. Said to bring good fortune and prosperity in the upcoming cycle, coins like these have become a popular gift during the annual Red Festival.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "庆祝狗年的镀金红色硬币。据说在即将到来的周期中带来好运和繁荣,像这样的硬币已成为一年一度的火红节期间的热门礼物。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ce32be63-b951-443d-aaed-fda8af3ca899",
+      "name": "Year of the Dog Envelope",
+      "nameZh": "狗年红包",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_lunar_envelope_1_dog_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.2498,
+        "height": 0.0204,
+        "length": 0.3017
+      },
+      "occupancyScu": 0.0012,
+      "description": "A gilded red envelope celebrating the Year of the Dog. Exchanging these envelopes is one of the most popular ways of celebrating Red Festival. Often the envelope may include a small amount of credits inside to help those you care about have a strong start in the upcoming cycle. Growing in popularity is the newer tradition of hiding the envelopes as a way of spreading good fortune and prosperity to those that fate has deemed in need.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "庆祝狗年的镀金红包。交换这些信封是庆祝火红节最受欢迎的方式之一。 通常,信封里面可能包含少量积分,以帮助您关心的人在即将到来的周期中有一个良好的开端。越来越受欢迎的是隐藏信封的新传统,作为向命运认为需要的人传播好运和繁荣的一种方式。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1b8506a4-40ed-4015-9f7d-071efc7d6906",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Cobalt",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5c1d6fd8-2719-4434-a2ce-92291656748f",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Cobalt",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8a128475-6dfb-4afd-984d-b77598082ef4",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Cobalt",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f8e9561-7f78-4cc6-9ac3-204528f06be2",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Cobalt",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6012426-e28e-4cd9-b88c-b30a3c9ad29d",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Cobalt",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d69cbc07-f342-4117-8025-0c9030372e86",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Cobalt",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e1a730b8-d765-4cd5-8965-5317a9cc391e",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Cobalt",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9948a7c-da1a-482a-812b-afeba0711dfa",
+      "name": "Cobalt",
+      "nameZh": "钴",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Cobalt",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "06b503b8-01c8-4447-80d5-843d61a5d2b6",
+      "name": "Quasi Grazer Tongue",
+      "nameZh": "故夕食草兽舌",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_QuasigrazerTongue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "The tundra Quasi grazer has evolved a long coat and insulating fat reserves that allow it to stay warm at arctic-level temperatures. The animal's tongue is especially renowned for the fat it contains, which can be rendered into a lubricant that remains fluid in extreme cold.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "苔原准放牧动物进化出长毛和绝缘脂肪储备,使其能够在北极温度下保持温暖。 这种动物的舌头以其所含的脂肪而闻名,这些脂肪可以转化为润滑剂,在极冷下仍保持流动。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0df18692-2cc7-4d9d-af85-95b8a7a45419",
+      "name": "MG Scrip",
+      "nameZh": "雇佣兵公会凭证",
+      "category": "other",
+      "type": "Currency",
+      "typeZh": "货币",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_Physical_Currency_Scrip_Merc_1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0022,
+      "description": "Issued by the Mercenary Guild, this scrip guarantees the bearer goods in trade at authorized locations as outlined in the guild's bylaws and statutes 202C-05A. Not legal tender.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "该股票由雇佣兵公会发行,保证在公会章程和章程 202C-05A 中概述的授权地点进行贸易的不记名商品。不是法定货币。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "839698f7-9c5e-4c21-90d0-6751b4ed92fe",
+      "name": "Pipe",
+      "nameZh": "管道",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_FL_05x05x05_CarraybleLootableItem_Pico_Health_Temp",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.4998961,
+        "height": 0.4998961,
+        "length": 0.4998961
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bfa3fb80-fd27-4c56-a51e-f068798b530e",
+      "name": "Vent Slug",
+      "nameZh": "管道蛞蝓",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_VentSlug",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "These slugs live in moist environments and eat mold that grows there. They can frequently be found inside and near life support vents where condensation can accumulate and are often brought aboard stations to help keep systems clean. Can be consumed, but they often can be mildly toxic to Humans owing to their diet.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "19",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "05",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Toxic, Cognitive Impairing",
+          "unit": "",
+          "valueZh": "有毒、认知障碍"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "hotdog",
+          "unit": "",
+          "valueZh": "热狗"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "这些蛞蝓生活在潮湿的环境中,吃在那里生长的霉菌。它们经常出现在生命支持通风口内部和附近,冷凝水会积聚,并且经常被带到站上以帮助保持系统清洁。 可以食用,但由于其饮食,它们通常对人类有轻微的毒性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d69ed820-0f3e-4014-848d-5de2d6d0ca18",
+      "name": "Tube",
+      "nameZh": "管子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_tube_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "",
+      "properties": [],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "437fe245-16e7-471d-bbc4-0eb6e0b2483f",
+      "name": "Luminalia '55 Coin",
+      "nameZh": "光灯节 '55 纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_luminalia_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "Have an extra happy Luminalia celebration with this green and red tinted coin featuring season greetings in both common and Banu on one side, while the other features the year.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "用这枚绿色和红色的硬币庆祝一个额外的快乐 光灯节 一面印有普通和 巴努 的季节问候,而另一面则印有年份。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ef0c7da-3e70-4611-a571-b87cdf91cc9f",
+      "name": "Luminalia Cookie Jar",
+      "nameZh": "光灯节 饼干罐",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_CY_Biscuit_Jar_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "The perfect place to stash all your favorite holiday treats, this cookie jar features Luminalia greetings along with red and green trim.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "这款饼干罐是存放所有您最喜爱的节日美食的理想场所,具有 光灯节 问候语以及红色和绿色饰边。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d14abc21-4ce8-49b2-aecc-a5d0efa0d4cb",
+      "name": "Luminalia Cookie Jar",
+      "nameZh": "光灯节 饼干罐",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_Biscuit_Jar_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0059,
+      "description": "The perfect place to stash all your favorite holiday treats, this cookie jar features Luminalia greetings along with red and green trim.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "这款饼干罐是存放所有您最喜爱的节日美食的理想场所,具有 光灯节 问候语以及红色和绿色饰边。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8472968b-024e-4ce9-a258-fd78ebf9e9ae",
+      "name": "Luminalia Sextant",
+      "nameZh": "光灯节 六分仪",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_Sextant_Luminalia",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.4891,
+        "height": 0.3777,
+        "length": 0.2152
+      },
+      "occupancyScu": 0.0239,
+      "description": "Set your sights on holiday cheer with this Luminalia sextant. This ancient Earth instrument used for celestial navigation was designed with modern materials that help stabilize the device and stop warping due to extreme weather conditions. Making it an eye-catching and ideal gift to give at any Luminalia celebration.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "用这款光灯节 六分仪,让您的节日欢乐。这种用于天体导航的古老地球仪器采用现代材料设计,有助于稳定设备并防止因极端天气状况而变形。 使其成为在任何光灯节庆祝活动中送给的引人注目和理想的礼物。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c6b9bf98-f832-4903-867a-7ec195222d7c",
+      "name": "Luminalia Mug",
+      "nameZh": "光灯节 马克杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_mug_luminalia_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0009,
+      "description": "Ready to spread some Luminalia \"cheers?\" Cozy up with this festive red and white patterned mug decorated with Banu messages of celebration and understanding.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "准备好传播一些 光灯节 \"干杯\"了吗?用这款装饰有庆祝和理解信息的节日红白图案马克杯感到舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3faa7b66-88cd-4153-9cc3-560686b9ce28",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_HolidayBox",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "47059963-f01a-4b85-a475-33e117428713",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_HolidayBox",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4bdaef4d-d3ab-41b0-8602-0d3e99b2b4c6",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_HolidayBox",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "608890e1-e4b8-424a-b1d4-483884dbb8b9",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_HolidayBox",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8fe756f1-5191-4e56-8bb6-0bced055efa7",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_HolidayBox",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac6d2ed0-0128-48ee-83ad-1adce009fa05",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_HolidayBox",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d8b59f64-677d-48f6-945b-d770f82f4d8d",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Special_HolidayBox",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.0999,
+        "height": 0.1015,
+        "length": 0.0999
+      },
+      "occupancyScu": 0.001,
+      "description": "A small, wrapped package meant to get you in the Luminalia spirit. Banu merchants celebrating the holiday used to hide small gifts aboard their ship to encourage revelers to explore all their wares. As the holiday grew in popularity within the UEE, Human merchants modified this tradition by hiding empty gift-wrapped packages around a space station or landing zone that could be exchanged for credits if returned unopened. The increased foot traffic into their stores spurned holiday sales and became a tradition in its own right. \n\nStow this gift for sentimental value, or sell it at a commodities terminal and spend the credits on a holiday gift for yourself.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "一个包装好的小包裹,旨在让您沉浸在光灯节的精神中。巴努 庆祝节日的商人过去常常在他们的飞船上隐藏小礼物,以鼓励狂欢者探索他们所有的商品。 随着这个节日在地球联合帝国中越来越受欢迎,人类商人修改了这一传统,将空的礼品包装包裹藏在太空空间站或着陆区周围,如果未开封退回,可以兑换积分。 他们商店的人流量增加推迟了假日销售,并成为一种传统。\n\n收起这份礼物以获得情感价值,或者在商品终端出售,并用积分购买节日礼物送给自己。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ede927d8-e590-4e61-a4d5-0c0cbee1a03d",
+      "name": "Luminalia Gift",
+      "nameZh": "光灯节礼物",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_HolidayBox",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9a755a1-5be3-49b7-b90e-a65c32ca0c99",
+      "name": "Luminalia Gift Box",
+      "nameZh": "光灯节礼物盒",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Box",
+      "subTypeZh": "盒子",
+      "className": "Carryable_2H_FL_CarraybleLootableItem_luminalia_box",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.5,
+        "height": 0.25,
+        "length": 0.5
+      },
+      "occupancyScu": 0.036,
+      "description": "Wrapped in elegant sky blue paper adorned in stars and topped with a smart silk ribbon, this large gift box makes the ideal festive storage solution.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "这款大型礼盒采用优雅的天蓝色纸包裹,上面装饰着星星,顶部饰有一条智能丝带,是理想的节日收纳解决方案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1d5f68e5-5f7d-4f7c-8223-220fbf83c0c2",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Glow",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2abe218c-2bf4-4123-90e7-e03c8c03860f",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Glow",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "45e0b5c6-e108-4562-b20a-1e86775a129b",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Glow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "67e07f41-341e-4a4e-9131-5383622a0e18",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Glow",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "85a33fb2-0eb2-4dd9-8e9b-f2333d38dedf",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Glow",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c2600184-53bd-4c71-b7f7-0d1ec4c0280b",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Glow",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "da63eebd-5d22-4aa4-861a-c6fcaa321eb0",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Glow",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eefcd9ea-0506-49c8-9c61-0a707376fd0f",
+      "name": "Glow",
+      "nameZh": "光热",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Vice_Glow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1507,
+        "height": 0.0351,
+        "length": 0.1287
+      },
+      "occupancyScu": 0.0007,
+      "description": "A variant of the street drug known as \"Neon,\" Glow is formulated to create more euphoric feelings and less hallucinations than are normally associated with other members of its chemical family. The telltale sign of a user is that swallowing the capsule often leaves glowing residue on the tongue. Some people microdose Glow to help them maintain a more positive attitude (being careful to drip the dose directly onto the back of their throat). The main risk is that once the effect wears off people can become suicidally depressed for a short while before their brain chemistry normalizes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "Glow 是街头毒品的一种变体,被称为\"霓虹灯\",其配方旨在产生比其化学家族其他成员通常相关的更多欣快感和更少的幻觉。使用者的明显迹象是吞咽胶囊通常会在舌头上留下发光的残留物。 有些人微剂量 Glow 可以帮助他们保持更积极的态度(小心将剂量直接滴到喉咙后部)。主要风险是,一旦效果消失,人们可能会在大脑化学反应正常化之前短暂地自杀性抑郁。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0683036e-3dd4-40a4-ab8b-1f1f544a8ab0",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Nonmetal_Silicon",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8625,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "078a30fc-1980-45c2-8b91-98068bad4cb8",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Nonmetal_Silicon",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 17250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5eba843f-8578-43d5-b74e-9aed3d413df1",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Nonmetal_Silicon",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1078,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9921ebd4-799f-4404-918d-013aa241e938",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Nonmetal_Silicon",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2156,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9c1645ac-c040-43ec-93ca-b6aaf198540d",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Nonmetal_Silicon",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a74787c3-3d67-4f4b-b9d6-83293b0aaf8f",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Nonmetal_Silicon",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4313,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bb0b4382-12d9-4f0a-9ef8-f95e4bc86c46",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Nonmetal_Silicon",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 27223,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "df60e19f-df96-4d26-b404-d03866b02108",
+      "name": "Silicon",
+      "nameZh": "硅",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Nonmetal_Silicon",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 34500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cd1e84dd-0b29-417e-b05e-6610829ec3d0",
+      "name": "F&V Blend Smoothie",
+      "nameZh": "果蔬冰沙",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_smoothie_01_fv_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "A smoothie made with a fresh blend of fruits and vegetables.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "35",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "14",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Immune Boosting",
+          "unit": "",
+          "valueZh": "增强免疫力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "一种由新鲜水果和蔬菜混合制成的冰沙。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ea9cdef8-a8c8-444f-8aeb-3f582326cff2",
+      "name": "Expired Quantanium Fuel Canister",
+      "nameZh": "过期的量子燃料箱",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_MissionItem_TSG_FuelTank",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "This container from the QV Extraction Facility's operational days contains quantanium fuel that has been improperly stored causing a chemical anomaly in the fuel.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "这件来自 QV 开采设施运营日的货柜含有储存不当的量子燃料,导致燃料出现化学异常。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "125dd723-95ad-488d-830f-62c954445ca1",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Mineral_1H_Hadanite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1339,
+        "height": 0.1588,
+        "length": 0.0858
+      },
+      "occupancyScu": 0.001,
+      "description": "A crystal oscillator sought out for its extremely high frequency of vibration which makes it useful in various applications.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "晶体振荡器因其极高的振动频率而受到追捧,使其在各种应用中都很有用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33051a8e-71fc-44ab-8f7d-f42ca07d9710",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Hadanite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3998d58a-4021-4697-9432-2162aff01c73",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Mineable",
+      "subTypeZh": "可开采",
+      "className": "MineableRock_FPS_Hadanite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.1339,
+        "height": 0.1588,
+        "length": 0.0858
+      },
+      "occupancyScu": 0.001,
+      "description": "A crystal oscillator sought out for its extremely high frequency of vibration which makes it useful in various applications.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "晶体振荡器因其极高的振动频率而受到追捧,使其在各种应用中都很有用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f313b53-cb7b-46cb-91ce-0e75ce7ab443",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Hadanite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e34efbb-54df-4d3e-a12f-14c06675d1c8",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Hadanite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b1d5d14-6bcc-40c7-828f-4808634d70f8",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Hadanite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a239c05f-4536-4c9d-9455-bbc0fe4cc2c2",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Hadanite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ab2530ea-cd41-455e-b6bc-1033d7ca6f19",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Hadanite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9f3755d-125e-4af0-8876-5630fb5fcd9b",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_minerals_hadanite_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.5378128,
+        "height": 0.5378128,
+        "length": 0.5378128
+      },
+      "occupancyScu": 0.1556,
+      "description": "A crystal oscillator sought out for its extremely high frequency of vibration which makes it useful in various applications.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "晶体振荡器因其极高的振动频率而受到追捧,使其在各种应用中都很有用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d8126953-4007-4635-88ae-a3d8fb28fff7",
+      "name": "Hadanite",
+      "nameZh": "哈丹水晶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Hadanite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "92e123fa-4a69-4e6b-9f44-d7dcad72a52b",
+      "name": "Hartmoore Inverter Code",
+      "nameZh": "哈特莫尔反转器密码",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_KeyCard_SOO_IFFI_2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "A single use card that contains the codes for accessing the Nine Tails' Identity Friend and Foe Inverter on the Hartmoore platform.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "一张一次性卡,其中包含在哈特莫尔平台上访问九尾的敌我身份转换器的代码。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e12cc1e-b058-4243-b29e-c495afb23429",
+      "name": "Hartwell Music Sentinel 88G",
+      "nameZh": "哈特威尔 音乐前哨 88G",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Piano_Phoenix_GS",
+      "size": 5,
+      "grade": "D",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 50,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "The Sentinel 88G from Hartwell Music features a full 88-key digital piano in a molded grand piano frame. The 88G features fully responsive, real hammer weighted action on the keys with a variety of customizable sounds based on actual recordings of classic instruments creating a classical experience for the modern age.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "Hartwell Music 的 Sentinel 88G 在模制三角钢琴框架中配备了一架完整的 88 键数码钢琴。 88G 具有完全响应、真正的锤击加重操作 在琴键上,根据经典乐器的实际录音提供各种可定制的声音,为现代创造古典体验。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "accc901f-9cfa-4798-9cba-da09c32cb1da",
+      "name": "Hartwell Music Sentinel 88G",
+      "nameZh": "哈特威尔 音乐前哨 88G",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Piano_Phoenix",
+      "size": 1,
+      "grade": "D",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "The Sentinel 88G from Hartwell Music features a full 88-key digital piano in a molded grand piano frame. The 88G features fully responsive, real hammer weighted action on the keys with a variety of customizable sounds based on actual recordings of classic instruments creating a classical experience for the modern age.",
+      "properties": [],
+      "detailPage": 9,
+      "descriptionZh": "Hartwell Music 的 Sentinel 88G 在模制三角钢琴框架中配备了一架完整的 88 键数码钢琴。 88G 具有完全响应、真正的锤击加重操作 在琴键上,根据经典乐器的实际录音提供各种可定制的声音,为现代创造古典体验。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46f6e62d-0b92-493a-8441-86e73637a74b",
+      "name": "Highball Glass",
+      "nameZh": "海波杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_screwdriver_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A tall and narrow drinking vessel made from tempered glassware.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "一种由钢化玻璃器皿制成的高而窄的饮水器皿。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a83fd87-c7e4-4011-8b11-e45ecf86b227",
+      "name": "Highball Glass",
+      "nameZh": "海波杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_glass_highball_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A tall and narrow drinking vessel made from tempered glassware.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 600,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 9,
+      "descriptionZh": "一种由钢化玻璃器皿制成的高而窄的饮水器皿。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

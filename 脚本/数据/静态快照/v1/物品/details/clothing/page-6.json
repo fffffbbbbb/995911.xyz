@@ -1,0 +1,6719 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 6,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "b4e402ec-222f-4946-b25b-2a80dc13a73a",
+      "name": "Chrome Dome Head Gear",
+      "nameZh": "铬金圆顶 头部装备",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_mask_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Chrome Dome was designed to make hostile environments manageable. This unique head gear features a lightweight and reflective hat with a sloped brim, goggles that automatically adjust to lighting conditions, large ear flaps, and a neck gaiter to cover the face. Whether trudging through snow or sand, the Chrome Dome is ready to brave the elements with you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Chrome Dome 旨在使恶劣环境易于管理。这款独特的头部装备具有轻巧且反光的帽子,带有倾斜的帽檐、可根据照明条件自动调整的护目镜、大耳罩和遮住脸部的颈部绑腿。 无论是在雪地还是沙滩上跋涉,Chrome Dome 都准备好与您一起勇敢地面对恶劣天气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "663faded-8283-400f-9f1d-a0bcc5a1c48e",
+      "name": "Chrome Dome Head Gear Calavera",
+      "nameZh": "铬金圆顶 头部装备 卡拉韦拉",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_mask_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Chrome Dome was designed to make hostile environments manageable. This unique head gear features a lightweight and reflective hat with a sloped brim, goggles that automatically adjust to lighting conditions, large ear flaps, and a neck gaiter to cover the face. Whether trudging through snow or sand, the Chrome Dome is ready to brave the elements with you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Chrome Dome 旨在使恶劣环境易于管理。这款独特的头部装备具有轻巧且反光的帽子,带有倾斜的帽檐、可根据照明条件自动调整的护目镜、大耳罩和遮住脸部的颈部绑腿。 无论是在雪地还是沙滩上跋涉,Chrome Dome 都准备好与您一起勇敢地面对恶劣天气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f1407119-418f-44e3-8982-c49161126f40",
+      "name": "Chrome Dome Head Gear Minefield",
+      "nameZh": "铬金圆顶 头部装备 雷区",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_mask_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Chrome Dome was designed to make hostile environments manageable. This unique head gear features a lightweight and reflective hat with a sloped brim, goggles that automatically adjust to lighting conditions, large ear flaps, and a neck gaiter to cover the face. Whether trudging through snow or sand, the Chrome Dome is ready to brave the elements with you.\n\nThe Minefield edition features metal rivet detailing.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Chrome Dome 旨在使恶劣环境易于管理。这款独特的头部装备具有轻巧且反光的帽子,带有倾斜的帽檐、可根据照明条件自动调整的护目镜、大耳罩和遮住脸部的颈部绑腿。 无论是在雪地还是沙滩上跋涉,Chrome Dome 都准备好与您一起勇敢地面对恶劣天气。\n\n雷区版采用金属铆钉细节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b049e04b-daa2-45ab-ba66-761f80cbc40e",
+      "name": "Chrome Dome Head Gear Grey Camo",
+      "nameZh": "铬金圆顶 头部装备 迷彩灰",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_mask_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Chrome Dome was designed to make hostile environments manageable. This unique head gear features a lightweight and reflective hat with a sloped brim, goggles that automatically adjust to lighting conditions, large ear flaps, and a neck gaiter to cover the face. Whether trudging through snow or sand, the Chrome Dome is ready to brave the elements with you.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Chrome Dome 旨在使恶劣环境易于管理。这款独特的头部装备具有轻巧且反光的帽子,带有倾斜的帽檐、可根据照明条件自动调整的护目镜、大耳罩和遮住脸部的颈部绑腿。 无论是在雪地还是沙滩上跋涉,Chrome Dome 都准备好与您一起勇敢地面对恶劣天气。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3c6b1cde-7c5e-4cac-9d34-b91bb088d824",
+      "name": "Chrome Dome Head Gear Striker",
+      "nameZh": "铬金圆顶 头部装备 前锋",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_mask_01_05_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Chrome Dome was designed to make hostile environments manageable. This unique head gear features a lightweight helmet with a sloped brim, goggles that automatically adjust to lighting conditions, large ear flaps, and a neck gaiter to cover the face. Whether trudging through snow or sand, the Chrome Dome is ready to brave the elements with you.\n\nThe Striker edition is a rust color with silver and gold rivets.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Chrome Dome 旨在使恶劣环境易于管理。这款独特的头部装备具有带有倾斜帽檐的轻质头盔、可根据照明条件自动调整的护目镜、大耳罩和遮住脸部的颈部绑腿。 无论是在雪地还是沙滩上跋涉,Chrome Dome 都准备好与您一起勇敢地面对恶劣天气。\n\nStriker 版是带有银色和金色铆钉的铁锈色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "596c9311-b3b9-47ab-a3ca-fe13391eeeef",
+      "name": "Artisan Apron Whammer's",
+      "nameZh": "工匠围裙 温姆堡版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_apron_01_whammers01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.3916321,
+        "height": 1.109071,
+        "length": 0.3741031
+      },
+      "occupancyScu": 0.0143,
+      "description": "With a reinforced front pocket and colorful accent piping, Stegman's Artisan apron is a reliable choice for your next shift.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman的工匠围裙具有加固的前袋和色彩缤纷的滚边,是您下一班的可靠选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7ca4b6c-4cd0-4ba4-977d-b46ba6d752ae",
+      "name": "Artisan Apron Ellroy's",
+      "nameZh": "工匠围裙埃尔罗伊版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_apron_01_ellroys01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.3916321,
+        "height": 1.109071,
+        "length": 0.3741031
+      },
+      "occupancyScu": 0.0143,
+      "description": "With a reinforced front pocket and colorful accent piping, Stegman's Artisan apron is a reliable choice for your next shift.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman的工匠围裙具有加固的前袋和色彩缤纷的滚边,是您下一班的可靠选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8f261dca-2f9f-4b13-9aeb-3890845b2adc",
+      "name": "Artisan Apron Kel-To",
+      "nameZh": "工匠围裙凯尔托版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_service_apron_01_kelto01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.3916321,
+        "height": 1.109071,
+        "length": 0.3741031
+      },
+      "occupancyScu": 0.0143,
+      "description": "With a reinforced front pocket and colorful accent piping, Stegman's Artisan apron is a reliable choice for your next shift.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman的工匠围裙具有加固的前袋和色彩缤纷的滚边,是您下一班的可靠选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "245a0669-f18b-4b30-8fdc-63e2522b8649",
+      "name": "ToolSafe Vest",
+      "nameZh": "工具安全背心",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_07_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The ToolSafe Vest is constructed with thick materials accentuated by high-visibility straps to ensure worker safety. The inclusion of numerous pouches gives this jacket a generous amount of storage to make it a staple of worksites everywhere.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "10000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这 工具安全背心 由厚实的材料制成,并配有高能见度的带子,以确保工人的安全。包含大量小袋,使这款夹克 拥有充足的存储空间,使其成为各地工作场所的主要产品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d0f0d92b-8964-46f7-8c94-efd8d9cd6614",
+      "name": "ToolSafe Vest Horizon",
+      "nameZh": "工具安全背心 地平线",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_07_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The ToolSafe Vest is constructed with thick materials accentuated by high-visibility straps to ensure worker safety. The inclusion of numerous pouches gives this jacket a generous amount of storage to make it a staple of worksites everywhere.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "10000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这 工具安全背心 由厚实的材料制成,并配有高能见度的带子,以确保工人的安全。包含大量小袋,使这款夹克 拥有充足的存储空间,使其成为各地工作场所的主要产品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cb46a3c5-c624-4dee-9a5b-8f0e07655e81",
+      "name": "ToolSafe Vest Falstaff",
+      "nameZh": "工具安全背心 福斯塔夫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_07_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The ToolSafe Vest is constructed with thick materials accentuated by high-visibility straps to ensure worker safety. The inclusion of numerous pouches gives this jacket a generous amount of storage to make it a staple of worksites everywhere.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "10000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这 工具安全背心 由厚实的材料制成,并配有高能见度的带子,以确保工人的安全。包含大量小袋,使这款夹克 拥有充足的存储空间,使其成为各地工作场所的主要产品。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "34ca9df6-fe25-4a1f-99ec-9b5f7f102895",
+      "name": "ToolSafe Vest Fogforest",
+      "nameZh": "工具安全背心 雾林",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_07_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The ToolSafe Vest is constructed with thick materials accentuated by high-visibility straps to ensure worker safety. The inclusion of numerous pouches gives this jacket a generous amount of storage to make it a staple of worksites everywhere.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "10000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这 工具安全背心 由厚实的材料制成,并配有高能见度的带子,以确保工人的安全。包含大量小袋,使这款夹克 拥有充足的存储空间,使其成为各地工作场所的主要产品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0cfba48a-949d-4d52-af30-1bb41aebfab7",
+      "name": "ToolSafe Vest Ochre",
+      "nameZh": "工具安全背心 赭石",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_07_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The ToolSafe Vest is constructed with thick materials accentuated by high-visibility straps to ensure worker safety. The inclusion of numerous pouches gives this jacket a generous amount of storage to make it a staple of worksites everywhere.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "10000 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这 工具安全背心 由厚实的材料制成,并配有高能见度的带子,以确保工人的安全。包含大量小袋,使这款夹克 拥有充足的存储空间,使其成为各地工作场所的主要产品。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e72aea96-9bdf-4275-b838-2d75bbba7f65",
+      "name": "Ready-Up Helmet",
+      "nameZh": "工用临时 头盔",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3d60c9f3-82bf-4e79-bf62-09fd1ddc5187",
+      "name": "Ready-Up Helmet \"Pathfinder\"",
+      "nameZh": "工用临时 头盔 “寻路者”",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_imperator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative that provides a vacuum-ready seal to keep you breathing for longer. The Pathfinder edition uses special space-age plastic with a purple tint to produce a truly unique look.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品,可提供真空就绪密封,让您呼吸更长时间。探路者版使用带有紫色调的特殊太空时代塑料,打造出真正独特的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3db9caa3-bcf9-41a6-8853-b8fa28508a16",
+      "name": "Ready-Up Helmet Dark Red",
+      "nameZh": "工用临时 头盔 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "947d04ac-2ec5-4189-b1a3-3f3cd7fe281b",
+      "name": "Ready-Up Helmet White",
+      "nameZh": "工用临时 头盔 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2223e9c7-3b6b-4865-80c6-3cf52d5c6027",
+      "name": "Ready-Up Helmet Orange",
+      "nameZh": "工用临时 头盔 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8031d27a-fbfc-41a8-8df4-6ab897511d6e",
+      "name": "Ready-Up Helmet Imperial",
+      "nameZh": "工用临时 头盔 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5b8781c1-3722-4e09-b1f2-24cb4639383b",
+      "name": "Ready-Up Helmet Olive",
+      "nameZh": "工用临时 头盔 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "87b78a62-4849-4ede-8109-7293f24af823",
+      "name": "Ready-Up Helmet Seagreen",
+      "nameZh": "工用临时 头盔 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "65fed3c6-aba7-45a2-be7b-bffa27e639d2",
+      "name": "Ready-Up Helmet Sienna",
+      "nameZh": "工用临时 头盔 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5408cb4c-575b-4f10-8e99-ac7baf271b3f",
+      "name": "Ready-Up Helmet Black",
+      "nameZh": "工用临时 头盔 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "89cbf76c-e09f-4ff3-b585-f9876aa3df13",
+      "name": "Ready-Up Helmet Red",
+      "nameZh": "工用临时 头盔 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c635aec6-71de-4d41-a2e5-ddc7a739ef45",
+      "name": "Ready-Up Helmet Aqua",
+      "nameZh": "工用临时 头盔 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c3b077b9-3166-411d-921e-5bd72cb8c106",
+      "name": "Ready-Up Helmet Tan",
+      "nameZh": "工用临时 头盔 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6ccdf264-4fcb-4810-afca-ffa7cca71c3a",
+      "name": "Ready-Up Helmet Yellow",
+      "nameZh": "工用临时 头盔 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9ab5ae8-d363-4a6c-8895-36855a1e8681",
+      "name": "Ready-Up Helmet Grey",
+      "nameZh": "工用临时 头盔 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "700e400e-9616-4296-9d07-8410703033fd",
+      "name": "Ready-Up Helmet Blue",
+      "nameZh": "工用临时 头盔 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81b14905-be2c-4bde-89c2-db64f3e56a70",
+      "name": "Ready-Up Helmet Green",
+      "nameZh": "工用临时 头盔 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fc582b88-b58a-42b5-a9d4-5eae62a9cca0",
+      "name": "Ready-Up Helmet Twilight",
+      "nameZh": "工用临时 头盔 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e8054da0-9609-4a6b-8541-af34aeff1cea",
+      "name": "Ready-Up Helmet Dark Green",
+      "nameZh": "工用临时 头盔 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8412c6ca-5c1e-4c4d-b7e5-c416dc7a73c8",
+      "name": "Ready-Up Helmet Violet",
+      "nameZh": "工用临时 头盔 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bebe91f4-736e-4613-8a56-b358c21d4289",
+      "name": "Ready-Up Helmet Purple",
+      "nameZh": "工用临时 头盔 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_helmet_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "The Ready-Up is a dependable, affordable softshell helmet alternative. Built from space-age plastic, the Ready-Up provides a vacuum-ready seal to keep you breathing for longer.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Ready-Up 是一种可靠、价格实惠的软壳头盔替代品。Ready-Up 由太空时代的塑料制成,提供真空就绪密封,让您呼吸更长时间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0510b7db-8059-4cfa-9486-eba1542526ae",
+      "name": "Arcus Gloves Red",
+      "nameZh": "弓形云手套 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_gloves_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-35 / 25 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Arcus 手套 足够薄,可以在日常旅行中佩戴,但能够在寒冷的条件下保持双手温暖。纹理触摸指尖甚至可以让您轻松访问您的 mobi 和其他触摸屏,而无需取下您的手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c824ad7-84cf-46a1-b58e-202b5cf25a3c",
+      "name": "Arcus Gloves Yellow",
+      "nameZh": "弓形云手套 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_gloves_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-35 / 25 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Arcus 手套 足够薄,可以在日常旅行中佩戴,但能够在寒冷的条件下保持双手温暖。纹理触摸指尖甚至可以让您轻松访问您的 mobi 和其他触摸屏,而无需取下您的手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b134baa-1125-4695-a590-4d74651646d7",
+      "name": "Arcus Gloves Gray",
+      "nameZh": "弓形云手套 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-35 / 25 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Arcus 手套 足够薄,可以在日常旅行中佩戴,但能够在寒冷的条件下保持双手温暖。纹理触摸指尖甚至可以让您轻松访问您的 mobi 和其他触摸屏,而无需取下您的手套。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "2985a5c0-9908-41d3-b125-108b95b9fa32",
+      "name": "Arcus Gloves Teal",
+      "nameZh": "弓形云手套 蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_gloves_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-35 / 25 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Arcus 手套 足够薄,可以在日常旅行中佩戴,但能够在寒冷的条件下保持双手温暖。纹理触摸指尖甚至可以让您轻松访问您的 mobi 和其他触摸屏,而无需取下您的手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c4dc71ec-3335-422f-a309-33c68253c710",
+      "name": "Arcus Gloves Purple",
+      "nameZh": "弓形云手套 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_gloves_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-35 / 25 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Arcus 手套 足够薄,可以在日常旅行中佩戴,但能够在寒冷的条件下保持双手温暖。纹理触摸指尖甚至可以让您轻松访问您的 mobi 和其他触摸屏,而无需取下您的手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7703d292-d9a5-4c0a-a11a-b05ed6e7f1d1",
+      "name": "Arcus Gloves Brown",
+      "nameZh": "弓形云手套 棕色",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_gloves_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-35 / 25 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Arcus 手套 足够薄,可以在日常旅行中佩戴,但能够在寒冷的条件下保持双手温暖。纹理触摸指尖甚至可以让您轻松访问您的 mobi 和其他触摸屏,而无需取下您的手套。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4bb0c6a8-add3-4b66-ad44-d63fac24ad6d",
+      "name": "Keystone Jacket Silver",
+      "nameZh": "拱心石 夹克 银色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_10_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Keystone is a two-layer jacket that puts utility first. The top-most vest layer ensures the Keystone jacket remains warm and durable, while the underlayer is designed to avoid restricting your range of motion. Various pockets adorn the jacket to provide convenient storage options.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -12,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 19,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "丹宁牛仔的 Keystone 是一款将实用性放在首位的两层夹克。最上面的背心层确保 Keystone 夹克 保持温暖和耐用,而底层旨在避免限制您的活动范围。 夹克上装饰着各种口袋,提供方便的存储选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4810a027-0914-4b2f-85c9-87582f63a3d0",
+      "name": "Keystone Jacket Taupe",
+      "nameZh": "拱心石夹克 褐灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_10_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Keystone is a two-layer jacket that puts utility first. The top-most vest layer ensures the Keystone jacket remains warm and durable, while the underlayer is designed to avoid restricting your range of motion. Various pockets adorn the jacket to provide convenient storage options.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -12,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 19,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "丹宁牛仔的 Keystone 是一款将实用性放在首位的两层夹克。最上面的背心层确保 Keystone 夹克 保持温暖和耐用,而底层旨在避免限制您的活动范围。 夹克上装饰着各种口袋,提供方便的存储选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0282627a-aeea-4c64-ac18-3afc7e27a2af",
+      "name": "Keystone Jacket Onyx",
+      "nameZh": "拱心石夹克 黑玛瑙",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_10_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Keystone is a two-layer jacket that puts utility first. The top-most vest layer ensures the Keystone jacket remains warm and durable, while the underlayer is designed to avoid restricting your range of motion. Various pockets adorn the jacket to provide convenient storage options.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -12,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 19,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "丹宁牛仔的 Keystone 是一款将实用性放在首位的两层夹克。最上面的背心层确保 Keystone 夹克 保持温暖和耐用,而底层旨在避免限制您的活动范围。 夹克上装饰着各种口袋,提供方便的存储选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d457e8da-3fbf-4bb3-8c6e-b9643bad279a",
+      "name": "Keystone Jacket Red",
+      "nameZh": "拱心石夹克 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_10_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Keystone is a two-layer jacket that puts utility first. The top-most vest layer ensures the Keystone jacket remains warm and durable, while the underlayer is designed to avoid restricting your range of motion. Various pockets adorn the jacket to provide convenient storage options.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -12,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 19,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "丹宁牛仔的 Keystone 是一款将实用性放在首位的两层夹克。最上面的背心层确保 Keystone 夹克 保持温暖和耐用,而底层旨在避免限制您的活动范围。 夹克上装饰着各种口袋,提供方便的存储选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a35400a7-cd40-423a-beec-8115df104445",
+      "name": "Keystone Jacket Gold",
+      "nameZh": "拱心石夹克 金色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_jacket_10_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "DMC's Keystone is a two-layer jacket that puts utility first. The top-most vest layer ensures the Keystone jacket remains warm and durable, while the underlayer is designed to avoid restricting your range of motion. Various pockets adorn the jacket to provide convenient storage options.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -12,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 19,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "丹宁牛仔的 Keystone 是一款将实用性放在首位的两层夹克。最上面的背心层确保 Keystone 夹克 保持温暖和耐用,而底层旨在避免限制您的活动范围。 夹克上装饰着各种口袋,提供方便的存储选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "335cb29d-af24-46f0-bb07-f65286757e8b",
+      "name": "Guri Pants Lime",
+      "nameZh": "古里 长裤 酸橙绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_pants_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Step up the style with these bold pants from City Lights. Six zipper pockets and a slanted fly will bring a bit of attitude to your wardrobe.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "用这款大胆的裤子提升风格 城市之光。六个拉链口袋和一个倾斜的门襟将为您的衣橱带来一点态度。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ddb14b7-d659-4fbb-8811-14a641c9f169",
+      "name": "Guerra Pants",
+      "nameZh": "瓜拉 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_05_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Guerra pants by Alejo Brothers are a staple for daily wear. The synthetic fabric ensures adequate protection from the general wear and tear of frontier life while remaining easy to patch up if the need arises.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "阿莱霍兄弟的瓜拉 裤子是日常穿着的必备单品。合成织物确保充分保护,防止边境生活的一般磨损,同时在需要时易于修补。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac1063d5-1b00-4284-82e8-cedf64915eb1",
+      "name": "Guerra Pants Finch",
+      "nameZh": "瓜拉 裤子 芬奇",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_05_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Guerra pants by Alejo Brothers are a staple for daily wear. The synthetic fabric ensures adequate protection from the general wear and tear of frontier life while remaining easy to patch up if the need arises.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "阿莱霍兄弟的瓜拉 裤子是日常穿着的必备单品。合成织物确保充分保护,防止边境生活的一般磨损,同时在需要时易于修补。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ec065c9-c66a-451d-8938-d3195ec3d74f",
+      "name": "Guerra Pants Cloudcover",
+      "nameZh": "瓜拉 裤子 精装",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_05_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Guerra pants by Alejo Brothers are a staple for daily wear. The synthetic fabric ensures adequate protection from the general wear and tear of frontier life while remaining easy to patch up if the need arises.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "阿莱霍兄弟的瓜拉 裤子是日常穿着的必备单品。合成织物确保充分保护,防止边境生活的一般磨损,同时在需要时易于修补。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4944bb64-99d0-42e1-b735-bc24948f23d7",
+      "name": "Guerra Pants Daylight",
+      "nameZh": "瓜拉 裤子 日光",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_05_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Guerra pants by Alejo Brothers are a staple for daily wear. The synthetic fabric ensures adequate protection from the general wear and tear of frontier life while remaining easy to patch up if the need arises.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "阿莱霍兄弟的瓜拉 裤子是日常穿着的必备单品。合成织物确保充分保护,防止边境生活的一般磨损,同时在需要时易于修补。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "08bc4ddc-87ec-4c29-8244-159b51efc406",
+      "name": "Guerra Pants Stonewall",
+      "nameZh": "瓜拉 裤子 石墙",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hdh_pants_05_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Habidash",
+      "manufacturerZh": "哈比达什",
+      "manufacturerCode": "HDH",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "The Guerra pants by Alejo Brothers are a staple for daily wear. The synthetic fabric ensures adequate protection from the general wear and tear of frontier life while remaining easy to patch up if the need arises.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "阿莱霍兄弟的瓜拉 裤子是日常穿着的必备单品。合成织物确保充分保护,防止边境生活的一般磨损,同时在需要时易于修补。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c2904256-5ac1-4380-a356-99228156f7ac",
+      "name": "Hardean Jacket and Shirt Dallas",
+      "nameZh": "哈迪安 夹克&衬衫 达拉斯",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_05_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This blue and brown collarless synth-leather jacket from Escar Limited features quilted detailing around the opening and down the sleeves, and pairs effortlessly with a bold button-down, tropical-print shirt in pale yellow.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款蓝色和棕色无领合成皮革夹克来自 埃斯卡有限公司 在开口和袖子下饰有绗缝细节,并轻松搭配大胆的按钮向下、淡黄色的热带印花衬衫。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "703499dc-c294-44b3-9f3d-c5c98b5ac566",
+      "name": "Hardean Jacket and Shirt Croon",
+      "nameZh": "哈迪安 夹克&衬衫 低吟",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_05_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This maroon and brown collarless synth-leather jacket from Escar Limited features quilted detailing around the opening and down the sleeves, and pairs effortlessly with a bold button-down, tropical-print shirt in light brown.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款栗色和棕色无领合成皮革夹克来自埃斯卡有限公司,开口和袖子周围饰有绗缝细节,并轻松搭配大胆的按钮向下、热带印花衬衫 浅棕色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d2585b66-0aa1-4f0a-b894-a31ef46cb687",
+      "name": "Hardean Jacket and Shirt Ash",
+      "nameZh": "哈迪安 夹克&衬衫 灰烬",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_05_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This gray and brown collarless synth-leather jacket from Escar Limited features quilted detailing around the opening and down the sleeves, and pairs effortlessly with a bold button-down, tropical-print shirt in light blue.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款灰色和棕色无领合成皮革夹克来自埃斯卡有限公司,开口和袖子周围饰有绗缝细节,并轻松搭配大胆的按钮向下、浅蓝色的热带印花衬衫。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cdf3ba22-36a1-48c4-903f-0e69b069293c",
+      "name": "Hardean Jacket and Shirt Parker",
+      "nameZh": "哈迪安 夹克&衬衫 帕克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_05_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This grey and blue collarless synth-leather jacket from Escar Limited features quilted detailing around the opening and down the sleeves, and pairs effortlessly with a bold button-down, tropical-print shirt in orange.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款灰色和蓝色无领合成皮革夹克来自埃斯卡有限公司,开口和袖子周围饰有绗缝细节,并轻松搭配大胆的按钮向下、橙色的热带印花衬衫。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8e0d98ad-7fe0-440e-9b32-1f1b1530533d",
+      "name": "Hardean Jacket and Shirt Sunday",
+      "nameZh": "哈迪安 夹克&衬衫 周日",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_jacket_05_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "This olive green and brown collarless synth-leather jacket from Escar Limited features quilted detailing around the opening and down the sleeves, and pairs effortlessly with a bold button-down, tropical-print shirt in light pink.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款橄榄绿和棕色无领合成皮革夹克来自埃斯卡有限公司,开口和袖子周围饰有绗缝细节,并轻松搭配大胆的按钮向下、热带印花衬衫 照灯粉色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8cc236dc-c8c3-4053-892f-603059ee3820",
+      "name": "Harlowe Shirt",
+      "nameZh": "哈洛 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d80c8d06-9687-411f-9d8c-ddaa81d1f6de",
+      "name": "Harlowe Shirt Dark Red",
+      "nameZh": "哈洛 衬衫 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37a17a4f-6b04-4713-bd72-7b045960d298",
+      "name": "Harlowe Shirt White",
+      "nameZh": "哈洛 衬衫 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9994d652-cdb1-4450-9d65-b9d273e6eee7",
+      "name": "Harlowe Shirt Orange",
+      "nameZh": "哈洛 衬衫 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "896c85e1-7754-43bb-ac69-219eb2b4489a",
+      "name": "Harlowe Shirt Imperial",
+      "nameZh": "哈洛 衬衫 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7294b67f-ecbb-4c85-8654-bf97491a1446",
+      "name": "Harlowe Shirt Olive",
+      "nameZh": "哈洛 衬衫 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "848f77d4-ab81-4a6e-ae73-dd024a82e244",
+      "name": "Harlowe Shirt Seagreen",
+      "nameZh": "哈洛 衬衫 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1ca4eb22-7f4a-496d-9536-913f62cb3ed3",
+      "name": "Harlowe Shirt Sienna",
+      "nameZh": "哈洛 衬衫 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f5d02ab9-5be9-4cae-a566-e13a9dafbfae",
+      "name": "Harlowe Shirt Black",
+      "nameZh": "哈洛 衬衫 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "707de227-4ec3-4afb-bf8d-a180d807f7eb",
+      "name": "Harlowe Shirt Red",
+      "nameZh": "哈洛 衬衫 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "efbee2b8-39bb-47ab-8c54-ae7e06aaf284",
+      "name": "Harlowe Shirt Aqua",
+      "nameZh": "哈洛 衬衫 湖绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "50569cd6-3f95-4321-b33e-17f1db229840",
+      "name": "Harlowe Shirt Tan",
+      "nameZh": "哈洛 衬衫 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7aedcc5b-bc1f-48ef-8031-4dca8e2fc9fc",
+      "name": "Harlowe Shirt Yellow",
+      "nameZh": "哈洛 衬衫 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2ef9447-44e6-4cba-898d-86ae387ea3ea",
+      "name": "Harlowe Shirt Grey",
+      "nameZh": "哈洛 衬衫 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ded5074b-b50c-40b2-a8bf-a49e92c8255a",
+      "name": "Harlowe Shirt Blue",
+      "nameZh": "哈洛 衬衫 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fb1416ad-1c22-49be-a3e4-d419480fa389",
+      "name": "Harlowe Shirt Green",
+      "nameZh": "哈洛 衬衫 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c1faef05-e1d3-4f47-8b13-829631c941fd",
+      "name": "Harlowe Shirt Twilight",
+      "nameZh": "哈洛 衬衫 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ed791706-62f6-415c-8729-e96b90a5ffd0",
+      "name": "Harlowe Shirt Dark Green",
+      "nameZh": "哈洛 衬衫 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "68bfd780-1024-4c6b-95e3-e214c1964fe0",
+      "name": "Harlowe Shirt Violet",
+      "nameZh": "哈洛 衬衫 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3635c7e0-56c9-407b-8ecf-b40b3c0dfc37",
+      "name": "Harlowe Shirt Purple",
+      "nameZh": "哈洛 衬衫 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt from Alejo Brothers keeps you stylish and comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫可单独穿着,也可作为叠穿的打底衫,让您保持时尚和舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8948a26f-f2e3-42ea-b4b7-8e6ae160fe67",
+      "name": "Harlowe Shirt microTech",
+      "nameZh": "哈洛 T恤 微科版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_03_01_microtech",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Capable as being worn on its own or as a base for layers, this long-sleeve henley style shirt decked out in microTech colors and branding keeps you stylish but comfortable.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款长袖亨利风格的衬衫采用 microTech 颜色和品牌标识,可单独穿着或作为叠穿打底,让您保持时尚而舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5b1b3eee-2b48-4ac5-887c-a7e62168acb0",
+      "name": "Hannu Shirt",
+      "nameZh": "汉努 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Be bold. Be you. Escar LImited's Hannu line of ultra-cas shirts features a fading asymmetrical cut and patchweave material that feels both rustic and thoroughly modern.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "大胆一点。做你自己。 埃斯卡有限公司的 Hannu 系列 ultra-cas 衬衫采用褪色的不对称剪裁和拼布编织材料,给人一种质朴而现代的感觉。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c805d6b-bf0a-4767-a9f8-c5a54a9c9bfc",
+      "name": "Loudmouth T-Shirt",
+      "nameZh": "撼语者 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_shirt_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "CBD's proud to introduce this graphic tee featuring the album artwork from The Leedos' classic debut album <i>Never Silent</i>.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "CBD 很自豪地推出这款图案 T 恤,上面印有 The Leedos 经典首张专辑 <i>Never Silent</i> 中的专辑封面。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c26a414-6537-45b4-9304-ffa216f1f15d",
+      "name": "Good Gift Sweater",
+      "nameZh": "好礼 毛衣",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "banu_lum_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "This Banu-made mock turtleneck lets you celebrate Luminalia in comfort and style. Cozy up around the lamp with this luxurious red and green fabric blend with an asymmetrical front and three adjustable straps that guarantee the perfect fit. Banu phrases calling for merriment and a prosperous future adorn the front and back in golden script.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款 巴努 制造的仿高领毛衣让您庆祝 光灯节 舒适而时尚。这款奢华的红色和绿色混纺面料采用不对称的正面和三条可调节肩带,确保完美贴合,让您在灯周围舒适。 巴努 呼吁快乐和繁荣未来的短语以金色的字体装饰在正面和背面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4695634-ff5a-488f-8bce-2d26cd3b1481",
+      "name": "Good Gift Sweater Blue",
+      "nameZh": "好礼 毛衣 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "banu_lum_jacket_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0245,
+      "description": "This Banu-made mock turtleneck lets you celebrate Luminalia in comfort and style. Cozy up around the lamp with this luxurious blue and grey fabric blend with an asymmetrical front and three adjustable straps that guarantee the perfect fit. Banu phrases calling for merriment and a prosperous future adorn the front and back in white script.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款 巴努 制造的仿高领毛衣让您庆祝 光灯节 舒适而时尚。这款奢华的蓝色和灰色混纺面料采用不对称的正面和三条可调节肩带,确保完美贴合,让您在灯周围舒适。 巴努 呼吁快乐和繁荣未来的短语用白色字体装饰在正面和背面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d0a4e9f2-b2f4-496d-8f81-3ac4b3e4d5d6",
+      "name": "Good Gift Gloves",
+      "nameZh": "好礼 手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "banu_lum_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.2500379,
+        "height": 0.2951066,
+        "length": 0.504985
+      },
+      "occupancyScu": 0.0298,
+      "description": "The Good Gift gloves are made to match the festive sweater of the same name. These comfortable holiday hand warmers not only look good but are fingerless to make interacting with items a breeze.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "好礼手套是为搭配同名的节日毛衣而制作的。这些舒适的节日暖手宝不仅美观,而且无需指,让与物品的互动变得轻而易举。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8229c7e8-37f8-49e7-96c1-d9b7d077ceae",
+      "name": "SightRight Goggles",
+      "nameZh": "好视力护目镜",
+      "category": "clothing",
+      "type": "Char_Accessory_Eyes",
+      "typeZh": "角色配饰 · 眼部",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_goggles_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.154,
+        "height": 0.041,
+        "length": 0.156
+      },
+      "occupancyScu": 0.0008,
+      "description": "Stegman's SightRight goggles strike a careful balance between ultralight comfort and professional-quality protection. The enhanced polycarbonate frame offers maximum eye safety with a durable scratch-resistant lens construction that also features an award-winning anti-fog coating to maintain visibility in the harshest of worksites.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的好视力护目镜在超轻、舒适和专业品质的保护之间取得了谨慎的平衡。增强型聚碳酸酯框架采用耐用、防刮的晶状体结构,提供最大的眼睛安全性,还具有屡获殊荣的防雾涂层,可在最恶劣的工地保持能见度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8431c4ac-6d13-47bb-8e4d-24cf15ed72e5",
+      "name": "SightRight Goggles Yellow",
+      "nameZh": "好视力护目镜 黄色",
+      "category": "clothing",
+      "type": "Char_Accessory_Eyes",
+      "typeZh": "角色配饰 · 眼部",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_goggles_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.154,
+        "height": 0.041,
+        "length": 0.156
+      },
+      "occupancyScu": 0.0008,
+      "description": "Stegman's SightRight goggles strike a careful balance between ultralight comfort and professional-quality protection. The enhanced polycarbonate frame offers maximum eye safety with a durable scratch-resistant lens construction that also features an award-winning anti-fog coating to maintain visibility in the harshest of worksites.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的好视力护目镜在超轻、舒适和专业品质的保护之间取得了谨慎的平衡。增强型聚碳酸酯框架采用耐用、防刮的晶状体结构,提供最大的眼睛安全性,还具有屡获殊荣的防雾涂层,可在最恶劣的工地保持能见度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "651a72fe-cd4f-409a-bfd7-e88772b919f4",
+      "name": "Hurston Hat",
+      "nameZh": "赫斯顿帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_hurston_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A brown and gray cadet hat with Hurston Dynamics' name and logo emblazoned across the front panel.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "棕色和灰色的学员帽,前面板上印有赫斯顿动力的名字和标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d94a5a8-a282-41bb-a898-c04acb4b9da3",
+      "name": "Red Wind Hat",
+      "nameZh": "红风帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_redwind_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A gray cadet hat with Red Wind Linehaul's name and logo emblazoned across the front and back panels.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "灰色的学员帽,正面和后面板上印有红风物流的名称和标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "69c1c388-67b3-490d-a022-b4fcea81812f",
+      "name": "ArcCorp Hat",
+      "nameZh": "弧光集团帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_arccorp_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "A red and gray cadet hat with ArcCorp's name and logo emblazoned across the front panel.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "红色和灰色的学员帽,前面板上印有 ArcCorp 的名称和标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f6e31bbf-ef09-40ec-b0f2-201dfe1f9847",
+      "name": "ClipVest Work Harness",
+      "nameZh": "回形针 工作服",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d5895ee4-e793-44ff-9866-93cf34863c95",
+      "name": "ClipVest Work Harness Dark Red",
+      "nameZh": "回形针 工作服 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6afd91f0-8053-4bd7-9093-84dc16bdf9c4",
+      "name": "ClipVest Work Harness White",
+      "nameZh": "回形针 工作服 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ffc6923-1ac6-4ee9-8a18-445ec049948f",
+      "name": "ClipVest Work Harness Orange",
+      "nameZh": "回形针 工作服 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "74186540-75f1-422a-a05f-55ce7fa38f79",
+      "name": "ClipVest Work Harness Imperial",
+      "nameZh": "回形针 工作服 帝国",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6dc65fd5-1034-48ad-8bee-4c55ac4c9566",
+      "name": "ClipVest Work Harness Olive",
+      "nameZh": "回形针 工作服 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40540ac4-3c6d-40c1-8ae2-c464f45b0c6f",
+      "name": "ClipVest Work Harness Seagreen",
+      "nameZh": "回形针 工作服 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa29ed02-cb9c-47a5-a589-2db28a9df925",
+      "name": "ClipVest Work Harness Sienna",
+      "nameZh": "回形针 工作服 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8ff1a659-4967-4387-a125-39ba1f784aad",
+      "name": "ClipVest Work Harness Black",
+      "nameZh": "回形针 工作服 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "36e48bed-c6f8-4fb1-a4fe-cc754886ecd3",
+      "name": "ClipVest Work Harness Red",
+      "nameZh": "回形针 工作服 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d668309a-c4a1-4047-879d-768e86c1b2ad",
+      "name": "ClipVest Work Harness Aqua",
+      "nameZh": "回形针 工作服 湖绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "59e36878-6702-4024-9c06-d9f050c13c0b",
+      "name": "ClipVest Work Harness Tan",
+      "nameZh": "回形针 工作服 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "65756f59-b8bc-4081-893e-7ad517fcd304",
+      "name": "ClipVest Work Harness Yellow",
+      "nameZh": "回形针 工作服 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Stegman's ClipVest is a multi-purpose work harness that keeps your tools handy when and where you need them. Built from industrial strength materials, this harness offers a back piece to help alleviate strain and provide counterbalance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "Stegman 的 ClipVest 是一种多用途工作背带,可让您在需要的时间和地点随时随地使用工具。这款安全带采用工业强度材料制成,提供背部部件,有助于减轻压力并提供平衡。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

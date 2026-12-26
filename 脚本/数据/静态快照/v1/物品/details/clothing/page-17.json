@@ -1,0 +1,6660 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "clothing",
+  "page": 17,
+  "pageSize": 100,
+  "total": 1848,
+  "items": [
+    {
+      "id": "b2b1c158-9c3b-4d29-82c0-61a0a27f5bd9",
+      "name": "Cliffback T-Shirt Green",
+      "nameZh": "崖归 T恤 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eb104969-1b37-4fed-8fab-c86581d8c506",
+      "name": "Cliffback T-Shirt Twilight",
+      "nameZh": "崖归 T恤 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "47f9cbee-1449-419e-8209-e8c448a33d4e",
+      "name": "Cliffback T-Shirt Desert",
+      "nameZh": "崖归 T恤 沙漠",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4a0a2b97-95ac-46aa-8b55-1940d981c130",
+      "name": "Cliffback T-Shirt Dark Green",
+      "nameZh": "崖归 T恤 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "50d7c496-4ef4-4e85-bef8-61d095288b1f",
+      "name": "Cliffback T-Shirt Violet",
+      "nameZh": "崖归 T恤 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4e0ad41d-d313-4170-84bd-0ff528429af5",
+      "name": "Cliffback T-Shirt Purple",
+      "nameZh": "崖归 T恤 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_shirt_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Alejo Brothers' classic loop tee with a spatter pattern.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "阿莱霍兄弟的经典环形 T 恤,带有飞溅图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9c45e20-1522-4f87-9f9c-932d089514e0",
+      "name": "Jacopo Monocle",
+      "nameZh": "雅各布单片眼镜",
+      "category": "clothing",
+      "type": "Char_Accessory_Eyes",
+      "typeZh": "角色配饰 · 眼部",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "sch_monocle_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.154,
+        "height": 0.041,
+        "length": 0.156
+      },
+      "occupancyScu": 0.0008,
+      "description": "As part of their Dafne collection, Derion is proud to present the Jacopo monocle. This diamond-laminate accessory features a tungsten chain and features the latest upgradable optiVis interface for unmatched comfort.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "作为其 Dafne 系列的一部分,德隆自豪地推出雅各布单片眼镜。这款钻石层压配件采用钨链,并具有最新的可升级 optiVis 接口,带来无与伦比的舒适度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dfe02e04-d809-4961-898b-b30c87c07c74",
+      "name": "Jacopo Tophat",
+      "nameZh": "雅各布高帽",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "sch_tophat_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "As part of their Dafne collection, Derion is proud to present the Jacopo tophat. Perfect for an elegant night on the town, this gossamer-lined top hat was commissioned in honor of the Port Renatus Metropolitan Opera House Quincentennial.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "作为其 Dafne 系列的一部分,德隆很自豪地推出雅各布高帽。这款游丝衬里的顶级帽子是为纪念雷纳图斯港大都会歌剧院五百周年纪念而委托制作的,非常适合在城里度过一个优雅的夜晚。.",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "73affcbf-4f4a-4290-b4c9-3e261453c8cc",
+      "name": "Rockridge Boots",
+      "nameZh": "岩脊 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_09_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "With the Rockridge, Grindstone has created a comfortable boot with a wide laced collar that allows wearers to adjust the fit to their level of comfort while still keeping the elements out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -35,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "凭借 Rockridge,Grindstone 打造了一款带有宽鞋带衣领的舒适靴子,让穿着者可以根据自己的舒适度调整合身度,同时仍能将元素拒之门外。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fde433e4-d3b1-40fc-aa31-f294229ca5cc",
+      "name": "Rockridge Boots Finch",
+      "nameZh": "岩脊 靴子 芬奇",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_09_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "With the Rockridge, Grindstone has created a comfortable boot with a wide laced collar that allows wearers to adjust the fit to their level of comfort while still keeping the elements out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -35,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "凭借 Rockridge,Grindstone 打造了一款带有宽鞋带衣领的舒适靴子,让穿着者可以根据自己的舒适度调整合身度,同时仍能将元素拒之门外。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "10f43160-1c66-410c-922c-78a186655208",
+      "name": "Rockridge Boots Cloudcover",
+      "nameZh": "岩脊 靴子 精装",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_09_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "With the Rockridge, Grindstone has created a comfortable boot with a wide laced collar that allows wearers to adjust the fit to their level of comfort while still keeping the elements out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -35,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "凭借 Rockridge,Grindstone 打造了一款带有宽鞋带衣领的舒适靴子,让穿着者可以根据自己的舒适度调整合身度,同时仍能将元素拒之门外。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "07c26ced-8c59-4d45-9583-177572bc5a13",
+      "name": "Rockridge Boots Daylight",
+      "nameZh": "岩脊 靴子 日光",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_09_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "With the Rockridge, Grindstone has created a comfortable boot with a wide laced collar that allows wearers to adjust the fit to their level of comfort while still keeping the elements out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -35,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "凭借 Rockridge,Grindstone 打造了一款带有宽鞋带衣领的舒适靴子,让穿着者可以根据自己的舒适度调整合身度,同时仍能将元素拒之门外。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "494768a3-e905-40c9-a826-7c798155db9a",
+      "name": "Rockridge Boots Stonewall",
+      "nameZh": "岩脊 靴子 石墙",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_09_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "With the Rockridge, Grindstone has created a comfortable boot with a wide laced collar that allows wearers to adjust the fit to their level of comfort while still keeping the elements out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -35,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "凭借 Rockridge,Grindstone 打造了一款带有宽鞋带衣领的舒适靴子,让穿着者可以根据自己的舒适度调整合身度,同时仍能将元素拒之门外。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43ca5bd7-4b6c-4b0f-aefe-53e2bb6b765f",
+      "name": "Performance T-Shirt",
+      "nameZh": "演出 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_07_nvy01_04_nodecal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Performance t-shirt from City Lights is made from 100% dryweave synthetics, keeping the fabric soft, comfortable and sweat-free.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "演出 T恤 来自城市之光 由 100% 干织合成纤维制成,保持面料柔软、舒适且防汗。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4bd0e1d1-57dc-4672-9ef3-838cef1ec26f",
+      "name": "Performance T-Shirt",
+      "nameZh": "演出 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_07_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "The Performance t-shirt from City Lights is made from 100% dryweave synthetics, keeping the fabric soft, comfortable and sweat-free.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "演出 T恤 来自城市之光 由 100% 干织合成纤维制成,保持面料柔软、舒适且防汗。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5172964d-7d58-4339-841c-5a4eebfef9d8",
+      "name": "Performance T-Shirt",
+      "nameZh": "演出 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_07_nvy01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This Performance t-shirt from City Lights is made from 100% dryweave synthetics, keeping the fabric soft, comfortable and sweat-free.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "这 演出 T恤 来自 城市之光 由 100% 干织合成纤维制成,保持面料柔软、舒适且防汗。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61a5bb90-aad2-4cb5-ac61-8e360924bb38",
+      "name": "Performance T-Shirt (Modified)",
+      "nameZh": "演出 T恤（改）",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ctl_shirt_07_01_9tails01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "City Lights",
+      "manufacturerZh": "城市之光",
+      "manufacturerCode": "CTL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This version of City Light's Performance t-shirt has been modified from its original form. The Performance t-shirt from City Lights is made from 100% dryweave synthetics, keeping the fabric soft, comfortable and sweat-free.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "这个版本的 City 照灯的演出 T恤 已从其原始形式进行了修改。演出 T恤 来自 城市之光 由 100% 干织合成纤维制成,保持面料柔软、舒适且防汗。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "423cb5a3-ba6c-43ea-a053-64a4a4e6be93",
+      "name": "Yenny Shirt",
+      "nameZh": "燕妮 衬衫",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_07_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "A simple, light grey, long-sleeved shirt constructed from moisture wicking fabric ideal for keeping you comfortable during work and play.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "一款简单、浅灰色的长袖衬衫,由吸湿排汗面料制成,非常适合让您在工作和娱乐时保持舒适。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0a9d750e-b396-4f7f-9fc5-3be4568a036a",
+      "name": "Yaeger Aviator Glasses",
+      "nameZh": "耶格尔 飞行员眼镜",
+      "category": "clothing",
+      "type": "Char_Accessory_Eyes",
+      "typeZh": "角色配饰 · 眼部",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_glasses_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.154,
+        "height": 0.041,
+        "length": 0.156
+      },
+      "occupancyScu": 0.0008,
+      "description": "When the future's looking bright, reach for these aviator shades from R6 Pro. With a design that has remained an acknowledged classic for centuries, you can salute the trailblazing aviators of the past as you seek tomorrow's new horizons.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "当未来一片光明时,请购买 R6 Pro 的这些飞行员色调。凭借几个世纪以来公认的经典设计,您可以在寻求明天的新视野时向过去的开拓性飞行员致敬。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "25a32ba2-be5f-4d6f-b1a0-5bb40ebb4192",
+      "name": "Yaeger Aviator Glasses Neonwave",
+      "nameZh": "耶格尔 飞行员眼镜Neonwave",
+      "category": "clothing",
+      "type": "Char_Accessory_Eyes",
+      "typeZh": "角色配饰 · 眼部",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "r6p_glasses_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "R6 Pro",
+      "manufacturerZh": "R6 专业版",
+      "manufacturerCode": "R6P",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.154,
+        "height": 0.041,
+        "length": 0.156
+      },
+      "occupancyScu": 0.0008,
+      "description": "When the future's looking bright, reach for these aviator shades from R6 Pro. With a design that has remained an acknowledged classic for centuries, you can salute the trailblazing aviators of the past as you seek tomorrow's new horizons.\n\nThe Neonwave edition consists of sky blue lenses, blending into bright fuchsia, and finishing with sunset orange.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "当未来一片光明时,请购买 R6 Pro 的这些飞行员色调。凭借几个世纪以来公认的经典设计,您可以在寻求明天的新视野时向过去的开拓性飞行员致敬。\n\nNeonwave 版本由天蓝色镜片组成,融入明亮的紫红色,并以日落橙色完成。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61209e6e-46da-467a-b920-0994dd6cfd73",
+      "name": "Bison Military Boots",
+      "nameZh": "野牛 军靴",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nvs_boots_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Navy Surplus",
+      "manufacturerZh": "海军军品店",
+      "manufacturerCode": "NVS",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Thick and robust, these black faux-leather military boots provide durable protection for your feet on a variety of terrains.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "这些黑色人造皮革军靴厚实而坚固,可在各种地形上为您的双脚提供持久的保护。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "83d81a3f-f19e-4e8c-b6ff-a823e6d60074",
+      "name": "Gilick Boots",
+      "nameZh": "一路好运 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Gain the Octagon advantage with the Gilick boots. Whether on a work site or exploring the wilds, these boots will provide the comfort and support you crave. They feature an all-terrain tread, a supportive inner sole, and adjustable gaiters to cover your ankles and lower legs from the elements.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "通过一路好运 靴子获得八边形优势。无论是在工作现场还是在荒野探索,这些靴子都会提供您渴望的舒适和支撑。 它们具有全地形胎面、支撑性内底和可调节绑腿,可覆盖您的脚踝和下腿部免受恶劣天气的影响。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ec61079-1f93-4b99-bb85-6841ef59af9e",
+      "name": "Gilick Boots White / Teal",
+      "nameZh": "一路好运 靴子 白色/蓝绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_03_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Gain the Octagon advantage with the Gilick boots. Whether on a work site or exploring the wilds, these boots will provide the comfort and support you crave. They feature an all-terrain tread, a supportive inner sole, and adjustable gaiters to cover your ankles and lower legs from the elements.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "通过一路好运 靴子获得八边形优势。无论是在工作现场还是在荒野探索,这些靴子都会提供您渴望的舒适和支撑。 它们具有全地形胎面、支撑性内底和可调节绑腿,可覆盖您的脚踝和下腿部免受恶劣天气的影响。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5cf3de9e-7c7c-4dea-8b57-4152b85ece2b",
+      "name": "Gilick Boots White / Blue",
+      "nameZh": "一路好运 靴子 白色/蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_03_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Gain the Octagon advantage with the Gilick boots. Whether on a work site or exploring the wilds, these boots will provide the comfort and support you crave. They feature an all-terrain tread, a supportive inner sole, and adjustable gaiters to cover your ankles and lower legs from the elements.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "通过一路好运 靴子获得八边形优势。无论是在工作现场还是在荒野探索,这些靴子都会提供您渴望的舒适和支撑。 它们具有全地形胎面、支撑性内底和可调节绑腿,可覆盖您的脚踝和下腿部免受恶劣天气的影响。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "125e9b76-2996-454d-86b8-a91062462d41",
+      "name": "Gilick Boots Black / Dark Blue",
+      "nameZh": "一路好运 靴子 黑色/深蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_boots_03_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Gain the Octagon advantage with the Gilick boots. Whether on a work site or exploring the wilds, these boots will provide the comfort and support you crave. They feature an all-terrain tread, a supportive inner sole, and adjustable gaiters to cover your ankles and lower legs from the elements.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "通过一路好运 靴子获得八边形优势。无论是在工作现场还是在荒野探索,这些靴子都会提供您渴望的舒适和支撑。 它们具有全地形胎面、支撑性内底和可调节绑腿,可覆盖您的脚踝和下腿部免受恶劣天气的影响。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a77cc64a-216b-49d1-b894-be226647c051",
+      "name": "Idris-P T-Shirt",
+      "nameZh": "伊德里斯-P T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_10_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "When a civilian version of the long-admired Idris-M frigate debuted in 2875, it caught the imagination of countless pilots and quickly became one of Aegis' most popular capital ships. Celebrate 80 years of the Idris-P with this limited-edition T-Shirt, featuring a schematic-style image of the capital ship on the front and the logo of Aegis Dynamics on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 50,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "当备受推崇的伊德里斯-M护卫舰的平民版本于2875年首次亮相时,它引起了无数飞行员的想象力,并迅速成为宙斯盾最受欢迎的主力舰之一。 这款限量版 T 型衬衫庆祝伊德里斯-P 诞生 80 周年,正面印有首都飞船的示意图,背面印有圣盾动力的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6415769-ff23-430c-a326-d40c6d62ca59",
+      "name": "Emilion Pants",
+      "nameZh": "伊米里安 裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "drn_business_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Derion",
+      "manufacturerZh": "德隆",
+      "manufacturerCode": "DRN",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "Derion has done it again. The Emilion pants deliver a simple silhouette that reveals strikingly stylish details upon closer inspection. Made from a subtly textured stain-resistant fabric, the pants feature micropleats on the front and back that converge into a single decorative seam at the knees before splitting off again near the ankles, giving the Emilion pants an artful geometric design down the length of the leg.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "德隆又做到了。伊米里安 裤子采用简约廓形,仔细观察后展现出引人注目的时尚细节。 这款裤子采用纹理微妙的防污面料制成,正面和背面有微褶,在膝盖处汇聚成单一的装饰性接缝,然后在脚踝附近再次分开,赋予 伊米里安 裤子在腿长处的巧妙几何设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "99c2ef40-b340-4337-8254-7cab8f758bae",
+      "name": "Ignaz Surgical Gloves",
+      "nameZh": "伊尼亚兹手术手套",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cba_surgeon_gloves_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Code Blue Apparel",
+      "manufacturerZh": "Code Blue 服装",
+      "manufacturerCode": "CBA",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.000001,
+      "description": "The Ignaz surgical gloves are sterile and strong without sacrifice the manual dexterity necessary for delicate surgeries. Made with a special anti-puncture material and featuring a beaded cuff that guarantees a snug fit, the inside of the glove is also coated with a special gel to keep your hands from drying and cracking.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "伊尼亚兹手术手套是无菌且坚固的,同时又不牺牲精细手术所需的手动灵活性。 手套采用特殊的防刺穿材料制成,并配有串珠袖口,保证紧密贴合,手套内部还涂有特殊凝胶,以防止您的手干燥和开裂。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "444f1ec9-251e-4e7b-ba1e-92b7d1b524a3",
+      "name": "IndVest Jacket",
+      "nameZh": "英迪 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_microtech",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d9e81a07-af5e-4519-89fc-9a555991f4d1",
+      "name": "IndVest Jacket",
+      "nameZh": "英迪 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1642e539-d07c-41c8-b832-8d9d84eabc1f",
+      "name": "IndVest Jacket \"Pathfinder\"",
+      "nameZh": "英迪 夹克 “寻路者”",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_imperator",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. The exclusive Pathfinder edition is made from black industrial strength materials that includes both purple and silver highlights. A rare jacket that's both stylish and sensible. \n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。独家 Pathfinder 版本由黑色工业强度材料制成,包括紫色和银色亮点。 罕见的夹克,既时尚又懂事。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "990ac0fc-0da6-468d-9ede-2773179cc78e",
+      "name": "IndVest Jacket Dark Red",
+      "nameZh": "英迪 夹克 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "64f14f42-63af-48b0-b5ae-8e5caf8e2122",
+      "name": "IndVest Jacket White",
+      "nameZh": "英迪 夹克 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "98da5564-3626-4605-aa6e-b6156d052b14",
+      "name": "IndVest Jacket Orange",
+      "nameZh": "英迪 夹克 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a74f9666-f7d4-4e21-abed-400174af6d93",
+      "name": "IndVest Jacket Imperial",
+      "nameZh": "英迪 夹克 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fbf9a767-e7eb-405b-aeb5-f1ebbe8a15da",
+      "name": "IndVest Jacket Olive",
+      "nameZh": "英迪 夹克 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0b9e0d3-043a-4590-88b9-cc4cab8f2bf5",
+      "name": "IndVest Jacket Seagreen",
+      "nameZh": "英迪 夹克 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5319c853-3cbe-4447-986f-6b5133862f68",
+      "name": "IndVest Jacket Sienna",
+      "nameZh": "英迪 夹克 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40710ca0-2cfa-4c7a-83d0-e3678c507e10",
+      "name": "IndVest Jacket Black",
+      "nameZh": "英迪 夹克 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "380a4850-9487-4c88-bf55-1d8bf7f69c05",
+      "name": "IndVest Jacket Red",
+      "nameZh": "英迪 夹克 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7328f9a6-17d1-49d8-b081-6bdcbd84a196",
+      "name": "IndVest Jacket Aqua",
+      "nameZh": "英迪 夹克 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9826d1cd-98f3-4dd4-acce-89da696b4b95",
+      "name": "IndVest Jacket Tan",
+      "nameZh": "英迪 夹克 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "76ddb6e5-8ba3-4c4d-acc4-bfb7fa1495b7",
+      "name": "IndVest Jacket Yellow",
+      "nameZh": "英迪 夹克 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4d119f2f-8022-4ed6-a69b-d5bac3ccea9a",
+      "name": "IndVest Jacket Grey",
+      "nameZh": "英迪 夹克 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7b2797f9-b000-459f-83a9-2f3d56f8cc1c",
+      "name": "IndVest Jacket Blue",
+      "nameZh": "英迪 夹克 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e9653e36-671d-42c4-95a2-706d9559c3ff",
+      "name": "IndVest Jacket Green",
+      "nameZh": "英迪 夹克 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dbe68a17-ffdc-4ae0-96f3-260a7d22a40a",
+      "name": "IndVest Jacket Twilight",
+      "nameZh": "英迪 夹克 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e33c7622-154c-4d53-b9c7-c076ad306ced",
+      "name": "IndVest Jacket Dark Green",
+      "nameZh": "英迪 夹克 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b750c334-dde8-4deb-9d6b-7a418fcbf58f",
+      "name": "IndVest Jacket Violet",
+      "nameZh": "英迪 夹克 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcb9d08e-cd4f-424f-ac0a-3d1cc7249d5d",
+      "name": "IndVest Jacket Purple",
+      "nameZh": "英迪 夹克 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "scu_jacket_02_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Stegman's Clothing and Uniforms",
+      "manufacturerZh": "Stegman的服饰和制服",
+      "manufacturerCode": "SCU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Keep your tools within easy reach with Stegman's IndVest. Made from industrial strength materials, this is a rare jacket that's both stylish and sensible.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -1,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 29,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 Stegman 的 IndVest,让您的工具触手可及。由工业强度材料制成,这是一种罕见的夹克,既时尚又明智。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a30f85f8-cac5-489e-83a3-4c80ab5cb11b",
+      "name": "Toughlife Boots",
+      "nameZh": "硬汉人生 靴子",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "888adbc8-ccfc-4de6-99a5-abeccd65b468",
+      "name": "Toughlife Boots Dark Red",
+      "nameZh": "硬汉人生 靴子 暗红",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e914a57b-69a5-4d50-aaab-6be11891e7c7",
+      "name": "Toughlife Boots White",
+      "nameZh": "硬汉人生 靴子 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "98590b81-8fd2-4069-9ff8-d1aa66a59c2d",
+      "name": "Toughlife Boots Orange",
+      "nameZh": "硬汉人生 靴子 橙色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a60cc9db-66fa-4d40-86ca-f3fc2715e9d7",
+      "name": "Toughlife Boots Imperial",
+      "nameZh": "硬汉人生 靴子 帝国版",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e53d473-30a7-417b-bbf6-f482be36395b",
+      "name": "Toughlife Boots Olive",
+      "nameZh": "硬汉人生 靴子 橄榄绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e5a9e57-7da9-4452-aa03-b2a20604f76a",
+      "name": "Toughlife Boots Seagreen",
+      "nameZh": "硬汉人生 靴子 海绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "925e3e44-2c5e-4f77-a1b1-4e470018ca65",
+      "name": "Toughlife Boots Sienna",
+      "nameZh": "硬汉人生 靴子 褐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72f0bcb6-ff7f-4f77-a6ba-b6a817d1729f",
+      "name": "Toughlife Boots Black",
+      "nameZh": "硬汉人生 靴子 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "af450721-ef5a-439b-9e1c-1535b2172d6a",
+      "name": "Toughlife Boots Red",
+      "nameZh": "硬汉人生 靴子 红色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9402e5e0-d045-4e31-b1a8-dcfab67bd7a5",
+      "name": "Toughlife Boots Aqua",
+      "nameZh": "硬汉人生 靴子 湖绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "84702509-d7d1-4d0d-825d-9a72808401b4",
+      "name": "Toughlife Boots Tan",
+      "nameZh": "硬汉人生 靴子 黄褐",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "629da527-2855-4870-a5b9-932006046fa7",
+      "name": "Toughlife Boots Yellow",
+      "nameZh": "硬汉人生 靴子 黄色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -15,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 15,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "758633f1-9c0e-4031-99e3-fb91cc5bb743",
+      "name": "Toughlife Boots Grey",
+      "nameZh": "硬汉人生 靴子 灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "224ecbae-a531-4da0-8226-f1970c57c0e0",
+      "name": "Toughlife Boots Blue",
+      "nameZh": "硬汉人生 靴子 蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7bbb1088-0369-425e-893f-0c5253545ee7",
+      "name": "Toughlife Boots Green",
+      "nameZh": "硬汉人生 靴子 绿色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cc4874e4-0f51-4f88-ba2e-ff31360bb918",
+      "name": "Toughlife Boots Twilight",
+      "nameZh": "硬汉人生 靴子 暮光色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6ff5cf07-4976-4bb8-8125-d3f1b6d69efc",
+      "name": "Toughlife Boots Dark Green",
+      "nameZh": "硬汉人生 靴子 深绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "759b9c5e-1f30-436e-b91a-d86a8feaf1db",
+      "name": "Toughlife Boots Violet",
+      "nameZh": "硬汉人生 靴子 紫罗兰",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8cc29b89-44d7-4b31-8229-4c10173b78cb",
+      "name": "Toughlife Boots Purple",
+      "nameZh": "硬汉人生 靴子 紫色",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gsb_boots_03_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Grindstone Boots",
+      "manufacturerZh": "磨石靴",
+      "manufacturerCode": "GSB",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Grindstone's done it again. The Toughlife is an all-purpose workboot designed to provide comfort, durability and quality. Featuring a reinforced composite toe and lasercut sole to maximize traction on all surfaces, Toughlife is sure to be your dependable boot, day in and day out.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Grindstone 又做到了。Toughlife 是一款多功能工作靴,旨在提供舒适性、耐用性和质量。 Toughlife 采用加固复合鞋头和激光切割鞋底,可在所有表面上最大限度地提高牵引力,日复一日地成为您可靠的靴子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "057ab3d9-c6a7-4b1b-bdf0-604d704b2d6c",
+      "name": "UEEx T-Shirt",
+      "nameZh": "优易科技 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_shirt_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Proclaim your passion for poli-rock rebels The Leedos with this lightweight and supremely soft shirt from CBD, featuring artwork from their United Empire of Extinction tour.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "用这款来自 CBD 的轻盈柔软的衬衫宣扬您对波利摇滚叛逆者 The Leedos 的热情,并展示了他们灭绝联合帝国巡演的艺术品。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8751146f-33ae-4c0d-859a-f3c213a3ca43",
+      "name": "Couloir Shoes WhiteHex",
+      "nameZh": "幽谷鞋 六角白",
+      "category": "clothing",
+      "type": "Char_Clothing_Feet",
+      "typeZh": "鞋靴",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "hwk_shoes_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Hawksworth's",
+      "manufacturerZh": "哈克沃斯鞋业",
+      "manufacturerCode": "HWK",
+      "image": "",
+      "mass": 0.3,
+      "dimensions": {
+        "width": 0.279,
+        "height": 0.265,
+        "length": 0.277
+      },
+      "occupancyScu": 0.0144,
+      "description": "Hawksworth's timeless Couloir low ankle, slip-on shoes are perfect for both casual and formal occasions. A forward facing seam and tapered toe give the shoe a subtle but uniquely elegant shape.\n\nWomen's sizes currently out of stock.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "哈克沃斯鞋业 经典的 Couloir 低脚踝,套穿鞋非常适合休闲和正式场合。前向接缝和锥形鞋头赋予鞋子微妙而独特优雅的形状。\n\n女装尺码目前缺货。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7976b488-7caf-4bb3-8b97-73601177ef51",
+      "name": "Torpedo Burrito T-Shirt",
+      "nameZh": "鱼雷卷饼 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_torpedo_burrito_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Show your affinity for the meal guaranteed to destroy your hunger. This ultra-soft natural fiber shirt features the Torpedo Burrito logo on the front and their very appropriate catch phrase \"Unleash A Payload of Flavor\" on the back.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "展示您的亲和度,保证消除您的饥饿感。这款超柔软的天然纤维衬衫正面印有 Torpedo 卷饼标志,背面印有非常恰当的口号\"Unleash A Payload of Flavor\"。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd6b36aa-729d-4a5c-b89c-74e2d1b677ab",
+      "name": "Threshold Pants",
+      "nameZh": "阈点 长裤",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "vpw_bouncer_pants_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Vaporwear",
+      "manufacturerZh": "雾装",
+      "manufacturerCode": "VPW",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0138,
+      "description": "The company's classic pant, the Threshold line features a glossy faux-organic exterior, an attached belt with real metal buckle, and reinforced knee pads. Additionally, the pants are decorated with non-constructive stitching and include two hip pockets.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "该公司的经典裤子 Threshold 系列采用光滑的人造有机外观、带真金属扣的附加腰带和加固的护膝。此外,裤子饰有非结构缝线,并包括两个臀部口袋。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e1e1e991-ef23-4f2f-9034-bb0050be223a",
+      "name": "Threshold Toxic Fog Pants",
+      "nameZh": "阈点 长裤 毒雾",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "vpw_bouncer_pants_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Vaporwear",
+      "manufacturerZh": "雾装",
+      "manufacturerCode": "VPW",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0138,
+      "description": "The company's classic pant, the Threshold line features a glossy faux-organic exterior, an attached belt, and reinforced knee and shin pads. Additionally, the pants are decorated with non-constructive stitching and include two hip pockets. The Toxic Fog edition features Vaporwear in green across the front left leg.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "该公司的经典裤子 Threshold 系列采用光滑的人造有机外观、附带腰带以及加固的护膝和护胫。此外,裤子饰有非结构性缝线,并包括两个臀部口袋。 有毒雾气版的左前腿上有绿色的雾装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8a656319-a8f6-4b38-8624-d02752aa66f4",
+      "name": "Threshold Skullsnap Pants",
+      "nameZh": "阈点 长裤 碎颅",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "vpw_bouncer_pants_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Vaporwear",
+      "manufacturerZh": "雾装",
+      "manufacturerCode": "VPW",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0138,
+      "description": "The company's classic pant, the Threshold line features a glossy faux-organic exterior, an attached belt, and reinforced silver knee and shin pads. Additionally, the pants are decorated with non-constructive stitching and include two hip pockets. The Skullsnap edition features the Vaporwear logo over an orange and blue stripe on the front left leg.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "该公司的经典裤子 Threshold 系列采用光滑的人造有机外观、附带腰带以及加固的银色护膝和胫骨。此外,裤子采用非结构性缝线装饰,并包括两个臀部口袋。 Skullsnap 版在左前腿的橙色和蓝色条纹上印有雾装标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f371afa-ec9f-40d9-a03e-f6efad04a7a9",
+      "name": "Threshold Copperhead Pants",
+      "nameZh": "阈值铜斑蛇裤子",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "vpw_bouncer_pants_01_04_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Vaporwear",
+      "manufacturerZh": "雾装",
+      "manufacturerCode": "VPW",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0,
+        "height": 0,
+        "length": 0
+      },
+      "occupancyScu": 0.0138,
+      "description": "The company's classic pant, the Threshold line features a glossy faux-organic exterior, an attached belt with real metal buckle, and reinforced knee and shin pads. Additionally, the pants are decorated with non-constructive stitching and include two hip pockets. The Copperhead edition features golden accents on knee and shin pads.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "0.5K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 34,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "该公司的经典裤子 Threshold 系列采用光滑的人造有机外观、带真金属扣的附加腰带以及加固的护膝和护胫。此外,裤子采用非结构性缝线装饰,并包括两个臀部口袋。 Copperhead 版在护膝和护胫上饰有金色装饰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "968334d4-0dc5-44d0-89df-63b73579dfb1",
+      "name": "Marshal Sleeveless Vest",
+      "nameZh": "元帅 无袖背心",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_jacket_05_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The durable Marshal sleeveless vest by Alejo Brothers is made to endure life on the frontier while distinct stylings like shoulder straps, bold cross-chest placket, and a high-collar make sure the wearer stands out on any far flung world.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "耐用的元帅 无袖背心 阿莱霍兄弟专为在边疆生活而设计,而肩带、大胆的交叉胸门襟和高领等独特款式确保佩戴者在任何遥远的世界中脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5f9f69de-7e80-49e0-99e5-91d462bea6e0",
+      "name": "Marshal Sleeveless Vest Horizon",
+      "nameZh": "元帅 无袖背心 地平线",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_jacket_05_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The durable Marshal sleeveless vest by Alejo Brothers is made to endure life on the frontier while distinct stylings like shoulder straps, bold cross-chest placket, and a high-collar make sure the wearer stands out on any far flung world.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "耐用的元帅 无袖背心 阿莱霍兄弟专为在边疆生活而设计,而肩带、大胆的交叉胸门襟和高领等独特款式确保佩戴者在任何遥远的世界中脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "64e7b9fd-1e81-46fc-9079-a0faf470c1f4",
+      "name": "Marhsal Sleeveless Vest Hunter Green",
+      "nameZh": "元帅 无袖背心 猎人绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_jacket_05_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The durable Marshal sleeveless vest by Alejo Brothers is made to endure life on the frontier while distinct stylings like shoulder straps, bold cross-chest placket, and a high-collar make sure the wearer stands out on any far flung world.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "耐用的元帅 无袖背心 阿莱霍兄弟专为在边疆生活而设计,而肩带、大胆的交叉胸门襟和高领等独特款式确保佩戴者在任何遥远的世界中脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8b32edc-5abb-4863-9f8f-5dc7f6d1bcae",
+      "name": "Marshal Sleeveless Vest Sycamore",
+      "nameZh": "元帅 无袖背心 梧桐色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_jacket_05_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The durable Marshal sleeveless vest by Alejo Brothers is made to endure life on the frontier while distinct stylings like shoulder straps, bold cross-chest placket, and a high-collar make sure the wearer stands out on any far flung world.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "耐用的元帅 无袖背心 阿莱霍兄弟专为在边疆生活而设计,而肩带、大胆的交叉胸门襟和高领等独特款式确保佩戴者在任何遥远的世界中脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8e16bb42-430d-4d1c-bdc8-3295ceae8afe",
+      "name": "Marhsal Sleeveless Vest Copper",
+      "nameZh": "元帅 无袖背心铜色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_jacket_05_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The durable Marshal sleeveless vest by Alejo Brothers is made to endure life on the frontier while distinct stylings like shoulder straps, bold cross-chest placket, and a high-collar make sure the wearer stands out on any far flung world.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "耐用的元帅 无袖背心 阿莱霍兄弟专为在边疆生活而设计,而肩带、大胆的交叉胸门襟和高领等独特款式确保佩戴者在任何遥远的世界中脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1ecf001d-2746-4868-a7fa-74163c2f2fab",
+      "name": "Marhsal Sleeveless Vest Steel Blue",
+      "nameZh": "元帅无袖背心 银钢蓝色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "alb_jacket_05_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Alejo Brothers",
+      "manufacturerZh": "阿莱霍兄弟",
+      "manufacturerCode": "ALB",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "The durable Marshal sleeveless vest by Alejo Brothers is made to endure life on the frontier while distinct stylings like shoulder straps, bold cross-chest placket, and a high-collar make sure the wearer stands out on any far flung world.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 35,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "耐用的元帅 无袖背心 阿莱霍兄弟专为在边疆生活而设计,而肩带、大胆的交叉胸门襟和高领等独特款式确保佩戴者在任何遥远的世界中脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d66f9346-cdec-4379-93e2-a9d19118c8b6",
+      "name": "Cloud City T-Shirt White",
+      "nameZh": "云之城 T恤 白色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Due to its unique location, Orison is known as the city above the clouds. This shirt features the phrase and a truly unique view from one of its platforms.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "由于其独特的地理位置,奥里森被誉为云端之城。这款衬衫以这句话为特色,从其一个平台可以看到真正独特的景色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6bf651ce-1f3f-4fe3-8b59-034bcdc7de33",
+      "name": "Cloud City T-Shirt Black",
+      "nameZh": "云之城 T恤 黑色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_crus01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "Due to its unique location, Orison is known as the city above the clouds. This shirt features the phrase and a truly unique view from one of its platforms.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "由于其独特的地理位置,奥里森被誉为云端之城。这款衬衫以这句话为特色,从其一个平台可以看到真正独特的景色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c76c8fbc-c532-4e02-80a3-870b365bf070",
+      "name": "Zerua Jacket",
+      "nameZh": "泽鲁阿 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jacket_03_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Masterfully blending various colors and materials, the Zerua is a stylish jacket that features light yet breathable synthetics. Thanks to a unique dual layer design the jacket is meant to be worn open but is closable against the cold thanks to a snap button collar and zipper on the outer layer.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Zerua 巧妙地融合了各种颜色和材料,是一款时尚的夹克,具有 照灯 但又透气的合成材料。 由于采用独特的双层设计,夹克可以敞开穿着,但由于外层有按扣、按钮、衣领和拉链,可以抵御寒冷。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "36bdc2b1-81c3-40bb-bb54-8508d6402fb5",
+      "name": "Zerua Jacket Crusader Edition",
+      "nameZh": "泽鲁阿 夹克 十字军版",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "oct_jacket_03_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Octagon",
+      "manufacturerZh": "八边形",
+      "manufacturerCode": "OCT",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Masterfully blending various colors and materials, the Zerua is a stylish jacket that features light yet breathable synthetics. Thanks to a unique dual layer design the jacket is meant to be worn open but is closable against the cold thanks to a snap button collar and zipper on the outer layer. The Crusader Edition is made specifically for company employees to weather the conditions present at Orison, and features the famous sword and C logo down the front and across the back of the jacket.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Zerua 巧妙地融合了各种颜色和材料,是一款时尚的夹克,具有 照灯 但又透气的合成材料。 由于采用独特的双层设计,夹克可以敞开穿着,但由于外层有按扣、按钮、衣领和拉链,可以抵御寒冷。 十字军版专为公司员工打造,以应对奥里森的现有条件,并在夹克的正面和背面印有著名的剑和 C 标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7e93671-9285-42e4-ae1d-79895b6ef306",
+      "name": "PLACEHOLDER - dmc_frontier_jacket_01_02_11",
+      "nameZh": "占位符 - 丹宁牛仔_frontier_夹克_01_02_11",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_jacket_01_02_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "PLACEHOLDER - dmc_frontier_jacket_01_02_11",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -10,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 20,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "占位符 - 丹宁牛仔_frontier_夹克_01_02_11",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "964b3a81-4724-451f-ab9d-56da37ad03da",
+      "name": "PLACEHOLDER - dmc_frontier_gloves_01_02_11",
+      "nameZh": "占位符 - 丹宁牛仔_frontier_手套_01_02_11",
+      "category": "clothing",
+      "type": "Char_Clothing_Hands",
+      "typeZh": "手套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_gloves_01_02_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.301,
+        "height": 0.207,
+        "length": 0.048
+      },
+      "occupancyScu": 0.0015,
+      "description": "PLACEHOLDER - dmc_frontier_gloves_01_02_11",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 28,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "占位符 - 丹宁牛仔_frontier_手套_01_02_11",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "32975c11-4247-4c9c-8817-8c05a3aaf466",
+      "name": "PLACEHOLDER - dmc_frontier_pants_01_02_11",
+      "nameZh": "占位符 - 丹宁牛仔_frontier_pants_01_02_11",
+      "category": "clothing",
+      "type": "Char_Clothing_Legs",
+      "typeZh": "裤装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "dmc_frontier_pants_01_02_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Denim Manufacture Corporation",
+      "manufacturerZh": "牛仔布制造公司",
+      "manufacturerCode": "DMC",
+      "image": "",
+      "mass": 0.4,
+      "dimensions": {
+        "width": 0.308,
+        "height": 0.256,
+        "length": 0.109
+      },
+      "occupancyScu": 0.0073,
+      "description": "PLACEHOLDER - dmc_frontier_pants_01_02_11",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "占位符 - 丹宁牛仔_frontier_pants_01_02_11",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ef5164ab-edcc-40bb-9cd5-38d162457c29",
+      "name": "PLACEHOLDER - cbd_hat_03_01_CFP_var2",
+      "nameZh": "占位符 - cbd_帽子_03_01_CFP_var2",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cbd_hat_03_01_cfp_var2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Custom Built Duds",
+      "manufacturerZh": "定制哑弹",
+      "manufacturerCode": "CBD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "PLACEHOLDER - cbd_hat_03_01_CFP_var2",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "占位符 - cbd_帽子_03_01_CFP_var2",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "179604be-2009-49b8-a18d-8f1be7aa69b0",
+      "name": "Placeholder - SPV Jacket",
+      "nameZh": "占位符 - SPV 夹克",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "spv_bioticorp_rep_jacket_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Spar Van Miles",
+      "manufacturerZh": "斯帕·范·迈尔斯",
+      "manufacturerCode": "SPV",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Placeholder - SPV Jacket Desc",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "占位符 - SPV 夹克 Desc",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "14c0dbb6-b0a2-4d30-8124-6c66d8ad2774",
+      "name": "Theaters of War: Hathor Group Hat",
+      "nameZh": "战区：哈索尔集团 帽子",
+      "category": "clothing",
+      "type": "Char_Clothing_Hat",
+      "typeZh": "帽饰",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "gys_hathor_hat_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gyson Inc.",
+      "manufacturerZh": "吉森公司",
+      "manufacturerCode": "GYS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.159,
+        "height": 0.142,
+        "length": 0.266
+      },
+      "occupancyScu": 0.0032,
+      "description": "This Hathor Group hat resurrects the original design worn by workers in Nexus when the company controlled the system. It has been intentionally distressed to reflect the harsh conditions in the system, and released as a special Theaters of War (Working Title) tie-in to promote their Nexus sim map.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 3,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "这个 哈索尔集团 帽子 复活了公司控制系统时 Nexus 工人所穿的原始设计。它被故意仿旧以反映系统中的恶劣条件,并作为特殊的战区发布 (工作标题) 搭配以宣传他们的 Nexus 模拟地图。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6cedf8cd-51e3-4be2-9daf-8a30612329eb",
+      "name": "Theaters of War: Supreme Glasses",
+      "nameZh": "战区：极上帮眼镜",
+      "category": "clothing",
+      "type": "Char_Accessory_Eyes",
+      "typeZh": "角色配饰 · 眼部",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "evl_glasses_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "EvaLight",
+      "manufacturerZh": "伊娃之光",
+      "manufacturerCode": "EVL",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.154,
+        "height": 0.041,
+        "length": 0.156
+      },
+      "occupancyScu": 0.0008,
+      "description": "Inspired by the infamous Nexus-based outlaw group featured in the Star Marine game mode Theaters of War (Working Title), this intimidating and ostentatious limited-run eyewear is made with impact resistant red lens set in an intricately designed metal frame with gold plating.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "这款令人生畏且炫耀的限量版眼镜的灵感来自《星际战士》游戏模式《战剧场》(工作标题)中臭名昭著的 Nexus 亡命之徒组织,采用抗冲击的红色晶状体制成,镶嵌在设计复杂的镀金金属框架中。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d29adb6-6998-4c92-b67f-8911fac9742e",
+      "name": "Vacuums Kill T-Shirt",
+      "nameZh": "真空死亡 T恤",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_0",
+      "typeZh": "上衣",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "eld_shirt_04_required_dec",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Escar Limited",
+      "manufacturerZh": "埃斯卡有限公司",
+      "manufacturerCode": "ELD",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.298,
+        "height": 0.141,
+        "length": 0.147
+      },
+      "occupancyScu": 0.0049,
+      "description": "This short sleeve shirt features the iconic warning sign found near airlocks across the universe. Wear the Vacuums Kill shirt to remind everyone of the horrors that happens when one removes their helmet in the vacuum of space.",
+      "properties": [
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 33,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "这款短袖衬衫具有标志性的警告标志,在宇宙中发现了气闸。佩戴 Vacuums Kill 衬衫,提醒每个人在真空太空中摘下头盔时发生的恐怖事件。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f652aeee-00e1-4a1e-ba3c-bf280bb67a4d",
+      "name": "TruBarrier Hazard Suit Dark Biohazard",
+      "nameZh": "真实屏障 危害防护服 暗生物危害色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1a7b010d-ac45-4749-bc2e-22ec924de710",
+      "name": "TruBarrier Hazard Suit Cobalt",
+      "nameZh": "真实屏障 危害防护服 钴蓝",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ec1b1120-cee3-4c28-82cd-234515d52c13",
+      "name": "TruBarrier Hazard Suit Warning",
+      "nameZh": "真实屏障 危害防护服 警告色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_02_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "718f8ba9-792c-40cd-a905-c689537c5203",
+      "name": "TruBarrier Hazard Suit Slate",
+      "nameZh": "真实屏障 危害防护服 蓝灰色",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "086214a4-3164-4a74-bf2e-80174a7730a2",
+      "name": "TruBarrier Hazard Suit Moss",
+      "nameZh": "真实屏障 危害防护服 苔藓绿",
+      "category": "clothing",
+      "type": "Char_Clothing_Torso_1",
+      "typeZh": "外套",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "grin_toxic_jumpsuit_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerZh": "灰猫工业",
+      "manufacturerCode": "GRIN",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.356,
+        "height": 0.166,
+        "length": 0.183
+      },
+      "occupancyScu": 0.0087,
+      "description": "Guard yourself from toxic environmental hazards with the TruBarrier Hazard Suit, constructed from industrial-grade fabric and coated with a multi-layered, laminated polymer that offers a broad range of chemical protection without sacrificing mobility. The encapsulated design provides full-body protection from direct contact with dangerous materials when worn with its accompanying mask.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "1K µSCU",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-5 / 32 °C",
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -5,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 32,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 0,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "使用 TruBarrier Hazard 套装,保护自己免受有毒环境危害,该套装由工业级织物制成,并涂有多层层压聚合物,可在不牺牲流动性的情况下提供广泛的化学保护。 封装设计在与随附的口罩一起佩戴时,可提供全身保护,防止直接接触危险材料。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

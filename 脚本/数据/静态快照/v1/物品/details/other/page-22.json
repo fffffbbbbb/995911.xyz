@@ -1,0 +1,4391 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 22,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "7a8f27a1-b8e8-4ac6-b4a6-015d634c04c8",
+      "name": "Guardian Stormburst Livery",
+      "nameZh": "守护者 风爆涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_Tan_Grey_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "A new twist on a understated color combination, the silver of this palette adds a subtle majesty to the more earthen tans and greys of the Stormburst livery.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "这款调色板的银色是低调色彩组合的新变化,为 Stormburst 涂装的土棕褐色和灰色增添了微妙的威严。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "660df6a1-e7dd-417a-b4a5-90b81f41b453",
+      "name": "Guardian Black Magic Livery",
+      "nameZh": "守护者 黑魔法涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_Halloween25_Orange_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Black Magic livery for the Guardian mixes a macabre black with glowing orange highlights for a look inspired by the sinister spirit of Day of the Vara.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "《卫报》的黑魔法涂装将令人毛骨悚然的黑色与发光的橙色亮点混合在一起,打造出灵感来自瓦拉节的险恶精神。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40eac58a-df5e-4af9-815e-9c4a6acf0d39",
+      "name": "Guardian Blackout Livery",
+      "nameZh": "守护者 黑视涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_MX_Black_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Fly under the cover of darkness with the Blackout livery, coating the Guardian in a deep, matte black.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "在黑暗的掩护下飞行,穿上 Blackout 涂装,将守护者涂上深哑光黑色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1221bff3-96e9-4ce6-b27f-0e2700ba99c1",
+      "name": "Guardian Eventide Livery",
+      "nameZh": "守护者 黄昏涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_MX_Blue_Blue_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The white lettering of the Mirai name and logo pop against the midnight blue and crimson red of the Eventide livery.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "未来名称和徽标的白色字体与 Eventide 涂装的午夜蓝色和深红色相映成趣。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "239272e7-18e6-46ed-a2c3-8fc5563e6230",
+      "name": "Guardian Sovereign Livery",
+      "nameZh": "守护者 君主涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_Tan_Grey_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "An austere blend of tan and grey offset by an imperial gold highlight brings a sense of authority to the Sovereign livery.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "棕褐色和灰色的朴素混合与帝国金色亮点相抵消,为君主制服带来了权威感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c00f248-7599-4b22-b341-2c8721ff7712",
+      "name": "Guardian Shadow Gild Livery",
+      "nameZh": "守护者 鎏影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_Grey_Black_Gold_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "For those Guardian pilots who prefer to subtly show their ostentatious side, the Shadow Gild livery variant features a dark gray and black camo hull and stylish gold highlights.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "对于那些喜欢巧妙地展示炫耀一面的守护者飞行员来说,Shadow Gild涂装变体采用深灰色和黑色迷彩船体以及时尚的金色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "924778b7-f262-4443-ba0a-6bc180c5eacd",
+      "name": "Guardian Desert Dusk Livery",
+      "nameZh": "守护者 漠霞涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_Greyblue_Tan_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Bold and adventurous, the Desert Dusk Guardian livery creates a gritty sense of sandblasted stone and darkened desert storms.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "大胆而冒险,沙漠黄昏守护者的涂装营造出一种砂砾石和黑暗的沙漠风暴的坚韧感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d10aeef3-25f2-4242-860f-254f6ae56896",
+      "name": "Guardian Burnout Livery",
+      "nameZh": "守护者 燃烬涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_MX_Red_Red_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Predominately a piercing red, the Burnout livery is adorned with deep black highlights and Mirai's signature branding.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "以刺眼的红色为主,燃烬地涂装饰有深黑色亮点和未来 信号 品牌。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f8c2158-24ab-4afe-9087-cae704370530",
+      "name": "Guardian Vector Livery",
+      "nameZh": "守护者 矢量涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_MX_Black_White_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Contrasting whites, reds, and blacks create strikingly angular design on the Vector livery.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "对比鲜明的白色、红色和黑色在 Vector 涂装上创造出引人注目的棱角分明的设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e0ec198-7659-4886-9b07-7b2ab309f625",
+      "name": "Guardian Downpour Livery",
+      "nameZh": "守护者 骤雨涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Guardian_Blue_Grey_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "A bold blue and grey combination that bellows with the power of a storm, the Downpour livery demands attention.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "大胆的蓝色和灰色组合,伴随着暴风雨的力量,倾盆大雨涂装值得关注。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c024832-3400-460f-8c59-0ff912ecac7f",
+      "name": "Comb",
+      "nameZh": "梳子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_comb_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0278,
+        "height": 0.0277,
+        "length": 0.2036
+      },
+      "occupancyScu": 0.0001,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "299d6201-664c-492e-b38e-8116122d9905",
+      "name": "Comb",
+      "nameZh": "梳子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_comb_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0353,
+        "height": 0.0037,
+        "length": 0.5299
+      },
+      "occupancyScu": 0.00003,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "53f383f7-2132-4038-b4c3-6d88b95dddfc",
+      "name": "Green Blend Smoothie",
+      "nameZh": "蔬菜冰沙",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_smoothie_01_green_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "A smoothie made with a fresh blend of healthy greens.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "35",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "14",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Immune Boosting",
+          "unit": "",
+          "valueZh": "增强免疫力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种由新鲜健康蔬菜混合制成的冰沙。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa7c9d5f-6b0c-41ac-b71e-02d503c654f9",
+      "name": "Stir Fry Vegetables and Beef Omni Pack",
+      "nameZh": "蔬菜炒牛肉 全能餐",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_omni_01_stirfry_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Omni Packs use premium certified organic ingredients to create a complete balanced ready-to-eat meal with a premium taste.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "56",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic",
+          "unit": "",
+          "valueZh": "肥大、低代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "Omni Packs 使用优质的有机认证成分,打造出具有优质口味的完整均衡即食餐。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b5696fd-4078-4d8f-a190-71c59976a16b",
+      "name": "Year of the Rat Coin",
+      "nameZh": "鼠年 纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_lunar_rat_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "A gilded red coin celebrating the Year of the Rat. Said to bring good fortune and prosperity in the upcoming cycle, coins like these have become a popular gift during the annual Red Festival.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "庆祝鼠年的镀金红色硬币。据说在即将到来的周期中带来好运和繁荣,像这样的硬币已成为一年一度的火红节期间的热门礼物。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1ce57042-f019-42f2-9dc7-6d542b853c7d",
+      "name": "Year of the Rat Lantern Display",
+      "nameZh": "鼠年灯笼展品",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Static_Hologram_Lunar_lantern_rat_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 50,
+      "dimensions": {
+        "width": 2.2,
+        "height": 2.5,
+        "length": 1.2
+      },
+      "occupancyScu": 6.6,
+      "description": "Celebrate Red Festival in style with this eye-catching homage to traditional lanterns. Giving off a warm and inviting light, this beautiful lantern sits within a large, intricately carved circular frame adorned with a rat in honor of 2956.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "庆祝 火红节 通过这款引人注目的传统灯笼致敬。 这盏美丽的灯笼散发着温暖而诱人的照灯,位于一个雕刻精美的大圆形框架内,框架上装饰着一只老鼠,以纪念 2956。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "44e421c4-410b-4932-937f-8f1f48cbf5f7",
+      "name": "Year of the Rat Envelope",
+      "nameZh": "鼠年红包",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Special_HolidayLetter",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1641,
+        "height": 0.0523,
+        "length": 0.2611
+      },
+      "occupancyScu": 0.0012,
+      "description": "A gilded red envelope celebrating the Year of the Rat. Exchanging these envelopes is one of the most popular ways of celebrating Red Festival. Often the envelope may include a small amount of credits inside to help those you care about have a strong start in the upcoming cycle. Growing in popularity is the newer tradition of hiding the envelopes as a way of spreading good fortune and prosperity to those that fate has deemed in need.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "庆祝鼠年的镀金红包。交换这些信封是庆祝火红节的最受欢迎的方式之一。 通常,信封里面可能包含少量积分,以帮助您关心的人在即将到来的周期中有一个良好的开端。越来越受欢迎的是隐藏信封的新传统,作为向命运认为需要的人传播好运和繁荣的一种方式。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "82f3ff55-a11a-4047-bf0a-5e21c261f7e4",
+      "name": "Year of the Rat Envelope",
+      "nameZh": "鼠年红包",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_lunar_envelope_1_rat_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.2498,
+        "height": 0.0204,
+        "length": 0.3017
+      },
+      "occupancyScu": 0.0012,
+      "description": "A gilded red envelope celebrating the Year of the Rat. Exchanging these envelopes is one of the most popular ways of celebrating Red Festival. Often the envelope may include a small amount of credits inside to help those you care about have a strong start in the upcoming cycle. Growing in popularity is the newer tradition of hiding the envelopes as a way of spreading good fortune and prosperity to those that fate has deemed in need.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "庆祝鼠年的镀金红包。交换这些信封是庆祝火红节的最受欢迎的方式之一。 通常,信封里面可能包含少量积分,以帮助您关心的人在即将到来的周期中有一个良好的开端。越来越受欢迎的是隐藏信封的新传统,作为向命运认为需要的人传播好运和繁荣的一种方式。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4b7a432c-bc21-48f7-af5e-d0786373c700",
+      "name": "Data Processing Access: Farro Data Center",
+      "nameZh": "数据处理访问：法罗数据中心",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_KeyCard_StormBreaker_TechnicalAccess",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "Warning: These credentials will expire after a single use. If you need to access a restricted area, please report to the Security Office with your employee ID.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "警告： 这些凭证将在使用一次后过期。如果您需要访问管制区域,请携带您的员工 ID 向安全办公室报告。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "08478ec0-6222-40fd-882c-5f5aefded4c6",
+      "name": "Datapad",
+      "nameZh": "数据盘",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_SQ_Datapad_Fluff_FFFinale_002",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.2498,
+        "height": 0.0204,
+        "length": 0.3017
+      },
+      "occupancyScu": 0.0012,
+      "description": "A portable tablet computing device featuring a touchscreen display.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "一款便携式平板电脑计算设备,具有触摸屏显示器。",
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "1c4242b7-0da8-4ded-80e1-0a4ac4bd56b7",
+      "name": "Datapad",
+      "nameZh": "数据盘",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_SQ_datapad_rugged_Unlawful_Delivery",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.2498,
+        "height": 0.0204,
+        "length": 0.3017
+      },
+      "occupancyScu": 0.0012,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2956c390-9057-4c67-aead-0476a916a350",
+      "name": "Datapad",
+      "nameZh": "数据盘",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Gadget",
+      "subTypeZh": "小工具",
+      "className": "Carryable_1H_SQ_datapad_rugged_Investigation",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.2498,
+        "height": 0.0204,
+        "length": 0.3017
+      },
+      "occupancyScu": 0.0012,
+      "description": "A portable tablet computing device featuring a touchscreen display.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "一款便携式平板电脑计算设备,具有触摸屏显示器。",
+      "sourceRecordCount": 11
+    },
+    {
+      "id": "58a7f76c-b029-4220-9aee-344a9b02f5f7",
+      "name": "Datapad",
+      "nameZh": "数据盘",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Gadget",
+      "subTypeZh": "小工具",
+      "className": "Carryable_1H_SQ_datapad_rugged_Consignment",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.19,
+        "height": 0.0204,
+        "length": 0.25
+      },
+      "occupancyScu": 0.0012,
+      "description": "A portable tablet computing device featuring a touchscreen display.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "一款便携式平板电脑计算设备,具有触摸屏显示器。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "eb6ca6a0-5bae-4a82-9ec0-8beb7f446401",
+      "name": "Data Drive",
+      "nameZh": "数据驱动器",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_HardDrive_Generic",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "A mobile data storage device designed to transport information.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种旨在传输信息的移动数据存储设备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c2cf175-30bb-4860-a2c6-d3d8f42a9646",
+      "name": "Quantity",
+      "nameZh": "数量",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "lt_incense_tower_1_cartridge_c",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Sakura Sun",
+      "manufacturerZh": "樱日集团",
+      "manufacturerCode": "SASU",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "7ca2ee1b-8c92-48e3-85a9-b4a4221e981a",
+      "name": "Brush",
+      "nameZh": "刷子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_brush_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0278,
+        "height": 0.0277,
+        "length": 0.2036
+      },
+      "occupancyScu": 0.0001,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa514342-dc16-44ce-afc7-34b962228b5e",
+      "name": "Double Dog",
+      "nameZh": "双管热狗",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_hotdog_01_double_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0673,
+        "height": 0.0599,
+        "length": 0.1929
+      },
+      "occupancyScu": 0.0008,
+      "description": "Two dogs perfectly grilled before being stacked together on a bun.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "34",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "两只狗在堆放在一个面包上之前完美地烤了起来。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8c0d292c-fdc7-4795-9492-5d0cef7df573",
+      "name": "Sink",
+      "nameZh": "水槽",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SimpleOpenableObject_Bathroom_Sink",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2f535672-73c5-4e49-90ef-74b42c3cbd0c",
+      "name": "Terrapin 2954 Ship Showdown Poster",
+      "nameZh": "水龟  2954 舰船大对决 海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_BIS_2_c",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "A poster commemorating the Anvil Aerospace Terrapin making its way in the final four of the 2954 Ship Showdown. Outfitted with long-range scanners and encased in heavy armor and oversized shields, the Terrapin faces potentially hazardous circumstances with confidence.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "纪念铁砧航天 Terrapin 在 2954 飞船对决的四强赛中闯入。 Terrapin 配备远程扫描仪,并装在重型装甲和超大防护罩中,可以充满信心地面对潜在的危险情况。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e8d1c8b4-bfd1-4b89-a435-1cbac4717161",
+      "name": "Terrapin 2954 Best in Show Livery",
+      "nameZh": "水龟 2954展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Terrapin_BIS2954",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This purple and white 2954 Best in Show Livery celebrates the Terrapin making it to the final four of the 2954 Ship Showdown.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "这款紫白相间的 2954 最佳展示涂装庆祝水龟进入 2954 飞船对决的四强。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "453d25d5-0ecf-33b7-2a34-0c4d0bb5a49c",
+      "name": "Terrapin Seabed Livery",
+      "nameZh": "水龟 海床涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Terrapin_Blue_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Bring a beautiful blue with grey and green highlights to the Terrapin with the Seabed livery.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "为带有海底涂装的水龟带来美丽的蓝色和灰色和绿色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ada1c1b-ed19-106c-013a-5b487905caaf",
+      "name": "Terrapin Felicity Livery",
+      "nameZh": "水龟 极乐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Terrapin_Yellow_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make the Terrapin highly visible with the Felicity livery, featuring a primarily yellow base with grey and red accents.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "使用 Felicity 涂装使水龟高度醒目,以黄色为主色调,带有灰色和红色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "53740116-8e1e-44eb-9e61-8b9f28bb35a5",
+      "name": "Terrapin IceBreak Livery",
+      "nameZh": "水龟 破冰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Terrapin_Luminalia_White_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your Terrapin with a paint scheme cooler than a snow storm. The IceBreak livery mixes crisp, cool white with a frostbitten blue for an exciting look suitable for any season.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "为您的 Terrapin 配备比暴风雪更凉爽的涂装方案。IceBreak 涂装将清爽、凉爽的白色与冻伤的蓝色混合在一起,打造适合任何季节的令人兴奋的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f585d9e-37bc-24f4-887e-09b325df3783",
+      "name": "Terrapin Vitality Livery",
+      "nameZh": "水龟 生机涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Terrapin_Red_Teal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Vitality livery brings a bright white base paint with teal and red accents to the Terrapin.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "Vitality 涂装为 Terrapin 带来了带有青色和红色点缀的亮白色底漆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "57579003-0269-4112-9a96-0b37a2514066",
+      "name": "Terrapin Deck the Hull Livery",
+      "nameZh": "水龟 盛装打扮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Terrapin_Luminalia_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fb335d47-b37b-44a8-9d1a-8384f2d828ba",
+      "name": "Terrapin Purple Haze Livery",
+      "nameZh": "水龟 紫烟涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Terrapin_Halloween2024_Blood",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate Day of the Vara in style with the Purple Haze livery, featuring a glimmering metallic purple base paint splattered in green.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "庆祝 瓦拉节 用紫色雾霾涂装,以闪闪发光的金属紫色底漆为特色,溅落绿色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "113a22d3-81e5-4051-abc4-a8b8892d3c72",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Mercury",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "441a7b93-fb8e-4a17-b8ec-f52a21838e4d",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Mercury",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "56041e53-e3d1-45db-90a6-5b166fe0ac41",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Mercury",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e8e8597-d10d-488d-b676-e9d38c0369bf",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Mercury",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a2611765-3c56-4acc-8fc3-fd589b1a9666",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Mercury",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac846075-ea22-4d3b-800f-94b888ef0048",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Mercury",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e31d6897-85b6-46cc-a046-30a7331ac761",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Mercury",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e59e5bf0-003f-4174-a57e-ee0c3d029c57",
+      "name": "Mercury",
+      "nameZh": "水星",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Mercury",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4edd1ed2-463e-480c-a1b3-39f8c4527289",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Saldynium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "786f1e01-5169-4b27-a043-1fb1e53dfdd4",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Saldynium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9609b278-bf7b-4399-ac41-fd2a6148a592",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Saldynium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "af0b43f4-53fb-44e3-be4a-7695857810e3",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Saldynium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba87badc-fb45-43a5-9256-705729f0c6c1",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Saldynium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ca2d525e-541f-4a93-950a-d17efaed3244",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Saldynium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ea78ac2d-9bfb-4081-a770-90ac9e2293b5",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Saldynium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee704f52-8794-434d-bcd7-47fec365ffbd",
+      "name": "Saldynium (Ore)",
+      "nameZh": "烁迪银矿石",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Ore_1H_SaldyniumOre",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "A rare metal that has traditionally been extremely difficult to find in large quantities owing to the particular environmental requirements for its formation. It is sought after for its use in the production of high-powered lasers. It also shows some antimicrobial properties though its scarcity has seen it used less for medical purposes.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种稀有金属,由于其形成的特殊环境要求,传统上很难大量找到。它因其在生产高功率激光器中的用途而受到追捧。 它还显示出一些抗菌特性,尽管它的稀缺性导致它用于医疗目的的使用较少。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b0460b71-b294-47ff-b8d7-c5381c60ef2a",
+      "name": "Spartan Polar Camo Livery",
+      "nameZh": "斯巴达 极地迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Spartan_IAE2951_Grey_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Spartan with this white and grey camo livery specifically designed for the 2951 IAE.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "用这款专为 2951 IAE 设计的白色和灰色迷彩涂装改装您的斯巴达人。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0b55d477-383a-436b-b78a-746372ea94d2",
+      "name": "Spartan Sidewinder Livery",
+      "nameZh": "斯巴达 响尾蛇涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Spartan_Sidewinder_Brown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Blend into rocky, desert landscapes with the Sidewinder livery for the Spartan.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "穿上斯巴达的响尾蛇涂装,融入岩石沙漠景观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8de4c1b6-3124-4215-81a8-155250f275fa",
+      "name": "Spartan Ranger Livery",
+      "nameZh": "斯巴达 游骑兵涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Spartan_Ranger_GreenCamo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "With its camo green paint scheme, the Spartan Ranger livery is an ideal choice when traveling and deploying troops in verdant fields or forests.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "凭借其迷彩绿色油漆方案,斯巴达游骑兵涂装是在青翠的田野或森林中旅行和部署部队时的理想选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2698bf75-0974-44cb-b4da-ebdbe95233a8",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Stims",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a010522-cec9-42f8-b48b-bcb72d5d0168",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Stims",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "545af540-d0a5-45bc-9c11-6e6ac4155560",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Stims",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6cee50cf-d841-40d2-808d-1901aeabcb83",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Stims",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6fa73197-94dc-4300-a400-68f04fcb6660",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Stims",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "921e1e5d-c2ee-4dc8-8133-92574a15e96d",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_consumer_goods_stims_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7.24,
+      "dimensions": {
+        "width": 0.5697624,
+        "height": 0.5697624,
+        "length": 0.5697624
+      },
+      "occupancyScu": 0.185,
+      "description": "Composed of various combinations of tobacco, caffeine, and mood-enhancer, stims are smoked as a cigarette.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "刺激剂由烟草、咖啡因和情绪增强剂的各种组合组成,可以像香烟一样吸食。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d53e7d62-eea3-4a4c-b713-06bf632e56fa",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Stims",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f3a264be-05db-4b4e-a6b1-964530895e4c",
+      "name": "Stims",
+      "nameZh": "斯酊姆烟草",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Stims",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "125e49d1-a42c-469f-ad1a-bf015f6c6fda",
+      "name": "Smoltz (Bottle)",
+      "nameZh": "斯莫尔茨（瓶装）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_beer_01_smoltz_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "Crafted from select rice and barley for a traditional flavor passed down by generations of brewmasters. That's the taste of Smoltz.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "18",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Cognitive Impairment, Dehydrating",
+          "unit": "",
+          "valueZh": "认知障碍、脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "采用精选大米和大麦制成,具有代代酿酒师传承的传统风味。这就是 Smoltz 的味道。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0017de29-f080-4ae0-b2dc-e6dca13b287e",
+      "name": "Smoltz Light (Bottle)",
+      "nameZh": "斯莫尔茨淡爽（瓶装）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_smoltz_01_light_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "Crafted from select rice and barley for a traditional flavor passed down by generations of brewmasters. That's the taste of Smoltz Light.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "18",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Cognitive Impairment, Dehydrating",
+          "unit": "",
+          "valueZh": "认知障碍、脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "采用精选大米和大麦制成,具有代代酿酒师传承的传统风味。这就是 Smoltz 照灯的味道。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "755e9c47-374a-4bcb-9746-b5f9a97459cc",
+      "name": "Death Mask '54 Coin",
+      "nameZh": "死亡面具 '54 纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_s",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "Carried by outlaws as way to show their elite standing in the pirate underworld, the Death Mask coin features a fierce Human skull on one side and a defaced UEE symbol on the other.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "死亡面具硬币由 不法分子 作为展示他们在海盗黑社会中的精英地位的方式,一侧是凶猛的人类头骨,另一侧是被污损的地球联合帝国符号。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63817eec-15df-4121-9e62-011e8efcc7c5",
+      "name": "Veggie Dog",
+      "nameZh": "素食热狗",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_hotdog_01_veggie_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0673,
+        "height": 0.0599,
+        "length": 0.1929
+      },
+      "occupancyScu": 0.0008,
+      "description": "A grilled veggie sausage topped with a spicy fermented hot sauce and sweet mustard .",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "34",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "hotdog",
+          "unit": "",
+          "valueZh": "热狗"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "烤蔬菜香肠,上面淋上辛辣的发酵辣酱和甜芥末。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1430c4f4-9974-4c28-9bba-8e02a4670e91",
+      "name": "Veggie Wham",
+      "nameZh": "素食温姆堡",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burger_wham_01_veggie_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.133,
+        "height": 0.0968,
+        "length": 0.141
+      },
+      "occupancyScu": 0.0016,
+      "description": "Made by Whammer's skilled chefs, our signature Veggie Wham checks all your crave boxes. All Whams come with crisp greens, tomatoes, piccamix, and Crave Sauce.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "由 Whammer 熟练的厨师制作,我们的 信号 素食温姆堡 满足您所有的渴望。所有 Whams 都配有脆青菜、西红柿、piccamix 和 Crave Sauce。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "758cb316-8138-49cd-86ef-9621cb13e507",
+      "name": "Syulen Ch.iing Livery",
+      "nameZh": "速伦 驰银涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_White_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make your Syulen stand out from the crowd with the Ch.iing livery that's white marbled with gold accents.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "让您的 Syulen 在人群中脱颖而出,采用白色大理石纹和金色装饰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c6708253-bef5-480b-ad18-90a25c8f5f08",
+      "name": "Syulen Chui'a Livery",
+      "nameZh": "速伦 翠雅涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_Blue_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make your Syulen stand out from the crowd with the Chui'a livery that's blue marbled with gold accents and evokes passing waves.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "让您的 Syulen 在人群中脱颖而出,采用蓝色大理石纹和金色装饰,让您的 Syulen 在人群中脱颖而出,让人联想到飞过的海浪。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "df034c8f-f65f-48b6-9870-1fe4b4f9f12a",
+      "name": "Syulen Luminary Livery",
+      "nameZh": "速伦 光辉涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_AlienWeek_Green_Brown_Brown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Luminary livery gives the Syulen a glossy green base paint with brown highlights for a dazzlingly beautiful and complex design.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "Luminary 涂装为 Syulen 提供了带有棕色亮点的绿色底漆,打造出令人眼花缭乱的美丽和复杂的设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3595671c-b920-4394-9146-336e6d1d4e15",
+      "name": "Syulen Harmony Livery",
+      "nameZh": "速伦 和谐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_AlienWeek_Teal_Pink",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Harmony livery is meant to showcase Humanity's peaceful relationship with alien species with a semi-pearlescent blue main coat marked with organic reflective red to suggest the coming together of disparate species and cultures. The Harmony livery has been designed and produced by the UEE's Diplomatic Corps and freely licensed to all spacecraft manufacturers. Now Gatac Syulen owners can celebrate the UEE's intentions of working toward a peaceful galaxy.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "Harmony 涂装旨在展示人类与外来物种的和平关系,半珠光蓝色的主要外套标有有机反光红色,以暗示不同物种和文化的融合。 Harmony 涂装由地球联合帝国的外交使团设计和生产,并免费授权给所有航天器制造商。现在,盖塔克 速伦 所有者可以庆祝地球联合帝国为和平星系而努力的意图。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "727599b7-effe-411a-b848-3eb596389ef3",
+      "name": "Syulen Thlun Livery",
+      "nameZh": "速伦 思魂涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_Purple_Bronze",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make your Syulen stand out from the crowd with the Thlun livery that's purple marbled with bronze accents.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "让您的 Syulen 在人群中脱颖而出,采用紫色大理石纹和青铜色装饰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "66c4ebd3-3053-4d71-aabd-6d55a81987b9",
+      "name": "Syulen Tao'moa Livery",
+      "nameZh": "速伦 涛墨涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_Black_Bronze",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make your Syulen stand out from the crowd with the Tao'moa livery that's obsidian black marbled with bronze accents.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "让您的 Syulen 在人群中脱颖而出,采用 Tao'moa 涂装,黑曜石黑色大理石纹,带有青铜色装饰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "383f323b-62ab-4322-9583-5f86c223daaf",
+      "name": "Syulen Xy'kara Livery",
+      "nameZh": "速伦 希卡拉涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_Bronze_Grey_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make your Syulen one worthy of admiration with the Xy'kara livery that provides the ship a rich bronze marbled look in shades of gray and red undertones.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "Xy'kara 涂装让您的 Syulen 成为值得钦佩的 Xy'kara 涂装,它为 飞船 提供丰富的青铜色大理石纹外观,并带有灰色和红色底色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "351db7bd-7a74-4be9-be02-49708063860b",
+      "name": "Syulen Ocellus Livery",
+      "nameZh": "速伦 眼纹涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_AlienWeek_Teal_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Ocellus livery adapts and updates the iconic colors and design used on some Tevarin ships to bring a striking new look to the Syulen. The livery features red markings circling the cockpit and shimmering green across the rest of the wings. Grey lines cut through both colors to break up the pattern and silhouette of the ship.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "Ocellus 涂装调整并更新了一些 Tevarin 船只上使用的标志性颜色和设计,为 Syulen 带来了引人注目的新外观。涂装的特点是驾驶舱周围有红色标记,其余机翼上闪烁着绿色。 灰色线条穿过两种颜色,打破了飞船的图案和轮廓。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ad311d60-9923-4d97-b336-1f325153f73b",
+      "name": "Syulen Purple Haze Livery",
+      "nameZh": "速伦 紫烟涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Syulen_Halloween2024_Blood",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Gatac Manufacture",
+      "manufacturerZh": "盖塔克制造",
+      "manufacturerCode": "GAMA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate Day of the Vara in style with the Purple Haze livery, featuring a glimmering metallic purple base paint splattered in green.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "庆祝 瓦拉节 用紫色雾霾涂装,以闪闪发光的金属紫色底漆为特色,溅落绿色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f9611a2-7382-4522-a8ba-9b4d02358113",
+      "name": "Plastic Cup",
+      "nameZh": "塑料杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_cup_plastic_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "6fb98195-9a2b-4dac-99c0-855e885a8a50",
+      "name": "Plastic Cup",
+      "nameZh": "塑料杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_cup_plastic_1_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "",
+      "properties": [],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b5946f70-40de-4905-952b-3d7d318ce1e4",
+      "name": "Plastic Cup",
+      "nameZh": "塑料杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_cup_plastic_1_a_throwable",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A sturdy plastic cup with a wide lip and two ridges to make it easy to grip.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "坚固的塑料杯,唇缘宽大,有两个脊,易于抓握。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "07c9d587-6da6-4c21-82d0-bd718e3ccb20",
+      "name": "Strog-N-Off Burrito",
+      "nameZh": "酸奶油炖肉卷饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burrito_torp_01_strog_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.0753,
+        "height": 0.0595,
+        "length": 0.169
+      },
+      "occupancyScu": 0.0008,
+      "description": "Torpedo Burrito crams a full payload of flavor into their newest creation, the Strog-N-Off burrito, featuring rich and meaty high-grade roasted protein encased in a creamy mushroom sauce, drenched over springy spaetzle and wrapped in their signature size-4 multi-grain tortilla.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating",
+          "unit": "",
+          "valueZh": "脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "Torpedo 卷饼 在他们的最新作品中塞满了风味, 酸奶油炖肉卷饼,以浓郁多肉的高级烤盘为特色,包裹在奶油蘑菇酱中,淋在有弹性的意大利面条上,包裹在他们的信号 尺寸-4 多粒玉米饼。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fed3908f-5c2f-4aa2-ba0b-2e7c9f830d98",
+      "name": "Chicken Pesto Omni Pack",
+      "nameZh": "蒜香鸡肉 全能餐",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_omni_01_chicken_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Omni Packs use premium certified organic ingredients to create a complete balanced ready-to-eat meal with a premium taste.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "56",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic",
+          "unit": "",
+          "valueZh": "肥大、低代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "Omni Packs 使用优质的有机认证成分,打造出具有优质口味的完整均衡即食餐。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "439b69cb-91f3-4927-9b84-6c47d1d1fa72",
+      "name": "SB-Station 'Cargo Deck A' Keycard",
+      "nameZh": "碎刃帮空间站“货运甲板A”门禁卡",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_KeyCard_TSG_CargoDeck",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "This keycard grants access to 'Cargo Deck A' located in the Shattered Blade Station.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "这张钥匙卡允许进入位于碎刃帮空间站的\"Cargo Deck A\"。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "53c48c82-0766-4311-b089-3447d010bad5",
+      "name": "Shattered Blade Holographic Banner",
+      "nameZh": "碎刃帮全息横幅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Static_Hologram_ShatteredBlade_Banner_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 1.04,
+      "description": "Looted from one of the infamous smugglers' hideouts, this red holographic banner features the Shattered Blade's fearsome iconography that serves as warning to any who dare enter, Human and Vanduul alike.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "这面红色全息横幅是从臭名昭著的走私者藏身处掠夺而来的,上面印有碎刃帮可怕的图像,可以警告任何敢于进入的人,无论是人类还是剜度。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "20c6e80c-05b7-4fab-a304-3ba1538e396a",
+      "name": "Tholo",
+      "nameZh": "梭螺",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_1H_CY_banu_tholo_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Banu Souli",
+      "manufacturerZh": "巴努苏利",
+      "manufacturerCode": "BANU",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.09,
+        "height": 0.02,
+        "length": 0.093
+      },
+      "occupancyScu": 0.0001,
+      "description": "A small three-sided token representative of Cassa, the Banu patron of luck. Spinning the tholo reveals an answer meant to help guide the user during decision-making.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "一个小型三面令牌,代表卡萨,巴努 幸运的守护神。旋转 tholo 会显示一个答案,旨在帮助指导用户在决策过程中。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "58401159-8339-4e4c-828e-c8765a6faeed",
+      "name": "Thorshu Grey",
+      "nameZh": "索尔述灰白螃蟹",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "TorshuCrab",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Considered to be quite a delicacy in many restaurants due to the tender meat, the Thorshu can be found in the colder climates of southern Terra. Also was the basis of Waka Grey, the sidekick from a 27th century children's show.",
+      "properties": [],
+      "detailPage": 22,
+      "descriptionZh": "由于肉质鲜嫩,Thorshu 被认为是许多餐厅的美味佳肴,在泰拉南部寒冷的气候中可以找到。也是 Waka Grey 的基础,Waka Grey 是 27 世纪儿童节目中的搭档。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8e5a3d02-909a-4bd6-870f-edad5e6abe1f",
+      "name": "Solanki Inverter Code",
+      "nameZh": "索兰奇反转器密码",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_KeyCard_SOO_IFFI_1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "A single use card that contains the codes for accessing the Nine Tails' Identity Friend and Foe Inverter on the Solanki platform.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一张一次性卡,其中包含在索兰奇平台上访问九尾的敌我身份转换器的代码。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1ac4b579-1bfe-4658-9648-db0c5bd2241c",
+      "name": "Locked-on Lentil Burrito",
+      "nameZh": "锁定扁豆卷饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burrito_torp_02_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.0753,
+        "height": 0.0595,
+        "length": 0.169
+      },
+      "occupancyScu": 0.0008,
+      "description": "Torpedo Burrito crams a full payload of flavor into their hearty and healthy Locked-On Lentil burrito, featuring a blend of lentils and vegetables wrapped in their signature size-4 multi-grain tortilla.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "49",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "肥大、代谢过高"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "Torpedo 卷饼 在他们丰盛而健康的 锁定扁豆卷饼 中塞满了完整的风味 锁定扁豆卷饼,以扁豆和蔬菜的混合物包裹在他们的 信号 尺寸 -4 多粒玉米饼。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "1f55bacf-8182-44ae-be1c-ca72c6f0cc03",
+      "name": "Lamb Tagine Combat Ration",
+      "nameZh": "塔吉锅羊肉战斗口粮",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_uee_01_lamb_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "A full meal combat ration specially formulated to provide complete high-performance nutrition for UEE Army personnel.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "80",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "肥大、低代谢、认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "descriptionZh": "一种专门配制的全餐战斗口粮,为地球联合帝国陆军人员提供完整的高性能营养。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15771172-aa33-46c0-a097-561161383cef",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Taranite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33be464b-34df-427e-8dc7-70bdbd528fa3",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Taranite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5aa1a8d8-f013-4c80-87de-d8021bbd19da",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Taranite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aaf59578-8e2f-41ac-841d-df76579455b9",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Taranite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae171043-617c-458f-b67e-14f609fcea93",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Taranite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b449f80b-51d7-4e0f-94f4-e61bb9f2f6a6",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Taranite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be1d4ea6-91c4-4b66-a5e6-0e35aa9eec59",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Taranite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fee4c438-9c15-46fd-b69b-215f28c2494c",
+      "name": "Taranite",
+      "nameZh": "塔兰导电石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Mineral_Taranite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "03f10a6b-1e94-4d9b-9eda-5d9dd37b4acc",
+      "name": "Taranite (Raw)",
+      "nameZh": "塔兰导电石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Raw_Taranite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "71cda3aa-e6a9-4917-9266-932e5b53fde5",
+      "name": "Taranite (Raw)",
+      "nameZh": "塔兰导电石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Raw_Taranite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9154e4c8-2892-448b-8b54-474411ae8049",
+      "name": "Taranite (Raw)",
+      "nameZh": "塔兰导电石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Raw_Taranite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 22,
+      "sourceRecordCount": 1
+    }
+  ]
+}

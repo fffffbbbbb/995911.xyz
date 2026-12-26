@@ -1,0 +1,5458 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "armor",
+  "page": 26,
+  "pageSize": 100,
+  "total": 2545,
+  "items": [
+    {
+      "id": "e76d0e26-cd03-4b93-8abd-e94813ccec43",
+      "name": "PAB-1 Legs Violet",
+      "nameZh": "PAB-1 腿甲 紫罗兰",
+      "category": "armor",
+      "type": "Char_Armor_Legs",
+      "typeZh": "护甲 · 腿部",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_legs_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/b178967ae6fd50156ae3cd16.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.44,
+        "height": 0.454,
+        "length": 0.257
+      },
+      "occupancyScu": 0.036,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.0625,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b29cf453-505d-4b48-8944-d6deb6205037",
+      "name": "PAB-1 Legs Purple",
+      "nameZh": "PAB-1 腿甲 紫色",
+      "category": "armor",
+      "type": "Char_Armor_Legs",
+      "typeZh": "护甲 · 腿部",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_legs_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/80d674f7cdffd9355c487ab1.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.44,
+        "height": 0.454,
+        "length": 0.257
+      },
+      "occupancyScu": 0.036,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.0625,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61ab724d-269e-4056-8ccf-17f3f4bd567e",
+      "name": "PAB-1 Legs (Modified)",
+      "nameZh": "PAB-1 腿甲（改）",
+      "category": "armor",
+      "type": "Char_Armor_Legs",
+      "typeZh": "护甲 · 腿部",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_legs_01_9tails_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.44,
+        "height": 0.454,
+        "length": 0.257
+      },
+      "occupancyScu": 0.036,
+      "description": "This version of CDS' PAB-1 legs has been modified from its original form. Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.0625,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "此版本的 CDS 的 PAB-1 腿甲 已从其原始形式进行了修改。卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "10372410-e9a9-4b71-b12a-9d09f8838338",
+      "name": "PAB-1 Core",
+      "nameZh": "PAB-1 胸甲",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "invisible_armor_light_core",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d134f428-2f9e-47c4-8e69-2edbcd68cce4",
+      "name": "PAB-1 Core",
+      "nameZh": "PAB-1 胸甲",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/0886c27982804183b846e6ab.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e002e16-8e0f-41d0-8793-d9b25889ee2c",
+      "name": "PAB-1 Core Dark Red",
+      "nameZh": "PAB-1 胸甲 暗红",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_13",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/196112f22684b732d3392e6f.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "93cfbe4d-b598-43a8-9ec7-a054a64edb68",
+      "name": "PAB-1 Core White",
+      "nameZh": "PAB-1 胸甲 白色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/917b1fffabf05d6351249a13.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60ad3ebc-07cb-4b1a-b8a0-fdbc7fcc4e47",
+      "name": "PAB-1 Core Orange",
+      "nameZh": "PAB-1 胸甲 橙色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_03",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/6047462fa9a7ea23401f1ab8.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f14eb92-c6fb-4b79-92ab-306a0a309503",
+      "name": "PAB-1 Core Imperial",
+      "nameZh": "PAB-1 胸甲 帝国版",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_19",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/0f855b08059de3b86543503c.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "914d2896-860d-425a-891c-30e338eb1723",
+      "name": "PAB-1 Core Seagreen",
+      "nameZh": "PAB-1 胸甲 海绿",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_06",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/982d85ea3392d7e330f5712f.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "534caecf-9f27-4ef4-a1f2-177995e95e20",
+      "name": "PAB-1 Core Cry-Astro Edition",
+      "nameZh": "PAB-1 胸甲 寒宇版",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_cryastro",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile. The Cry-Astro Edition was made specifically for the company.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。Cry-Astro 版是专门为该公司制作的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8081e519-0575-4510-81e3-ecf96ccb7f02",
+      "name": "PAB-1 Core Sienna",
+      "nameZh": "PAB-1 胸甲 褐色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_14",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/b05f03669555356056139a10.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8db259bf-a608-4187-8d3e-ab3f11b54582",
+      "name": "PAB-1 Core Black",
+      "nameZh": "PAB-1 胸甲 黑色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/c13817aa1e338dd7d59435a5.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "805e384f-750d-4ead-9e3d-419274577e87",
+      "name": "PAB-1 Core Red",
+      "nameZh": "PAB-1 胸甲 红色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_02",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/e46ca604fdeb2f9a3703b5a0.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "88894db8-945b-4027-a82c-66ab2beac4ac",
+      "name": "PAB-1 Core Aqua",
+      "nameZh": "PAB-1 胸甲 湖绿色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_17",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/18519e7e1c4107dad085b36d.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f83e18d1-981a-47ac-b875-1feac8361a8c",
+      "name": "PAB-1 Core Tan",
+      "nameZh": "PAB-1 胸甲 黄褐",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/e56b9143a5cd802480ca2d2a.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3e73a2a2-bba5-4483-8415-95b6643c57d3",
+      "name": "PAB-1 Core Yellow",
+      "nameZh": "PAB-1 胸甲 黄色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_04",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/e9273d49340d8e62de02937b.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11d57a99-e741-41b2-93e9-4a9ecd910a1f",
+      "name": "PAB-1 Core Greycat Edition",
+      "nameZh": "PAB-1 胸甲 灰猫版",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_greycat",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile. The Greycat Edition was made specifically for the company.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。Greycat 版是专门为该公司制作的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "86762ab1-359e-4afb-bc9e-e37cacc4ba6c",
+      "name": "PAB-1 Core Grey",
+      "nameZh": "PAB-1 胸甲 灰色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_11",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/a4c1595b606e07412d0ab125.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "54d3bbea-24d7-44b2-9bc1-7f0034c83116",
+      "name": "PAB-1 Core Covalex Edition",
+      "nameZh": "PAB-1 胸甲 科瓦莱什版",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_covalex",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile. The Covalex Edition was made specifically for the company.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。 科瓦莱什 版是专门为该公司制造的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c51d801c-a4f2-4f3d-b5c3-77ddcc6167dd",
+      "name": "PAB-1 Core Blue",
+      "nameZh": "PAB-1 胸甲 蓝色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_07",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/53c3333626dbfbb0b6f10349.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6f3a2cdc-4230-4fc4-b4a1-f26317cf63d4",
+      "name": "PAB-1 Core Green",
+      "nameZh": "PAB-1 胸甲 绿色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_05",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/8361c6169c05c06ccdb5e740.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "85b964bb-8c5f-4641-8fb1-526cf59dfb1c",
+      "name": "PAB-1 Core Twilight",
+      "nameZh": "PAB-1 胸甲 暮光色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/fa1850583da2d321a6ccd512.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fd24fbf9-d204-4230-952e-4e7b89154c91",
+      "name": "PAB-1 Core Desert",
+      "nameZh": "PAB-1 胸甲 沙漠",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/c9f7d928a8ef5586f9a31453.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81074500-7427-4f31-b109-2d78405b64da",
+      "name": "PAB-1 Core Dark Green",
+      "nameZh": "PAB-1 胸甲 深绿",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_16",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/edc19859ced3859f32760a9c.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d51598e2-3af3-42b9-ac3c-f56e4d92a159",
+      "name": "PAB-1 Core Crusader Edition",
+      "nameZh": "PAB-1 胸甲 十字军版",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_crus01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile. The Crusader Edition was made specifically for the company's security services.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。 十字军版是专门为该公司的安全服务而制作的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7fac7127-200f-4152-bed5-2b7362981d75",
+      "name": "PAB-1 Core Executive",
+      "nameZh": "PAB-1 胸甲 行政版",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_gld",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfb071eb-791e-4c86-9778-1e44436cde70",
+      "name": "PAB-1 Core Sakura Sun Edition",
+      "nameZh": "PAB-1 胸甲 樱日版",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_sakurasun",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile. The Sakura Sun Edition was made specifically for the company.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。 樱日集团 版是专门为该公司制造的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dbae4e2e-410d-4d60-a5a4-a484a33c61cb",
+      "name": "PAB-1 Core Violet",
+      "nameZh": "PAB-1 胸甲 紫罗兰",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_09",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/94bd8f7d19ea173e89fa0016.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c5dbb105-ac5c-42b1-b8d4-22b6099ac5cf",
+      "name": "PAB-1 Core Purple",
+      "nameZh": "PAB-1 胸甲 紫色",
+      "category": "armor",
+      "type": "Char_Armor_Torso",
+      "typeZh": "护甲 · 躯干",
+      "subType": "Light",
+      "subTypeZh": "照灯",
+      "className": "cds_legacy_armor_light_core_01_01_08",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/72e76a0de841b6dbe91bd0e5.avif",
+      "mass": 3,
+      "dimensions": {
+        "width": 0.411,
+        "height": 0.299,
+        "length": 0.367
+      },
+      "occupancyScu": 0.034,
+      "description": "Clark Defense Systems built the PAB-1 light but strong enough to stay in a fight. The first CDS suit to utilize their proprietary nano-weave, this light armor became a favorite of those who needed a little extra protection while remaining agile.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Light Armor",
+          "unit": "",
+          "valueZh": "照灯装甲"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "20%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-40 / 70 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "26000 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "145.8 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Carrying Capacity",
+          "label": "携带容量",
+          "value": "2.0 µSCU",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 0.9,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -40,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 70,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 26000,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 145.8,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": -0.125,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "卡拉克防御系统 制造了 PAB-1 照灯,但足够坚固,可以继续战斗。 这款 照灯 装甲是第一款采用其专有纳米编织的 CDS 套装,成为那些需要额外保护同时保持敏捷的人的最爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b2e758b5-99b3-40eb-9641-8f30d16f2c1b",
+      "name": "PAB-4 Light Armor",
+      "nameZh": "PAB-4 轻甲",
+      "category": "armor",
+      "type": "Suit",
+      "typeZh": "防护服",
+      "subType": "Armor",
+      "subTypeZh": "护甲",
+      "className": "test_SuitArmor",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "When speed and mobility are essential, CDS's PAB-4 light personal armor balances durability while still providing for maximum maneuverability. Widely used amongst the Advocacy, security forces, and discerning civilians.",
+      "properties": [],
+      "detailPage": 26,
+      "descriptionZh": "当速度和机动性至关重要时,CDS 的 PAB-4 照灯 个人装甲在平衡耐用性的同时仍提供最大的机动性。广泛用于倡导、安全部队和挑剔的平民。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ebe4fcc2-e0ff-4662-9c85-ac85f7dd78f1",
+      "name": "RSI Polaris Ship Armor",
+      "nameZh": "RSI 北极星 舰船装甲",
+      "category": "armor",
+      "type": "Armor",
+      "typeZh": "护甲",
+      "subType": "Medium",
+      "subTypeZh": "中型",
+      "className": "ARMR_RSI_Polaris",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "RSI Polaris Ship Armor",
+      "properties": [
+        {
+          "group": "护甲",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0.75,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "PhysicalChange",
+          "label": "物理伤害变化",
+          "value": -0.25,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0.6,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "EnergyChange",
+          "label": "能量伤害变化",
+          "value": -0.4,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "DistortionChange",
+          "label": "畸变伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "ThermalChange",
+          "label": "热能伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "BiochemicalChange",
+          "label": "生化伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "StunChange",
+          "label": "眩晕伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "CrossSection",
+          "label": "雷达截面",
+          "value": 0.8,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "CrossSectionChange",
+          "label": "雷达截面变化",
+          "value": -0.2,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0.8,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "InfraredChange",
+          "label": "红外特征变化",
+          "value": -0.2,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0.8,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "ElectromagneticChange",
+          "label": "电磁特征变化",
+          "value": -0.2,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Base",
+          "label": "基础值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 525,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 460,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 48960,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "RSI 北极星 舰船装甲",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "18692e61-4ad2-42e2-b79c-37c21dc5c8f7",
+      "name": "RSI Lorica Ship Armor",
+      "nameZh": "RSI 兜甲 舰船装甲",
+      "category": "armor",
+      "type": "Armor",
+      "typeZh": "护甲",
+      "subType": "Medium",
+      "subTypeZh": "中型",
+      "className": "ARMR_RSI_Aurora_LN",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "RSI Lorica Ship Armor",
+      "properties": [
+        {
+          "group": "护甲",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 0.75,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "PhysicalChange",
+          "label": "物理伤害变化",
+          "value": -0.25,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 0.6,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "EnergyChange",
+          "label": "能量伤害变化",
+          "value": -0.4,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "DistortionChange",
+          "label": "畸变伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "ThermalChange",
+          "label": "热能伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "BiochemicalChange",
+          "label": "生化伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "StunChange",
+          "label": "眩晕伤害变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "CrossSection",
+          "label": "雷达截面",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "CrossSectionChange",
+          "label": "雷达截面变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "InfraredChange",
+          "label": "红外特征变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "ElectromagneticChange",
+          "label": "电磁特征变化",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Base",
+          "label": "基础值",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Distortion",
+          "label": "畸变伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Physical",
+          "label": "物理伤害",
+          "value": 11,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Energy",
+          "label": "能量伤害",
+          "value": 9,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Thermal",
+          "label": "热能伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Biochemical",
+          "label": "生化伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "护甲",
+          "key": "Stun",
+          "label": "眩晕伤害",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3840,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "RSI 兜甲 舰船装甲",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0950406a-1361-4814-a9af-d695e46f8cea",
+      "name": "RSI Default JetPack",
+      "nameZh": "RSI 默认 喷气背包",
+      "category": "armor",
+      "type": "Suit",
+      "typeZh": "防护服",
+      "subType": "ThrusterPack",
+      "subTypeZh": "推进背包",
+      "className": "m_cds_heavy_jetpack_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "<-=MISSING=->",
+      "properties": [],
+      "detailPage": 26,
+      "descriptionZh": "<-=MISSING=->",
+      "sourceRecordCount": 7
+    },
+    {
+      "id": "711b363f-5e67-46be-b90d-e4f742c7debf",
+      "name": "RSI Default JetPack",
+      "nameZh": "RSI 默认 喷气背包",
+      "category": "armor",
+      "type": "Suit",
+      "typeZh": "防护服",
+      "subType": "ThrusterPack",
+      "subTypeZh": "推进背包",
+      "className": "m_slaver_light_jetpack",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "<-=MISSING=->",
+      "properties": [],
+      "detailPage": 26,
+      "descriptionZh": "<-=MISSING=->",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d156f2cb-2391-4d0b-8fdd-7c6ac0725fa8",
+      "name": "TCS-4 Undersuit",
+      "nameZh": "TCS-4 基底服",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "nodraw_cds_undersuit_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4d18f9f-bd28-4b43-a199-9f89223aa3de",
+      "name": "TCS-4 Undersuit",
+      "nameZh": "TCS-4 基底服",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "/图片/蓝图成品/9ca72f7359c3c2a7d338223d.avif",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa63b636-4870-4470-8507-309a883a4c5c",
+      "name": "TCS-4 Undersuit Arctic",
+      "nameZh": "TCS-4 基底服 北极",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_01_10",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7b620f81-b65d-4242-a6a8-56e668fd43ee",
+      "name": "TCS-4 Undersuit Black/Grey",
+      "nameZh": "TCS-4 基底服 黑色/灰色",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_01_12",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a32d3418-e09a-4715-90fd-80ea7e521070",
+      "name": "TCS-4 Undersuit Red Alert",
+      "nameZh": "TCS-4 基底服 红色警戒",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_01_iae2022",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0a577d55-3893-4b33-afe0-0fefafc01cf6",
+      "name": "TCS-4 Undersuit Twilight",
+      "nameZh": "TCS-4 基底服 暮光色",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_01_18",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ec336b7-9a12-4ad1-91fd-4302c0b55128",
+      "name": "TCS-4 Undersuit Autumn",
+      "nameZh": "TCS-4 基底服 秋季",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_01_20",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "339e2d46-80aa-4eed-84cd-9efd5725b52b",
+      "name": "TCS-4 Undersuit Desert",
+      "nameZh": "TCS-4 基底服 沙漠",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_01_15",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0602b4d4-00bd-41a7-84a2-4f6e48879156",
+      "name": "TCS-4 Undersuit Lifeforce",
+      "nameZh": "TCS-4 基底服 生命力",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_03_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems. The Lifeforce edition was designed with first responders in mind with a highly visible white, red, and grey color scheme.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。 Lifeforce 版本的设计充分考虑了急救人员的需求,采用高度可见的白色、红色和灰色配色方案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "883d13c8-cd3c-4ada-9851-a2ec83d39bcd",
+      "name": "TCS-4 Undersuit Crusader Edition",
+      "nameZh": "TCS-4 基底服 十字军版",
+      "category": "armor",
+      "type": "Char_Armor_Undersuit",
+      "typeZh": "护甲 · 内衬服",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "cds_undersuit_01_crus01_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Clark Defense Systems",
+      "manufacturerZh": "卡拉克防御系统",
+      "manufacturerCode": "CDS",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.315,
+        "height": 0.41,
+        "length": 0.227
+      },
+      "occupancyScu": 0.023,
+      "description": "This comprehensive Tactical Combat Suit provides a complete sealed suit against vacuum, free range of motion, and interfaces seamlessly with compatible armor systems. The Crusader Edition was made specifically for the company's security services.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Undersuit",
+          "unit": "",
+          "valueZh": "基底服"
+        },
+        {
+          "group": "物品参数",
+          "key": "Damage Reduction",
+          "label": "伤害减免",
+          "value": "5%",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Temp. Rating",
+          "label": "温度等级",
+          "value": "-30 / 60 °C",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Protection",
+          "label": "辐射防护",
+          "value": "15200 REM",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Radiation Scrub Rate",
+          "label": "辐射净化速率",
+          "value": "81 REM/s",
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Impact",
+          "label": "冲击伤害",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Infrared",
+          "label": "红外特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "套装装甲",
+          "key": "Electromagnetic",
+          "label": "电磁特征",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Minimum",
+          "label": "最低值",
+          "value": -30,
+          "unit": ""
+        },
+        {
+          "group": "温度耐受范围",
+          "key": "Maximum",
+          "label": "最高值",
+          "value": 60,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "MaximumRadiationCapacity",
+          "label": "最大辐射耐受",
+          "value": 15200,
+          "unit": ""
+        },
+        {
+          "group": "抗辐射性",
+          "key": "RadiationDissipationRate",
+          "label": "辐射消散率",
+          "value": 81,
+          "unit": "REM/s"
+        },
+        {
+          "group": "过载抗性",
+          "key": "Value",
+          "label": "价值",
+          "value": 0.9,
+          "unit": ""
+        }
+      ],
+      "detailPage": 26,
+      "descriptionZh": "这款全面的战术战斗 套装 提供完整的密封 套装 防真空、自由运动范围,并与兼容的装甲系统无缝连接。十字军版专为该公司的安全服务而设计。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

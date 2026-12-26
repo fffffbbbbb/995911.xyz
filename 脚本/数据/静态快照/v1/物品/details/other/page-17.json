@@ -1,0 +1,4424 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 17,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "fa917cef-bd60-4181-884d-8dddbd45226e",
+      "name": "Beryl",
+      "nameZh": "绿柱石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Beryl",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "06d0956e-2af1-4eec-a391-5b93101543de",
+      "name": "Beryl (Raw)",
+      "nameZh": "绿柱石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Raw_Beryl",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61c0471c-27b9-482a-82ce-860b8cf072ee",
+      "name": "Beryl (Raw)",
+      "nameZh": "绿柱石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Raw_Beryl",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "667c36c2-3097-437a-8494-947e91a57d66",
+      "name": "Beryl (Raw)",
+      "nameZh": "绿柱石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Raw_Beryl",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "889b75f2-1fd8-4da0-905a-f7b421b5b601",
+      "name": "Beryl (Raw)",
+      "nameZh": "绿柱石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Raw_Beryl",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a1ed52ef-540c-4fd3-94a2-3c2a6a010208",
+      "name": "Beryl (Raw)",
+      "nameZh": "绿柱石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Raw_Beryl",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d0d51d56-6f18-444f-991f-4a13c645e3d1",
+      "name": "Beryl (Raw)",
+      "nameZh": "绿柱石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Raw_Beryl",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d72908a6-a12c-44ac-939b-e45c57abd54a",
+      "name": "Beryl (Raw)",
+      "nameZh": "绿柱石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Raw_Beryl",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "03303537-4d90-46b6-9cfd-7dda08fba575",
+      "name": "Chlorine",
+      "nameZh": "氯气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Nonmetal_Chlorine",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 27223,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15970ae2-30a9-437c-af5e-1dd86d89f671",
+      "name": "Chlorine",
+      "nameZh": "氯气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Nonmetal_Chlorine",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 34500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "32fe2145-b56a-4ee8-ab32-d79dfd8a9605",
+      "name": "Chlorine",
+      "nameZh": "氯气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Nonmetal_Chlorine",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2156,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7ecb1b1a-548f-46f7-808a-ccf01e0db1d9",
+      "name": "Chlorine",
+      "nameZh": "氯气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Nonmetal_Chlorine",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 17250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cb2fd95d-6d29-44ab-90af-c51a14213efe",
+      "name": "Chlorine",
+      "nameZh": "氯气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Nonmetal_Chlorine",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1078,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e502ee93-c4f0-4c1c-9d84-d2dcb717fe3a",
+      "name": "Chlorine",
+      "nameZh": "氯气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Nonmetal_Chlorine",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4313,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fe8c1451-9806-4575-b066-0b30c239855b",
+      "name": "Chlorine",
+      "nameZh": "氯气",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Nonmetal_Chlorine",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8625,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3c68a192-6518-4c6b-959a-a247e987935f",
+      "name": "Buccaneer Stormbringer Livery",
+      "nameZh": "掠夺者 风暴使者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Buccaneer_IAE2951_Black_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the 2951 IAE with this custom Buccaneer livery. Blending blue and black with white accents, the paint scheme gives the ship an electric new look.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "用这款定制的海盗涂装庆祝 2951 IAE。将蓝色和黑色与白色点缀融为一体,涂装方案赋予飞船电动新外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7c4bc703-a72b-4afb-a2bc-f9eb732dadea",
+      "name": "Buccaneer Redline Livery",
+      "nameZh": "掠夺者 红线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Buccaneer_Red_Red_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring a fierce red base paint with black highlights, the Redline livery gives the Buccaneer a bold new look.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Redline 涂装采用带有黑色亮点的强烈红色底漆,赋予海盗大胆的新外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dccdf68c-4656-4c5e-a617-b9a0ba96542b",
+      "name": "Buccaneer Polar Livery",
+      "nameZh": "掠夺者 极地涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Buccaneer_IAE2951_Grey_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Buccaneer with this white and grey livery specifically designed for the 2951 IAE.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "用这款专为 2951 IAE 设计的白色和灰色涂装改装您的海盗。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5f081514-6ad3-4575-a3e9-14bfe5662043",
+      "name": "Buccaneer Ghoulish Green Livery",
+      "nameZh": "掠夺者 食尸鬼绿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Buccaneer_Ghoulish_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embrace Day of the Vara mischievousness and mayhem any time of the year with this custom Buccaneer livery. It combines metallic green and black for a striking look that highlights the holiday's classic colors.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "拥抱 瓦拉节 一年中的任何时候,这款定制的海盗涂装都是顽皮和混乱。它结合了金属绿色和黑色,打造出引人注目的外观,突出了节日的经典色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79adc158-219a-4f55-9a7c-0ba448920225",
+      "name": "Buccaneer Nightbreak Livery",
+      "nameZh": "掠夺者 夜影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Buccaneer_Black_Black_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Discreetly soar through the night sky in the Buccaneer with the Nightbreak livery, which is primarily black with red highlights.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "穿着海盗号谨慎地翱翔在夜空中,穿着夜幕涂装,该涂装以黑色为主,带有红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15e1bf98-ca1f-440c-af11-c6800369ce3a",
+      "name": "Mule Bushwhacker Livery",
+      "nameZh": "骡 开路者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Mule_Olive_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "When the job calls for crossing forests and grasslands, outfit your Drake Mule with the Bushwhacker livery, which mixes shades of green and grey.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "当合约要求穿越森林和草原时,为你的 德雷克骡 穿上混合绿色和灰色色调的 Bushwhacker 涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cf489d70-4718-4193-824c-10fb08895507",
+      "name": "Mule Ghoulish Green Livery",
+      "nameZh": "骡 食尸鬼绿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Mule_Ghoulish_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embrace Day of the Vara mischievousness and mayhem any time of the year with this custom Mule livery. It combines metallic green and black for a striking look that highlights the holiday's classic colors.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "拥抱 瓦拉节 一年中的任何时候,这款定制的骡子涂装都是顽皮和混乱。它结合了金属绿色和黑色,打造出引人注目的外观,突出了节日的经典色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "47ae7c00-2c44-4f99-83c6-a81beb2df921",
+      "name": "Mule Smokestack Livery",
+      "nameZh": "骡 烟囱涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Mule_Silver_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Mule Smokestack livery features various shades of grey for a sleek and subtle look that's sure to impress while on cargo runs.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "骡烟囱涂装采用各种深浅不一的灰色,打造时尚而微妙的外观,在货运过程中一定会给人留下深刻的印象。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e000391-7e59-4668-8820-68661d1e7a67",
+      "name": "Mule Silverback Livery",
+      "nameZh": "骡 银背涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Mule_Black_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Silverback livery adds a white cargo cover and highlights to contrast the sleek grey frame of the Drake Mule.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Silverback 涂装增加了白色的货舱盖和亮点,与 德雷克骡 的时尚灰色框架形成鲜明对比。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "99b7f9ef-953f-4802-aec5-48f91e107f10",
+      "name": "Mule Reburn Livery",
+      "nameZh": "骡 再燃涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Mule_Black_Cherry",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Who says you can't have a bit of fun while on the job? The Reburn livery for the Drake Mule brings a red tint to the cockpit glass and cargo cover.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "谁说你不能在 合约?Reburn 涂装 德雷克骡 为驾驶舱玻璃和货舱盖带来红色调。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "86965521-cbe5-4587-a13c-2ffd0b76556c",
+      "name": "Lo Classic Kacho",
+      "nameZh": "洛星经典卡乔面",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Box",
+      "subTypeZh": "盒子",
+      "className": "Food_box_bbk_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1498,
+        "height": 0.0422,
+        "length": 0.1497
+      },
+      "occupancyScu": 0.0008,
+      "description": "Big Benny's kacho is based on traditional family recipes straight from Corel, combining springy noodles and a rich, warm broth to create a taste enjoyed the 'verse over. The Lo Classic flavor is the unique blend of spices that got the 'Kacho Kraze' started!",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "30",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Big Benny's kacho 以直接来自 Corel 的传统家庭食谱为基础,结合了弹力面条和浓郁温暖的肉汤,创造出一种\"诗句\"的味道。Lo Classic 口味是\"Kacho Kraze\"的开端的独特香料混合物!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1f634ecf-d8d1-44cd-b5fa-ff9f5cea9074",
+      "name": "Madras Asada Burrito",
+      "nameZh": "马德拉斯烤肉卷饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burrito_torp_01_madras_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.0753,
+        "height": 0.0595,
+        "length": 0.169
+      },
+      "occupancyScu": 0.0008,
+      "description": "Torpedo Burrito crams a full payload of flavor into their signature size-4 multi-grain tortilla wrapped Madras Asada burrito that delivers mouthfuls of spicy grilled beef into every bite.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating",
+          "unit": "",
+          "valueZh": "脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "Torpedo 卷饼 在他们的信号 尺寸-4 多粮玉米饼包裹的马德拉斯烤肉卷饼 每一口都能带来一口辛辣的烤牛肉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "028f5476-9f68-4d88-bd0c-2d6db79d3538",
+      "name": "Magnus IV Water Bottle",
+      "nameZh": "马格努斯IV水壶",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_Screwtop_Tumbler_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0981,
+        "height": 0.252,
+        "length": 0.0981
+      },
+      "occupancyScu": 0.0024,
+      "description": "Boast about your trip to the UEE's most exclusive and elusive destination, Magnus IV. While some still question if the planet actually exists, this refillable water bottle is irrefutable proof that you've totally been there.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "夸耀您的旅行 地球联合帝国最独特、最难以捉摸的目的地 Magnus IV。虽然有些人仍然质疑这个星球是否真的存在,但这款可再填充的瓶装水是无可辩驳的证明,证明你完全去过那里。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13f8566b-57c5-438e-882b-f5c24cf63ed8",
+      "name": "Mug",
+      "nameZh": "马克杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_cup_coffee_01_a_Trash",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A small, handled drinking vessel made from insulating ceramic to help keep bevarages warm.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 900,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "一种由绝缘陶瓷制成的小型手柄饮水器皿,有助于保暖。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "3e723218-e982-4ec1-b430-43583ead0a43",
+      "name": "Mug",
+      "nameZh": "马克杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_mug_coffee_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 200,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "40e4cfd1-bf80-419e-afcb-422820c8e040",
+      "name": "Mug",
+      "nameZh": "马克杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_mug_orison_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "A small, handled drinking vessel made from insulating ceramic to help keep bevarages warm. Features a unique Orison theme.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "一种小型手柄饮水器皿,由绝缘陶瓷制成,有助于保暖。具有独特的 奥里森 主题。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4402ed9f-d1c6-46f4-92c3-0a794934ddd4",
+      "name": "Mug",
+      "nameZh": "马克杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_mug_coffee_fluid_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.135292,
+        "height": 0.135,
+        "length": 0.0901962
+      },
+      "occupancyScu": 0.0005,
+      "description": "A small, handled drinking vessel made from insulating ceramic to help keep bevarages warm.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "一种由绝缘陶瓷制成的小型手柄饮水器皿,有助于保暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6bf95372-8c93-41c6-abdc-be42c104205f",
+      "name": "Mug",
+      "nameZh": "马克杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_mug_coffee_1_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0009,
+      "description": "",
+      "properties": [],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c4ad033-6688-4651-8ddf-f549e3905661",
+      "name": "Mug",
+      "nameZh": "马克杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_mug_coffee_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.135292,
+        "height": 0.135,
+        "length": 0.0901962
+      },
+      "occupancyScu": 0.0005,
+      "description": "A small, handled drinking vessel made from insulating ceramic to help keep bevarages warm.",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 564,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "一种由绝缘陶瓷制成的小型手柄饮水器皿,有助于保暖。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cb0d12d7-77c7-46a6-99e3-86f3dd31afe5",
+      "name": "Mug",
+      "nameZh": "马克杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_mug_coffee_1_b_Triggerfish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2.5,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 200,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c5a6b5c4-5773-4020-bd6a-479b7f69cc34",
+      "name": "Year of the Horse Envelope",
+      "nameZh": "马年红包",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_CY_lunar_envelope_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.2498,
+        "height": 0.0204,
+        "length": 0.3017
+      },
+      "occupancyScu": 0.0012,
+      "description": "A gilded red envelope celebrating the Year of the Horse. Exchanging gilded red envelopes is one of the most popular ways of celebrating Red Festival. Often the envelope may include a small amount of credits inside to help those you care about have a strong start in the upcoming cycle. Growing in popularity is the newer tradition of hiding the envelopes as a way of spreading good fortune and prosperity to those that fate has deemed in need.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "庆祝马年的镀金红包。兑换镀金红包是庆祝火红节最受欢迎的方式之一。 通常,信封里面可能包含少量积分,以帮助您关心的人在即将到来的周期中有一个良好的开端。越来越受欢迎的是隐藏信封的新传统,作为向命运认为需要的人传播好运和繁荣的一种方式。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37a49a6f-78f7-49bb-a419-a049bd3132fb",
+      "name": "Ma's Ready to Eat Chicken Home Stew",
+      "nameZh": "马氏即食炖鸡",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_mre_01_chicken_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Ma's Ready to Eat Chicken Home Stew has the classic taste you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "36",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食炖鸡具有您喜爱的经典口味和您忙碌生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "431c2732-1e3e-45c0-9d1b-9e59f7a8948e",
+      "name": "Ma's Ready to Eat Beef Home Stew",
+      "nameZh": "马氏即食炖牛肉",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_mre_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Ma's Ready to Eat Beef Home Stew has the classic taste you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "36",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食炖牛肉具有您喜爱的经典口味和您忙碌生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e55e76ba-947b-4b9f-92d9-11e3c068e116",
+      "name": "Ma's Ready to Eat Noodle Red",
+      "nameZh": "马氏即食红辣面",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_mre_01_noodle_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Ma's Ready to Eat Noodle Red has the classic spicy taste you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "36",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食红辣面具有您喜爱的经典辛辣口味和您忙碌生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e3986c2-23d9-43aa-bee4-d948c4cf5c06",
+      "name": "Ma's Ready to Eat Chicken Patty Dinner",
+      "nameZh": "马氏即食鸡肉馅饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_mre_01_chicken_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "Ma's Ready to Eat Chicken Patty Dinner has the classic taste you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "40",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食鸡肉馅饼具有您喜爱的经典口味和您忙碌生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8b8db91-ab89-45f1-912d-6b21459239b6",
+      "name": "Ma's Ready to Eat Chicken Patty Dinner",
+      "nameZh": "马氏即食鸡肉馅饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "food_ration_pack_h",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1321845,
+        "height": 0.0276999,
+        "length": 0.1772628
+      },
+      "occupancyScu": 0.0004,
+      "description": "Ma's Ready to Eat Chicken Patty Dinner has the classic taste you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "40",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食鸡肉馅饼具有您喜爱的经典口味和您忙碌生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e2268429-391c-49d4-93b1-2ff86a34b752",
+      "name": "Ma's Ready to Eat Fish Home Stew",
+      "nameZh": "马氏即食家常炖鱼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_mre_01_fish_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Ma's Ready to Eat Fish Home Stew has the classic taste you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "36",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食家常炖鱼具有您喜爱的经典口味和您忙碌生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2fff6a4a-2dd2-4748-a91e-e9ea851ff450",
+      "name": "Ma's Ready to Eat Traveler's Day Dinner",
+      "nameZh": "马氏即食旅行者餐",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_mre_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "Ma's Ready to Eat Traveler's Day Dinner has the traditional taste of this festive meal with all the favorites you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "40",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食旅行者餐具有这种节日大餐的传统口味,包括您喜爱的所有美食以及您忙碌的生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43e66339-c3bc-42c4-935c-a856e1c97dc0",
+      "name": "Ma's Ready to Eat Vegetable Soup",
+      "nameZh": "马氏即食蔬菜汤",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_mre_01_vegetable_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Ma's Ready to Eat Vegetable Soup has the classic taste you love and the convenience your busy life demands.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "36",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "马氏即食蔬菜汤具有您喜爱的经典口味和您忙碌生活所需的便利。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1bb9c577-1561-4904-aafa-4d106810383e",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Vice_Mala",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1507,
+        "height": 0.0351,
+        "length": 0.1287
+      },
+      "occupancyScu": 0.0007,
+      "description": "Digestion of the unique toxins found in the Mala fly causes confusion of the congnitive pathways of the brain and results in synesthesia where different sensory experiences cross and mix. Effects described by users range widely; from being able to see music to tasting colors. Since pain does not register the same way while under the influence of the toxin, many people of have been severely injured while \"sense swapping.\" For example, one user lost their arm after perceiving the heat from a thruster engine as pleasurable.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "在麻蝇中发现的独特毒素的消化会导致大脑认知通路的混乱,并导致不同的感官体验交叉和混合的联觉。用户描述的效果范围很广;从能够看到音乐到品尝颜色。 由于在毒素的影响下疼痛不会以同样的方式记录,因此许多人在\"感觉交换\"时受了重伤。例如,一位用户在感知到来自 推进器 引擎 令人愉悦。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b8ae922-3a49-481b-8c3b-a333980cb91f",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Mala",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3f790519-270d-40ac-9e90-0bc56ee612b3",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Mala",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ba847c7-6c58-4757-bce5-85a870042e71",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Mala",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "741a39f0-fc9a-4560-b7a5-fdfb09bb1ecd",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Mala",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7479eefc-35e1-4608-9a08-9dc80a5bc0b0",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Mala",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a89b60a1-0253-4bd0-ae99-94f20bc0635e",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Mala",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b49e4412-cc20-4355-afd4-96f4d077e1af",
+      "name": "Mala",
+      "nameZh": "玛拉毒素",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Mala",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b7f3f646-6f4b-4660-a3d9-1238a11869e6",
+      "name": "Midas Fish",
+      "nameZh": "迈达斯鱼",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "GoldFish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Found in the rivers on Cassel in the Goss System, the Midas fish's golden color and nocturnal schedule make it a highly sought after addition to aquariums around the universe.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "迈达斯鱼在戈斯系统的卡塞尔河流中发现,其金色和夜间活动时间使其成为宇宙各地水族馆中备受追捧的补充。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7593bd66-377f-4472-89f2-fee872e079da",
+      "name": "Pulse 2956 Auspicious Red Rat Livery",
+      "nameZh": "脉冲 2956吉祥红子鼠涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Lunar_2956_Red_Gold_Rat",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Rat livery. Outfit your Pulse with this bold red base paint complemented by gold accents and a stylized graphic of a rat.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "在新的一年里,用吉祥的红鼠涂装寻求和平与繁荣。用这款大胆的红色底漆为您的 Pulse 配备,辅以金色点缀和风格化的老鼠图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e8d5ea81-fe4c-4763-8b8c-39e42cec0387",
+      "name": "Pulse Undertow Livery",
+      "nameZh": "脉冲 暗潮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Silver_Black_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Speed through the shadows with the Undertow livery and its subtle style mixing black and silver with blue highlights.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "使用 Undertow 涂装及其微妙的风格,将黑色和银色与蓝色高光混合在一起,在阴影中飞驰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b43f871-5737-4ac4-9648-037d5063334d",
+      "name": "Pulse Nightrider Livery",
+      "nameZh": "脉冲 暗夜骑士涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Silver_Silver_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Nightrider livery can easily blend into the blackness of space, but upon closer inspection reveals itself to be silver with lettering spelling Mirai across the bottom half.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Nightrider 涂装很容易融入黑暗的太空,但仔细观察后发现它是银色的,下半部分有字母拼写 未来。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "20296d51-5558-4107-a1fc-c9c43839bc9a",
+      "name": "Pulse Fortuna Livery",
+      "nameZh": "脉冲 福尔图娜涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_StellaFortuna2955_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make luck your co-pilot. Boldly set your sights on the stars and adventure forth in style with the Fortuna livery. This Stella Fortuna themed paint scheme is primarily green with gray accents.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "让幸运成为您的副驾驶。大胆地将目光投向星星,并穿着 Fortuna 涂装以时尚的方式冒险。 这个幸运星节主题的油漆方案主要是绿色和灰色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c963d33-44f1-4ed8-9c55-f3c2efa617d1",
+      "name": "Pulse Auspicious Red Livery",
+      "nameZh": "脉冲 吉祥红涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Lunar_2956_Red_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Auspicious Red livery brings a bold red base paint and striking gold accents to the Pulse.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "吉祥红涂装为 Pulse 带来了大胆的红色底漆和醒目的金色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b981b90d-70c4-404a-9a29-db64108efe7c",
+      "name": "Pulse Crossfire Livery",
+      "nameZh": "脉冲 交火涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Red_Red_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Crossfire livery is a rich red with black highlights, which includes lettering spelling Mirai across the bottom half.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Crossfire 涂装是带有黑色亮点的浓郁红色,其中包括字母拼写 未来 横跨下半部分。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ebf58e6-5744-40ee-8cb5-a4f492338494",
+      "name": "Pulse Corona Livery",
+      "nameZh": "脉冲 日冕涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Orange_Blue_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Spotlight the incredible speed of the Pulse with Corona livery. Its dynamic stylings feature a two-tone blue with an angular orange across the front.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "用 Corona 涂装聚焦 Pulse 令人难以置信的速度。其动感风格采用双色调蓝色,正面有棱角的橙色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43f7c505-eca6-4afb-9340-b6c9b548e9f2",
+      "name": "Pulse Dominion Livery",
+      "nameZh": "脉冲 统治涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Black_Gold_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Primarily black with sumptuous bronze highlights, the Dominion livery is a prestigious Pulse tint that displays a striking but understated elegance.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Dominion 涂装以黑色为主色调,带有华丽的青铜色亮点,是一种久负盛名的 Pulse 色调,展现出引人注目但低调的优雅。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4231964d-0ab6-664b-8a4b-15b75c5b49a3",
+      "name": "Pulse Star Kitten Livery",
+      "nameZh": "脉冲 星空猫涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_White_Pink_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embody Sally the Star Kitten's racing spirit with this custom Mirai Pulse livery. Combining the bright pinks and pale blues of the beloved cartoon mascot, this livery's smiling decals bring a playfulness your competitors are sure to enjoy.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "这款定制的 未来 脉冲涂装体现了 Sally the Star Kitten 的赛车精神。这款涂装的微笑贴花结合了深受喜爱的卡通吉祥物的亮粉色和淡蓝色,为您的竞争对手带来一定会喜欢的俏皮感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4856e1ee-9205-407f-8156-9ad61c055663",
+      "name": "Pulse GCD-Army Livery",
+      "nameZh": "脉冲 GCD-陆军涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Pulse_Grey_Gold_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "In honor of the soldiers who protect the Empire, Mirai crafted this limited-edition GCD-Army livery. The glints of gold against grey camo makes it a memorable choice for the Pulse.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "为了纪念保护帝国的士兵,未来制作了这款限量版 GCD-陆军涂装。金色与灰色迷彩的闪光使其成为 Pulse 令人难忘的选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7cfda00c-7823-4581-8f8c-7a651106a440",
+      "name": "Caterpillar 2949 Best In Show Livery",
+      "nameZh": "毛虫 2949展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_Showdown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Caterpillar with this special 2949 Best in Show livery.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "使用这款特殊的 2949 Best in Show 涂装定制您的 Caterpillar。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70eb9080-5020-4db4-9e5b-2e4992bc553d",
+      "name": "Caterpillar Foundation Guide Livery",
+      "nameZh": "毛虫 奠基节指导涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_Blue_Turquoise",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aeeee893-16e0-4624-955c-d16e75f0ec5b",
+      "name": "Caterpillar Stormbringer Livery",
+      "nameZh": "毛虫 风暴使者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_IAE2950_Grey_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This custom Caterpillar livery was created to celebrate the 2950 IAE on microTech. It blends black and electric blue with white accents to give the ship a cool new look.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "这款定制的 Caterpillar 涂装是为了庆祝 microTech 的 2950 IAE。它融合了黑色和电蓝色,并带有白色点缀,赋予飞船酷炫的新外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9002533-f5a6-4bc6-b136-ace9cb8cce61",
+      "name": "Caterpillar Pirate Livery",
+      "nameZh": "毛虫 海盗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This fearsome Pirate livery for the Caterpillar features an intimidating finish with skull decals and an accounting of nefarious deeds.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "这款可怕的卡特彼勒海盗涂装具有令人生畏的饰面,带有骷髅贴花和对邪恶行为的描述。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "242d261c-f9c9-46b3-a202-01c33c9d16e6",
+      "name": "Caterpillar Hurston Livery",
+      "nameZh": "毛虫 赫斯顿动力涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_GoblinG_H_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Hurston livery for the Caterpillar features the company's logo atop a grey base paint with yellow highlights.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "卡特彼勒的 Hurston 涂装在带有黄色亮点的灰色底漆上印有该公司的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70b2d32e-77b5-47ba-8073-93e07c2d90f9",
+      "name": "Caterpillar ArcCorp Livery",
+      "nameZh": "毛虫 弧光集团涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_GoblinG_A_Red_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The ArcCorp livery for the Caterpillar features the company's logo atop a maroon base paint with black and yellow highlights.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Caterpillar 的 ArcCorp 涂装在带有黑色和黄色亮点的栗色底漆上印有该公司的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6217cead-b368-466e-9060-026d60409288",
+      "name": "Caterpillar Polar Livery",
+      "nameZh": "毛虫 极地涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_IAE2950_Grey_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Caterpillar with this white and grey livery specifically designed for the 2950 IAE event on microTech.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "使用专为 microTech 的 2950 IAE 活动设计的白色和灰色涂装改装您的 Caterpillar。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9fd565a3-c338-4645-a211-aece919d92e1",
+      "name": "Caterpillar IceBreak Livery",
+      "nameZh": "毛虫 破冰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_Luminalia_2951_White_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your Caterpillar with a paint scheme cooler than a snow storm. The IceBreak livery mixes crisp, cool white with a frostbitten blue for an exciting look suitable for any season.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "为您的 Caterpillar 配备比暴风雪更凉爽的油漆方案。IceBreak 涂装将清爽、凉爽的白色与冻伤的蓝色混合在一起,打造适合任何季节的令人兴奋的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5f6eb22e-f7e0-4c87-9e68-27179f217b2a",
+      "name": "Caterpillar Deck the Hull Livery",
+      "nameZh": "毛虫 盛装打扮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_Luminalia_2951_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5e8f217f-449e-46b1-8ede-b78bd3257b45",
+      "name": "Caterpillar Crusader Livery",
+      "nameZh": "毛虫 十字军工业涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_GoblinG_C_Blue_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Crusader livery for the Caterpillar features the company's logo atop a light blue base paint with black and white highlights.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "卡特彼勒的十字军涂装在带有黑白亮点的蓝色底漆上印有该公司的标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2379b054-ef12-418f-aa22-e966ed30f5c5",
+      "name": "Caterpillar Ghoulish Green Livery",
+      "nameZh": "毛虫 食尸鬼绿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_Ghoulish_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embrace Day of the Vara mischievousness and mayhem any time of the year with this custom Caterpillar livery. It combines metallic green and black for a striking look that highlights the holiday's classic colors.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "拥抱 瓦拉节 一年中的任何时候,这款定制的 Caterpillar 涂装都是顽皮和混乱。它结合了金属绿色和黑色,打造出引人注目的外观,突出了节日的经典色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0877710f-546a-401f-9e1f-dd249cb903f3",
+      "name": "Caterpillar microTech Livery",
+      "nameZh": "毛虫 微科公司涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_GoblinG_M_White_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The microTech livery for the Caterpillar features the company's logo atop a white base paint with light blue and grey highlights.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Caterpillar 的 microTech 涂装在白色底漆上印有该公司的标志,带有浅蓝色和灰色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3882f047-8ffb-4e61-abb9-c0f6c22cf57c",
+      "name": "Caterpillar Mistwalker Livery",
+      "nameZh": "毛虫 雾行者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Caterpillar_Fleetweek_Grey_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Become one with the clouds with the Caterpillar Mistwalker livery and its grey camo pattern.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "与云朵融为一体,毛虫雾行者涂装及其灰色迷彩图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aaa63a4b-32ea-48b6-89aa-ed4e682793a9",
+      "name": "Caterpillar Model \"2949 Best in Show\"",
+      "nameZh": "毛虫模型“2949 展会最佳版”",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Model_Caterpillar_BIS_2019",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "This Caterpillar model celebrates the venerated hauler being voted Best in Show at the 2949 Intergalactic Aerospace Expo. Now your hangar can display this highly detailed scale replica of the popular mercantile vessel adorned with the 2949 IAE logo and accompanying pink accent line across the top of the ship.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "这款卡特彼勒型号庆祝了这家受人尊敬的运输车在 2949 星际航空航天博览会上被评为最佳展示。 现在,您的机库可以展示这艘流行商船的高度详细比例复制品,上面装饰着 2949 IAE 标志和飞船顶部的粉红色重点线。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a1ebd3de-aa8d-46f6-a3c1-6a66737a4435",
+      "name": "Merguez Sandwich",
+      "nameZh": "梅洛兹三明治",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_sandwich_twyns_01_merguez_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1327,
+        "height": 0.0304,
+        "length": 0.1386
+      },
+      "occupancyScu": 0.0002,
+      "description": "Crunchy Bremen-style bread is topped with bright torshi liteh, pickled pink onions, and richly spiced lamb sausage. At Twyn's, it's what's inside that counts.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "41",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "松脆的不来梅风格面包上面放着明亮的 torshi liteh、腌制的粉红洋葱和香料浓郁的羊肉香肠。在 Twyn's,里面的东西才是最重要的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "59ea8f20-a2db-44e2-8e42-c7032d2f75ce",
+      "name": "Menarik",
+      "nameZh": "美奈鱼",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "AlienFish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "A striking kingfish that's capable of adapting to many types of environments. It was 'presented' to Humanity by the Xi'An from their preserves in Ealus System.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "一种引人注目的石首鱼,能够适应多种类型的环境。它是西安人从伊鲁斯星系的保护区\"呈现\"给人类的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1a6113e2-cf54-47a0-9f6d-8149c7409e20",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SimpleOpenableObject_HabModule_StorageDoor",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 17,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "25b91169-2958-4df1-8052-e09ee75835b2",
+      "name": "Door",
+      "nameZh": "门",
+      "category": "other",
+      "type": "AttachedPart",
+      "typeZh": "附件",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Door_RN_RoomConnector_Breachable_OpenReverse_Prowler_Utility_Right_Cargo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 7400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "01b4dfc0-cfa5-4f33-8c23-4c7df1da73cf",
+      "name": "Door Control",
+      "nameZh": "门控",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "DRAK_Cutlass_Steel_Switch_SideDoor_Internal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 17,
+      "sourceRecordCount": 10
+    },
+    {
+      "id": "266374f9-aa8e-4379-929e-f8c4497b216c",
+      "name": "Passcode Disk",
+      "nameZh": "密码盘",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "Carryable_1H_SQ_Compboard_CriptoKey_Prelude",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1,
+        "height": 0.03,
+        "length": 0.1
+      },
+      "occupancyScu": 0.0002,
+      "description": "This passcode disk stores a unique multi-phase security identifier used to access locked areas.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "此密码磁盘存储用于访问锁定区域的唯一多阶段安全标识符。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "713bc5fa-4092-47f6-b07d-88f34c9e57f9",
+      "name": "CDF F8C Certification Pass (Platinum)",
+      "nameZh": "民事防御部队 F8C 认证券（白金）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_1H_SQ_Darkwater_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "The Civilian Defense Force is working in conjunction with Anvil Aerospace to test the next generation of volunteers.\n\nThis platinum certification entitles you to a free F8C from Anvil Aerospace, if you can make it to an eligible ship sale kiosk to turn it in.\n\nCheck your mobi for details. \n\nGood luck and let the hunt begin.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "民事防御部队正在与铁砧航天合作,测试下一代志愿者。\n\n此白金认证使您有权获得免费的 F8C 铁砧航天,如果您能前往符合条件的 飞船 销售亭上交。\n\n检查您的 mobi 了解详情。\n\n祝你好运,让狩猎开始吧。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "119c6f43-c538-427a-869e-3713d900d7c3",
+      "name": "CDF F8C Certification Pass (Gold)",
+      "nameZh": "民事防御部队 F8C 认证券（金）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_1H_SQ_Darkwater_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "The Civilian Defense Force is working in conjunction with Anvil Aerospace to test the next generation of volunteers.\n\nThis certification ticket can be redeemed at any rental kiosk to unlock an F8C rental for twenty-four (24) Standard Earth Hours and make the ship available for purchase via the web pledge store.\n\nCongratulations.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "民事防御部队正在与铁砧航天合作,测试下一代志愿者。\n\n此认证门票可在任何租赁亭兑换,以解锁二十四 (24) 个标准地球小时的 F8C 租赁,并通过网络承诺商店购买飞船。\n\n恭喜。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a83b9175-b5f5-4d7c-9346-fa972597749a",
+      "name": "Mushroom Pad Thai",
+      "nameZh": "蘑菇炒金边粉",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Box",
+      "subTypeZh": "盒子",
+      "className": "Food_box_noodle_02_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1498,
+        "height": 0.0422,
+        "length": 0.1497
+      },
+      "occupancyScu": 0.0008,
+      "description": "Roasted mushrooms pair with vegetables and rice noodles in a sweet and tangy tamarind sauce. Light, but filling.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "48",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic",
+          "unit": "",
+          "valueZh": "肥大、低代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "烤蘑菇与蔬菜和米粉搭配甜美浓郁的罗望子酱。照灯,但很饱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9c81d1a4-5108-4776-a904-ac93209b71ee",
+      "name": "Golem Foundation Fest Livery",
+      "nameZh": "魔像 奠基节涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_silver_teal_white",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37f0f3d8-9200-45e0-ae91-a23436ae3eef",
+      "name": "Golem Faultline Livery",
+      "nameZh": "魔像 断层涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Yellow_Grey_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Golem gets a distinct look with the Faultline livery with strategically placed yellow and orange stripes making the ship more visible.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "傀儡采用断层线涂装,具有策略性放置的黄色和橙色条纹,使飞船更加显眼。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4599c9c0-f1d0-4f63-af8c-def1cb01bfb4",
+      "name": "Golem Greysteel Livery",
+      "nameZh": "魔像 灰钢涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Gray_Metal_Metal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Greysteel livery artfully deploys various shades of grey across the Golem for a subtle yet captivating look.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Greysteel 涂装巧妙地在傀儡上部署了各种深浅不一的灰色,营造出微妙而迷人的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0cdeb891-8f22-4890-bce0-3134f28b0b12",
+      "name": "Golem Keystone Livery",
+      "nameZh": "魔像 基石涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_WorkersWeek_White_Blue_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Crisp white with blue accents, the Keystone livery celebrates the workers whose mining, refining, hauling, salvaging, and more have made the empire what it is today.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "清爽的白色和蓝色点缀,Keystone 涂装庆祝了工人,他们的采矿、炼油、运输、打捞等使帝国成为今天的样子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ffc265a3-ec48-42a7-b65f-a327dfdd80f8",
+      "name": "Golem Coalheart Livery",
+      "nameZh": "魔像 煤核涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Grey_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Mine and make yourself less visible against the dark expanse of space with the black and grey Coalheart livery for the Golem.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "我的,让自己在黑暗的太空中不那么显眼,为傀儡涂上黑色和灰色的煤心涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "13742bbe-675e-450e-9b48-5e6bcd4b2dbc",
+      "name": "Golem Cypher Livery",
+      "nameZh": "魔像 密符涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Blue_Black_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Striking green and blue highlights elevate the black base paint of the Cypher livery.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "醒目的绿色和蓝色亮点提升了 Cypher 涂装的黑色底漆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3731eeb4-c7a1-4a5f-826b-68ec801cbacf",
+      "name": "Golem IceBreak Livery",
+      "nameZh": "魔像 破冰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Luminalia_White_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your Golem with a paint scheme cooler than a snow storm. The IceBreak livery mixes crisp, cool white with a frostbitten blue for an exciting look suitable for any season.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "为您的傀儡配备比暴风雪更酷的涂装方案。IceBreak 涂装将清爽、凉爽的白色与冻伤的蓝色混合在一起,打造适合任何季节的令人兴奋的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2b5acde1-50c1-4a6f-afe5-164ac3f1a6ae",
+      "name": "Golem Strongheart Livery",
+      "nameZh": "魔像 强心涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Black_Red_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Strongheart livery for the Golem is a bright and bold red with black highlights.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "傀儡的强心涂装是明亮而大胆的红色,带有黑色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d5a48459-4b61-431b-af35-25ca8aa224f4",
+      "name": "Golem Sunstruck Livery",
+      "nameZh": "魔像 日痕涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Yellow_Gray_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Yellow and white highlights atop a grey base paint gives the Golem a distinct look thanks to the Sunstruck livery.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "灰色底漆上的黄色和白色高光使傀儡具有独特的外观,这要归功于Sunstruck涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7e19ec04-acd7-466e-98e9-857fbc3ca000",
+      "name": "Golem Flashpoint Livery",
+      "nameZh": "魔像 闪点涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Orange_White_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Prominent use of orange offset against white makes the Golem Flashpoint livery highly visible on busy and dangerous work sites.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "橙色与白色的显着使用使 魔像 闪点涂装 在繁忙和危险的工作现场非常明显。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd7c1cb0-8a9a-467a-914e-051d26251918",
+      "name": "Golem Deck the Hull Livery",
+      "nameZh": "魔像 盛装打扮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Luminalia_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "986fa034-1259-43b9-9244-75c2509c8a0d",
+      "name": "Golem Rockfall Livery",
+      "nameZh": "魔像 石落涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Golem_Black_Green_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Rockfall livery blends green and grey earth tones with black to give the Golem a look fitting for a ship made to rip apart rocks.",
+      "properties": [],
+      "detailPage": 17,
+      "descriptionZh": "Rockfall 涂装将绿色和灰色的大地色调与黑色混合在一起,使 Golem 看起来适合用于撕裂岩石的飞船。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b0e33855-c5ae-4267-9aea-c64eee0897b6",
+      "name": "GOLEM MC-4 Ore Pod",
+      "nameZh": "魔像 MC-4 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_Golem_BTGL",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Produced by Drake as an add-on for their GOLEM mining vehicle, this ore pod features tough construction able to withstand the rigors of the job.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "20 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "由 Drake 生产,作为其 GOLEM 采矿载具的附加组件,这款矿荚具有坚固的结构,能够承受严酷的考验 合约.",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "492f7df7-e055-4e71-8623-68f3f670e019",
+      "name": "Molina Mold",
+      "nameZh": "莫利纳霉菌",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_MolinaMold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "This aggressive fungus was first discovered growing within faulty air filters installed in Levski. The spores, when inhaled in high enough concentrations, can make Humans fatally ill.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 17,
+      "descriptionZh": "这种侵略性真菌最初被发现生长在安装在有缺陷的空气过滤器中 列夫斯基.当以足够高的浓度吸入时,会使人类患病。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

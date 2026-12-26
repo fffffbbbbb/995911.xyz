@@ -9,6 +9,7 @@ import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-cache-
 import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
 import { cancelStarMapTool, openStarMapTool } from './星图.js?v=starmap-9';
 import { cancelShipQueryTool, openShipQueryTool } from './舰船查询.js?v=ship-query-2';
+import { cancelItemLookupTool, openItemLookupTool } from './物品查询.js?v=item-query-6';
 import { setToolMessage } from '../公共/接口请求.js?v=mission-query-47';
 
 const toolTitles = {
@@ -24,6 +25,7 @@ const toolTitles = {
     cargo: '货物网格',
     starmap: '星际星图',
     ships: '舰船信息查询',
+    items: '物品查询',
     'executive-hangar': '行政机库',
 };
 
@@ -43,6 +45,7 @@ export function initToolMenu() {
             cancelCargoTool();
             cancelStarMapTool();
             cancelShipQueryTool();
+            cancelItemLookupTool();
             cancelBlueprintTool();
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('mission-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('executive-hangar-modal');
@@ -51,6 +54,7 @@ export function initToolMenu() {
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('merchant-calc-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('starmap-modal');
             document.querySelector('#modal-overlay .modal-content')?.classList.remove('ship-query-modal');
+            document.querySelector('#modal-overlay .modal-content')?.classList.remove('item-query-modal');
             const body = openToolModal(toolTitles[tool] || '工具箱', '');
             if (!body) return;
 
@@ -77,6 +81,7 @@ export function initToolMenu() {
             if (tool === 'cargo') { openCargoTool(body); return; }
             if (tool === 'starmap') { void openStarMapTool(body); return; }
             if (tool === 'ships') { openShipQueryTool(body); return; }
+            if (tool === 'items') { openItemLookupTool(body); return; }
             if (tool === 'executive-hangar') {
                 openExecutiveHangarTool(body);
                 return;

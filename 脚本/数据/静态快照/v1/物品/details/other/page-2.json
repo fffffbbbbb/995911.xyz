@@ -1,0 +1,4331 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 2,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "867fc361-f3b4-4496-aed0-1e6a56bbf12c",
+      "name": "400i Stratus Livery",
+      "nameZh": "400i 层云涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_Grey_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Stratus livery for the 400i punctuates the grey wings and white main body with a vibrant yellow accent border.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "400i 的 Stratus 涂装点缀着灰色的机翼和白色 主要身体 带有鲜艳的黄色边框。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fe83f9f3-32fc-4d06-aa43-9692b1e2a50e",
+      "name": "400i Stormbringer Livery",
+      "nameZh": "400i 风暴使者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_IAE2951_Black_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the 2951 IAE with this custom 400i livery. Blending blue and black with white accents, the paint scheme gives the ship an electric new look.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "用这款定制的 2951i 涂装庆祝 400 IAE。将蓝色和黑色与白色点缀融为一体,涂装方案赋予飞船电动新外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bfdb7f10-0969-4235-8130-25a2a77540b4",
+      "name": "400i Fortuna Livery",
+      "nameZh": "400i 福尔图娜涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_StellaFortuna2952_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make luck your co-pilot. Boldly set your sights on the stars and adventure forth in style with the Fortuna livery. This Stella Fortuna themed paint scheme is primarily green with grey accents.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "让幸运成为您的副驾驶。大胆地将目光投向星星,并穿着 Fortuna 涂装以时尚的方式冒险。 这个幸运星节主题的油漆方案主要是绿色和灰色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b2969cc-defb-46ee-a801-6d44a05ae4ee",
+      "name": "400i Polar Livery",
+      "nameZh": "400i 极地涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_IAE2951_Grey_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your 400i with this white and grey livery specifically designed for the 2951 IAE.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "用专为 2951 IAE 设计的白色和灰色涂装改装您的 400i。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba6d5257-39c7-480a-878b-e5ca64d0dc3c",
+      "name": "400i Calacatta Livery",
+      "nameZh": "400i 卡拉卡塔涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_Black_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Balancing black and white, the Calacatta livery for the 400i accentuates the unique shape of the ship.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "400i 的卡拉卡塔涂装平衡了黑色和白色,突出了飞船的独特形状。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "96283179-6513-4c52-b107-91964ea78242",
+      "name": "400i IceBreak Livery",
+      "nameZh": "400i 破冰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_Luminalia_2954_White_White_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your 400i with a paint scheme cooler than a snow storm. The IceBreak livery mixes crisp, cool white with a frostbitten blue for an exciting look suitable for any season.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "为您的 400i 配备比暴风雪更凉爽的油漆方案。IceBreak 涂装将清爽、凉爽的白色与冻伤的蓝色混合在一起,打造适合任何季节的令人兴奋的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "077087a0-4316-4219-8345-495a306f407a",
+      "name": "400i Deck the Hull Livery",
+      "nameZh": "400i 盛装打扮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_Luminalia_2954_Green_Red_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f05afbb9-4a11-4db0-b16f-dedf73dfb421",
+      "name": "400i Afterglow Livery",
+      "nameZh": "400i 余辉涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_Black_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Black envelopes most of the Afterglow livery for the 400i while orange accent lines provide a pop of color.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "黑色包裹了 400i 的大部分 Afterglow 涂装,而橙色的强调线则提供了流行的色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dd8f059f-b38b-4ec7-8be7-fb9b50c6e6ad",
+      "name": "400i Meridian Livery",
+      "nameZh": "400i 子午线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_400i_CitCon_Meridian",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Meridian livery gives the 400i a simple yet stylish metallic silver finish.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "Meridian 涂装赋予 400i 简单而时尚的金属银色饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "03caed87-84be-4674-ad09-8c4afcfa419c",
+      "name": "600i 2951 Best in Show Livery",
+      "nameZh": "600i 2951展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_BIS2951",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the 600i being voted a Best in Show finalist for 2951 with this special blue and black livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "庆祝 600i 被选为 2951 年最佳表演决赛入围者,穿上这款特殊的蓝色和黑色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e66e8cf2-ce8b-4518-b283-54b76e593a8b",
+      "name": "600i 2953 Ship Showdown Poster",
+      "nameZh": "600i 2953 舰船大对决 海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_BIS_1_d",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "Combining exquisite style and cutting-edge technology, it's easy to understand why Origin's 600i sailed into the final four of 2953's Ship Showdown. This poster celebrates the accomplishment with an image of the multi-role luxury liner soaring through the clouds.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "结合精致的风格和尖端技术,很容易理解为什么 Origin 的 600i 驶入了 2953 飞船对决的四强。 这张海报以翱翔云端的多功能豪华客轮的图像来庆祝这一成就。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "16c0b543-198d-416b-af9f-cb084fe1408a",
+      "name": "600i 2953 Best in Show Livery",
+      "nameZh": "600i 2953展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_BIS2953_Purple_Blue_Cyan",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the Origin 600i being voted a Best in Show finalist for 2953 with this pearlescent purple and cyan livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "庆祝起源 600i 被选为 2953 年最佳展示决赛入围者,采用这款珠光紫色和青色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4295a217-453d-475c-b7b6-f486f6e98e68",
+      "name": "600i 2954 Auspicious Red Dragon Livery",
+      "nameZh": "600i 2954吉祥红辰龙涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_LunarNewYears2954_Red_Gold_Dragon",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Dragon livery. Outfit your ship with this bold red base paint complemented by gold accents and a stylized graphic of a dragon.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "在新的一年里,用吉祥的红龙涂装寻求和平与繁荣。用这种大胆的红色底漆装备你的飞船,辅以金色点缀和龙的风格化图形。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fe66c2d6-3139-4f6e-94bd-05a25accec2e",
+      "name": "600i 2954 Auspicious Red Dog Livery",
+      "nameZh": "600i 2954吉祥红戌狗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_LunarNewYears2954_Red_Gold_Dog",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Dog livery. Outfit your ship with this bold red base paint complemented by gold accents and a stylized graphic of a dog.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "在新的一年里,用吉祥的红狗涂装寻求和平与繁荣。用这种大胆的红色底漆装备你的飞船,辅以金色点缀和风格化的狗图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b787426a-4159-47cd-9137-1a1ee6214c8d",
+      "name": "600i Sterling Livery",
+      "nameZh": "600i 纯银涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_IAE_2952_Metal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Sterling livery gives the 600i a simple yet striking metallic finish with blue highlights.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "Sterling 涂装赋予 600i 简单而引人注目的金属饰面,并带有蓝色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1782c749-a756-4244-96f9-26362c81abeb",
+      "name": "600i Foundation Guide Livery",
+      "nameZh": "600i 奠基节指导涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_Touring_Blue_Turquoise",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b40c698a-38ce-411d-b151-bd532042a679",
+      "name": "600i Fortuna Livery",
+      "nameZh": "600i 福尔图娜涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_StellaFortuna2952_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make luck your co-pilot. Boldly set your sights on the stars and adventure forth in style with the Fortuna livery. This Stella Fortuna themed paint scheme is primarily green with grey accents.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "让幸运成为您的副驾驶。大胆地将目光投向星星,并穿着 Fortuna 涂装以时尚的方式冒险。 这个幸运星节主题的油漆方案主要是绿色和灰色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2cf575b1-925b-42c7-9e0a-5fb888a069a6",
+      "name": "600i Cold Forge Livery",
+      "nameZh": "600i 冷锻涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_600i_IAE_2952_Black_Red",
+      "size": 1,
+      "grade": "B",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Give your 600i a classic metallic tint with stylish red and black highlights with the Cold Forge livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "为您的 600i 提供经典的金属色调,搭配 Cold Forge 涂装,搭配时尚的红色和黑色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bc0c7bfb-1b14-4c45-b407-9a39c1c296f3",
+      "name": "890 Jump Penumbra Livery",
+      "nameZh": "890跃动 半影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_890J_Black_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Inky black and shimmering gold combine for the Penumbra livery, making it an elegant option for the 890 Jump.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "墨黑色和闪闪发光的金色相结合,使其成为 890 跃动的优雅选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ce0e1baa-7357-45bd-8427-192f73745c81",
+      "name": "890 Jump Skyline Livery",
+      "nameZh": "890跃动 天际线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_890J_Blue_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Skyline livery for the 890 Jump is a beautiful blue with red highlights.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "890 跃动的天际线涂装是带有红色亮点的美丽蓝色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "511ff0e3-8983-4862-b971-38283d0e1909",
+      "name": "890 Jump Meridian Livery",
+      "nameZh": "890跃动 子午线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_890J_Steel",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Origin Jumpworks",
+      "manufacturerZh": "起源跃动",
+      "manufacturerCode": "ORIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Meridian livery gives the 890 Jump a simple yet stylish metallic silver finish.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "Meridian 涂装赋予 890 跃动简单而时尚的金属银色饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "31c8dbf7-3a1f-433d-a3a4-8652dafd99c3",
+      "name": "2942 Bond Plaque",
+      "nameZh": "2942债卷墙饰",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Bond-2942",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Plaque: Bond-2942 Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Plaque",
+          "label": "牌匾",
+          "value": "Bond-2942 Description",
+          "unit": "",
+          "valueZh": "Bond-2942 描述"
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "(PH) 牌匾:Bond-2942 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6156212-2ba5-465b-b27e-d8eaeacae085",
+      "name": "2943 Bond Plaque",
+      "nameZh": "2943债卷墙饰",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Bond-2943",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Plaque: Bond-2943 Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Plaque",
+          "label": "牌匾",
+          "value": "Bond-2943 Description",
+          "unit": "",
+          "valueZh": "Bond-2943 描述"
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "(PH) 牌匾:Bond-2943 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4e43e52-0d8e-4675-9494-967425bb600e",
+      "name": "2944 Bond Plaque",
+      "nameZh": "2944债卷墙饰",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Bond-2944",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Plaque: Bond-2944 Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Plaque",
+          "label": "牌匾",
+          "value": "Bond-2944 Description",
+          "unit": "",
+          "valueZh": "Bond-2944 描述"
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "(PH) 斑块:Bond-2944 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c510bee5-bb69-4eae-9466-4fdb9664561e",
+      "name": "2945 Bond Plaque",
+      "nameZh": "2945债卷墙饰",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Bond-2945",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Plaque: Bond-2945 Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Plaque",
+          "label": "牌匾",
+          "value": "Bond-2945 Description",
+          "unit": "",
+          "valueZh": "Bond-2945 描述"
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "(PH) 斑块:Bond-2945 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ec202f06-5dc2-4369-a591-99740c8db287",
+      "name": "2954 Red Festival Poster",
+      "nameZh": "2954 火红节 海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_feb2023_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "Celebrate the Red Festival and 2954 being the year of the dog with this colorful poster. It features adorable dogs and stormwals set against a stylized red and blue background. It also honors the festival's historic ties to Earth with \"Happy New Year\" written in two languages that originated on Humanity's homeworld.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "用这张彩色海报庆祝火红节和 2954 年是狗年。它以可爱的狗和风暴为特色,背景是风格化的红色和蓝色背景。 它还用两种起源于人类家园的语言写成的\"新年快乐\"来纪念该节日与地球的历史联系。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "31142a63-5179-48e5-b382-a705d8d01672",
+      "name": "2954 Tempt Fate Tankard",
+      "nameZh": "2954 挑战命运啤酒杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_mug_stella_fortuna_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "Featuring a clover motif with an antique finish, this pewter and brass tankard is perfect for making a traditional Stella Fortuna toast to \"Tempt Fate.\"",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 780,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款锡和黄铜酒杯采用古色古香饰面的三叶草图案,非常适合制作传统的幸运星节 祝酒 \"诱惑命运\"。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2d01142c-0199-4ac2-9589-21096a16b98d",
+      "name": "2954 Luck's Favor Tankard",
+      "nameZh": "2954 幸运眷顾啤酒杯",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Drink_mug_stella_fortuna_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0957,
+        "height": 0.1254,
+        "length": 0.0873
+      },
+      "occupancyScu": 0.0008,
+      "description": "Beautifully crafted from genuine wood with pewter accents, this Stella Fortuna themed tankard features a compass star and a reminder that \"Luck Favors the Bold.\"",
+      "properties": [
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 780,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款幸运星节主题酒杯采用纯木制成,带有锡制装饰,带有指南针星和\"运气眷顾大胆\"的提醒。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4cd28a2d-1185-4422-90ba-f3aad5e70533",
+      "name": "Apollo Shockwave Livery",
+      "nameZh": "阿波罗 冲击波涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Apollo_Blue_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The subtle style of the Shockwave livery brings an appealing blue with orange highlights to the Apollo.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "Shockwave 涂装的微妙风格为 Apollo 带来了迷人的蓝色和橙色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "69960efa-0a33-4066-b038-85fafa550d95",
+      "name": "Apollo Delphi Livery",
+      "nameZh": "阿波罗 德尔斐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Apollo_Black_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Delphi livery turns the Apollo black with shimmering gold highlights.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "德尔福涂装将 Apollo 变成黑色,带有闪闪发光的金色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3dd89b6c-69f5-4826-97b2-e493f89c051c",
+      "name": "Apollo Frontline Livery",
+      "nameZh": "阿波罗 前线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Apollo_Grey_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make the Apollo more discreet with the Frontline livery, which turns the front half grey with a white back half and red highlights.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "使用 Frontline 涂装使 Apollo 更加低调,它使前半部分变成灰色,后半部分为白色和红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cb86f3e4-5d3e-40b3-85c2-4feb918c95d7",
+      "name": "Apollo Lifeline Livery",
+      "nameZh": "阿波罗 生命线涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Apollo_Teal_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Swoop in to save the day in style with the Lifeline livery for the Apollo. It features a base white paint with teal and red highlights.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "穿上 Apollo 的 Lifeline 涂装,以时尚的方式拯救世界。它具有带有青色和红色亮点的底白色油漆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72c72134-4560-4c35-9dc7-2408e3efeed4",
+      "name": "Apollo Olympian Livery",
+      "nameZh": "阿波罗 圣佑涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Apollo_Silver_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Be a beacon of hope with the Olympian livery for the Apollo with its striking silver and blue paint.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "成为阿波罗号的奥林匹亚涂装,成为希望的灯塔,其醒目的银色和蓝色油漆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1346454b-ba8e-469c-b38c-cfd8a97d6080",
+      "name": "Apollo Alliance Aid Red & Gold Livery",
+      "nameZh": "阿波罗 援助联盟红金涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RSI_Apollo_Clean_Air_Red_Teal_Gold_B",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Showcase your dedication to helping Alliance Aid assist the people of Levski during their time of need with this red livery with golden accents.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "展示您对帮助的奉献精神 援助联盟 在人们需要的时候帮助他们 用这种带有金色点缀的红色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "35d1e4cc-b244-47bf-9b40-f73441cfaa63",
+      "name": "Apollo Alliance Aid Red Livery",
+      "nameZh": "阿波罗 援助联盟红色涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_RSI_Apollo_Clean_Air_Red_Teal_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Showcase your dedication to helping Alliance Aid assist the people of Levski during their time of need with this red livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "展示您对帮助的奉献精神 援助联盟 在人们需要的时候帮助他们 这件红色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40f36374-37de-9184-e880-cc5ac6c7749e",
+      "name": "Apollo Tier 1 Module Right",
+      "nameZh": "阿波罗1级模块 右侧",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Apollo_Module_Right_Tier_1",
+      "size": 3,
+      "grade": "C",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 50,
+        "height": 10,
+        "length": 30
+      },
+      "occupancyScu": 180,
+      "description": "This module contains 1x Tier 1 medical bed.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "该模块包含 1x Tier 1 医疗床。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4adb053e-bc0a-34a1-a3bd-7c9fc2267e84",
+      "name": "Apollo Tier 1 Module Left",
+      "nameZh": "阿波罗1级模块 左侧",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Apollo_Module_Left_Tier_1",
+      "size": 3,
+      "grade": "C",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 50,
+        "height": 10,
+        "length": 30
+      },
+      "occupancyScu": 180,
+      "description": "This module contains 1x Tier 1 medical bed.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "该模块包含 1x Tier 1 医疗床。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4f374a14-98ec-5481-2c07-dd369c257dbe",
+      "name": "Apollo Tier 2 Module Right",
+      "nameZh": "阿波罗2级模块 右侧",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Apollo_Module_Right_Tier_2",
+      "size": 3,
+      "grade": "C",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 50,
+        "height": 10,
+        "length": 30
+      },
+      "occupancyScu": 180,
+      "description": "This module contains 2x Tier 2 medical beds.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "该模块包含 2 张 Tier 2 医疗床。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "481205b3-941e-f870-b016-57b8f9e63b88",
+      "name": "Apollo Tier 2 Module Left",
+      "nameZh": "阿波罗2级模块 左侧",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Apollo_Module_Left_Tier_2",
+      "size": 3,
+      "grade": "C",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 50,
+        "height": 10,
+        "length": 30
+      },
+      "occupancyScu": 180,
+      "description": "This module contains 2x Tier 2 medical beds.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "该模块包含 2 张 Tier 2 医疗床。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "41eb4311-f7d4-8db4-1cb5-f77b32eb5c80",
+      "name": "Apollo Tier 3 Module Right",
+      "nameZh": "阿波罗3级模块 右侧",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Apollo_Module_Right_Tier_3",
+      "size": 3,
+      "grade": "C",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 50,
+        "height": 10,
+        "length": 30
+      },
+      "occupancyScu": 180,
+      "description": "This module contains 3x Tier 3 medical beds.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "该模块包含 3 张 Tier 3 医疗床。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4983357f-cfe5-148f-8573-653efce249a2",
+      "name": "Apollo Tier 3 Module Left",
+      "nameZh": "阿波罗3级模块 左侧",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Apollo_Module_Left_Tier_3",
+      "size": 3,
+      "grade": "C",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 50,
+        "height": 10,
+        "length": 30
+      },
+      "occupancyScu": 180,
+      "description": "This module contains 3x Tier 3 medical beds.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "该模块包含 3 张 Tier 3 医疗床。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d0faf7c-78be-4768-8291-1545f84c7487",
+      "name": "Armin Trask Action Figure",
+      "nameZh": "阿尔敏 特拉斯克 人物雕像",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Actn_Figure_Outpost_Worker_Cen",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Not every hero can be found dogfighting through space, some heroes can see every day. Part of Takuetsu's Citizen Series, this exquisitely crafted figure depicts an outpost worker doing what they do best: surviving. Modeled with a Gyson softshell helmet and multitool, this worker's ready to tackle all the hardships and repairs needed to maintain an outpost in an inhospitable environment.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "不是每个英雄都能在太空中进行混战,有些英雄每天都可以看到。作为卓越公民系列的一部分,这个制作精美的人物描绘了一名 前哨站 工人做他们最擅长的事情:生存。 这名工人以 Gyson 软壳头盔和多功能工具为模型,随时准备解决维护所需的所有困难和维修 前哨站 在恶劣的环境中。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1ad2701e-8e09-4a8f-b652-307682e024c1",
+      "name": "Armin Trask Action Figure (Imperator Edition)",
+      "nameZh": "阿尔敏 特拉斯克 人物雕像（帝皇版）",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Actn_Figure_Outpost_Worker_Imp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Not every hero can be found dogfighting through space, some heroes can see every day. Part of Takuetsu's Citizen Series, this exquisitely crafted figure depicts an outpost worker doing what they do best: surviving. Modeled with a Gyson softshell helmet and multitool, this worker's ready to tackle all the hardships and repairs needed to maintain an outpost in an inhospitable environment.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "不是每个英雄都能在太空中进行混战,有些英雄每天都可以看到。作为卓越公民系列的一部分,这个制作精美的人物描绘了一名 前哨站 工人做他们最擅长的事情:生存。 这名工人以 Gyson 软壳头盔和多功能工具为模型,随时准备解决维护所需的所有困难和维修 前哨站 在恶劣的环境中。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "91914070-df29-4be8-a6bb-0710532c6a08",
+      "name": "Agrodolce Delight Kacho",
+      "nameZh": "阿格道奇欢喜卡乔面",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Box",
+      "subTypeZh": "盒子",
+      "className": "Food_box_bbk_01_agrodolce_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1498,
+        "height": 0.0422,
+        "length": 0.1497
+      },
+      "occupancyScu": 0.0008,
+      "description": "Big Benny's kacho is based on traditional family recipes straight from Corel, combining springy noodles and a rich, warm broth to create a taste enjoyed the 'verse over. The Agrodolce Delight flavor has strong blast of sweet and sour vinegar flavor that is sure to have you coming back for more.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "30",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "Big Benny's kacho 以直接来自 Corel 的传统家庭食谱为基础,结合了弹力面条和浓郁、温暖的肉汤,创造出令人愉悦的味道。 Agrodolce Delight 口味具有浓郁的酸甜味道,一定会让您回味无穷。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2ca3e398-1632-4a2f-a43a-d49451935976",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_AmioshiPlague",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "526b67da-2ff4-46ef-9886-ab307a737c49",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_AmioshiPlague",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "56b8e65f-b858-48d2-9915-c7d1a6e5d8b3",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_AmioshiPlague",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "87e82811-8dac-4f11-b004-ab61c1d0e593",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_AmioshiPlague",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8cb9b9d4-f5d5-4c34-8cab-b86f8e8638b2",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_AmioshiPlague",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "95fbd27c-d288-46fc-9890-a43d3e645124",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_AmioshiPlague",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "96e0eec0-d989-4093-9405-2a1577d689b4",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_AmioshiPlague",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1928,
+        "height": 0.1976,
+        "length": 0.1614
+      },
+      "occupancyScu": 0.0037,
+      "description": "Not nearly as ominous as its name, the Amioshi Plague is an invasive lichen that grows in the cracks of rocks. While the core of the lichen burrows out of sight to try and absorb as much moisture as it can find, the part near the surface sprouts hooded scales that eject spores to spread to other rocks. It's relatively short maturation period is the origin of its name.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "并不像它的名字那么不祥, 阿米什瘟疫是一种侵入性地衣,生长在岩石的裂缝中。 虽然地衣的核心会挖出视线之外的洞穴,试图尽可能多地吸收水分,但靠近表面的部分会长出带帽的鳞片,喷出孢子扩散到其他岩石上。它相对较短的成熟期是它名字的由来。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b6e11c93-537a-4d86-bb70-53c03f5bf8e1",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_AmioshiPlague",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bc626b5c-12ba-4d72-8a79-6677abf8f2b1",
+      "name": "Amioshi Plague",
+      "nameZh": "阿米什瘟疫",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_AmioshiPlague",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f32047cd-91ad-4a4d-a551-cfe9254990a7",
+      "name": "Archibald Hurston Figurine",
+      "nameZh": "阿奇博尔德·赫斯顿雕像",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_1H_CY_flair_hurston_statue_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.2,
+        "height": 0.47,
+        "length": 0.19
+      },
+      "occupancyScu": 0.0187,
+      "description": "A brushed bronze scale replica of the statue commemorating the late Archibald Hurston, former CEO of Hurston Dynamics, that can be seen prominently displayed in the Lorville Central Business District.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "纪念已故首席执行官阿奇博尔德·赫斯顿 (Archibald Hurston) 的雕像的拉丝青铜比例复制品 赫斯顿动力,可以在罗威尔中央商务区的显眼位置看到。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9ac8aa42-e352-4722-a3f8-23d235edc167",
+      "name": "Asgard 2955 Ship Showdown Poster",
+      "nameZh": "阿斯加德 2955 舰船大对决 海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_BIS_3_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "Featuring a massive ramp designed to accommodate large ground vehicles and the rapid deployment of troops and supplies, it's no surprise the Anvil Asgard found itself in the final four of the 2955 Ship Showdown. This poster honors the accomplishment with an image of the ship streaking across colorful, cloud-filled sky.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "铁砧 阿斯加德 拥有一个巨大的坡道,旨在容纳大型地面车辆,并能快速部署部队和 补给,毫不奇怪 铁砧 阿斯加德 在 2955 飞船对决的最后四强中。 这张海报以飞船在五颜六色、云雾缭绕的天空中划过的图像来纪念这一成就。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "21e8ead3-4020-4bee-a941-5913f12a7ee9",
+      "name": "Asgard Best in Show 2955 Livery",
+      "nameZh": "阿斯加德 2955展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_BIS2955_Orange_Black_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Commemorate the Asgard making the final four of the 2955 Ship Showdown with this striking metallic orange and black Best in Show livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "纪念阿斯加德号进入 2955 飞船对决的最后四强,使用这款醒目的金属橙色和黑色最佳展示涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7bb38be-d5eb-427d-9e29-70f910c6a5e6",
+      "name": "Asgard SteelTek Livery",
+      "nameZh": "阿斯加德 钢纹涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Silver_Silver_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The SteelTek livery features a shining metallic coating with a Damascus pattern that runs across the surface of the Asgard.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "SteelTek 涂装采用闪亮的金属涂层,带有大马士革图案,横跨阿斯加德的表面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f536fd69-3c41-4962-9d9a-52949ac9f9ed",
+      "name": "Asgard Sand Sea Livery",
+      "nameZh": "阿斯加德 沙海涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Beige_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Sand Sea livery for the Asgard is primarily beige with black and red accents.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "Asgard 的 Sand Sea 涂装主要是米色,带有黑色和红色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9b99bf98-c0df-4221-9a90-883840b0115d",
+      "name": "Asgard Skullcrusher Livery",
+      "nameZh": "阿斯加德 碎颅者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Black_Grey_Red_Pirate_Skull",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Exude attitude with the Skullcrusher livery for the Asgard, which features a massive skull across the top.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "用阿斯加德的骷髅粉碎者涂装散发出态度,其顶部有一个巨大的骷髅头。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d92e1048-724f-424f-8b7a-e7bb6d5e4551",
+      "name": "Asgard Sky Forge Livery",
+      "nameZh": "阿斯加德 天锻涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Blue_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Mainly blue, the Sky Forge livery for the Asgard also features black and red accents.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "Asgard 的 Sky Forge 涂装以蓝色为主,也采用黑色和红色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "98c50b9d-7a2d-4917-9da7-53b455ac96dc",
+      "name": "Asgard Savannah Livery",
+      "nameZh": "阿斯加德 稀树草原涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Green_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make the Asgard green with black and yellow accents with the Savannah livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "让阿斯加德成为绿色,带有黑色和黄色的点缀,并带有萨凡纳涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d79a5edf-48a7-434c-8dad-44b3358bfa10",
+      "name": "Asgard Nightbreak Livery",
+      "nameZh": "阿斯加德 夜影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Black_Black_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Discreetly soar through the night sky in the Asgard with the Nightbreak livery, which is primarily black with red highlights.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "在阿斯加德中谨慎地翱翔夜空,穿上夜幕涂装,该涂装以黑色为主,带有红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "50caf105-9039-473d-9f7a-e23710405a98",
+      "name": "Asgard Valhalla Livery",
+      "nameZh": "阿斯加德 英灵殿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_VIP_Copper",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Valhalla livery melds a dazzling copper finish with green accents to give the Asgard a truly distinct appearance.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "Valhalla 涂装将耀眼的铜色饰面与绿色装饰融为一体,赋予 Asgard 真正独特的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4236dde-81e6-489f-be03-c1fc09b5e8df",
+      "name": "Asgard Last Light Livery",
+      "nameZh": "阿斯加德 余辉涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Black_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Wrap your Asgard in a black base with yellow accents with the Last Light livery.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "将你的阿斯加德包裹在带有黄色点缀的黑色底座上,并带有最后的照灯涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5b8d4cb7-b36e-41a9-845f-705aa75d814d",
+      "name": "Asgard Alliance Aid Green Livery",
+      "nameZh": "阿斯加德 援助联盟绿色涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Asgard_Clean_Air_Green_Green_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Showcase your dedication to helping Alliance Aid assist the people of Levski during their time of need with this green livery with yellow accents.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "展示您对帮助的奉献精神 援助联盟 在人们需要的时候帮助他们 用这种带有黄色点缀的绿色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "557bbc8a-50d5-445c-9e60-ca523996d99d",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Aslarite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60faf682-8595-44e4-98fb-5eb950f5da2d",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Aslarite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "89c06181-cc47-40cd-a874-caf94dc990c7",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Aslarite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b7b399a5-d8bc-4a80-9b58-ca0a5939ae04",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Mineral_Aslarite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bcbe9836-2fa0-4d75-8522-a01383230295",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Aslarite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d17e1462-721e-4480-89e1-fef8f3806f61",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Aslarite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d4a481f5-0584-45bc-9b7e-ccfa2441c2df",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Aslarite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dbfad77e-814a-4617-8f83-ff4bc828e63b",
+      "name": "Aslarite",
+      "nameZh": "阿斯莱晶体",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Aslarite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0a0eb78e-6ef8-4899-9182-44e6f3bee40a",
+      "name": "Aslarite (Raw)",
+      "nameZh": "阿斯莱晶体（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Raw_Aslarite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "43555b27-4345-40f1-b859-94c904e894f8",
+      "name": "Aslarite (Raw)",
+      "nameZh": "阿斯莱晶体（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Raw_Aslarite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4b2a0236-84de-45cb-a36b-3ad038977428",
+      "name": "Aslarite (Raw)",
+      "nameZh": "阿斯莱晶体（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Raw_Aslarite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b2e7271a-5c3d-4b32-93c5-415a8271fa4b",
+      "name": "Aslarite (Raw)",
+      "nameZh": "阿斯莱晶体（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Raw_Aslarite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bd1093ce-b47d-4447-92e7-55de23746de5",
+      "name": "Aslarite (Raw)",
+      "nameZh": "阿斯莱晶体（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Raw_Aslarite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c97ff34d-cc47-41cb-bf5a-30ad99f59a12",
+      "name": "Aslarite (Raw)",
+      "nameZh": "阿斯莱晶体（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Raw_Aslarite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7ef778e-e9ff-422b-b77c-0fa63a26fc5f",
+      "name": "Aslarite (Raw)",
+      "nameZh": "阿斯莱晶体（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Raw_Aslarite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9b0bba60-25e5-4bb1-a31b-cafdbca14271",
+      "name": "Ermer Family Farms Coffee Ice Cream",
+      "nameZh": "埃尔默农庄咖啡冰淇淋",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_icecream_eff_01_coffee_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0764,
+        "height": 0.2024,
+        "length": 0.0751
+      },
+      "occupancyScu": 0.0007,
+      "description": "This premium 100% real dairy ice cream blended with freshly brewed medium-roast coffee is handcrafted by the skilled artisans at Ermer Family Farms.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款优质的 100% 纯乳冰淇淋与现煮的中度烘焙咖啡混合在一起,由 Ermer Family Farms 的熟练工匠手工制作。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "30afcb8f-3afc-42c7-a860-34c630729823",
+      "name": "Ermer Family Farms Chibanzoo Ice Cream",
+      "nameZh": "埃尔默农庄千叶祖果冰淇淋",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_icecream_eff_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0764,
+        "height": 0.2024,
+        "length": 0.0751
+      },
+      "occupancyScu": 0.0007,
+      "description": "This premium 100% real dairy ice cream blended with all natural chunks of Chibanzoo fruit is handcrafted by the skilled artisans at Ermer Family Farms.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款优质的 100% 纯正乳制品冰淇淋与所有天然的 Chibanzoo 水果块混合在一起,由 Ermer Family Farms 的熟练工匠手工制作。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff44929e-c067-4a2d-95cf-41809d61dde0",
+      "name": "Ermer Family Farms Chocolate Ice Cream",
+      "nameZh": "埃尔默农庄巧克力冰淇淋",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_icecream_eff_01_choc_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0764,
+        "height": 0.2024,
+        "length": 0.0751
+      },
+      "occupancyScu": 0.0007,
+      "description": "This premium 100% real dairy ice cream blended with rich creamy chocolate is handcrafted by the skilled artisans at Ermer Family Farms.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款优质的 100% 纯乳冰淇淋与浓郁的奶油巧克力混合,由 Ermer Family Farms 的熟练工匠手工制作。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "451f6eb0-987a-4873-a552-dedbbdd54367",
+      "name": "Ermer Family Farms Chocolate Milk",
+      "nameZh": "埃尔默农庄巧克力牛奶",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_milk_01_chocolate_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "This premium 100% real dairy milk blended with rich chocolate is bottled fresh at Ermer Family Farms.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "30",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "09",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这种优质的 100% 纯牛奶与浓郁的巧克力混合,在 Ermer Family Farms 新鲜装瓶。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7441f131-fa39-452c-89a7-ef23b41fee52",
+      "name": "Ermer Family Farms Fat Free Ice Cream",
+      "nameZh": "埃尔默农庄无脂冰淇淋",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_icecream_eff_01_fatfree_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0764,
+        "height": 0.2024,
+        "length": 0.0751
+      },
+      "occupancyScu": 0.0007,
+      "description": "This premium 100% fat free, real dairy ice cream blended with natural vanilla is handcrafted by the skilled artisans at Ermer Family Farms.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款优质的 100% 脱脂、真正的乳制品冰淇淋与天然香草混合,由 Ermer Family Farms 的熟练工匠手工制作。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9a3fab17-5efc-40c5-ac50-f4c752c0a7bf",
+      "name": "Ermer Family Farms Lunes Ice Cream",
+      "nameZh": "埃尔默农庄月果冰淇淋",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_icecream_eff_01_lunes_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0764,
+        "height": 0.2024,
+        "length": 0.0751
+      },
+      "occupancyScu": 0.0007,
+      "description": "This premium 100% real dairy ice cream blended with all natural Lunes fruit puree is handcrafted by the skilled artisans at Ermer Family Farms.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "这款优质的 100% 纯乳冰淇淋与全天然 Lunes 果泥混合,由 Ermer Family Farms 的熟练工匠手工制作。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5eeb1c87-8acf-41dd-ab37-4e82348b1553",
+      "name": "Esperia Talon",
+      "nameZh": "埃斯佩里亚 利爪",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Talon_Default",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Talon represents Esperia's continuing effort to preserve historically significant Tevarin ship designs. A maneuverable single-seat combat ship with light armor but powerful, directional \"Phalanx\" shields, the Talon is made to strike first and strike hard before using the shields to cover its escape.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Esperia",
+          "unit": "",
+          "valueZh": "埃斯佩里亚"
+        },
+        {
+          "group": "物品参数",
+          "key": "Focus",
+          "label": "专注",
+          "value": "Light Fighter",
+          "unit": "",
+          "valueZh": "轻型战斗机"
+        }
+      ],
+      "detailPage": 2,
+      "descriptionZh": "利爪武器系统代表了埃斯佩里亚为保护具有历史意义的 Tevarin 飞船设计所做的持续努力。 一种机动的单座椅战斗飞船,带有照灯装甲,但具有强大的定向\"方阵\"盾牌,利爪武器系统旨在先发制人,在使用盾牌掩护其逃跑之前先发制人并猛烈打击。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "39fc3d72-496b-40e8-8861-94e4285c16f1",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Agricium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "541740b1-66ae-496c-a88a-cc1b0028745d",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Agricium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6a86de83-c86b-43d7-841f-64e741aa1a54",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Agricium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6b701a3c-d5f0-4816-a143-f3af654b3f51",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Agricium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "852851b1-d8d2-4fdb-80c2-994df3749c6b",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Agricium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8e462ace-0b0e-49ce-b722-ea687101911c",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Agricium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "921fe800-7ae7-4945-82e7-4352d131516b",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Agricium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ad671bda-e44f-44b5-b5a6-de0bacccd61e",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_metal_agricium_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.6112626,
+        "height": 0.6112626,
+        "length": 0.6112626
+      },
+      "occupancyScu": 0.2284,
+      "description": "A rare and valuable silvery metal with a blue-green sheen. Malleable, ductile, and largely non-reactive.",
+      "properties": [],
+      "detailPage": 2,
+      "descriptionZh": "一种稀有且珍贵的银色金属,具有蓝绿色光泽。可延展性、延展性,并且基本上不发生反应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e18c83d7-a53b-400e-909d-4696495454f5",
+      "name": "Agricium",
+      "nameZh": "艾格瑞金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Agricium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "41d7dbd7-c2b7-4b36-9787-f6b7a4c92be2",
+      "name": "Agricium (Ore)",
+      "nameZh": "艾格瑞矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Agricium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "724b2fcc-f89d-4474-ac95-c9d02399b345",
+      "name": "Agricium (Ore)",
+      "nameZh": "艾格瑞矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Agricium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7664d820-d2d5-44c2-b85d-3d2e2d5766e1",
+      "name": "Agricium (Ore)",
+      "nameZh": "艾格瑞矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Agricium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a5e8e1e0-e818-47cb-9ddc-c0952f6a0b4a",
+      "name": "Agricium (Ore)",
+      "nameZh": "艾格瑞矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Agricium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 2,
+      "sourceRecordCount": 1
+    }
+  ]
+}

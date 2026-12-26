@@ -1,0 +1,3878 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 24,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "026dd443-f17b-45bf-b18d-fbdef6e8c7b3",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Iron",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "07fa39d2-97a3-4155-9660-dcc2324a47a5",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Iron",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0f08fc1d-bfeb-4781-aa22-59aa7e6ad26b",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Iron",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1b519781-eaa8-42e4-8f24-228cf833d104",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_metal_iron_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.4952093,
+        "height": 0.4952093,
+        "length": 0.4952093
+      },
+      "occupancyScu": 0.1214,
+      "description": "Element Fe, strong, malleable, highly susceptible to rust and found in large volume across most star systems.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "铁元素,坚固、延展性强、极易生锈,并且在大多数恒星系统中都存在大量。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "332096b9-1cbf-436d-b8b0-5ed422c23da9",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Iron",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "56f5535b-fb4f-4afd-a890-8502426049b5",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Iron",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "68ddc1b2-689d-47ea-bf31-82e70c7c6835",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Iron",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "935cf432-577b-409b-af69-3a3ca0753e4d",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Iron",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bba17984-86e7-4002-aab7-f33f1279fe1f",
+      "name": "Iron",
+      "nameZh": "铁",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Iron",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fcca6262-26ab-499e-9f68-308278d0413d",
+      "name": "Ironclad Sediment Livery",
+      "nameZh": "铁甲 沉积涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ironclad_Beige_Beige_Beige",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "When the job takes you to the back end of nowhere and back again, there's the Sediment livery which coats the Ironclad in a robust shade of brown.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "当 合约 带你去无处可去的地方,然后又回来,有 Sediment 涂装,它给 Ironclad 涂上了浓郁的棕色阴影。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c096b55c-1a55-4698-bf6b-0d950cdc3908",
+      "name": "Ironclad Wind Chill Livery",
+      "nameZh": "铁甲 风寒涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ironclad_Cream_Silver_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Wind Chill livery for the Ironclad features crisp white paint with black highlights and silver accents.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "Ironclad 的 Wind Chill 涂装采用清爽的白色油漆,带有黑色亮点和银色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d012cfcd-e89c-42e4-aa82-1a32158ca9be",
+      "name": "Ironclad Skull and Crossbones Livery",
+      "nameZh": "铁甲 海盗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ironclad_Black_Black_Red_Pirate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This livery embraces classic pirate iconography by featuring several skull and crossbones symbols across the Ironclad's dark hull with blood red highlights.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "这种涂装采用了经典的海盗形象,在铁甲舰的深色船体上印有几个骷髅头和交叉骨符号,并带有血红色的亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "71eeccc9-4388-4794-b4e2-11457f39f779",
+      "name": "Ironclad Aquamarine Livery",
+      "nameZh": "铁甲 海蓝涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ironclad_Metal_Metal_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Aquamarine livery for the Ironclad gives a metallic teal base with subtle yellow accents to make a statement, before you throw a punch.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "Ironclad 的海蓝宝石涂装采用金属青色底色,带有微妙的黄色调,在您出拳之前彰显个性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7111ad7-67d4-497f-84fc-783d16ad4c9f",
+      "name": "Ironclad Commando Livery",
+      "nameZh": "铁甲 突击队涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ironclad_Olive_Olive_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Primarily green with yellow accents, the Commando livery allows the Ironclad to blend in with forests and verdant locations.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "突击队涂装以绿色为主,带有黄色点缀,使铁甲舰能够与森林和青翠的地方融为一体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8e0c6c26-f8fa-4c31-bdd1-1d5ee9ea3a63",
+      "name": "Ironclad Assault 2956 Best In Show Livery",
+      "nameZh": "铁甲 突袭 2956 Best In Show Livery",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ironclad_Black_White_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate your Ironclad Assault with the exclusive 2956 Best In Show livery, which decorates the ship in white and gray with pops of gold highlighting.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "庆祝您的 铁甲 突袭 用独家的 2956 Best In Show 涂装,该涂装以白色和灰色装饰飞船,并带有流行的金色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0873a681-884c-4d8e-ac1f-e55a0b89f938",
+      "name": "Ironclad Assault BIS '56 Coin",
+      "nameZh": "铁甲 突袭 BIS '56 硬币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_IAE_BIS_Ironclad_Assault_2026",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "A coin for those who believe the Ironclad Assault, finalist of the 2956 \"Best In Show\" event, has no equal. It shows off the vehicle's might through a highly detailed engraving of the ship trimmed in bright blue around the coin's edge.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "对于那些相信铁甲突袭的人来说,这枚硬币是 2956 年\"最佳展示\"赛事的决赛入围者,无与伦比。它通过在硬币边缘以亮蓝色装饰的高度详细的雕刻来展示载具的力量。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8a51d82e-4f35-4183-9275-9534da96fd58",
+      "name": "Ironclad Dauntless Livery",
+      "nameZh": "铁甲 无畏涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ironclad_Black_Black_Silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make the Ironclad even more imposing and impressive with the Dauntless livery, which is primarily black with striking silver highlight.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "使用无畏的涂装使铁甲舰更加气势磅礴和令人印象深刻,该涂装以黑色为主,带有醒目的银色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "271effd5-3aa8-4538-b9a0-b0f33dc86d68",
+      "name": "Iron (Ore)",
+      "nameZh": "铁矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Iron",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "35ef9f0c-1b7d-4004-a8c4-474820e170ff",
+      "name": "Iron (Ore)",
+      "nameZh": "铁矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Iron",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46e7bd2a-42ea-41c7-bcf9-8f1eae8cb52a",
+      "name": "Iron (Ore)",
+      "nameZh": "铁矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Iron",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72cd55e0-8e45-43a6-b09e-300551f7ead9",
+      "name": "Iron (Ore)",
+      "nameZh": "铁矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Iron",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "74e6a101-3bd0-4fb1-990e-f0e70adbfc72",
+      "name": "Iron (Ore)",
+      "nameZh": "铁矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Iron",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81a1dd3e-3bb6-4fd5-977d-a69e1ca24752",
+      "name": "Iron (Ore)",
+      "nameZh": "铁矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Iron",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f0a0814c-eb2a-409d-af8f-87adf9a6f40f",
+      "name": "Iron (Ore)",
+      "nameZh": "铁矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Iron",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "83b6c014-63a2-4516-b2bd-36b762d208f4",
+      "name": "Anvil Hornet Ghost Center Cap",
+      "nameZh": "铁砧 大黄蜂 幽灵 中央盖板",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "UMNT_ANVL_S5_Cap",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "This special center cap designed for the Hornet Ghost features additional faceted surfaces to potentially help radiate incoming radar energy.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "descriptionZh": "这款专为大黄蜂幽灵设计的特殊中心盖具有额外的多面表面,可能有助于辐射传入的雷达能量。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "167138ef-b585-4a7b-8808-a70ba93d0390",
+      "name": "Anvil Hornet Ghost Mk II Center Cap",
+      "nameZh": "铁砧 大黄蜂 幽灵 Mk II 中央盖板",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "UMNT_ANVL_S5_Cap_Mk2",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "This special center cap designed for the Hornet Ghost features additional faceted surfaces to potentially help mitigate incoming radar energy.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Lifetime",
+          "label": "生命周期",
+          "value": 25,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "descriptionZh": "这款专为大黄蜂幽灵设计的特殊中心盖具有额外的多面表面,可能有助于减轻传入的雷达能量。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "eaed6fd3-f991-41e7-841e-0efa193eff6a",
+      "name": "Anvil Accent Chair",
+      "nameZh": "铁砧 休闲椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_ANVIL_carrack_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 1.11,
+        "height": 1.56,
+        "length": 1.23
+      },
+      "occupancyScu": 2.14,
+      "description": "Styled after the seats aboard the Anvil Carrack, this grey and white accent chair is fantastic way to show your love of space travel even when staying at home.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "这款灰白相间的椅子仿照铁砧克拉克号上的座椅设计,即使在家里也能展示您对太空旅行的热爱。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "51dc91e9-1575-4e62-ae14-3394eba9dd2b",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Copper",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5d553a61-3f15-4219-8065-3c7587323f26",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Copper",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7bf3875f-38a1-42c2-934a-3820329c9659",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Copper",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9e6a15af-b35f-4387-9598-f1a020455a03",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_metal_copper_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.4952093,
+        "height": 0.4952093,
+        "length": 0.4952093
+      },
+      "occupancyScu": 0.1214,
+      "description": "A soft red-orange colored metal with high conductivity. Prone to oxidation unless properly treated.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "一种柔软的红橙色金属,具有高导电性。除非经过适当的处理,否则容易氧化。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a74b78a7-548b-4839-a7a1-972be6bc39e7",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Copper",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9295414-da05-4c2a-be93-1dae8b178ab9",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Copper",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "add891f5-99ec-4322-8ab7-d138b08cf27b",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Copper",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c401d6ed-a9b6-40ee-9a3a-f300950823ed",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Copper",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e83d00a8-7bd6-434f-b5c8-ae37741bfdf9",
+      "name": "Copper",
+      "nameZh": "铜",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Copper",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0ce23783-8cbe-489f-984f-3a67ccbc9b74",
+      "name": "Copper (Ore)",
+      "nameZh": "铜矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Copper",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "298b5f65-3c52-4446-949e-e55ec57d1268",
+      "name": "Copper (Ore)",
+      "nameZh": "铜矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Copper",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "61cadc8f-68a2-4173-98e7-e20b12996304",
+      "name": "Copper (Ore)",
+      "nameZh": "铜矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Copper",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a18794a7-9320-4d4b-a684-7dd8565f8d53",
+      "name": "Copper (Ore)",
+      "nameZh": "铜矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Copper",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1766cb5-6210-42b7-9e57-45b9c51f9faa",
+      "name": "Copper (Ore)",
+      "nameZh": "铜矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Copper",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c6c1951c-5c66-4cfe-90b2-15ed6a0a1880",
+      "name": "Copper (Ore)",
+      "nameZh": "铜矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Copper",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d19c7698-d468-4ac9-8d6e-a7e01cb62f20",
+      "name": "Copper (Ore)",
+      "nameZh": "铜矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Copper",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "00ba6f48-5dab-4408-bb75-69c612891eca",
+      "name": "Hair Care Product",
+      "nameZh": "头发护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_personal_hairgel_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0938,
+        "height": 0.06,
+        "length": 0.0939
+      },
+      "occupancyScu": 0.0004,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "07160209-7dd0-4db9-bf1c-be561db3ec0a",
+      "name": "Hair Care Product",
+      "nameZh": "头发护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ht_spa_shampoo_4_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0964,
+        "height": 0.1258,
+        "length": 0.0964
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2917d0b0-2695-4c4b-a9d4-8b57cba3308e",
+      "name": "Hair Care Product",
+      "nameZh": "头发护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ht_spa_aftershave_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1162,
+        "height": 0.216,
+        "length": 0.0473
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "40644aef-61e6-4c56-bdda-ecc8fc19f707",
+      "name": "Hair Care Product",
+      "nameZh": "头发护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ht_spa_shampoo_3_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1242,
+        "height": 0.2441,
+        "length": 0.0442
+      },
+      "occupancyScu": 0.0009,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d6d6381-7a65-4df7-bf6e-3a06a86b4700",
+      "name": "Hair Care Product",
+      "nameZh": "头发护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ht_spa_aerosol_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0703,
+        "height": 0.2207,
+        "length": 0.0704
+      },
+      "occupancyScu": 0.0008,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c19c1fee-a069-4bf1-9b63-d6c8947b75fa",
+      "name": "Hair Care Product",
+      "nameZh": "头发护理产品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ht_spa_sauna_thermometer_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0725,
+        "height": 0.085,
+        "length": 0.05
+      },
+      "occupancyScu": 0.0003,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2c029de8-8313-440e-bcbf-670c9105d921",
+      "name": "Vulture 2953 Ship Showdown Poster",
+      "nameZh": "秃鹫 2953 舰船大对决 海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_BIS_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "Celebrate the Vulture, Drake Interplanetary's rugged wreck-ripper, making the final four of the 2953 Ship Showdown with this poster of the ship mid-flight.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "庆祝秃鹫,德雷克行星际的粗犷沉船,在飞行途中用这张海报进入了 2953 飞船对决的最后四名。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ddcb5aa0-f3f7-4a18-80a1-840e13ba5b1c",
+      "name": "Vulture 2953 Best in Show Livery",
+      "nameZh": "秃鹫 2953展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_BIS2953_Purple_Blue_Cyan",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the Drake Vulture being voted a Best in Show finalist for 2953 with this pearlescent purple and cyan livery.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "庆祝 德雷克 秃鹫 被选为 2953 年最佳表演决赛入围者,穿着这款珠光紫色和青色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f33036f7-1764-46d2-be5b-c1d80e85ebc2",
+      "name": "Vulture Dying Star Livery (Modified)",
+      "nameZh": "秃鹫 垂死之星涂装（改）",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Beige_Tan_Beige_Pyro_Graffiti",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This version of the livery has been modified from its original form with the addition of graffiti. Sold in 2943 to celebrate the 450th anniversary of Pyro's discovery, the Dying Star livery is tan with brown and black highlights. It also features branding from Pyrotechnic Amalgamated, the now defunct mining company that found and named the system.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "该版本的涂装已从其原始形式进行了修改,并添加了涂鸦。垂死之星涂装于 2943 年为庆祝派罗发现 450 周年而售出,呈棕褐色,带有棕色和黑色亮点。 它还具有来自 Pyrotechnic Amalgamated 的品牌,这家现已解散的 采矿公司 发现并命名了该系统。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "350277c7-d1a4-485f-9046-a99cfcaa1611",
+      "name": "Vulture Foundation Guide Livery",
+      "nameZh": "秃鹫 奠基节指导涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Invictus_Unity_Metal_Teal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9103a4a7-4ab1-4a18-aec0-e5442f65766d",
+      "name": "Vulture Oriole Livery",
+      "nameZh": "秃鹫 黄鹂涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Oriole_Green_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Oriole livery offers Vulture captains a no-nonsense matte grey toned hull patterned after those operated by military organizations. Understated orange highlights mark the craft's salvage-and-recovery role.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "Oriole 涂装为 Vulture 船长提供了严肃的哑光灰色调船体,其图案仿照军事组织操作的船体。低调的橙色亮点标志着该飞船的打捞和回收作用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "23b81875-0c0d-44c2-a4cd-d0b1dba85380",
+      "name": "Vulture Carnival Livery",
+      "nameZh": "秃鹫 狂欢节涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Fleetweek_Black_Pink_Stripe",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "A working salvage crew needs any advantage they can get to be noticed in a busy environment. Enter the Carnival livery, a stunning pink hull with black highlights and distinctive stripes running down the ship's arms.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "工作的打捞人员需要在繁忙的环境中获得任何优势才能引起注意。进入嘉年华涂装,这是一个令人惊叹的粉红色船体,带有黑色亮点和独特的条纹 飞船的手臂。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "82d9d4a8-d9b1-4502-88bc-17efeb1182c2",
+      "name": "Vulture Pyrite Livery",
+      "nameZh": "秃鹫 硫铁涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Fleetweek_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Vulture operators who choose the Pyrite livery never have to apologize for sporting a little style. A stealthy matte black and silver hull contrasts sharply with silver and yellow topped arms.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "选择黄铁矿涂装的秃鹫操作员永远不必为一点运动风格而道歉。隐蔽的哑光黑色和银色船体与银色和黄色顶部的手臂形成鲜明对比。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "95c672b4-b598-40b3-a009-c7db703ae332",
+      "name": "Vulture Abomination Livery",
+      "nameZh": "秃鹫 孽物涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Green_Blue_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Abomination livery brings out the Vulture's already brutish features, boasting an asymmetrical arrangement of green and blue paneling to mimic the monsters that still haunt our imaginations.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "憎恶涂装展现了秃鹫本已野蛮的特征,拥有绿色和蓝色镶板的不对称排列,以模仿仍然困扰我们想象力的怪物。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "82f191d3-0619-4d22-8b80-bba00e084e20",
+      "name": "Vulture IceBreak Livery",
+      "nameZh": "秃鹫 破冰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Luminalia_2953_White_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your Vulture with a paint scheme cooler than a snow storm. The IceBreak livery mixes crisp, cool white with a frostbitten blue for an exciting look suitable for any season.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "为您的 Vulture 配备比暴风雪更酷的涂装方案。IceBreak 涂装将清爽、凉爽的白色与冻伤的蓝色混合在一起,打造适合任何季节的令人兴奋的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9713a915-4920-4298-8f2e-903f06d6901f",
+      "name": "Vulture Deck the Hull Livery",
+      "nameZh": "秃鹫 盛装打扮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Luminalia_2953_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f541c6f3-3e97-4dd0-b919-6bb2c763f317",
+      "name": "Vulture Ghoulish Green Livery",
+      "nameZh": "秃鹫 食尸鬼绿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Ghoulish_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embrace Day of the Vara mischievousness and mayhem any time of the year with this custom Vulture livery. It combines metallic green and black for a striking look that highlights the holiday's classic colors.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "拥抱 瓦拉节 一年中的任何时候,这款定制的秃鹫涂装都是顽皮和混乱。它结合了金属绿色和黑色,打造出引人注目的外观,突出了节日的经典色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6daa8955-750e-4c47-bbb7-7f9882c33513",
+      "name": "Vulture Skullcrusher Livery",
+      "nameZh": "秃鹫 碎颅者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_PirateWeek_Red_Black_Skull",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Exude attitude with the Skullcrusher livery for the Vulture, which features a massive skull across the top.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "用秃鹫的骷髅粉碎者涂装散发出态度,其顶部有一个巨大的头骨。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e22bcfed-04be-4d66-9bb1-28f0164b4145",
+      "name": "Vulture Carbonide Livery",
+      "nameZh": "秃鹫 碳化物涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Carbonide_Grey_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "When salvage operations need to be done quietly, the Carbonide livery offers a distinct grey-on-grey alternating layout intended to obscure the spacecraft against a usual starfield.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "当需要安静地进行打捞作业时,Carbonide 涂装提供了独特的灰色与灰色交替的布局,旨在将航天器遮挡在通常的星空中。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aca07eeb-b79e-4707-9215-c56a9a588021",
+      "name": "Vulture Heartthrob Livery",
+      "nameZh": "秃鹫 心动涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_coramor_2956_purple_pink_green_iridecence",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make people weak in the knees by adorning the Vulture with the Hearthrob livery, featuring a shimmering violet paint scheme.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "用 Hearthrob 涂装装饰 Vulture 来让人们膝盖发软,并采用闪闪发光的紫罗兰色涂装方案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c52ceb6-d267-4dd5-abd0-d546c4cca9f9",
+      "name": "Vulture Longhorn Livery",
+      "nameZh": "秃鹫 长角牛涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Longhorn_Orange_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "For the Vulture captain dedicated to a hard day's work, the Longhorn livery's black-and-burnt orange hull with rough silver highlights lend a classic industrial feel to the famed spacecraft.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "对于致力于辛勤工作的秃鹫号船长来说,长角牛号涂装的黑色和烧焦橙色的船体带有粗糙的银色亮点,为这艘著名的航天器增添了经典的工业感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2fbfdba3-54dc-4c7a-945e-f88eb254127f",
+      "name": "Vulture Outcast Livery (Modified)",
+      "nameZh": "秃鹫 逐亡者涂装（改）",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Scavengers_Black_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This version of the livery has been modified from its original form with the addition of graffiti. Embrace chaos with the Outcast livery. It features rough splashes of neon green against black to give the Vulture an aggressively chaotic appearance.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "这个版本的涂装已经从其原始形式进行了修改,并添加了涂鸦。用流放者涂装拥抱混乱。 它具有霓虹绿与黑色的粗犷飞溅,使 Vulture 具有侵略性的混乱外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "31013aa3-8656-4974-a2ae-fa2ae34dacee",
+      "name": "Vulture Assembly Livery",
+      "nameZh": "秃鹫 装配涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Vulture_Assembly_Red_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make them see red! The Assembly livery is a full fuselage red design with black and silver accents that makes sure your spacecraft is easily identifiable during salvage operations.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "让他们看到红色!Assembly 涂装是全机身红色设计,带有黑色和银色装饰,确保您的航天器在打捞行动中易于识别。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9089f698-e3ed-4781-93af-e40a5685e901",
+      "name": "Enter Atmosphere 2956 Poster",
+      "nameZh": "突入大气 2956海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_atmo2956",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "Show your pride for the 2956 Enter Atmosphere competition with this wall display featuring an Aegis Gladius flying against the event's colors.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "用这款 墙 显示器 展示您对 2956 进入大气层比赛的自豪感 以圣盾 短剑 在活动的颜色中飞舞。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "219e6d47-9a2d-49a1-ba5f-d49496875215",
+      "name": "Tuserac Plena (Emperor Blossom) Plant",
+      "nameZh": "图瑟拉克重瓣花（帝王花）植物",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Space_Flower",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33de5679-d98c-4459-a46c-e3dd1ed50a90",
+      "name": "Tray",
+      "nameZh": "托盘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SimpleOpenableObject_HabModule_StorageTray",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "48044ce5-51fb-4a14-8505-58f158d43931",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Torite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4bafd0d6-4de2-4c89-a798-65513f59214d",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Torite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5cc9aa55-7c52-49ef-8f13-b58906184b7f",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Torite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "64f68fa3-cac5-4937-ba96-02a1189010d8",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Torite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "92cd33a2-4e91-4aaf-a8b3-d341471dce69",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Torite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f43892db-be6e-4321-aac0-663282a23721",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Torite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f95349b7-4fbc-4816-81f1-6abd5760199a",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Torite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fe9bd2da-3c57-46c3-a73f-6ce01fce9516",
+      "name": "Torite",
+      "nameZh": "托瑞特金属",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Torite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "06263712-d90a-494d-a9ca-502d507826ab",
+      "name": "Torite (Ore)",
+      "nameZh": "托瑞特金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Torite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e131729-df94-4fd4-a33d-90622865225d",
+      "name": "Torite (Ore)",
+      "nameZh": "托瑞特金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Torite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a9ef97e1-855f-4e00-b8f6-034355049bfd",
+      "name": "Torite (Ore)",
+      "nameZh": "托瑞特金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Torite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1ec3111-f51a-4b70-a70b-190d1dba89a8",
+      "name": "Torite (Ore)",
+      "nameZh": "托瑞特金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Torite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d432e266-62f7-448b-91d0-4f3a523efd2d",
+      "name": "Torite (Ore)",
+      "nameZh": "托瑞特金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Torite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9a563ba-4437-4855-97e5-5387a54b8d6f",
+      "name": "Torite (Ore)",
+      "nameZh": "托瑞特金属矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Torite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 24,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "41c588af-d711-40e6-b720-0cab6dbe46bb",
+      "name": "Day of the Vara '54 Coin",
+      "nameZh": "瓦拉节 '54 纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_r",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "Featuring a skeletal handshake on one side and the emblem of the UEE on the other, this green and purple embossed coin has been struck in honor of the spookiest day of the year.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "这枚绿色和紫色浮雕硬币的一侧是骷髅握手,另一侧是地球联合帝国的标志,是为了纪念一年中最恐怖的日子而铸造的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "67ee408f-9246-40eb-860f-7f6ddc141246",
+      "name": "Valakkar Plushie",
+      "nameZh": "瓦拉卡蠕虫 毛绒玩具",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_1H_CY_toy_plushy_sandworm_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1909,
+        "height": 0.1339,
+        "length": 0.3993
+      },
+      "occupancyScu": 0.0066,
+      "description": "Always looking to dig up some trouble, this fearsomely adorable valakkar plushie imitates its real-life counterpart with a maw lined with fangs and pearls along its scaled hide.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "这款可怕可爱的瓦拉卡蠕虫毛绒玩具总是想找点麻烦,它模仿了现实生活中的玩具,其鳞片上的嘴里布满了獠牙和珍珠。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b20a8c51-a5d7-46ba-bbb9-be4a638922eb",
+      "name": "Valakkar Specimen Tank",
+      "nameZh": "瓦拉卡蠕虫标本罐",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Flair_Canister_worm_ASD_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 13.06,
+      "description": "Collected by the scientists at Associated Science & Development, this specimen tank holds a well-preserved juvenile valakkar. Once used in various research experiments, the valakkar inside is now ready to serve as biological curio and decorative conversation piece.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "这个标本水箱由联合科学与发展公司的科学家收集,里面装有一只保存完好的幼年瓦拉卡。曾经用于各种研究实验的瓦拉卡,现在可以作为生物古玩和装饰性谈话材料。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "80caa9bb-b375-40ce-b218-34b0fd63cf87",
+      "name": "Valakkar Fang (Adult)",
+      "nameZh": "瓦拉卡蠕虫牙（成年）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_vlkAdultFang",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.75,
+      "dimensions": {
+        "width": 0.05,
+        "height": 0.51,
+        "length": 0.21
+      },
+      "occupancyScu": 0.0029,
+      "description": "The valakkar continually sheds its teeth throughout its lifetime. As the animal burrows through the sand and catches prey, its teeth are frequently damaged. Once a new tooth finishes forming, it severs the connective tissue that was holding the old tooth in place, causing it to break off and fall to the ground. The fangs of the valakkar can also be extracted from the animal's mouth after its death. Collectors seek out the valakkar fangs for use in crafting various luxury items.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "瓦拉卡在其一生中不断脱落牙齿。当动物在沙子中挖洞并捕捉猎物时,它的牙齿经常受损。 一旦一颗新牙齿完成形成,它就会切断固定旧牙齿的结缔组织,导致它折断并掉到地上。瓦拉卡的獠牙也可以在动物死后从动物的嘴里拔出。 收藏家寻找用于制作各种奢侈品的瓦拉卡獠牙。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "68ccd2a1-6c7f-4373-af4f-501e7a7db99e",
+      "name": "Valakkar Fang (Apex)",
+      "nameZh": "瓦拉卡蠕虫牙（巅峰期）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_TBO_Creature_Trophy_vlkApexFang",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 50,
+      "dimensions": {
+        "width": 1.5,
+        "height": 1.5,
+        "length": 5.6
+      },
+      "occupancyScu": 8.6385,
+      "description": "The valakkar continually sheds its teeth throughout its lifetime. As the animal burrows through the sand and catches prey, its teeth are frequently damaged. Once a new tooth finishes forming, it severs the connective tissue that was holding the old tooth in place, causing it to break off and fall to the ground. The fangs of the valakkar can also be extracted from the animal's mouth after its death. Collectors seek out the valakkar fangs for use in crafting various luxury items.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "瓦拉卡在其一生中不断脱落牙齿。当动物在沙子中挖洞并捕捉猎物时,它的牙齿经常受损。 一旦一颗新牙齿完成形成,它就会切断固定旧牙齿的结缔组织,导致它折断并掉到地上。瓦拉卡的獠牙也可以在动物死后从动物的嘴里拔出。 收藏家寻找用于制作各种奢侈品的瓦拉卡獠牙。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e3522bd2-4420-4b3a-8679-7fc929411e85",
+      "name": "Valakkar Fang (Juvenile)",
+      "nameZh": "瓦拉卡蠕虫牙（幼年）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Trophy_1H_vlkJuvenileFang",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.35,
+      "dimensions": {
+        "width": 0.05,
+        "height": 0.05,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "The valakkar continually sheds its teeth throughout its lifetime. As the animal burrows through the sand and catches prey, its teeth are frequently damaged. Once a new tooth finishes forming, it severs the connective tissue that was holding the old tooth in place, causing it to break off and fall to the ground. The fangs of the valakkar can also be extracted from the animal's mouth after its death. Collectors seek out the valakkar fangs for use in crafting various luxury items.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "瓦拉卡在其一生中不断脱落牙齿。当动物在沙子中挖洞并捕捉猎物时,它的牙齿经常受损。 一旦一颗新牙齿完成形成,它就会切断固定旧牙齿的结缔组织,导致它折断并掉到地上。瓦拉卡的獠牙也可以在动物死后从动物的嘴里拔出。 收藏家寻找用于制作各种奢侈品的瓦拉卡獠牙。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9dff641f-1951-4ae6-bad5-59c5807f7c27",
+      "name": "Cutlass 2949 Best In Show Livery",
+      "nameZh": "弯刀 2949展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Showdown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Cutlass with this special 2949 Best in Show livery.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "使用这款特殊的 2949 Best in Show 涂装定制您的弯刀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d513c06-4201-4d05-b2c0-d0bf1fa42bb5",
+      "name": "Cutlass 2950 Best In Show Livery",
+      "nameZh": "弯刀 2950展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Black_BIS2950",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Customize your Cutlass with this special 2950 Best in Show livery that is white with grey and gold accents.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "使用这款特殊的 2950 Best in Show 涂装定制您的弯刀,该涂装为白色,带有灰色和金色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9007b138-dcab-43da-93f4-4fdaf6468d9e",
+      "name": "Cutlass Cypress Livery",
+      "nameZh": "弯刀 柏树涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Cypress_LightGreen_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Cypress is a light green camo livery made for the Cutlass.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "Cypress 是为 Cutlass 制作的 照灯 绿色迷彩涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "043b1ce4-f117-4f1a-98b8-aa1540b0fdec",
+      "name": "Cutlass Dying Star Livery (Modified)",
+      "nameZh": "弯刀 垂死之星涂装（改）",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Beige_Tan_Beige_Pyro_Graffiti",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This version of the livery has been modified from its original form with the addition of graffiti. Sold in 2943 to celebrate the 450th anniversary of Pyro's discovery, the Dying Star livery is tan with brown and black highlights. It also features branding from Pyrotechnic Amalgamated, the now defunct mining company that found and named the system.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "该版本的涂装已从其原始形式进行了修改,并添加了涂鸦。垂死之星涂装于 2943 年为庆祝派罗发现 450 周年而售出,呈棕褐色,带有棕色和黑色亮点。 它还具有来自 Pyrotechnic Amalgamated 的品牌,这家现已解散的 采矿公司 发现并命名了该系统。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dcb994c4-8372-4843-ba4c-5b91cac1f5d2",
+      "name": "Cutlass Foundation Guide Livery",
+      "nameZh": "弯刀 奠基节指导涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Blue_Turquoise",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d0d2f32b-e428-42d7-8a1a-6861e882fbc6",
+      "name": "Cutlass Akuma Livery",
+      "nameZh": "弯刀 恶魔涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_White_White_Pink",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring the bold inconography of the Nine Tails gang and bold splashes of pink, the Akuma livery fully embraces the Cutlass' wilder side.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "以九尾帮的大胆不肖和大胆的粉红色为特色,Akuma 涂装完全体现了弯刀狂野的一面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d75eae08-f688-4b42-9c7b-ee510c0f66c6",
+      "name": "Cutlass Skull and Crossbones Livery",
+      "nameZh": "弯刀 海盗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_TalkLikeAPirate_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Deemed by Drake's public relations team as a tongue-in-cheek reference to the overblown controversy, the Skull and Crossbones livery leans into the perception that the Cutlass is marketed toward those on the wrong side of the law. The livery embraces classic pirate iconography by featuring several skull and crossbones symbols across it grey frame with red highlights.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "德雷克的公关团队认为这是对夸大争议的半开玩笑的提及,骷髅头和交叉骨涂装倾向于人们的看法,即弯刀是针对那些处于法律错误一方的人推销的。 该涂装采用了经典的海盗形象,在灰色框架上印有几个骷髅头和交叉骨符号,并带有红色突出显示。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c98e77e8-c410-4d49-9e14-d3b2c8f772bf",
+      "name": "Cutlass Hawthorn Livery",
+      "nameZh": "弯刀 霍桑涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Hawthorn_Green_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Cutlass Hawthorn livery features a black and grey camo pattern that'll make the ship blend into the vast expanse of space.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "弯刀 霍桑涂装 采用黑色和灰色迷彩图案,使飞船融入广阔的太空。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bad25221-01dd-41bb-81d9-655288a17859",
+      "name": "Cutlass Elysium Livery",
+      "nameZh": "弯刀 极乐涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Blue_Blue_Gold_Gothic",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The brash and bold Elysium livery features ornate gold detailing atop a navy blue base paint.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "傲慢而大胆的极乐涂装在海军蓝色底漆上饰有华丽的金色细节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "39baa551-d593-4f6c-acb6-735bea4b124b",
+      "name": "Cutlass Coalfire Livery",
+      "nameZh": "弯刀 煤火涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Fleetweek_Red_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Keep your Cutlass looking sharp with the Coalfire livery that's primarily grey with red highlights.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "使用 Coalfire 涂装让您的弯刀看起来清晰,该涂装主要是灰色和红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "780e59d1-4dee-429f-aa71-64480cfcc204",
+      "name": "Cutlass Destiny Livery",
+      "nameZh": "弯刀 命运涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Special_Asia",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Attract adventure and fortune by boldly venturing forth with the Destiny livery for the Cutlass. The livery blends a striking red base color with gold highlights.",
+      "properties": [],
+      "detailPage": 24,
+      "descriptionZh": "通过大胆地冒险使用弯刀的命运涂装来吸引冒险和财富。该涂装将醒目的红色底色与金色亮点融为一体。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

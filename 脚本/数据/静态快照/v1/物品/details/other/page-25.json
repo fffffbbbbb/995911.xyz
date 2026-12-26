@@ -1,0 +1,4721 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 25,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "15fc396e-b987-4007-bf2b-be42164711d3",
+      "name": "Cutlass Ghoulish Green Livery",
+      "nameZh": "弯刀 食尸鬼绿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Ghoulish_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embrace Day of the Vara mischievousness and mayhem any time of the year with this custom Cutlass livery. It combines metallic green and black for a striking look that highlights the holiday's classic colors.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "拥抱 瓦拉节 一年中的任何时候,这款定制的弯刀涂装都可以进行调皮和混乱。它结合了金属绿色和黑色,打造出引人注目的外观,突出了节日的经典色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "28713bde-51eb-4c42-a6dd-c74559ecf24b",
+      "name": "Cutlass Mistwalker Livery",
+      "nameZh": "弯刀 雾行者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Fleetweek_Grey_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Cover your Cutlass with grey camo with the special Mistwalker livery.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "用灰色迷彩覆盖你的弯刀,并涂上特殊的迷雾行者涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be30eb09-9de0-4806-a491-68d74e22633a",
+      "name": "Cutlass Saurian Livery",
+      "nameZh": "弯刀 蜥蜴涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Cutlass_Saurian_DarkGreen",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Enwrap your Cutlass in the Saurian livery, which blends several shades of dark green.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "用蜥蜴制服包裹你的弯刀,它融合了多种深绿色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d2510829-b218-4756-ba15-6d99c0a32098",
+      "name": "Vanduul Shipkiller Action Figure",
+      "nameZh": "剜度 舰船杀手 人物雕像",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Actn_Figure_Vncl_Shipkiller_Cen",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Get closer than you'd ever want with this stunning replica Vanduul Warrior. Meticulously sculpted with a keen attention to detail, this poseable fighter was released as part of Takuetsu's Universe Series of replica figures and comes with a fearsome lance used during Vanduul boarding attacks.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "与这款令人惊叹的复制品 剜度战士 比您想要的更近。 这款可摆姿势的战士经过精心雕刻,注重细节,作为卓越宇宙系列复制品人物的一部分发布,并配有在登船攻击中使用的可怕长矛。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ba53cf84-af38-4da7-96e5-e27070a8e138",
+      "name": "Vanduul Shipkiller Action Figure (Imperator Edition)",
+      "nameZh": "剜度 舰船杀手 人物雕像（帝皇版）",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Actn_Figure_Vncl_Shipkiller_Imp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Get closer than you'd ever want with this stunning replica Vanduul Warrior. Meticulously sculpted with a keen attention to detail, this poseable fighter was released as part of Takuetsu's Universe Series of replica figures and comes with a fearsome lance used during Vanduul boarding attacks.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "与这款令人惊叹的复制品 剜度战士 比您想要的更近。 这款可摆姿势的战士经过精心雕刻,注重细节,作为卓越宇宙系列复制品人物的一部分发布,并配有在登船攻击中使用的可怕长矛。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8378b1d3-a541-4d3e-8ed2-3ee4c7291e20",
+      "name": "Vanduul Plushie",
+      "nameZh": "剜度 毛绒玩具",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_FL_plushy_vanduul_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.335,
+        "height": 0.439,
+        "length": 0.177
+      },
+      "occupancyScu": 0.0262,
+      "description": "Not all Vanduul crave battle, some crave cuddles. Intricately crafted using a high-grade polyester, this plushie is ready to conquer your heart with its durable plastic armor, felt shoulder pads, and elegant gold detailing.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "并非所有人都渴望战斗,有些人渴望拥抱。这款毛绒玩具采用高级涤纶精心制作,其耐用的塑料装甲、毛毡垫肩和优雅的金色细节已准备好征服您的心。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9889fb6f-5ab7-4b8e-b553-8ad7e233741d",
+      "name": "Vanduul Metal",
+      "nameZh": "剜度金属",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_1H_CY_armor_vanduul_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A piece of metal of Vanduul origin.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "一块来自剜度的金属。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6d9192ac-dfc6-4eaa-bd2c-986e9a9c6ff2",
+      "name": "Vanduul Plating",
+      "nameZh": "剜度装甲板",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_1H_CY_armor_vanduul_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.08533206,
+        "height": 0.03208847,
+        "length": 0.2377133
+      },
+      "occupancyScu": 0.0007,
+      "description": "A piece of plating typically worn by Vanduul as armor.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "剜度通常作为盔甲佩戴的镀层。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "293c4ba5-e344-4b69-b63b-2fd79eb94084",
+      "name": "ReadyMeal (Bean and Rice Burrito)",
+      "nameZh": "完备膳食（豆米卷）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_readymeal_01_burrito_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "The classic taste that's all you need, this Bean and Rice Burrito from ReadyMeal features lavash bread wrapped around hearty beans and seasoned rice all ready-to-eat in seconds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "60",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "这款 Bean and Rice 卷饼 ReadyMeal 的经典口味是包裹在丰盛的豆子和调味米饭上的熔岩面包,只需几秒钟即可食用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4ad1c5eb-53c7-4192-ad21-e3a394606b7d",
+      "name": "ReadyMeal (Chicken Patty and Noodles)",
+      "nameZh": "完备膳食（鸡肉饼配面条）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_readymeal_01_noodles_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "The classic taste that's all you need, this Chicken Patty and Noodles from ReadyMeal features a crispy chicken patty paired with garlic butter noodles all ready-to-eat in seconds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "60",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "这款来自 ReadyMeal 的鸡肉饼和面条具有香脆的鸡肉饼,只需几秒钟即可食用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be45144f-da39-4897-a695-7a7a7712fb6b",
+      "name": "ReadyMeal (Chicken Dinner)",
+      "nameZh": "完备膳食（鸡肉餐）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_uee_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "The classic taste that's all you need, this Chicken Dinner from ReadyMeal features roast-flavor chicken paired with ferns and cassava mash all ready-to-eat in seconds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "60",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "ReadyMeal 的这款鸡肉晚餐是您所需要的经典口味,以烤味鸡肉搭配蕨类植物和木薯泥,只需几秒钟即可食用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72256518-19bd-47ac-b39f-0f7504b025f3",
+      "name": "ReadyMeal (Beef Chunks)",
+      "nameZh": "完备膳食（切块牛肉）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_readymeal_01_beef_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "The classic taste that's all you need, these Beef Chunks from ReadyMeal features browned meat pieces enrobed in a thick gravy all ready-to-eat in seconds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "60",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "这些来自 ReadyMeal 的牛肉块是您所需要的经典口味,其特点是棕色的肉块包裹在浓稠的肉汁中,只需几秒钟即可食用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d9290fb6-3b8a-45bd-ac1e-c6f41d182951",
+      "name": "ReadyMeal (Vegetarian)",
+      "nameZh": "完备膳食（素食）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_readymeal_01_vegetarian_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "The classic taste that's all you need, this Vegetarian option from ReadyMeal features a mixture of freshly picked vegetables in a citrus herb sauce all ready-to-eat in seconds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "60",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "ReadyMeal 的这款素食选择是您所需要的经典口味,将新鲜采摘的蔬菜与柑橘香草酱混合在一起,只需几秒钟即可即食。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "38c1f26d-466e-4c01-9204-abf8445f5862",
+      "name": "ReadyMeal (Meatball Marinara)",
+      "nameZh": "完备膳食（意式肉丸）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_readymeal_01_meatball_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "The classic taste that's all you need, this Meatball Marinara from ReadyMeal features tender balls of protein and thick tomato sauce over pasta all ready-to-eat in seconds.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "60",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "这款来自 ReadyMeal 的肉丸番茄酱是您所需要的经典口味,其特色是嫩嫩的蛋白质球和浓稠的番茄酱,只需几秒钟即可食用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "44512a35-3a37-48b9-bf0e-c1bf87b4503b",
+      "name": "Stor*All 1 SCU Self-Storage Container",
+      "nameZh": "万可存 1 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_1SCU",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 600,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "Designed by one of the most trusted names in cargo pods, the Stor*All Self-Storage Container provides a convenient place to keep anything too cumbersome to carry on your person. Its durable impact-resistant construction is sealed to survive the vacuum of space.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "万可存 自助仓柜由货物吊舱中最值得信赖的品牌之一设计,提供了一个方便的地方,可以存放任何太笨重而无法随身携带的东西。其耐用的抗冲击结构是密封的,可以在空间的真空中生存。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b2f5ff20-00bf-495e-b07e-8a2422b87917",
+      "name": "Stor*All 1 SCU Self-Storage Container",
+      "nameZh": "万可存 1 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Designed by one of the most trusted names in cargo pods, the Stor*All Self-Storage Container provides a convenient place to keep anything too cumbersome to carry on your person. Its durable impact-resistant construction is sealed to survive the vacuum of space.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "万可存 自助仓柜由货物吊舱中最值得信赖的品牌之一设计,提供了一个方便的地方,可以存放任何太笨重而无法随身携带的东西。其耐用的抗冲击结构是密封的,可以在空间的真空中生存。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c49c3aab-3499-4029-94d8-d305e542939a",
+      "name": "Stor*All 1/8 SCU Storage Box",
+      "nameZh": "万可存 1/8 SCU 储物箱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Box",
+      "subTypeZh": "盒子",
+      "className": "Carryable_2H_FL_05x05x05_DestroyedInventory_BoxExtInventory",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.4998961,
+        "height": 0.4998961,
+        "length": 0.4998961
+      },
+      "occupancyScu": 0.125,
+      "description": "Designed by one of the most trusted names in cargo pods, the Stor*All Storage Box provides a convenient place to keep any small items. Its durable impact-resistant construction is sealed to survive the vacuum of space.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "万可存储物箱由货物吊舱中最值得信赖的品牌之一设计,为存放任何小物品提供了一个方便的地方。其耐用的抗冲击结构是密封的,可以在空间的真空中生存。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6f1b600-353d-42d7-a592-450172889f00",
+      "name": "Stor*All 2 SCU Self-Storage Container",
+      "nameZh": "万可存 2 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_2SCU",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1200,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Designed by one of the most trusted names in cargo pods, the Stor*All Self-Storage Container provides a convenient place to keep anything too cumbersome to carry on your person. Its durable impact-resistant construction is sealed to survive the vacuum of space.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "万可存 自助仓柜由货物吊舱中最值得信赖的品牌之一设计,提供了一个方便的地方,可以存放任何太笨重而无法随身携带的东西。其耐用的抗冲击结构是密封的,可以在空间的真空中生存。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ced4ab55-c8d0-42d9-86d9-71f97eb38872",
+      "name": "Stor*All 4 SCU Self-Storage Container",
+      "nameZh": "万可存 4 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_4SCU",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2400,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Designed by one of the most trusted names in cargo pods, the Stor*All Self-Storage Container provides a convenient place to keep anything too cumbersome to carry on your person. Its durable impact-resistant construction is sealed to survive the vacuum of space.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "万可存 自助仓柜由货物吊舱中最值得信赖的品牌之一设计,提供了一个方便的地方,可以存放任何太笨重而无法随身携带的东西。其耐用的抗冲击结构是密封的,可以在空间的真空中生存。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "64d1c96f-a7c4-492f-a12e-91699e3b01bc",
+      "name": "Stor*All 8 SCU Self-Storage Container",
+      "nameZh": "万可存 8 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_InventoryContainer_8SCU",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4800,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Designed by one of the most trusted names in cargo pods, the Stor*All Self-Storage Container provides a convenient place to keep anything too cumbersome to carry on your person. Its durable impact-resistant construction is sealed to survive the vacuum of space.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "万可存 自助仓柜由货物吊舱中最值得信赖的品牌之一设计,提供了一个方便的地方,可以存放任何太笨重而无法随身携带的东西。其耐用的抗冲击结构是密封的,可以在空间的真空中生存。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b82a3996-9e29-4839-8177-00a44ee57710",
+      "name": "Stor*All 8 SCU Self-Storage Container",
+      "nameZh": "万可存 8 SCU 自存储式集装箱",
+      "category": "other",
+      "type": "InventoryContainer",
+      "typeZh": "库存 货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_ASDReward_TEMPLATE",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4800,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 1.2
+      },
+      "occupancyScu": 2,
+      "description": "Designed by one of the most trusted names in cargo pods, the Stor*All Self-Storage Container provides a convenient place to keep anything too cumbersome to carry on your person. Its durable impact-resistant construction is sealed to survive the vacuum of space.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "万可存 自助仓柜由货物吊舱中最值得信赖的品牌之一设计,提供了一个方便的地方,可以存放任何太笨重而无法随身携带的东西。其耐用的抗冲击结构是密封的,可以在空间的真空中生存。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d2f911b6-d68c-439e-b862-3ccd736366ab",
+      "name": "Stor*All Big Box Model H2",
+      "nameZh": "万可存大型货舱模组 H2型",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ANVL_Hornet_F7C_Mk2_Cargo_Door",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1000,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Designed for the Hornet F7C Mk II, the Stor*All Big Box model H2 replaces the turret system of the military-spec craft with a respectable cargo hold.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Stor*All",
+          "unit": "",
+          "valueZh": "万可存"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Storage",
+          "unit": "",
+          "valueZh": "存储"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 400,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "专为大黄蜂 F7C Mk II 设计,万可存大型货舱模组 H2型以可观的货舱取代了军用规格舰艇的炮塔系统。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "429514fc-786a-4f18-935d-bacbe838bddd",
+      "name": "Stor*All Big Box Model H",
+      "nameZh": "万可存大型货舱模组 H型",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ANVL_Hornet_F7C_Mk2_Cargo_Mod",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Designed exclusively for the Hornet F7C, the Stor*All Big Box model H replaces the void left by the turret system of the military-spec craft with a respectable cargo hold. Transforming the flagship fighter of the UEEN into a durable hauling ship.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "Stor*All",
+          "unit": "",
+          "valueZh": "万可存"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Storage",
+          "unit": "",
+          "valueZh": "存储"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 250,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "专为大黄蜂 F7C 设计的万可存大型货舱模组 H型,用一个可观的货舱取代了军用规格飞机的炮塔系统留下的空白。将 UEEN 的旗舰战斗机转变为耐用的运输飞船。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "21789f4a-ffaa-4d9c-ab24-3de6fd2880b3",
+      "name": "Pancea MedGel Canister",
+      "nameZh": "万灵医疗凝胶罐",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Medical",
+      "subTypeZh": "医疗",
+      "className": "Carryable_1H_CY_medical_canister_healing_1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.1639,
+        "height": 0.4644,
+        "length": 0.1141
+      },
+      "occupancyScu": 0.0061,
+      "description": "This Pancea canister from CureLife is used to refill the MedGel supply of medical beds.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "这款 Pancea 罐来自疗生公司,用于补充医疗床位的 MedGel 供应。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "233a1be4-4ea2-4fcc-8c07-b2da47684c51",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_RevenantPod",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aa59b457-ec0a-44f3-a9e6-9ab728d6dc26",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_RevenantPod",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be8abb65-ce67-4879-8cdd-c0e43bae48e5",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_RevenantPod",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bfa0d551-788f-4f61-a823-e693eec70550",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_RevenantPod",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c236e322-5c63-4d82-88ff-0317371c36c6",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Revenant",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1203,
+        "height": 0.214,
+        "length": 0.1239
+      },
+      "occupancyScu": 0.0022,
+      "description": "Contrary to its ominous name, the Revenant is actually a variety of the Altrucia Tree, an indigenous plant of Terra known for its thick and colorful leaves. Geoengineers introduced fields of Altrucias to Hyperion in an effort to break up the dust storms. Although the project failed, the Altrucia trees adapted to the perpetual wind patterns, shedding its leaves and thickening the wood in the trunk. Botanists initially believed that the Altrucias had died, but on closer inspection, discovered that they were quite alive and thus, the name was born.The pods are collected because the pollen is processed and turned into Altruciatoxin.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "与其不祥的名字相反,亡灵实际上是阿尔特鲁西亚树的变种,阿尔特鲁西亚树是泰拉的一种本土植物,以其厚实多彩的叶子而闻名。地球工程师将阿尔特鲁西亚斯的田地引入海伯利安,以努力打破沙尘暴。 尽管该项目失败了,但 Altrucia 树适应了永恒的风模式,落叶并使树干中的木材变厚。 植物学家最初认为 Altrucias 已经死亡,但经过仔细观察,发现它们还活着,因此,这个名字诞生了。收集豆荚是因为花粉经过处理并变成 Altruciatoxin。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ccc05a6d-2ecb-442d-8f7a-ce6b31e8cd57",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Revenant",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e4df22f0-79c2-46ff-84e5-4e9f36c262e5",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_RevenantPod",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e6d37597-bfd2-4dde-a642-fb439a980d20",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_RevenantPod",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e897a917-c0e7-4447-94f9-87ee2816f993",
+      "name": "Revenant Pod",
+      "nameZh": "亡魂果荚",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_RevenantPod",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "588adba6-1538-4969-96be-27dd2f2e98ac",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_AltruciaToxin_unprocessed",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5b8eb60d-0d36-4138-b874-5304f228420f",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_AltruciaToxin_unprocessed",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5d6179ac-c167-4558-b54f-26a650628d78",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_AltruciaToxin_unprocessed",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "97dd9f08-cfbd-4cf8-b838-007dade0c2c2",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_drug_altruciatoxin_unprocessed_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7,
+      "dimensions": {
+        "width": 0.4998961,
+        "height": 0.4998961,
+        "length": 0.4998961
+      },
+      "occupancyScu": 0.1249,
+      "description": "The pollen of Revenant Tree (altrucia lacus).",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "亡灵树 (altrucia lacus) 的花粉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a5fa8f0d-622f-404d-9502-45bb3590674d",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_AltruciaToxin_unprocessed",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aecf8e9f-c6db-4029-b659-27e0268b81de",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_AltruciaToxin_unprocessed",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9aa5b03-ff44-47e1-bf40-c9f05a42ba01",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_AltruciaToxin_unprocessed",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfebb848-bc72-4142-8df8-1d459a3e5c81",
+      "name": "Revenant Tree Pollen",
+      "nameZh": "亡魂树花粉",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_AltruciaToxin_unprocessed",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b6ae18bb-cac5-4c90-aaca-bf662d34c4cd",
+      "name": "Hazardous Cargo Chair",
+      "nameZh": "危险品货箱 椅子",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_cargo_1_scavanger_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.5,
+        "height": 0.98,
+        "length": 0.65
+      },
+      "occupancyScu": 0.37,
+      "description": "Ready to rest your weary legs after a long day of hauling dangerous materials? Look no further than this unique chair upcycled from a repurposed hazardous cargo box.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "准备好休息你疲惫的 腿部 经过一整天的运输危险材料?看看这把独特的椅子,它是从重新利用的危险货物箱升级改造而成的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "02934e18-0210-4789-887c-1efcc8fc5008",
+      "name": "WillsOp Long Look Radar",
+      "nameZh": "威尔士Op 长视距雷达",
+      "category": "other",
+      "type": "Module",
+      "typeZh": "模块",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "UMNT_ANVL_S5_Rotodome",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 0.2233005,
+        "height": 0.801895,
+        "length": 2.211008
+      },
+      "occupancyScu": 0.084,
+      "description": "When the UEEN came to Anvil needing a ship to handle mobile C&C, Anvil turned to WillsOp, one of the most trusted names in scanning and deep-space radar. Together they developed the Long Look Radar (LLR) system as a way to upgrade the modern Hornets rather than developing an entirely new ship. Fully loaded with WillsOp's suite of scan systems, the LLR now brings its raw analytical power to the civilian market, turning an already dependable vessel into a perfect scanning fighter.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Manufacturer",
+          "label": "制造商",
+          "value": "WillsOp",
+          "unit": "",
+          "valueZh": "威尔士Op"
+        },
+        {
+          "group": "物品参数",
+          "key": "Item Type",
+          "label": "物品类型",
+          "value": "Radar",
+          "unit": "",
+          "valueZh": "雷达"
+        },
+        {
+          "group": "物品参数",
+          "key": "Size",
+          "label": "尺寸",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "当 UEEN 来到 Anvil 需要一艘飞船来处理移动 C&C 时,Anvil 求助于 威尔士Op,这是扫描中和深空雷达领域最值得信赖的品牌之一。 他们共同开发了长视雷达 (LLR) 系统,作为升级现代大黄蜂的一种方式,而不是开发全新的飞船。 LLR 满载了威尔士Op 的扫描系统套件,现在将其原始的分析能力带到了平民市场,将一艘本已可靠的船只变成了完美的 扫描中战斗机。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3da40a19-864d-4659-ba01-b920219e3180",
+      "name": "Maintenance Access: Farro Data Center",
+      "nameZh": "维护通道：法罗数据中心",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_KeyCard_StormBreaker_MaintenanceAccess",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "Warning: These credentials will expire after a single use. If you need to access a restricted area, please report to the Security Office with your employee ID.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "警告： 这些凭证将在使用一次后过期。如果您需要访问管制区域,请携带您的员工 ID 向安全办公室报告。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "524a8cec-e520-4798-9079-69e186ec0f99",
+      "name": "Battle of Vega II Vanduul Skull",
+      "nameZh": "维加II战役 剜度头骨",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_CY_vanduul_dmg_skull_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "microTech",
+      "manufacturerZh": "微科技",
+      "manufacturerCode": "MITE",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.223,
+        "height": 0.45,
+        "length": 0.31
+      },
+      "occupancyScu": 0.0321,
+      "description": "Featuring a preserved skull from a defeated Vanduul footsoldier, this special commemorative display honors the brave members of the UEE military and public who fought so valiantly at the Battle of Vega II on October 5th, 2945.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "这款特别纪念显示器以一名战败的步兵的头骨为特色,以纪念在 2945 年 10 月 5 日织女星 II 战役中英勇作战的勇敢的地球联合帝国军队和公众。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "718b9da5-c0ff-4506-9b8e-e4763d3d263e",
+      "name": "Wikelo Emporium Bust",
+      "nameZh": "维克洛百货半身像",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Static_Hologram_Wikelo_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 100,
+      "dimensions": {
+        "width": 3,
+        "height": 1.4,
+        "length": 3.1
+      },
+      "occupancyScu": 13.4,
+      "description": "Hello, human neighbor. I am Wikelo and now live in your human system of Stanton. Have many things if you would like to come visit. Can make too. If not, I understand. Enjoy this gift from me.\n\nBye.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "你好,人类邻居。我是维克洛,现在住在你们的斯坦顿人类系统。 如果你想来参观,就有很多东西。也可以做。 如果没有,我理解。享受我的这份礼物。\n\n再见。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b1cf59f-1e6b-4a91-9edb-f8c5ddf791ae",
+      "name": "Wikelo Favor",
+      "nameZh": "维克洛的人情",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Carryable_1H_CY_banu_favour_Wikelo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0022,
+      "description": "A system brought over from the Banu Protectorate, <EM4>favors</EM4> are a form of currency given out by artisans and soulis to acknowledge work done in the past. These favors indicate successful completion of work done for Wikelo and can be exchanged for his goods and services.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "巴努保护国带来的系统,<EM4>favors</EM4> 是一种由工匠和灵魂发放的货币形式,以表彰过去所做的工作。 这些恩惠表明成功完成了为维克洛所做的工作,并且可以换取他的商品和服务。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4b9f0f38-6fe6-4614-a919-64830f026cb5",
+      "name": "Deactivated Tephra Mine",
+      "nameZh": "未激活的火山灰鱼雷",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Tephra_Mine",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Aegis Dynamics decommissioned this former weapon of war and turned it into a work of art to celebrate 400 years of service for the UEE's most celebrated minelayer, the Nautilus. Now this Tephra homing mine from Firestorm Kinetics can be safely displayed in hangars across the UEE, allowing you to get up close and personal with this big, bold beast without being blown to bits.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "圣盾动力 退役了这件前战争武器,并将其变成了一件艺术品,以庆祝地球联合帝国最著名的布雷舰鹦鹉螺号服役 400 年。 现在,这颗来自 Firestorm Kinetics 的火山灰寻的地雷可以安全地展示在整个地球联合帝国的机库中,让您可以近距离接触这只大而大胆的野兽,而不会被吹成碎片。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46fd10d9-4a23-4935-ad93-a2c1ffd51262",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_SlamUncut",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5125b658-62ec-422b-a161-fbf544b9fbdd",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_SlamUncut",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5b656b7e-e462-4b96-9971-8de5d76564a1",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_drug_slam_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5.31,
+      "dimensions": {
+        "width": 0.5018359,
+        "height": 0.5018359,
+        "length": 0.5018359
+      },
+      "occupancyScu": 0.1264,
+      "description": "Initially developed for athletes before being outlawed, SLAM acts as a combat performance enhancer, targeting the user's nervous system as a fear-inhibitor and painkiller. Uncut SLAM is the concentrated form of the drug, and must be diluted to non-lethal dosages before it can be packaged into dispersal vials and consumed.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 4,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "SLAM 最初是为运动员开发的,后来被取缔,它充当战斗表现增强剂,针对用户的神经系统作为恐惧抑制剂和止痛药。 未加工的“冠军”是药物的浓缩形式,必须稀释到非致命剂量,然后才能包装到分散瓶中食用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c4fb01e3-5844-48a6-ab3c-db78fb306f1b",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_SlamUncut",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cfdada56-45b7-44c2-9c4a-ddfc47023473",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_SlamUncut",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "daa88ddd-f014-4d5e-806e-21e23022dfd4",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_SlamUncut",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f54f9f69-a1d3-4279-ac5f-b47e5d18af81",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_SlamUncut",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fdbef4a2-40eb-412f-bc7c-ebb4ade7f6ad",
+      "name": "Uncut SLAM",
+      "nameZh": "未加工的“冠军”",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_SlamUncut",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d9dc71af-3ae1-4dfa-a153-ca1e1c6f93fb",
+      "name": "Vindel",
+      "nameZh": "温德尔鱼",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CleanerFish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Generally found in shallow waters in the temperate regions of Locke, this species of fish feeds on waste and algae that collects at the bottom of rivers. The tentacles allow the fish to sift through the loose rock and soil. Though technically edible, most avoid eating them because they taste pretty terrible.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "这种鱼通常分布在洛克温带地区的浅水区,以聚集在河底的废物和藻类为食。触手允许鱼在松散的岩石和土壤中筛选。 虽然从技术上讲是可以食用的,但大多数人都避免食用它们,因为它们的味道很糟糕。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "335ad7be-bc4c-445b-b98a-84a25c1eaad4",
+      "name": "Whamburger",
+      "nameZh": "温姆堡",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burger_wham_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.133,
+        "height": 0.0968,
+        "length": 0.141
+      },
+      "occupancyScu": 0.0016,
+      "description": "The original burger that put Whammer's on the starmap. All Whams come with crisp greens, tomatoes, piccamix, and Crave Sauce.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "将 Whammer's 放在星图上的原始汉堡。所有 Whams 都配有脆青菜、西红柿、piccamix 和 Crave Sauce。",
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "ba4c4510-5cab-4d03-b7b2-e708704b8593",
+      "name": "Whamburger",
+      "nameZh": "温姆堡",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burger_wham_3bite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.133,
+        "height": 0.0968,
+        "length": 0.141
+      },
+      "occupancyScu": 0.0016,
+      "description": "The original burger that put Whammer's on the starmap. All Whams come with crisp greens, tomatoes, piccamix, and Crave Sauce.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "将 Whammer's 放在星图上的原始汉堡。所有 Whams 都配有脆青菜、西红柿、piccamix 和 Crave Sauce。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d5301c1a-01c1-41f8-82e4-9561dc25fb56",
+      "name": "Whamburger D-Lux",
+      "nameZh": "温姆堡D-lux",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burger_wham_01_dlux_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.133,
+        "height": 0.0968,
+        "length": 0.141
+      },
+      "occupancyScu": 0.0016,
+      "description": "Take your whamburger up a notch and make it D-Lux with twice the meat and double the cheese. All Whams come with crisp greens, tomatoes, piccamix, and Crave Sauce.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "让你的 whamburger 更上一层楼,用两倍的肉和两倍的奶酪做成 D-Lux。所有 Whams 都配有脆青菜、西红柿、piccamix 和 Crave Sauce。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1988f14b-5fff-4350-831b-932fef8859d2",
+      "name": "Wally's Bar Neon Light",
+      "nameZh": "沃利酒吧 霓虹灯",
+      "category": "other",
+      "type": "Flair_Cockpit",
+      "typeZh": "驾驶舱装饰",
+      "subType": "Flair_Static",
+      "subTypeZh": "静态装饰",
+      "className": "Flair_Dashboard_Cockpit_Hologram_WallysBar_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Featuring a neon palm tree and a holographic Wally's Bar logo, this decorative dashboard light will transport your mind to New Babbage's favorite bar while you're cruising in quantum.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "这款装饰性仪表板 照灯具有霓虹灯棕榈树和全息 Wally's Bar 标志,当您在量子巡航时,将您的思绪带到新巴贝奇最喜欢的酒吧。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "081fe84e-0e31-4d22-88e2-8281fe5e10f2",
+      "name": "Wally's Bar Hologram Replica",
+      "nameZh": "沃利酒吧全息投影复制品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_CY_flair_newbabbage_statue_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.41,
+        "height": 0.35,
+        "length": 0.41
+      },
+      "occupancyScu": 0.0617,
+      "description": "This replica of the holographic center piece at the infamous Wally's Bar in New Babbage features warm oranges and yellows that evoke the feeling of a tropical sunset in your personal habitat.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "这款全息中心作品的复制品是臭名昭著的 Wally's Bar 的新巴贝奇,采用温暖的橙色和黄色,唤起您个人栖息地热带日落的感觉。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c10e676-7f54-43d5-b5a1-4a5479d90d2e",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Tungsten",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60feb5a2-1935-4c00-84c2-fd6530de346a",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Tungsten",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6a04ee2a-5fe2-4853-a0cd-ee8ba6e921e2",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Tungsten",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "71ee8b89-5a81-40c4-89db-03fdd9c5da5f",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_metal_tungsten_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.5029964,
+        "height": 0.5029964,
+        "length": 0.5029964
+      },
+      "occupancyScu": 0.1273,
+      "description": "Used in many different alloys, tungsten in its pure form becomes malleable while maintaining its hardness.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "用于许多不同的合金,纯形式的钨在保持其硬度的同时变得具有延展性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b6cae603-6761-4b4a-bf4a-88f772e06aa3",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Tungsten",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dc6d498c-ad02-449e-87b8-bc71a6f7ff0c",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Tungsten",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "deca4829-f365-4781-9a72-4657c7608848",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Tungsten",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "edd35ba6-9297-4555-8b28-167f13338e7d",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Tungsten",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "eea18ec1-da42-42c5-9341-2501eb166e2a",
+      "name": "Tungsten",
+      "nameZh": "钨",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Tungsten",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0478303e-7d44-4510-811a-b0ae7b6eaede",
+      "name": "Tungsten (Ore)",
+      "nameZh": "钨矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Tungsten",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "20fac62e-05a0-42bd-b857-e143dd09996c",
+      "name": "Tungsten (Ore)",
+      "nameZh": "钨矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Tungsten",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33b9ed09-e0f4-4986-ae02-5c9f4dc4cd8a",
+      "name": "Tungsten (Ore)",
+      "nameZh": "钨矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Tungsten",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "70de649f-b547-412d-a41d-33a54d8e1d0f",
+      "name": "Tungsten (Ore)",
+      "nameZh": "钨矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Tungsten",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ffa2e6fe-87cb-40a0-ba34-3954e54a865d",
+      "name": "Tungsten (Ore)",
+      "nameZh": "钨矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Tungsten",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ffea8c03-60a0-4d6f-b2ee-d847e084a8f6",
+      "name": "Tungsten (Ore)",
+      "nameZh": "钨矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Tungsten",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e988055e-4815-454c-ac80-60472d7d077b",
+      "name": "Intrepid Wavefront Livery",
+      "nameZh": "无畏 波面涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Intrepid_Blue_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring decorative white markings across a bluish-green base paint, the Wavefront livery brings a dynamic and distinct look to the Intrepid.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "Wavefront 涂装在蓝绿色底漆上饰有装饰性的白色标记,为 Intrepid 带来了动感和独特的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5372cfc8-96dd-4749-9c82-51f3ae71b40a",
+      "name": "Intrepid Foundation Fest Livery",
+      "nameZh": "无畏 奠基节涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Intrepid_Silver_Teal_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Foundation Festival is an opportunity for Citizens and Civilians to come together and strengthen the foundation of our community. Show your commitment to a better universe with this custom livery.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "奠基节是公民和平民聚集在一起并加强我们社区基础的机会。用这种定制涂装展示您对更美好宇宙的承诺。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ef030ea5-66b1-4cf0-a14d-bfcdcc966a6c",
+      "name": "Intrepid Epoque Livery",
+      "nameZh": "无畏 纪元涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Intrepid_Blue_Black_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Epoque livery features a navy and black coloring and is finished with gold detailing.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "Epoque 涂装采用海军蓝和黑色,并饰有金色细节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79928bfa-b375-4442-a9ec-80d0c8cc8b8b",
+      "name": "Intrepid Altair Livery",
+      "nameZh": "无畏 牵牛星涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Intrepid_White_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Altair livery is primarily a crisp white with black and red highlights.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "Altair 涂装主要是带有黑色和红色亮点的清爽白色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9eaab991-f532-471a-9def-e399f7726f82",
+      "name": "Intrepid Fusion Livery",
+      "nameZh": "无畏 融合涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Intrepid_Green_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Sporting two distinct and vibrant shades of green with black highlights, the Fusion livery gives the Intrepid an utterly unique look.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "Fusion涂装采用两种独特而鲜艳的绿色色调和黑色亮点,赋予Intrepid完全独特的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "262d338c-f4c6-4609-bc67-335b6639654a",
+      "name": "Intrepid Oblivion Livery",
+      "nameZh": "无畏 湮没涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Intrepid_Black_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Oblivion livery cloaks the Intrepid in black with subtle but striking gold highlights.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "Oblivion 涂装将 Intrepid 披在黑色中,带有微妙但引人注目的金色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee6b42a1-df1d-47fa-b898-5ee452bc9868",
+      "name": "Intrepid Nocturne Livery",
+      "nameZh": "无畏 夜曲涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Intrepid_Black_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Bold blue highlights pop against the black base paint of the Nocturne livery.",
+      "properties": [],
+      "detailPage": 25,
+      "descriptionZh": "大胆的蓝色亮点与 Nocturne 涂装的黑色底漆相映成趣。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "58c88acc-7dc6-4069-a322-819bfc10f212",
+      "name": "Spiced Protein Stew Combat Ration",
+      "nameZh": "五香炖蛋白肉战斗口粮",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_uee_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "A single serving combat ration specially formulated to provide complete high-performance nutrition for UEE Army personnel.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "64",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "肥大、低代谢、认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "一种专门配制的单份战斗口粮,为地球联合帝国陆军人员提供完整的高性能营养。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "741e7ee9-6443-4881-9c5c-968fae79b5d9",
+      "name": "MISC Ore Pod",
+      "nameZh": "武藏 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_Template",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": 200,
+      "dimensions": {
+        "width": 0.75,
+        "height": 0.75,
+        "length": 0.75
+      },
+      "occupancyScu": 50.0365,
+      "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "8 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "武藏 矿石吊舱可与任何兼容的采矿飞船配合使用,拥有多项独特的功能,包括吊舱内的防磨涂料,确保其能够在未来几年承受巨大的有效载荷。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "be59463e-669b-41f2-99fb-ed13f8b70b5d",
+      "name": "MISC Ore Pod",
+      "nameZh": "武藏 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_Mole_Collapsed",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": 200,
+      "dimensions": {
+        "width": 0.75,
+        "height": 0.75,
+        "length": 0.75
+      },
+      "occupancyScu": 2,
+      "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "8 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "武藏 矿石吊舱可与任何兼容的采矿飞船配合使用,拥有多项独特的功能,包括吊舱内的防磨涂料,确保其能够在未来几年承受巨大的有效载荷。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ca23670c-f690-4027-af9a-a5d6dda74c79",
+      "name": "MISC Ore Pod",
+      "nameZh": "武藏 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_Prospector",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "/图片/蓝图成品/e7a8c9c684f0cd1dce542aec.avif",
+      "mass": 200,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "8 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "武藏 矿石吊舱可与任何兼容的采矿飞船配合使用,拥有多项独特的功能,包括吊舱内的防磨涂料,确保其能够在未来几年承受巨大的有效载荷。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e4ed9d11-9a8e-4e08-83d4-a877eca31464",
+      "name": "MISC Ore Pod",
+      "nameZh": "武藏 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_Prospector_Collapsed",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": 200,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "8 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "武藏 矿石吊舱可与任何兼容的采矿飞船配合使用,拥有多项独特的功能,包括吊舱内的防磨涂料,确保其能够在未来几年承受巨大的有效载荷。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee72e5e5-8e7e-4d2c-bcf6-ec5339e3974a",
+      "name": "MISC Ore Pod",
+      "nameZh": "武藏 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_05x05x05_Inventory_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Musashi Industrial and Starflight Concern",
+      "manufacturerZh": "武藏工业和星际飞行关注",
+      "manufacturerCode": "MISC",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.75,
+        "height": 0.75,
+        "length": 0.75
+      },
+      "occupancyScu": 50.0365,
+      "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "8 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "武藏 矿石吊舱可与任何兼容的采矿飞船配合使用,拥有多项独特的功能,包括吊舱内的防磨涂料,确保其能够在未来几年承受巨大的有效载荷。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6c5fc288-5f84-4803-aff3-d9d2b410d01e",
+      "name": "MISC Enhanced Ore Pod",
+      "nameZh": "武藏 增强型 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_MoleProspector_BTGL",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Argo Astronautics",
+      "manufacturerZh": "阿尔戈宇航",
+      "manufacturerCode": "ARGO",
+      "image": "",
+      "mass": 200,
+      "dimensions": {
+        "width": 0.75,
+        "height": 0.75,
+        "length": 0.75
+      },
+      "occupancyScu": 8,
+      "description": "Made to work with any compatible mining ship, the MISC Enhanced Ore Pod boasts improvements over the standard storage options to provide more efficient mining runs.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "15 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 3500,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "武藏 增强型 矿石吊舱 可与任何兼容的 采矿飞船配合使用,与标准存储选项相比有所改进,可提供更高效的 采矿 运行。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0903ac1a-33b3-45f8-82b0-00b7072f8ad6",
+      "name": "Weapon Rack",
+      "nameZh": "武器架",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Weapon_Rack_Krig_Wolf",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "0ca64cf3-eb53-41ca-932f-13896441180c",
+      "name": "Weapon Rack",
+      "nameZh": "武器架",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Weapon_Rack_DRAK_Golem_Left",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 25,
+      "sourceRecordCount": 28
+    },
+    {
+      "id": "1a2ebef1-c060-4b9c-9381-c487bf585e6b",
+      "name": "Weapon Rack",
+      "nameZh": "武器架",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Weapon_Rack_AEGS_Sabre_Raven",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "5214952d-2174-45a2-a6e0-365e38f7ef69",
+      "name": "Weapon Rack",
+      "nameZh": "武器架",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Weapon_Rack_Starlifter_Armory_Large_Alt",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 25,
+      "sourceRecordCount": 5
+    },
+    {
+      "id": "b09aa266-c5e2-401a-a903-fd2194402b30",
+      "name": "Weapon Rack",
+      "nameZh": "武器架",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Weapon_Rack_TMBL_Storm_LargeWeapon",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Tumbril Land Systems",
+      "manufacturerZh": "盾博尔地面系统",
+      "manufacturerCode": "TMBL",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c19de889-f1f1-4240-9d32-8b2053f5ec3f",
+      "name": "Weapon Rack",
+      "nameZh": "武器架",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Weapon_Rack_GRIN_UTV_Left",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 10,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "cfc27314-3771-4b09-8ffc-d31103293091",
+      "name": "Weapon Rack",
+      "nameZh": "武器架",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Weapon_Rack_XNAA_SanTokYai",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aopoa",
+      "manufacturerZh": "奥波亚",
+      "manufacturerCode": "XNAA",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 25,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1611aa0d-91a7-48db-ad2e-91d8888f6052",
+      "name": "Diluthermex",
+      "nameZh": "稀热树脂",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_ProcyonCanister_Diluthermex_Quantum",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 2,
+      "description": "An extremely heat resistant epoxy often used in the mounting and repair of ship thrusters. It is considered very difficult to transport in its uncured state as it becomes explosively unstable when exposed to Chan-Eisen fields during quantum travel. Specialized containers must be used to safely transport the epoxy long distances. Once set and cured, the Diluthermex is no longer reactive.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "一种极耐热的环氧树脂,常用于安装和修理 飞船推进器。在未固化状态下运输被认为非常困难,因为在量子航行期间暴露于 Chan-Eisen 油田时,它会变得爆炸性不稳定。 必须使用专用容器来安全地长距离运输环氧树脂。一旦凝固并固化,Diluthermex 就不再具有反应性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3fa6a4f9-7e1d-43ef-855f-efa7f2090624",
+      "name": "Diluthermex",
+      "nameZh": "稀热树脂",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_consumer_goods_Procyon_canister_quantum_DeliveryMission",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 28.8,
+      "dimensions": {
+        "width": 0.4998961,
+        "height": 0.4998961,
+        "length": 0.4998961
+      },
+      "occupancyScu": 0.1249,
+      "description": "An extremely heat resistant epoxy often used in the mounting and repair of ship thrusters. It is considered very difficult to transport in its uncured state as it becomes explosively unstable when exposed to Chan-Eisen fields during quantum travel. Specialized containers must be used to safely transport the epoxy long distances. Once set and cured, the Diluthermex is no longer reactive.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 45,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 25,
+      "descriptionZh": "一种极耐热的环氧树脂,常用于安装和修理 飞船推进器。在未固化状态下运输被认为非常困难,因为在量子航行期间暴露于 Chan-Eisen 油田时,它会变得爆炸性不稳定。 必须使用专用容器来安全地长距离运输环氧树脂。一旦凝固并固化,Diluthermex 就不再具有反应性。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

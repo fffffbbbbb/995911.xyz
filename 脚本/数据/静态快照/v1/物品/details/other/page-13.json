@@ -1,0 +1,4403 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 13,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "9d973c41-017c-41d0-87ff-5f867d29592b",
+      "name": "Marauder Aquamarine Livery",
+      "nameZh": "劫掠者 海蓝涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Drak_Marauder_blue_blue_yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Aquamarine livery gives a metallic teal base with subtle yellow accents to make a statement, before you throw a punch.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "海蓝宝石涂装采用金属青色底色,带有微妙的黄色点缀,在您出拳之前彰显个性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79a5896f-b692-40d9-b1b1-6613aea74cf0",
+      "name": "Marauder Hardstrike Livery",
+      "nameZh": "劫掠者 重击涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Drak_Marauder_yellow_black_grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "When you want them to see you coming, the Hardstrike livery is a bold explosion of yellow to make every fight even more vibrant.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "当你想让他们看到你的到来时,Hardstrike 涂装是大胆的黄色爆炸,让每场战斗都更加充满活力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "06bb7e7b-17bb-4c90-a3cf-13837432ee1a",
+      "name": "Marauder Splendor Livery",
+      "nameZh": "劫掠者Splendor涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Drak_Marauder_black_black_gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring silky blacks with exquisite gold trim, the Splendor livery ensure you stay classy no matter what you're getting up to.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Splendor 涂装采用丝滑的黑色和精致的金色饰边,确保您无论在做什么都保持优雅。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "118652a7-cc27-44ea-b362-96fcfeef8774",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Ore_1H_JacliumOre",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "18fee6bf-81dd-475a-aeaa-3969613cca94",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Jaclium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "27b445e2-3f34-4796-8730-aadf6f019f6c",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Jaclium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "51e840e4-6b02-42bd-be46-af9a23a1ed4e",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Jaclium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "59969a6a-76e7-4316-9893-6ddb50a7199c",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Jaclium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ae182387-b03d-403d-845c-df05249fac5d",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Jaclium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ea79efd5-6eaf-49ae-bd9b-4f1a9f1993c0",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Jaclium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fef1557a-bd3e-44ab-a436-a561fced6e8f",
+      "name": "Jaclium (Ore)",
+      "nameZh": "杰金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Jaclium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "A naturally occurring rare metal form of jahlium, it is used in the production of extremely strong alloys with incredible tensile strength. Originally confused with common jahlium when first discovered, the above average results when used lead to researchers to realize its value.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "它是一种天然存在的稀有金属形式,用于生产具有令人难以置信的抗拉强度的极强合金。最初被发现时与普通 jahlium 混淆,但使用时高于平均水平的结果使研究人员意识到其价值。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9886957d-c996-4947-9c76-81ee400532ff",
+      "name": "Liberator Galahad Livery",
+      "nameZh": "解放者 圣洁涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Liberator_White_Black_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Blend into the clouds until ready to strike with the Galahad livery for the Liberator, which features a white base paint with black and grey highlights.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "融入云层,直到准备好穿上解放者的加拉哈德涂装,该涂装采用白色底漆,带有黑色和灰色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "91080094-3753-4c6d-8286-ed79d8bfe9a3",
+      "name": "Liberator Valhalla Livery",
+      "nameZh": "解放者 英灵殿涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Liberator_Copper_Copper_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Valhalla livery melds a dazzling copper finish with gray accents to give the Liberator a truly distinct appearance.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Valhalla 涂装将耀眼的铜色饰面与灰色装饰融为一体,赋予 Liberator 真正独特的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5d022da0-bf9d-475a-8f8a-8ce065610d79",
+      "name": "Liberator Last Light Livery",
+      "nameZh": "解放者 余晖涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Liberator_Black_Black_Yellow_Stripe",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Wrap your Liberator in a black base with yellow accents with the Last Light livery.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "将您的解放者包裹在带有黄色点缀的黑色底座中,并带有 Last 照灯涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "78f469e0-d8a8-4a52-b96c-f3c870fc7c25",
+      "name": "Liberator Brigade Livery",
+      "nameZh": "解放者Brigade涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Liberator_Green_Grey_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The military green of the Brigade livery is paired with bold red stripes to make your Liberator inspire confidence on the battlefield.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Brigade 涂装的军绿色搭配醒目的红色条纹,让您的解放者在战场上激发信心。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f4b9ad08-5df5-482b-8118-330cdf2c7f2f",
+      "name": "Liberator Condor Livery",
+      "nameZh": "解放者Condor涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Liberator_White_Red_Red_Wings",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The unique Condor livery for the Anvil Liberator features an exquisite decorative feather pattern on the ship's wings. An eye-catching addition to a livery that dynamically blends white, black, grey, and red.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "独特的秃鹰涂装 铁砧 解放者 飞船的机翼上有精美的装饰羽毛图案。涂装的醒目补充,动态地混合了白色、黑色、灰色和红色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fd6c343e-5888-4665-a302-6bab150feb59",
+      "name": "Decryption Key",
+      "nameZh": "解密密钥",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_KeyCard_Kaboos_DecryptionKeycard1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "This single-use decryption key is required to access encrypted data files.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "访问加密数据文件需要此一次性解密密钥。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6a43191c-3a7b-4e11-8c07-1fc3e8c71fca",
+      "name": "Mustard",
+      "nameZh": "芥末",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_condiments_mustard_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.054,
+        "height": 0.1001,
+        "length": 0.054
+      },
+      "occupancyScu": 0.0002,
+      "description": "",
+      "properties": [],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "124b918b-8b5f-427e-a439-6f1fdfece886",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Gold",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "739c6b5a-69e5-45a6-bd6f-64913f644907",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_metal_gold_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.4993361,
+        "height": 0.4993361,
+        "length": 0.4993361
+      },
+      "occupancyScu": 0.1245,
+      "description": "A commonly found ductile metal favored for its conductivity. Though it falls in and out of fashion, it is often used for decorative purposes as well.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "一种常见的延展性金属,因其导电性而受到青睐。虽然它时好时坏,但它也经常用于装饰目的。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7f2095b5-0c58-49a5-a168-2adaf3473e93",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Gold",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b6a4ea8-5052-42aa-94ec-3fb8182d68c0",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac6d063d-958c-4559-90bd-a3c5f70dfa02",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Gold",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "afa3cd14-e1d1-4490-a21b-76bf4a2fa110",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Metal_Gold",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b34cab53-a1e0-48fb-81c0-d14d1bbb276b",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Gold",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d596a611-aaac-4338-a1c2-8717f27ac412",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Gold",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f3a103cc-81a6-48e7-8028-d9b9215c5617",
+      "name": "Gold",
+      "nameZh": "金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Gold",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "12fbd7da-3e92-4bd8-ab68-8e81fe50fd42",
+      "name": "Gold (Ore)",
+      "nameZh": "金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Ore_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "34d42cf1-0bd4-4229-b4c5-a90bdf4b7eb3",
+      "name": "Gold (Ore)",
+      "nameZh": "金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Ore_Gold",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3a940e57-1a7b-4240-aaf9-ea7be833f3a5",
+      "name": "Gold (Ore)",
+      "nameZh": "金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Ore_Gold",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c6bc9255-5689-4cd8-bea2-d32ee5d3f234",
+      "name": "Gold (Ore)",
+      "nameZh": "金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Ore_Gold",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c73f4d64-592e-4192-9248-3060656a53ec",
+      "name": "Gold (Ore)",
+      "nameZh": "金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Ore_Gold",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d776f520-6c61-4c75-a4c4-1b8d175fb97f",
+      "name": "Gold (Ore)",
+      "nameZh": "金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Ore_Gold",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff358c7c-8161-41d4-a1a2-17aef6060ff6",
+      "name": "Gold (Ore)",
+      "nameZh": "金矿石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Ore_Gold",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a0827beb-917d-4071-895c-23a3faae6810",
+      "name": "Tuna Salad Sandwich",
+      "nameZh": "金枪鱼沙拉三明治",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_sandwich_01_tunasalad_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1327,
+        "height": 0.0304,
+        "length": 0.1386
+      },
+      "occupancyScu": 0.0002,
+      "description": "Tuna salad and cucumbers on wheat bread.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "None",
+          "unit": "",
+          "valueZh": "无"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "金枪鱼沙拉和小麦面包上的黄瓜。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b6e16af7-7c01-4f5c-b66c-5eeafe7e07fd",
+      "name": "Tuna with Vegetables Omni Pack",
+      "nameZh": "金枪鱼蔬菜 全能餐",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_sachet_omni_01_tunaveg_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "Omni Packs use premium certified organic ingredients to create a complete balanced ready-to-eat meal with a premium taste.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "70",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic",
+          "unit": "",
+          "valueZh": "肥大、低代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "Omni Packs 使用优质的有机认证成分,打造出具有优质口味的完整均衡即食餐。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bf832a70-cbed-4be4-a867-af6715bdb57f",
+      "name": "Classic Dog",
+      "nameZh": "经典热狗",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_hotdog_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0673,
+        "height": 0.0599,
+        "length": 0.1929
+      },
+      "occupancyScu": 0.0008,
+      "description": "Nothing fancy here, just your classic hot dog in a classic bun. Simple but satisfying.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "34",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "脱水,代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "hotdog",
+          "unit": "",
+          "valueZh": "热狗"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "这里没什么花哨的,只是经典的面包里的经典热狗。简单但令人满意。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c5fa958-f9be-4db1-8137-fab85f78b305",
+      "name": "Hill Horror Reborn Poster",
+      "nameZh": "惊骇丘陵：重生海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_DOV_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "A poster for the horror sequel vid \"The Hill Horror Reborn\" that tells the continuing story of rampaging masked killer Neville Lott.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "恐怖续集视频\"The Hill Horror Reborn\"的海报,讲述了狂暴的蒙面杀手内维尔·洛特的持续故事。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f2ddab21-a878-4faf-8314-e8bfcf361dcf",
+      "name": "Redeemer 2953 Ship Showdown Poster",
+      "nameZh": "救赎 2953 舰船大对决 海报",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_CY_flair_poster_HT_BIS_1_c",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0001,
+      "description": "A poster commemorating the Aegis Dynamics Redeemer blasting its way in the final four of the 2953 Ship Showdown. It captures the ship not just surviving, but thriving in its natural environment: the heat of battle.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "纪念圣盾动力救赎者在 2953 飞船对决的四强赛中大放异彩的海报。它捕捉到了飞船不仅在自然环境中生存,而且在战斗的激烈程度上茁壮成长。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3c9c1fe2-4d2c-4ac0-9faa-f8ce2c9a95a8",
+      "name": "Redeemer 2953 Best in Show Livery",
+      "nameZh": "救赎 2953展会最佳涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_BIS2953_Purple_Blue_Cyan",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Celebrate the Aegis Redeemer being voted a Best in Show finalist for 2953 with this pearlescent purple and cyan livery.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "庆祝圣盾 救赎者被选为 2953 年最佳表演决赛入围者,穿着这款珠光紫色和青色涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c0fe724-cead-4758-a98b-133cb6054893",
+      "name": "Redeemer Seraphim Livery",
+      "nameZh": "救赎者 炽天使涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_White_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The striking white Seraphim livery for the Redeemer helps make the ship both a beauty and a beast.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "救世主的醒目白色六翼天使涂装有助于使飞船既美又野兽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ab86f582-5349-48ca-8ab0-6d0b5ec7d3ea",
+      "name": "Redeemer Underworld Livery",
+      "nameZh": "救赎者 地狱涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_Black_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Apply the Underworld livery to the Redeemer and it will be pitch black and ready to attack.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "在救世主身上涂上地狱涂装,它就会漆黑一片,随时可以攻击。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "18391c19-d63b-44f1-a37f-7ae5c6b1ad2b",
+      "name": "Redeemer Fortuna Livery",
+      "nameZh": "救赎者 福尔图娜涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_StellaFortuna_Green",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Make luck your co-pilot. Boldly set your sights on the stars and adventure forth in style with the Fortuna livery. This Stella Fortuna themed paint scheme is primarily green with grey accents.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "让幸运成为您的副驾驶。大胆地将目光投向星星,并穿着 Fortuna 涂装以时尚的方式冒险。 这个幸运星节主题的油漆方案主要是绿色和灰色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7874817d-fee0-4578-9f6c-5d2840182033",
+      "name": "Redeemer Scrubland Camo Livery",
+      "nameZh": "救赎者 灌木迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_Fleetweek_Grey_Green_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Use the Scrubland Camo livery to outfit the Redeemer in green camo. A classic and commanding look that's also ideal for excursions across forests and grasslands.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "使用 Scrubland 迷彩涂装为救世主穿上绿色迷彩。经典而威严的外观,也是穿越森林和草原游览的理想选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c185a54d-822c-4a9a-8bec-bcac5326bd6d",
+      "name": "Redeemer Polar Camo Livery",
+      "nameZh": "救赎者 极地迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_IAE2951_Grey_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Redeemer with this white and grey camo livery specifically designed for the 2951 IAE.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "用这款专为 2951 IAE 设计的白色和灰色迷彩涂装改装您的救世主。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "544eb1ce-16fb-4ca6-bf8f-d51061f42360",
+      "name": "Redeemer Valencia Livery",
+      "nameZh": "救赎者 瓦伦西亚涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_Fleetweek_Orange_Metallic",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Mixing metallic orange and black, the Valencia livery brings a bold and beautiful styling to the Redeemer.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "瓦伦西亚涂装混合了金属橙色和黑色,为救世主带来了大胆而美丽的造型。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8e7968ec-5da5-4282-86cd-e16c8f26a73f",
+      "name": "Redeemer Nightbreak Livery",
+      "nameZh": "救赎者 夜影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Redeemer_FW2955_Grey_Black_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Discreetly soar through the night sky in the Redeemer with the Nightbreak livery, which is primarily black with red highlights.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "穿着救世主号,穿着夜幕黑装,谨慎地翱翔在夜空中,该涂装以黑色为主,带有红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e9c5496-adcb-4b89-a790-fef797d9a6ab",
+      "name": "Atlasium",
+      "nameZh": "巨神合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Atlassium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "17a049e0-a826-4501-83c7-5585af5d0080",
+      "name": "Atlasium",
+      "nameZh": "巨神合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Atlassium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6e105c27-28c4-415a-8e57-b8bc48581179",
+      "name": "Atlasium",
+      "nameZh": "巨神合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Atlassium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9bd39a36-4c9f-47c2-b0c4-c0a2019922b4",
+      "name": "Atlasium",
+      "nameZh": "巨神合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Atlassium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b81f3760-1653-4f6c-9cf0-04b139fefd0e",
+      "name": "Atlasium",
+      "nameZh": "巨神合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Atlassium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c34a0aab-7e1d-437e-8ca4-9efc4c63ada9",
+      "name": "Atlasium",
+      "nameZh": "巨神合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Atlassium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40e8e983-15d8-47fd-82ab-6eb1d16c7ba5",
+      "name": "Atlasium (8 SCU)",
+      "nameZh": "巨神合金（8 SCU）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Atlassium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2dafe300-14ec-4a19-8379-f2a8c8033122",
+      "name": "Hurricane Stormbringer Livery",
+      "nameZh": "飓风 风暴使者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Hurricane_IAE2950_Grey_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This custom Hurricane livery was created to celebrate the 2950 IAE on microTech. It blends black and electric blue to give the ship a cool new look.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "这款定制的飓风涂装是为了庆祝 microTech 的 2950 IAE 而创建的。它融合了黑色和电蓝色,使飞船焕然一新。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4cc1bca7-ce20-4408-86c3-0de3b79469ea",
+      "name": "Hurricane Waylay Camo Livery",
+      "nameZh": "飓风 伏击迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Hurricane_Fleetweek_Tan_Green_Tigerstripe",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your Hurricane in classic camo colors and stylings with the Waylay Camo livery.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "为您的飓风配备经典迷彩颜色和样式,并配备 Waylay 迷彩涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b8f1919c-bb4c-4ab6-a3c8-e124e2190f1b",
+      "name": "Hurricane Polar Camo Livery",
+      "nameZh": "飓风 极地迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Hurricane_IAE2950_Grey_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Hurricane with this white and grey camo livery specifically designed for the 2950 IAE event on microTech.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "使用专为 microTech 的 2950 IAE 活动设计的白色和灰色迷彩涂装改装您的飓风。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "33784f73-4edb-4995-98f5-3fa780c2e441",
+      "name": "Hurricane Flashfire Livery",
+      "nameZh": "飓风 闪火涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Hurricane_Fleetweek_Red_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Metallic red and crisp white stylings combine for the bright and bold Flashfire livery for the Hurricane.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "金属红色和清爽的白色风格相结合,打造出飓风的明亮而大胆的 Flashfire 涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b48dfd0d-f779-4451-b547-fd06b598275e",
+      "name": "Hurricane Deck the Hull Livery",
+      "nameZh": "飓风甲板船体涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Hurricane_Green_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "68125c18-a266-4694-928a-51770a786587",
+      "name": "Hurricane IceBreak Livery",
+      "nameZh": "飓风破冰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Hurricane_White_Blue_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip your ship with a paint scheme cooler than a snowstorm. The IceBreak livery mixes crisp, cool white with a frostbitten blue for an exciting look suitable for any season.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "为您的飞船配备比暴风雪更酷的涂装方案。IceBreak 涂装将清爽、凉爽的白色与冻伤的蓝色混合在一起,打造适合任何季节的令人兴奋的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "29c5ad44-8e22-4408-ad50-87d0a61a399e",
+      "name": "Party Favors",
+      "nameZh": "聚会礼品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_PartyFavors",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "31c9f31f-6fbf-43e8-98fc-617f8380507d",
+      "name": "Party Favors",
+      "nameZh": "聚会礼品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_PartyFavors",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "50289e5c-5a6b-4d2c-943d-5a4361020b63",
+      "name": "Party Favors",
+      "nameZh": "聚会礼品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_PartyFavors",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "55f4d0a1-95ef-45ca-a148-638143f9a3c6",
+      "name": "Party Favors",
+      "nameZh": "聚会礼品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_PartyFavors",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bc0c516d-fedb-4a56-93c7-c477e8620d35",
+      "name": "Party Favors",
+      "nameZh": "聚会礼品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_PartyFavors",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c7e29cc3-97ff-46b4-a7bf-f8a4a8a4d2ba",
+      "name": "Party Favors",
+      "nameZh": "聚会礼品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_PartyFavors",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f5f27fe1-874a-4e09-af0d-03dd371ffe0a",
+      "name": "Party Favors",
+      "nameZh": "聚会礼品",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_PartyFavors",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "634e5457-ef2d-4fda-9767-e7b6b59f8284",
+      "name": "Donation Plaque",
+      "nameZh": "捐赠奖励墙饰",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Flair_Donation_Plaque",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Plaque: Donation Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Plaque",
+          "label": "牌匾",
+          "value": "Donation Description",
+          "unit": "",
+          "valueZh": "捐赠说明"
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "(PH) 牌匾:捐赠说明",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3dba9382-8f30-42f6-882b-0a3067a9d2b0",
+      "name": "Last Resort Keycard",
+      "nameZh": "绝招 钥匙卡",
+      "category": "other",
+      "type": "RemovableChip",
+      "typeZh": "可拆卸芯片",
+      "subType": "SystemAccess",
+      "subTypeZh": "系统访问",
+      "className": "FPS_Consumable_HackingChip_Gold_Access_01",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0663,
+        "height": 0.0163,
+        "length": 0.1428
+      },
+      "occupancyScu": 0.0001,
+      "description": "The best rewards are worth fighting for!",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "最好的奖励值得为之奋斗!",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "963d7a97-a4a3-4ab1-8e49-cde15f90728c",
+      "name": "Sabre 2952 Auspicious Red Monkey Livery",
+      "nameZh": "军刀 2952吉祥红申猴涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_LunarNewYear2952_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Seek peace and prosperity in the new year with the Auspicious Red Monkey livery. Outfit your ship with this bold red base paint complemented by gold accents and a stylized graphic of a monkey's head.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "在新的一年里,用吉祥的红猴涂装寻求和平与繁荣。用这种大胆的红色底漆装备你的飞船,辅以金色点缀和猴子头部的风格化图形。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fd69501e-19b2-4261-9b93-d9341221d75f",
+      "name": "Sabre Darkshade Livery",
+      "nameZh": "军刀 黯影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Black_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Envelop your Sabre in deep black for a sleek, professional look with the Darkshade livery.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "用深黑色包裹您的 Sabre,搭配 Darkshade 涂装,打造时尚、专业的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "15aa772a-f172-440f-8484-befb1c7f103b",
+      "name": "Sabre Beyond Livery",
+      "nameZh": "军刀 超越涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Blue_Blue_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Featuring dark teals with yellow trim, the Beyond livery for the Sabre is sure to inspire on your next mission.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Sabre 的 Beyond 涂装采用深蓝色和黄色饰边,一定会为您的下一个任务提供灵感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c6aa2f3c-93a0-4392-9a51-71c3dcf2808a",
+      "name": "Sabre Stormbringer Livery",
+      "nameZh": "军刀 风暴使者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_IAE2950_Grey_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "This custom Sabre livery was created to celebrate the 2950 IAE on microTech. It blends black and electric blue with white accents to give the ship a cool new look.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "这款定制的 Sabre 涂装是为了庆祝 microTech 的 2950 IAE 而创建的。它将黑色和电蓝色与白色点缀融为一体,赋予飞船酷炫的新外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "11440f75-f2ed-46c9-9485-6118999509fa",
+      "name": "Sabre Windbreak Livery",
+      "nameZh": "军刀 风障涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Green_Black_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Windbreak livery exudes style by giving the Sabre a green body, dark grey wings, and silver and orange highlights.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Windbreak 涂装赋予 Sabre 绿色身体、深灰色翅膀以及银色和橙色亮点,散发着风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b1631b1d-a020-4374-99c1-c47a2d4b09d7",
+      "name": "Sabre Black Magic Livery",
+      "nameZh": "军刀 黑魔法涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Halloween25_Orange_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Black Magic livery for the Sabre mixes a macabre black with glowing orange highlights for a look inspired by the sinister spirit of Day of the Vara.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Sabre 的 Black Magic 涂装将令人毛骨悚然的黑色与发光的橙色亮点混合在一起,打造出灵感来自瓦拉节的险恶精神。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "cbd82715-40b5-48f1-9d3c-5597383c1b81",
+      "name": "Sabre Ashcloud Livery",
+      "nameZh": "军刀 灰云涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Black_Black_Gold_Carbon",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Equip the Sabre in this dark and discreet Ashcloud livery that's predominantly black with beautiful carbon fiber and copper details.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "为军刀配备这种深色而低调的 Ashcloud 涂装,该涂装以黑色为主,带有漂亮的碳纤维和铜细节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5ef44e8f-f0d7-4405-933b-2b481454d46d",
+      "name": "Sabre Firebreak Livery",
+      "nameZh": "军刀 火障涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Black_Black_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Ignite envy in others with the Sabre Firebreak livery, featuring vibrant red highlights against the black base paint.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "用军刀 火障涂装,在黑色底漆的衬托下具有鲜艳的红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ce0a3a9f-c3d7-45dd-8d05-ed869ae1c131",
+      "name": "Sabre Polar Camo Livery",
+      "nameZh": "军刀 极地迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_IAE2950_Grey_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Modify your Sabre with this white and grey camo livery specifically designed for the 2950 IAE event on microTech.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "用这款专为 microTech 的 2950 IAE 活动设计的白色和灰色迷彩涂装改装您的 Sabre。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4bd11d40-f5e8-4cee-9e6e-1932f507cc00",
+      "name": "Sabre Blue Steel Livery",
+      "nameZh": "军刀 蓝钢涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Metal_Metal_Metal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Catch the focus of passing ships with the Blue Steel livery for the Sabre featuring a dark, polished metal finish with vibrant blue highlights.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Sabre 的 Blue Steel 涂装采用深色抛光金属饰面和鲜艳的蓝色亮点,吸引过往船只的焦点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ff5452f3-731f-481e-94aa-e095f6b148ea",
+      "name": "Sabre Landslide Livery",
+      "nameZh": "军刀 山崩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Beige_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Landslide livery for the Sabre features a tan fuselage with grey wings and subtle silver highlights.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Sabre 的 Landslide 涂装采用棕褐色机身,带有灰色机翼和微妙的银色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "444ee997-9953-4035-b9af-c8c4dec53e5e",
+      "name": "Sabre Tribunal Livery",
+      "nameZh": "军刀 审判庭涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Green_Green_Yellow",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Head out to the frontlines with your Sabre looking ready for action with the Tribunal livery in military green and yellow trim.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "头部带着你的军刀前往前线,看起来已经准备好了 操作 军用绿色和黄色饰边的法庭涂装。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "82198d1d-47ab-4404-8f62-f63049289b07",
+      "name": "Sabre Harvest Livery",
+      "nameZh": "军刀 收割涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Black_Black_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Harvest livery for the Sabre features orange highlights that stand in bold contrast to the black base paint.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "Sabre 的 Harvest 涂装采用橙色亮点,与黑色底漆形成鲜明对比。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "80ac0aec-d3ba-42a5-ba4e-454f313d5467",
+      "name": "Sabre Starlight Livery",
+      "nameZh": "军刀 星光涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_Black_Silver_Silver_Polish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "An elegant black with chrome highlights, the Starlight livery brings a subtly striking and timeless look to the Sabre.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "星光涂装采用优雅的黑色和镀铬亮点,为 Sabre 带来了微妙而引人注目的永恒外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a9caa9e-e5b0-495e-baf8-9b117316d7b8",
+      "name": "Sabre Star Kitten Livery",
+      "nameZh": "军刀 星空猫涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Sabre_White_Pink_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embody Sally the Star Kitten's racing spirit with this custom Sabre livery. Combining the bright pink, vibrant blue, and crisp white of the beloved cartoon mascot, this livery brings a playfulness your competitors are sure to enjoy.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "这款定制的 Sabre 涂装体现了 Sally the Star Kitten 的赛车精神。这款涂装结合了深受喜爱的卡通吉祥物的亮粉色、鲜艳的蓝色和清爽的白色,为您的竞争对手带来一定会喜欢的俏皮感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9dd3fc05-1870-43fd-a413-6d4b1d4d5f71",
+      "name": "Sabre Model",
+      "nameZh": "军刀模型",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Flair_Surface_DisplayCase",
+      "subTypeZh": "表面装饰 · 展示柜",
+      "className": "Flair_Model_Sabre",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Model: Sabre Description",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Model",
+          "label": "型号",
+          "value": "Sabre Description",
+          "unit": "",
+          "valueZh": "Sabre 描述"
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "(PH) 型号:Sabre 描述",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5144e536-c942-406e-b328-423163650ce8",
+      "name": "Warlord Throne",
+      "nameZh": "军阀宝座",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Headhunter_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.697,
+        "height": 1.75,
+        "length": 0.825
+      },
+      "occupancyScu": 1.01,
+      "description": "Reign over your subjects from the haughty heights of your very own throne. Fabricated from a disused engine, animal bones, scavenged metal parts, and a swathe of vibrant red feathers, this chair's menacing presence is reinforced by a golden plated skull sculpted into the back.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "从你自己的王位的傲慢高处统治你的臣民。 这把椅子由废弃的引擎、动物骨头、拾取的金属部件和一大片鲜艳的红色羽毛制成,背面雕刻的镀金骷髅头增强了这把椅子的威胁性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "205da803-629d-4eea-ae56-032b1f93ff46",
+      "name": "Ammunition Crate",
+      "nameZh": "军火物资",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Mission",
+      "subTypeZh": "任务",
+      "className": "Carryable_2H_FL_05x05x05_MissionItem_AmmoCrate",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.4993361,
+        "height": 0.4993361,
+        "length": 0.4993361
+      },
+      "occupancyScu": 0.1245,
+      "description": "",
+      "properties": [],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6158e77e-6b8e-4a0b-81da-83310e86d05f",
+      "name": "Footlocker",
+      "nameZh": "军用小型提箱",
+      "category": "other",
+      "type": "Flair_Floor",
+      "typeZh": "装饰 地板",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_FootLocker",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) Footlocker Description",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "(PH) 储物柜说明",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "048c4751-5f01-4d6d-83d9-7711c5cb7c85",
+      "name": "Coffee Machine",
+      "nameZh": "咖啡机",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "orig_machine_coffee_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 13,
+      "sourceRecordCount": 6
+    },
+    {
+      "id": "e85cbd4a-db99-449c-b403-d27e9ca55a8e",
+      "name": "Coffee Machine",
+      "nameZh": "咖啡机",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Ship_CoffeeMachine_TEMPLATE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 13,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "81af2e1b-7776-4142-bed4-be9c8c3789ce",
+      "name": "Carafi Noodles",
+      "nameZh": "卡拉菲拌面",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_noodle_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "Thick starch noodles tossed with oil and pieces of carafi, an flavorless jelly, for extra nutrition.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "35",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Fatiguing, Hypometabolic",
+          "unit": "",
+          "valueZh": "令人费解,代谢不足"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "粗淀粉面条拌上油和卡拉菲片,一种无味的果冻,以补充营养。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3317c57a-5bfc-4dea-8a2e-9394f0626de6",
+      "name": "Carafi Cube",
+      "nameZh": "卡拉菲能量块",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Consumable",
+      "subTypeZh": "消耗品",
+      "className": "Food_Carafi_Plain",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "A flavorless nutrient jelly with a firm, slippery texture.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypermetabolic",
+          "unit": "",
+          "valueZh": "代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "一种无味的营养果冻,质地坚硬、光滑。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b2497354-217a-4310-8ab8-d3c633d2e8a2",
+      "name": "Karoby Energy Bar (Cranberry, Green Tea & Carob)",
+      "nameZh": "卡罗比能量棒（蔓越莓，绿茶&稻子豆）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Bar",
+      "subTypeZh": "酒吧",
+      "className": "Food_bar_karoby_01_cranberry_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1832,
+        "height": 0.0211,
+        "length": 0.0569
+      },
+      "occupancyScu": 0.0002,
+      "description": "Made with nutritious, wholesome ingredients, this great tasting bar is formulated to provide sustained energy to help you maintain your best performance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "18",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing",
+          "unit": "",
+          "valueZh": "充满活力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bar",
+          "unit": "",
+          "valueZh": "酒吧"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "这款美味的能量棒采用营养丰富、有益健康的成分制成,可提供持续的能量,帮助您保持最佳表现。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e7746c26-4094-46e8-9784-40c596b49560",
+      "name": "Karoby Energy Bar (Tahini & Carob)",
+      "nameZh": "卡罗比能量棒（芝麻酱&稻子豆）",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Bar",
+      "subTypeZh": "酒吧",
+      "className": "Food_bar_karoby_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1832,
+        "height": 0.0211,
+        "length": 0.0569
+      },
+      "occupancyScu": 0.0002,
+      "description": "Made with nutritious, wholesome ingredients, this great tasting bar is formulated to provide sustained energy to help you maintain your best performance.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "18",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing",
+          "unit": "",
+          "valueZh": "充满活力"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bar",
+          "unit": "",
+          "valueZh": "酒吧"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "这款美味的能量棒采用营养丰富、有益健康的成分制成,可提供持续的能量,帮助您保持最佳表现。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3a20adbf-5731-450a-8abc-ec1ab54bbac1",
+      "name": "Carmilla Nightstand",
+      "nameZh": "卡密拉 床头柜",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Flair_Heart_Table_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20,
+      "dimensions": {
+        "width": 0.48,
+        "height": 0.44,
+        "length": 0.47
+      },
+      "occupancyScu": 0.1,
+      "description": "Bring a touch of class to your bedside with this exquisitely designed table. Standing atop two curled legs resembling a heart, this luscious ruby tabletop is perfect for reminding you that love is always within reach.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "用这款设计精美的桌子为您的床头带来一丝优雅。矗立在两个卷曲的 腿部 像一颗心,这款甜美的红宝石桌面非常适合提醒您爱始终触手可及。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "82706d17-3eba-4d0a-b1ab-e679c858c8cf",
+      "name": "Carnita-ritas Burrito",
+      "nameZh": "卡尼塔斯猪肉卷饼",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Junk",
+      "subTypeZh": "垃圾",
+      "className": "Food_burrito_torp_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.5,
+      "dimensions": {
+        "width": 0.0753,
+        "height": 0.0595,
+        "length": 0.169
+      },
+      "occupancyScu": 0.0008,
+      "description": "Torpedo Burrito crams a full payload of flavor into their devastatingly delicious Carnita-rita burrito, featuring sweet and tangy pulled pork wrapped in their signature size-4 multi-grain tortilla.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "38",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Dehydrating",
+          "unit": "",
+          "valueZh": "脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "Torpedo 卷饼 在他们极其美味的 Carnita-rita 卷饼中塞满了完整的风味,以香甜浓郁的手撕猪肉包裹在他们的 信号 尺寸 -4 多粒玉米饼。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "05a35905-a308-40d3-8977-8df9ada007af",
+      "name": "Cal-O-Meal \"Chocolate Deluxe\" Protein Bar",
+      "nameZh": "卡欧膳食-巧克力味蛋白质棒",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Bar",
+      "subTypeZh": "酒吧",
+      "className": "Food_bar_com_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1832,
+        "height": 0.0211,
+        "length": 0.0569
+      },
+      "occupancyScu": 0.0002,
+      "description": "Cal-O-Meal bars are loaded with high quality protein and packed with a concentrated dose of vitamins, minerals, and rich chocolate flavor, making it a convenient way to maintain nutrition and lean muscle mass on the go.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "20",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic",
+          "unit": "",
+          "valueZh": "肥大"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bar",
+          "unit": "",
+          "valueZh": "酒吧"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "Cal-O-Meal 能量棒富含优质蛋白质,并富含浓缩剂量的维生素、矿物质和浓郁的巧克力风味,使其成为在旅途中保持营养和瘦肌肉质量的便捷方式。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1270bfd1-f22f-4f48-8a23-e626db5cb668",
+      "name": "Cal-O-Meal \"Vanilla\" Protein Bar",
+      "nameZh": "卡欧膳食-香草味蛋白质棒",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Bar",
+      "subTypeZh": "酒吧",
+      "className": "Food_bar_com_01_vanilla_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1832,
+        "height": 0.0211,
+        "length": 0.0569
+      },
+      "occupancyScu": 0.0002,
+      "description": "Cal-O-Meal bars are loaded with high quality protein and packed with a concentrated dose of vitamins, minerals, and rich vanilla flavor, making it a convenient way to maintain nutrition and lean muscle mass on the go.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "20",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic",
+          "unit": "",
+          "valueZh": "肥大"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bar",
+          "unit": "",
+          "valueZh": "酒吧"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "Cal-O-Meal 能量棒富含优质蛋白质,并富含浓缩剂量的维生素、矿物质和浓郁的香草风味,使其成为在旅途中保持营养和瘦肌肉质量的便捷方式。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9c1053d6-08f0-4fc5-aa2e-115f03885188",
+      "name": "Cal-O-Meal \"Lunes\" Protein Bar",
+      "nameZh": "卡欧膳食-月果味蛋白质棒",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Bar",
+      "subTypeZh": "酒吧",
+      "className": "Food_bar_com_01_lunes_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1832,
+        "height": 0.0211,
+        "length": 0.0569
+      },
+      "occupancyScu": 0.0002,
+      "description": "Cal-O-Meal bars are loaded with high quality protein and packed with a concentrated dose of vitamins, minerals, and rich Lunes fruit-flavor, making it a convenient way to maintain nutrition and lean muscle mass on the go.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "20",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic",
+          "unit": "",
+          "valueZh": "肥大"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bar",
+          "unit": "",
+          "valueZh": "酒吧"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 13,
+      "descriptionZh": "Cal-O-Meal 能量棒富含优质蛋白质,并富含浓缩剂量的维生素、矿物质和丰富的 Lunes 水果风味,使其成为在旅途中保持营养和瘦肌肉质量的便捷方式。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e9225fe2-ef9a-41a5-b741-728ab4590673",
+      "name": "Castilla Wine Glass",
+      "nameZh": "卡斯蒂利亚红酒杯",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ht_glass_wine_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0925196,
+        "height": 0.2004998,
+        "length": 0.0925199
+      },
+      "occupancyScu": 0.0014,
+      "description": "Enhance your evening with this elegant stemware that is sure to make every moment feel like a special occasion.",
+      "properties": [],
+      "detailPage": 13,
+      "descriptionZh": "用这款优雅的高脚杯为您的夜晚增添光彩,它一定会让每一刻都感觉像是一个特殊的场合。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

@@ -1,0 +1,4265 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 15,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "fcda6eb5-f936-4c91-93c4-e8955420329d",
+      "name": "Fury Goldsmith Livery",
+      "nameZh": "狂怒 金匠涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fury_Black_Black_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Goldsmith livery features a floral pattern against an luxurious black and gold hull for an extravagant look.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Goldsmith 涂装以花卉图案为特色,与豪华的黑色和金色船体相映成趣,营造出奢华的外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9d53c591-a7f5-4b77-8380-a3bac9b52872",
+      "name": "Fury Racing Livery",
+      "nameZh": "狂怒 竞速涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fury_Racing_Red_Blue_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Pull away from the pack with this daring Racing livery for the Fury. Combining coral reds with an undercurrent of teal, you're guaranteed to grab the attention of those you overtake when racing in these bold colors.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "穿上这款大胆的 Fury 赛车涂装,从人群中拉开距离。将珊瑚红与暗流涌动的蓝绿色相结合,您一定会在这些大胆的颜色中比赛时吸引超车者的注意力。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2dd2a39e-3a1b-4a00-82d2-4d772adad587",
+      "name": "Fury Leatherback Livery",
+      "nameZh": "狂怒 棱皮龟涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fury_Green_Green_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Primarily green with red highlights, the Leatherback livery delivers style along with the intimidating payload of the Fury.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Leatherback 涂装以绿色为主,带有红色亮点,与 Fury 的令人生畏的有效载荷一起提供风格。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "780cc9de-e4ec-44ec-ad98-f8d9302351c2",
+      "name": "Fury Sunrise Livery",
+      "nameZh": "狂怒 破晓涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_FuryLX_Red_White_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Primarily white with red accents streaking across the ship, the design of the Sunrise livery gives the Fury an exciting, aerodynamic look.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "以白色为主,带有红色点缀 飞船,Sunrise 涂装的设计赋予 Fury 令人兴奋的空气动力学外观。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c9bcee5c-ba5b-4597-9911-0c826528be70",
+      "name": "Fury Templar Livery",
+      "nameZh": "狂怒 圣殿骑士涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fury_White_White_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Mirai made the Templar livery a stark white with red and black highlights to give the Fury a look that would be at home among the clouds.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "未来使圣殿骑士涂装成为纯白色,带有红色和黑色亮点,使狂怒看起来在云层中自在。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5a45adcb-1b69-4506-a717-6cfdd7e87e01",
+      "name": "Fury Nightwatch Livery",
+      "nameZh": "狂怒 守夜者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fury_Grey_Black_Gold",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Embrace the darkness of space with the Nightwatch livery for the Fury, which is grey and black with subtle gold highlights.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "用 Fury 的守夜人涂装拥抱太空的黑暗,它是灰色和黑色,带有微妙的金色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a8e62bfa-da71-46b5-911f-e95ca9b59201",
+      "name": "Fury Waverider Livery",
+      "nameZh": "狂怒 踏浪涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fury_Blue_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Waverider livery gives the Fury a distinct blue finish with black highlights.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Waverider 涂装赋予 Fury 独特的蓝色饰面和黑色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "545e4bc2-225d-49f9-ae33-4f8482ba1cbd",
+      "name": "Fury Tengu Livery",
+      "nameZh": "狂怒 天狗涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Fury_Red_Black_Black",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Announce the presence of the Fury with the Tengu livery, featuring a bold red look with black highlights.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "宣布 Fury 的出现,采用天狗涂装,以大胆的红色外观和黑色亮点为特色。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "edf108d5-3c32-4774-afff-758b3b5d0cdd",
+      "name": "Fury Cloudburst Livery",
+      "nameZh": "狂怒 云爆涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_FuryLX_White_Blue_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Mirai",
+      "manufacturerZh": "未来",
+      "manufacturerCode": "MRAI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Go with the flow in your Fury with the Cloudburst livery, which blends blue and light grey for a distinct finish evoking the harmony between water and sky.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Cloudburst 涂装将蓝色和浅灰色混合在一起,打造出独特的妆感,唤起水与天空之间的和谐。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5afd39f5-4d20-4d2c-a137-ed06f4aa736e",
+      "name": "Tiburon Pinnacle Livery",
+      "nameZh": "狂鲨 尖峰涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Tiburon_green_green_red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Predominately a military green with touches of red, the Pinnacle livery brings a grounded aesthetic to the Tiburon.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Pinnacle 涂装主要是带有红色的军绿色,为 Tiburon 带来了接地气的美感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6af44286-2198-4da6-8461-d6658a256bc8",
+      "name": "Tiburon Colmillos Livery",
+      "nameZh": "狂鲨 獠牙涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Tiburon_blue_lightblue_red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Tear your enemies to pieces with the Colmillos livery, transforming the Tiburon with a steely blue and ferocious shark teeth.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "用 Colmillos 涂装将你的敌人撕成碎片,用钢铁般的蓝色和凶猛的鲨鱼牙齿改造 Tiburon。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "314d09da-1190-4d3c-a73a-657a4db36b32",
+      "name": "Tiburon Enforcer Livery",
+      "nameZh": "狂鲨 执法者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Tiburon_grey_white_silver",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Combining shades of gray, white and silver, the Enforcer livery emphasizes the sturdiness of the Tiburon with its layered appearance.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Enforcer 涂装结合了灰色、白色和银色色调,以其层次感的外观强调了 Tiburon 的坚固性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "df14dca8-9592-46b7-b934-98145f8ce593",
+      "name": "Tiburon Vermillion Livery",
+      "nameZh": "狂鲨 朱红涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Tiburon_red_grey_grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Aegis Dynamics",
+      "manufacturerZh": "圣盾动力",
+      "manufacturerCode": "AEGS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Vermillion livery utilizes a striking red as its primary color, complete with deep black accents.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Vermillion 涂装采用醒目的红色作为原色,并配有深黑色点缀。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "22a9f3ce-f741-49d1-9894-efab2c698819",
+      "name": "Miner's Horn",
+      "nameZh": "矿工号角",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Armillaria_Lev",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "First discovered in the sewer lines at the QV Mining Station built into the Delamar asteroid in Nyx, this quick growing fungus has become a useful manufacturing component for the settlers of Levski thanks to the strong mycelium fibers that can be dried and used in a variety of ways.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "这种快速生长的真菌最初是在 QV 采矿空间站的下水道管道中发现,该空间站内置于尼克斯的德拉玛小行星中,由于强大的菌丝体纤维可以干燥并以多种方式使用,因此已成为定居者的有用制造组件。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "332b51c6-d1da-476f-960c-f76154c0cf5f",
+      "name": "Miner's Horn",
+      "nameZh": "矿工号角",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Armillaria_Lev",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "First discovered in the sewer lines at the QV Mining Station built into the Delamar asteroid in Nyx, this quick growing fungus has become a useful manufacturing component for the settlers of Levski thanks to the strong mycelium fibers that can be dried and used in a variety of ways.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "这种快速生长的真菌最初是在 QV 采矿空间站的下水道管道中发现,该空间站内置于尼克斯的德拉玛小行星中,由于强大的菌丝体纤维可以干燥并以多种方式使用,因此已成为定居者的有用制造组件。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "099d14e9-b318-4386-a355-a685f0f96b7a",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Waste_Waste",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 969,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "30e8b84c-3390-4075-8f23-3ab743f6225c",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Waste_Waste",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4069cad8-66c2-47c2-94f5-5864e3f7b297",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_waste_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5.5,
+      "dimensions": {
+        "width": 1.001266,
+        "height": 1.001266,
+        "length": 1.001266
+      },
+      "occupancyScu": 1.0038,
+      "description": "Rock",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "摇滚",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "59b39ab6-0196-4ece-b3fc-d810c2f61ab5",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Waste_Waste",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3875,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6f4b120f-3d7c-414e-b562-44d4c8368536",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Waste_Waste",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "72fa0dc2-4d1a-4fa6-bc29-4777e995905c",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Waste_Waste",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d0729f03-ac0f-41bd-b42b-edee3ce09e46",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Waste_Waste",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26156,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "daf43eba-04fa-4008-b263-c551b60c72a7",
+      "name": "Waste",
+      "nameZh": "垃圾",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Waste_Waste",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1a3f672f-495f-4924-baed-36a82b0988c2",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Laranite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1c095e44-208a-4924-aa68-5e9de3c6c0b0",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Laranite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8b9da2ec-91c4-4342-8609-150923aa8e59",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Laranite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a88ae2b1-5ec4-4fe2-af5e-fc2ac4b1bc43",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Laranite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b30f35c0-943b-4cfd-aa9e-43723a720fdd",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Laranite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b769fe42-9320-4453-b17f-c7494467312e",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Laranite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b89812b9-775e-4c34-935b-0bf91037ebc8",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Laranite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f221426e-13bb-4373-aa1f-84fdbb2dc363",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_2H_FL_EighthSCU_Commodity_Mineral_Laranite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f7038211-9a4f-4741-a922-3917bd71773f",
+      "name": "Laranite",
+      "nameZh": "砬兰石",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_minerals_laranite_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 78.8,
+      "dimensions": {
+        "width": 0.501774,
+        "height": 0.501774,
+        "length": 0.501774
+      },
+      "occupancyScu": 0.1263,
+      "description": "A somewhat radioactive, crystalline gemstone. Black with streaks of dark red, it can only be used as jewelry if shielded.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "一种有点放射性的结晶宝石。黑色带有暗红色条纹,只有在屏蔽的情况下才能用作首饰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3822d6fb-d38a-4b28-9577-18d6b3f8d484",
+      "name": "Laranite (Raw)",
+      "nameZh": "砬兰石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Mineral_Raw_Laranite",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4688,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40436aa4-b757-4eea-8a79-c028d6c16953",
+      "name": "Laranite (Raw)",
+      "nameZh": "砬兰石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Mineral_Raw_Laranite",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 18750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5373e161-8c2b-4449-8ddb-96af7047e559",
+      "name": "Laranite (Raw)",
+      "nameZh": "砬兰石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Mineral_Raw_Laranite",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1172,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "662c28bd-c066-4afd-b3d4-d2da43df9779",
+      "name": "Laranite (Raw)",
+      "nameZh": "砬兰石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Mineral_Raw_Laranite",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 37500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8d366f28-9702-4fea-a40f-17af0f4f5a74",
+      "name": "Laranite (Raw)",
+      "nameZh": "砬兰石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Mineral_Raw_Laranite",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 9375,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "91b47a8b-23c7-4949-97f4-2518282808d8",
+      "name": "Laranite (Raw)",
+      "nameZh": "砬兰石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Mineral_Raw_Laranite",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2344,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c83acb09-a938-44a8-8dea-8c2b87407593",
+      "name": "Laranite (Raw)",
+      "nameZh": "砬兰石（粗制）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Mineral_Raw_Laranite",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29297,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "37d73775-26e4-4362-9bec-fc2a748c0eb5",
+      "name": "Chili Mac Combat Ration",
+      "nameZh": "辣通心粉战斗口粮",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Tin",
+      "subTypeZh": "锡",
+      "className": "Food_tin_uee_01_chili_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0954,
+        "height": 0.1277,
+        "length": 0.0952
+      },
+      "occupancyScu": 0.0009,
+      "description": "A single serving combat ration specially formulated to provide complete high-performance nutrition for UEE Army personnel.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "64",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypertrophic, Hypo-Metabolic, Cognitive Boosting",
+          "unit": "",
+          "valueZh": "肥大、低代谢、认知提升"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "tinCan",
+          "unit": "",
+          "valueZh": "锡罐"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "一种专门配制的单份战斗口粮,为地球联合帝国陆军人员提供完整的高性能营养。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "17a5663d-3cf9-49a2-92af-2db274ea1eb8",
+      "name": "Lycara",
+      "nameZh": "莱护材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_Lycara",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4865a4b5-4083-4099-9cab-08cc525796fa",
+      "name": "Lycara",
+      "nameZh": "莱护材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_Lycara",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7725a372-7510-4673-9fc3-6ea247103aa9",
+      "name": "Lycara",
+      "nameZh": "莱护材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_Lycara",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c5610e66-b90e-476d-ada1-f2ed7f429e29",
+      "name": "Lycara",
+      "nameZh": "莱护材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Lycara",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6e14883-b09b-4014-91e6-09dc8afad1e2",
+      "name": "Lycara",
+      "nameZh": "莱护材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_Lycara",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dc6088d5-18f8-43d6-9b1a-c70352a71629",
+      "name": "Lycara",
+      "nameZh": "莱护材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_Lycara",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ddd399c0-8c26-444c-b26c-3f0b87a0e87f",
+      "name": "Lycara",
+      "nameZh": "莱护材料",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_Lycara",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0c538438-072a-4038-9d3c-87de08620bfc",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_QuasigrazerEggs",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "0eb081ac-5891-45e9-a61d-55ceeac8cb14",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_RantaDung",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "21b87e9e-892e-4de3-99f2-ecd1db7e688c",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_RantaDung",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "22568282-4d5c-48ae-855b-7e0e56147ab0",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_QuasigrazerEggs",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "2f4786fb-bf69-418c-b0be-352910d83511",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_QuasigrazerEggs",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "39cb3073-b4af-4a75-8abd-f1ac4df842d5",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_QuasigrazerEggs",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "4ecdaee3-2886-4b77-90fa-372cbe88fb84",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_RantaDung",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.0772,
+        "height": 0.0661,
+        "length": 0.1089
+      },
+      "occupancyScu": 0.0004,
+      "description": "A dry cube-shaped dung that comes from a large isopod-like crustacean known as a Ranta. It has recently been discovered that the dung contains a unique bacterial biome that helps the Ranta process and digest minerals and some researches are hopeful will lead to industrial or medical innovations.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "一种干燥的立方体形状的粪便,来自一种被称为 Ranta 的大型等足类甲壳类动物。最近发现这种粪便含有一种独特的细菌生物群落,有助于兰塔加工和消化矿物质,一些研究有望带来工业或医学创新。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "63c255ea-d453-4430-a01f-47e8a8b8380b",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_QuasigrazerEggs",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "71a8e4a1-31ea-409a-b967-6a6b02c4f269",
+      "name": "Ranta Dung",
+      "nameZh": "兰塔有机粪便",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_QuasigrazerEggs",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "60047bc9-a814-4966-b074-58e46bd0dc0a",
+      "name": "Banded Fessle",
+      "nameZh": "蓝带食人鱼",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "StripedFish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Known for its distinct blue and white banding, the Banded Fessle is indigenous to the warmer areas of the Anasazi Sea on Terra up to a depth of twelve meters. These carnivorous fish can grow to anywhere between forty and fifty centimeters and are known to eat small insects and fish.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "蓝带食人鱼以其独特的蓝色和白色条纹而闻名,原产于泰拉阿纳萨齐海温暖地区,深度可达 12 米。 这些肉食性鱼类可以长到四十到五十厘米之间,并且以小昆虫和鱼类为食。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1d2e479e-65d9-465c-a5a6-94995343ba38",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_BlueBilva",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2d3f3e66-95a8-4629-bb80-ec34d65b73a9",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_BlueBilva",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3d2e6075-a991-4d82-893b-135a3eab81b1",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_BlueBilva",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "596b9d2d-59c0-4a10-8e7b-2407c4e30cb3",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_BlueBilva",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60f6d4db-5050-4ac3-8652-aeeba72242b8",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_BlueBilva",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "93245080-fa85-4c77-9dbe-7bb89bfc969b",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_BlueBilva",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dc4631cd-3899-4024-8ef2-740679b2c373",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_BlueBilva",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e07a1429-28df-43bf-be7f-959bca939ef1",
+      "name": "Blue Bilva",
+      "nameZh": "蓝木橘",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_BlueBilva",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.0994,
+        "height": 0.1237,
+        "length": 0.1002
+      },
+      "occupancyScu": 0.0009,
+      "description": "The Blue Bilva is known for its distinctive rich flavor; which is highly astringent, aromatic and very high in fructose. The fruit can also be identified by its slightly pointed, ovoid shape, and dark blue to indigo skin. The fibrous flesh of the bilva clings firmly to its large stone which is so hard that it can only be cracked through mechanical means. It takes about 11 months to ripen on the tree. It is commonly eaten dried or turned into brandy.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "23",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hydrating, Energizing",
+          "unit": "",
+          "valueZh": "保湿,活力"
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "蓝木橘以其独特的浓郁风味而闻名;它具有高度的收敛性、芳香味和极高的果糖含量。这种水果还可以通过其略尖的卵形和深蓝色到靛蓝的果皮来识别。 bilva 的纤维肉牢牢地粘在它的大石头上,石头非常坚硬,只能通过机械手段才能破裂。在树上成熟大约需要 11 个月。 它通常晒干食用或变成白兰地。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9b203fe-3436-4ed5-a4db-4a7870e811cc",
+      "name": "Twenty-Sided Plushie Blue",
+      "nameZh": "蓝色二十面毛绒骰子",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_dice_1_d20_c",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0293,
+      "description": "Ready to roll? Make your randomly generated numbers a little more squeezable with this plush icosahedron. Each surface of the large blue die features a different easy-to-read number.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "准备好了吗?使用这款毛绒二十面体,让您随机生成的数字更容易挤压。 大蓝色模具的每个表面都有一个不同的易于阅读的数字。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b81bad02-501e-4f2a-a0b4-1a173f6cb3f8",
+      "name": "Cutlass Blue Plushie",
+      "nameZh": "蓝弯刀 毛绒玩偶",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_1H_CY_toy_plushy_cutlass_blue_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.3484,
+        "height": 0.1183,
+        "length": 0.4715
+      },
+      "occupancyScu": 0.0056,
+      "description": "This soft plushie is modeled after Drake Interplanetary's Cutlass Blue, a patrol ship variant designed to protect citizens and suppress dangerous outlaws.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "这款柔软的毛绒玩具以德雷克行星际的蓝弯刀为蓝弯刀,这是一种巡逻舰变体,旨在保护公民并镇压危险的不法分子。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac659f18-1681-4406-8eff-4bd9173b94a7",
+      "name": "Bluemoon Fungus",
+      "nameZh": "蓝月菌",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Armillaria",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "Preferring to spore in the depths of dark caves, the fruiting mushrooms of the Bluemoon fungus are often collected as a highly-valued petroleum-free lubricant used across a wide-variety of industries.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "蓝月真菌的果实蘑菇更喜欢在黑暗洞穴深处产生孢子,因此通常作为一种高价值的无石油润滑剂被收集起来,用于各种行业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f0e84bd5-6205-491c-ab80-9cf377032c14",
+      "name": "Bluemoon Fungus",
+      "nameZh": "蓝月菌",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Armillaria",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.001,
+      "description": "Preferring to spore in the depths of dark caves, the fruiting mushrooms of the Bluemoon fungus are often collected as a highly-valued petroleum-free lubricant used across a wide-variety of industries.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "蓝月真菌的果实蘑菇更喜欢在黑暗洞穴深处产生孢子,因此通常作为一种高价值的无石油润滑剂被收集起来,用于各种行业。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0594f25a-24df-43f5-98e6-bddce00717b5",
+      "name": "Basketball",
+      "nameZh": "篮球",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_05x05x05_MissionItem_Basketball",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bd6ae263-9641-4359-8cc3-56d65a232786",
+      "name": "Basketball",
+      "nameZh": "篮球",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_FL_ball_basketball_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.9,
+      "dimensions": {
+        "width": 0.2411,
+        "height": 0.2411,
+        "length": 0.2421
+      },
+      "occupancyScu": 0.004,
+      "description": "This inflatable ball features an orange synthetic composite with black ribbing that provides excellent bounce and control ideal for jamming while traveling in space.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "这款充气球采用橙色合成复合材料,带有黑色罗纹,可提供出色的弹跳力和控制力,非常适合在太空旅行时干扰。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b6ad06f5-4e7d-4d16-9d8e-45a4bebe84fc",
+      "name": "Wolf Antilles Livery",
+      "nameZh": "狼式 安的列斯涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_L22_Wolf_Blue_Red_White_Stripes",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Antilles livery for the Wolf features a vibrant, electric blue base paint and bright red tail section.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "狼的安的列斯群岛涂装采用充满活力的电蓝色底漆和鲜红色的尾部。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b9fab048-54ca-4a3a-8658-b2320dd1de30",
+      "name": "Wolf Frost Camo Livery",
+      "nameZh": "狼式 冰霜迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Lightgrey_Grey_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Frost Camo livery is crisp white with a subtle camo pattern and grey and red highlights.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Frost Camo 涂装为清爽的白色,带有微妙的迷彩图案以及灰色和红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a84e7c2d-ced5-4ea0-bbb4-0acf81b0d096",
+      "name": "Wolf Iceflash Livery",
+      "nameZh": "狼式 冰耀涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_L22_Wolf_White_Grey_White_Spots",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Iceflash livery provides the Wolf a distinct look with grey spots breaking up its grey and white base paint.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Iceflash 涂装为狼提供了独特的外观,灰色斑点打破了它的灰色和白色底漆。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "485001d5-fbba-4135-8f52-2ed401a673ea",
+      "name": "Wolf Rosso Livery",
+      "nameZh": "狼式 赤红涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Red_Grey_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Live bright and bold with the stark red of the Rosso livery and ensure that everyone will see the unique beauty of the Kruger Wolf.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "用 Rosso 涂装的鲜红色生活得明亮而大胆,并确保每个人都能看到 Kruger Wolf 的独特美丽。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "50993a8a-a31a-4e41-8616-0839be025e50",
+      "name": "Wolf HighSec Livery",
+      "nameZh": "狼式 高安涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Carbon_Red_White",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The HighSec livery gives the Wolf a carbon fiber finish with red accents.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "HighSec 涂装赋予 Wolf 带有红色点缀的碳纤维饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "481b8386-80b5-4cde-b081-8e236c59f461",
+      "name": "Wolf Lycan Livery",
+      "nameZh": "狼式 狼人涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Grey_Black_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Stalk your prey with the exclusive Lycan livery, which features a black base and gray fur-like hand-painted details for a monstrous finish.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "用独特的 Lycan 涂装跟踪你的猎物,该涂装具有黑色底色和灰色毛皮般的手绘细节,打造出可怕的饰面。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3c58e888-f2f9-4cfa-bcef-50e768aefc35",
+      "name": "Wolf Riftwalker Livery",
+      "nameZh": "狼式 裂隙行者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Black_Bronze_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Complement the elegant design of the Kruger Wolf with the Riftwalker livery, which is primarily black with bronze and blue highlights.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "与 Kruger Wolf 的优雅设计相得益彰,Riftwalker 涂装以黑色为主,带有青铜色和蓝色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "84451f94-fc31-41c4-ba0f-77f671a6e99c",
+      "name": "Wolf Sylvan Camo Livery",
+      "nameZh": "狼式 林地迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Green_Red_Yellow_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Brandish a green and brown camo pattern with red and yellow highlights on the Kruger Wolf with the Sylvan Camo livery.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "在带有 Sylvan 迷彩涂装的 Kruger Wolf 上挥舞带有红色和黄色亮点的绿色和棕色迷彩图案。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c3e7a9e5-9782-4fdb-849f-86f8eb40e1a0",
+      "name": "Wolf Heatsink Livery",
+      "nameZh": "狼式 热阱涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Blue_Yellow_Red_Stripes",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Heatsink livery features a two-tone striped blue base paint with bold yellow and red highlights.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "散热器涂装采用双色条纹蓝色底漆,带有大胆的黄色和红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "09e4e202-fce6-435f-9a4c-6daa76c8fd5f",
+      "name": "Wolf Allegro Livery",
+      "nameZh": "狼式 迅律涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_L22_Wolf_Silver_Yellow_White_Stripes",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "With a look inspired by racing ships, the Allegro livery spotlights the sleek, aerodynamic design of the Wolf.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Allegro 涂装的外观灵感来自赛船,突出了 Wolf 的时尚空气动力学设计。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "367cd862-1a03-426b-b297-d6d02615ca24",
+      "name": "Wolf Nighttide Camo Livery",
+      "nameZh": "狼式 夜行迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_L22_Wolf_Grey_Black_Orange_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Orange highlights provide a bit of color to the gray and black Nighttide Camo livery.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "橙色高光为灰色和黑色的 Nighttide Camo 涂装提供了一点色彩。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f45c120b-a5a1-437d-8ebc-804a9993aa7d",
+      "name": "Wolf Nightbreak Livery",
+      "nameZh": "狼式 夜影涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Black_Black_Red_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Discreetly soar through the night sky in the Wolf with the Nightbreak livery, which is primarily black with red highlights.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "穿着 Wolf 低调地翱翔夜空,涂装以黑色为主,带有红色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "91ce5cb3-3a52-49b1-a37a-511004973dbe",
+      "name": "Wolf Ranger Camo Livery",
+      "nameZh": "狼式 游骑兵迷彩涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_L22_Wolf_Green_Yellow_White_Camo",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Kruger Intergalactic",
+      "manufacturerZh": "克鲁格星际",
+      "manufacturerCode": "KRIG",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Mixing a green camo pattern on the front with a bright yellow back makes the Ranger Camo an attention-getting choice for the Wolf.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "正面的绿色迷彩图案与亮黄色的背面混合在一起,使 Ranger Camo 成为 Wolf 引人注目的选择。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "056722d9-9b6f-4747-b17d-cbd7719d1217",
+      "name": "Wolf \"Liberty\" Livery",
+      "nameZh": "狼式“自由港”涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Wolf_Yellow_White_Chrome",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "With a striking yellow fuselage and white wings, the Liberty livery is perfect for the pilot who loves the exhilirating freedom of flight.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Liberty 涂装拥有醒目的黄色机身和白色机翼,非常适合喜欢令人振奋的飞行自由的飞行员。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d93a115-4264-40b0-8ab6-88f24a7ca6d3",
+      "name": "Cryopod (Living Vanduul)",
+      "nameZh": "冷冻仓（活体剜度）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_VanduulCorpse_Blue",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2,
+        "height": 0.65,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "A living Vanduul sample preserved within a Cryopod.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "保存在 Cryopod 中的活体 剜度 样本。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5078df42-fc7b-4098-935b-f637738df3fa",
+      "name": "Cryopod",
+      "nameZh": "冷冻舱",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_MissionItem_CryoPod_NoWindow",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 150,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [],
+      "detailPage": 15,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a6ee7365-ea4c-420e-b91a-51958a8dc013",
+      "name": "Cryopod",
+      "nameZh": "冷冻舱",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_TBO_MissionItem_CryoPod_Human",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 150,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "sourceRecordCount": 3
+    },
+    {
+      "id": "e72cbc1d-c35c-4f4e-b78c-8a3719f7dc83",
+      "name": "Cryopod (Vanduul)",
+      "nameZh": "冷冻舱（剜度）",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_VanduulCorpse",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2,
+        "height": 0.65,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "A Vanduul corpse preserved within a Cryopod.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "保存在冷冻足类动物中的剜度尸体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4e89c612-59ef-45d5-a61d-a095eadd9cbe",
+      "name": "Chairman's Club Coin",
+      "nameZh": "礼宾俱乐部纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_chairmansclub_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "This collectible coin features the distinguished logo of the Chairman's Club elegantly embossed on it's surface.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "这枚具有收藏价值的硬币的表面优雅地压印着主席俱乐部的尊贵标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a61721c0-bb0f-478a-8627-e73a930f9ed3",
+      "name": "Chairman's Club Coin Display Case",
+      "nameZh": "礼宾俱乐部纪念币展示箱",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Flair_Wall_Picture",
+      "subTypeZh": "墙面装饰画",
+      "className": "Carryable_2H_FL_Container_Anim_coin_case_1_concierge_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8,
+      "dimensions": {
+        "width": 0.32,
+        "height": 0.11,
+        "length": 0.16
+      },
+      "occupancyScu": 0.0056,
+      "description": "Emblazoned with the Chairman's Club signature lion, this sleek black case with gold trim allows you to tastefully display ten commemorative coins.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "印有主席俱乐部 信号狮子,这款时尚的黑色表壳带有金色饰边,可让您高雅地显示十枚纪念币。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0549a56d-7ce4-4e76-8bb0-4f2988fb5c34",
+      "name": "Pike Liberty Ale (Bottle)",
+      "nameZh": "利伯蒂啤酒-派克（瓶装）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_llb_01_pike_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "Liberty Lake beer has been brewed by families on Terra for generations to provide a crisp, clean ale perfect to partake when you arrive at those little moments made to be spent enjoying life. Pike Liberty features sorghum for a sweet and spicy brew.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "23",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Cognitive Impairment, Dehydrating",
+          "unit": "",
+          "valueZh": "认知障碍、脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "自由湖啤酒由泰拉的家庭代代相传,提供清爽、干净的啤酒,非常适合您在享受生活的小时刻时享用。Pike Liberty 以高粱为特色,是一种甜辣的啤酒。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0179f52a-2214-40c3-8d82-94ff974ce97d",
+      "name": "Terra Liberty Ale (Bottle)",
+      "nameZh": "利伯蒂啤酒-泰拉（瓶装）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_llb_01_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "Liberty Lake beer has been brewed by families on Terra for generations to provide a crisp, clean ale perfect to partake when you arrive at those little moments made to be spent enjoying life. Terra Liberty is hop forward with a crisp finish.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "23",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Cognitive Impairment, Dehydrating",
+          "unit": "",
+          "valueZh": "认知障碍、脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "自由湖啤酒由 Terra 上的家庭代代相传,提供清爽、干净的啤酒,非常适合您在享受生活的那些小时刻时享用。Terra Liberty 以清爽的余味向前跳跃。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9dcd4290-3acf-4588-bb0e-e78b0d5ee394",
+      "name": "Gen Liberty Ale (Bottle)",
+      "nameZh": "利伯蒂啤酒-宗星（瓶装）",
+      "category": "other",
+      "type": "Drink",
+      "typeZh": "饮料",
+      "subType": "Bottle",
+      "subTypeZh": "瓶子",
+      "className": "Drink_bottle_llb_01_gen_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GEND",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0697,
+        "height": 0.2322,
+        "length": 0.0697
+      },
+      "occupancyScu": 0.001,
+      "description": "Liberty Lake beer has been brewed by families on Terra for generations to provide a crisp, clean ale perfect to partake when you arrive at those little moments made to be spent enjoying life. Gen Liberty is a tart lactic ale perfect for warm nights.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "HEI",
+          "label": "高爆燃烧弹",
+          "value": "23",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Cognitive Impairment, Dehydrating",
+          "unit": "",
+          "valueZh": "认知障碍、脱水"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "bottle",
+          "unit": "",
+          "valueZh": "瓶子"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 500,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": false,
+          "unit": ""
+        }
+      ],
+      "detailPage": 15,
+      "descriptionZh": "自由湖啤酒由 Terra 上的家庭代代相传,提供清爽、干净的啤酒,非常适合您在享受生活的那些小时刻时享用。Gen Liberty 是一款酸酸的乳酸啤酒,非常适合温暖的夜晚。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0e19caaa-44b9-4708-a86e-e4301ecdd0f8",
+      "name": "Leyland's Tortoise",
+      "nameZh": "利兰陆龟",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Turtle_2",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0325,
+      "description": "Leyland's tortoise is a species of tortoise indigenous to Earth (Sol III). Extremely docile, they are kept as pets by Humans, especially long-haul spacers. Over-collection and habitat destruction have made them nearly extinct in the wild.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "利兰陆龟是一种土生土长的陆龟(Sol III)。它们非常温顺,被人类作为宠物饲养,尤其是长途太空人。 过度采集和栖息地破坏使它们在野外几乎灭绝。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "aac37778-a0a3-4d4a-9e18-4dabea3e24a6",
+      "name": "Leyland's Tortoise",
+      "nameZh": "利兰陆龟",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "reptile_turtle_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1862,
+        "height": 0.1106,
+        "length": 0.304
+      },
+      "occupancyScu": 0.0044,
+      "description": "Leyland's tortoise is a species of tortoise indigenous to Earth (Sol III). Extremely docile, they are kept as pets by Humans, especially long-haul spacers. Over-collection and habitat destruction have made them nearly extinct in the wild.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "利兰陆龟是一种土生土长的陆龟(Sol III)。它们非常温顺,被人类作为宠物饲养,尤其是长途太空人。 过度采集和栖息地破坏使它们在野外几乎灭绝。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "baddd87c-ae22-4534-a7e3-f8fda1a44542",
+      "name": "Leyland's Tortoise",
+      "nameZh": "利兰陆龟",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_2H_CY_harvestable_turtle_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Leyland's tortoise is a species of tortoise indigenous to Earth (Sol III). Extremely docile, they are kept as pets by Humans, especially long-haul spacers. Over-collection and habitat destruction have made them nearly extinct in the wild.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "利兰陆龟是一种土生土长的陆龟(Sol III)。它们非常温顺,被人类作为宠物饲养,尤其是长途太空人。 过度采集和栖息地破坏使它们在野外几乎灭绝。",
+      "sourceRecordCount": 2
+    },
+    {
+      "id": "bb3ab19f-d769-4388-b363-bbfdd0a0c631",
+      "name": "Leyland's Tortoise",
+      "nameZh": "利兰陆龟",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "reptile_tortoise_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1863802,
+        "height": 0.1217419,
+        "length": 0.2639538
+      },
+      "occupancyScu": 0.0048,
+      "description": "Leyland's tortoise is a species of tortoise indigenous to Earth (Sol III). Extremely docile, they are kept as pets by Humans, especially long-haul spacers. Over-collection and habitat destruction have made them nearly extinct in the wild.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "利兰陆龟是一种土生土长的陆龟(Sol III)。它们非常温顺,被人类作为宠物饲养,尤其是长途太空人。 过度采集和栖息地破坏使它们在野外几乎灭绝。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "5b31eacf-b3dd-492c-acd3-c1b3d0adfdb5",
+      "name": "Talon Cobalt Livery",
+      "nameZh": "利爪 钴蓝涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Talon_Blue",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Standout with this cool blue livery custom designed for the Esperia Talon and its Shrike variant.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "这款专为埃斯佩里亚 利爪及其伯劳变体定制的酷炫蓝色涂装脱颖而出。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a4297f14-1746-4050-b93d-50fd87eb5819",
+      "name": "Talon Luminary Livery",
+      "nameZh": "利爪 光辉涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Talon_AlienWeek_Green_Green_Brown",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Esperia",
+      "manufacturerZh": "埃斯佩里亚",
+      "manufacturerCode": "ESPR",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Luminary livery gives the Talon a glossy green base paint with brown highlights for a dazzlingly beautiful and complex design.",
+      "properties": [],
+      "detailPage": 15,
+      "descriptionZh": "Luminary 涂装赋予 利爪武器系统 带有棕色亮点的绿色底漆,打造令人眼花缭乱的美丽和复杂的设计。",
+      "sourceRecordCount": 1
+    }
+  ]
+}

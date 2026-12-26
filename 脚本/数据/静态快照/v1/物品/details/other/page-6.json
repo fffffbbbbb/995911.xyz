@@ -1,0 +1,4385 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "997c6a2e221c432ab8dfd43cbbca640b4e2e8494",
+  "updatedAt": "2026-12-26T09:10:54.083Z",
+  "category": "other",
+  "page": 6,
+  "pageSize": 100,
+  "total": 3406,
+  "items": [
+    {
+      "id": "5114824e-5a3a-4708-b7ac-1e8a6d892667",
+      "name": "Ursa Deck the Hull Livery",
+      "nameZh": "大熊座 盛装打扮涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ursa_Luminalia_2954_Green_Red_Red",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Express your holiday spirit with the Deck the Hull livery, which uses the traditional Luminalia colors of green and red to celebrate the popular Banu festival that's become beloved by Humans.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "用 Deck the Hull 涂装表达您的节日精神,它使用传统的 光灯节 绿色和红色的颜色来庆祝深受人类喜爱的受欢迎的 巴努节。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "87e6dac9-8efa-4f1f-8078-3dcf2754e0b8",
+      "name": "Ursa Skullcrusher Livery",
+      "nameZh": "大熊座 碎颅者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ursa_Black_Grey_Red_Pirate_Skull",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "Exude attitude with the Skullcrusher livery for the Ursa, which features a massive skull across the top.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "用 Ursa 的 Skullcrusher 涂装散发出态度,顶部有一个巨大的骷髅头。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "aae90c25-7b6a-44ca-a586-d7ea60324d78",
+      "name": "Ursa Respite Livery",
+      "nameZh": "大熊座 歇息涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ursa_Black_White_Grey",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Roberts Space Industries",
+      "manufacturerZh": "罗伯茨太空工业",
+      "manufacturerCode": "RSI",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "The Respite is an exclusive livery for the Ursa, which is black and grey with white highlights.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "Respite 是 Ursa 的专属涂装,它为黑色和灰色,带有白色亮点。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6b1ecb0a-5142-49b1-8eb5-2ae9257d09bc",
+      "name": "Ursa Starwalker Livery",
+      "nameZh": "大熊座 星行者涂装",
+      "category": "other",
+      "type": "Paints",
+      "typeZh": "涂装",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Paint_Ursa_Black_Black_Orange",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.3,
+        "height": 0.2,
+        "length": 0.4
+      },
+      "occupancyScu": 0.024,
+      "description": "With its dark base accented with eye-catching orange highlights, the Starwalker livery is ready for your next grand adventure across the galaxy.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "星行者涂装的深色底座上点缀着醒目的橙色亮点,为您的下一次穿越银河系的伟大冒险做好了准备。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "055ce41a-973a-42f2-bdc7-e5700ef320f9",
+      "name": "Dymantium",
+      "nameZh": "代曼合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Metal_Dymantium",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31641,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "79e21fd4-7d21-4e47-afd2-06b6e39a00a4",
+      "name": "Dymantium",
+      "nameZh": "代曼合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Metal_Dymantium",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2531,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "90be781a-2694-40e8-8214-bbd2fffeb3d5",
+      "name": "Dymantium",
+      "nameZh": "代曼合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Metal_Dymantium",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5063,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "939e0539-df2f-4247-b635-d6f14750a89e",
+      "name": "Dymantium",
+      "nameZh": "代曼合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Metal_Dymantium",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 20250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "a22c2f2a-a6ca-4a65-8007-1af5b69eae68",
+      "name": "Dymantium",
+      "nameZh": "代曼合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Metal_Dymantium",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1266,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c3dc3eea-52e0-4c91-8973-e3cccf1d0188",
+      "name": "Dymantium",
+      "nameZh": "代曼合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Metal_Dymantium",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f4136a6f-ac5a-47ac-bdd8-60f91d9cb4eb",
+      "name": "Dymantium",
+      "nameZh": "代曼合金",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Metal_Dymantium",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10125,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7ffe1597-36dc-459d-8e9b-b9cf7cf1dea1",
+      "name": "Ribbon Fish",
+      "nameZh": "带鱼",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SmallFish",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Ribbon fish (Vario Vitas) have become a very popular first pet among children due to the minimal amount of care needed to keep them alive and the variety of their vibrant coloration.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "带鱼 (Vario Vitas) 已成为儿童中非常受欢迎的第一只宠物,因为他们需要最少的照顾来维持他们的生命,而且它们的鲜艳颜色多种多样。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2a5c0893-9cef-487c-ad6c-06608307d669",
+      "name": "Carafi Packet",
+      "nameZh": "袋装卡拉菲能量块",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_Sachet_Carafi",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "A package containing small pieces of carafi, a flavorless nutrient jelly.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Hypermetabolic",
+          "unit": "",
+          "valueZh": "代谢亢进"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "一包装有小块卡拉菲,一种无味的营养果冻。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b830a23a-d949-431b-a4bd-042969f39762",
+      "name": "Nomo Grub Packet",
+      "nameZh": "袋装诺莫幼虫",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Sachet",
+      "subTypeZh": "香袋",
+      "className": "Food_Sachet_Grub_Seanut_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.1322,
+        "height": 0.0277,
+        "length": 0.1773
+      },
+      "occupancyScu": 0.0004,
+      "description": "A package of dried, protein rich nomo grubs that have a savory and slightly bitter taste.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "15",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hypermetabolic",
+          "unit": "",
+          "valueZh": "活力、高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "sachet",
+          "unit": "",
+          "valueZh": "小袋"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": true,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "一包干燥的、富含蛋白质的 nomo 蛴螬,味道鲜味和微苦。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "7bc2e8ad-6e9a-4838-9a8c-8c2787c56346",
+      "name": "Pop-Up Pico Luminalia Card",
+      "nameZh": "弹出式笔克光灯节 Card",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Carryable_1H_FL_Flair_Luminalia_Gift_Card_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "Wish someone you care about a happy holiday with this festive greeting card. Delight young and old folks alike by surprising them with a pop-up Pico the Penguin, who's ready to wish them a happy Luminalia as you unfold the card and reveal him holding a candle and surrounded by gifts.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "用这张节日贺卡祝您关心的人节日快乐。 用弹出式企鹅皮科给他们一个惊喜,让他们大吃一惊,当你展开卡片时,他准备好祝他们快乐 光灯节 当你展开卡片时,他拿着蜡烛,周围环绕着礼物。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9412e41-67cb-4e94-aa01-5e0fd7f85088",
+      "name": "Ammo Box",
+      "nameZh": "弹药库",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "SimpleOpenableObject_Ammo_Box_Generic",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ac3d6f79-258c-47fb-9fe0-8ece7babff68",
+      "name": "Ammo Crate",
+      "nameZh": "弹药制造",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_AmmoCrate",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0ada25ce-b4d2-4745-be9c-ab069a5f4087",
+      "name": "Nitrogen",
+      "nameZh": "氮",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Gas_Nitrogen",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 680,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0d092f74-eb3c-4e21-a683-b1cd6cf3f9f7",
+      "name": "Nitrogen",
+      "nameZh": "氮",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Gas_Nitrogen",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "28644209-6d3b-4ad2-81aa-3c7cdbf31b2a",
+      "name": "Nitrogen",
+      "nameZh": "氮",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Gas_Nitrogen",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 25755,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "35186e00-739c-493d-ab7d-d22aa9eba2df",
+      "name": "Nitrogen",
+      "nameZh": "氮",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Gas_Nitrogen",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 11000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ab30e42d-ea50-4e6f-9bb8-f8246d22d52b",
+      "name": "Nitrogen",
+      "nameZh": "氮",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Gas_Nitrogen",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1360,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d139e261-4664-4fa7-aeed-90e578eb0af1",
+      "name": "Nitrogen",
+      "nameZh": "氮",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Gas_Nitrogen",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 5450,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e0514667-75fc-4f4d-95bd-dc0305671e03",
+      "name": "Nitrogen",
+      "nameZh": "氮",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Gas_Nitrogen",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 29500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1d391027-d353-4b0b-8776-dc69074c3046",
+      "name": "Detatrine",
+      "nameZh": "得他啶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_ProcessedGoods_GenericExplosive_Detatrine",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 32700,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "Refined from the natural toxin found within the rare detatium fruit, this chemical has numerous medical applications.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 300,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这种化学物质由稀有的 detatium 果实中的天然毒素提炼而成,具有许多医疗应用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1e18d292-a2bc-4df3-9680-c64c7afc272b",
+      "name": "Detatrine",
+      "nameZh": "得他啶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_ProcessedGoods_GenericExplosive_Detatrine",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2044,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "Refined from the natural toxin found within the rare detatium fruit, this chemical has numerous medical applications.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 100,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这种化学物质由稀有的 detatium 果实中的天然毒素提炼而成,具有许多医疗应用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "604d07f0-2085-4eb9-9dd7-4d2913bcaf7b",
+      "name": "Detatrine",
+      "nameZh": "得他啶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_ProcessedGoods_GenericExplosive_Detatrine",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 16350,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Refined from the natural toxin found within the rare detatium fruit, this chemical has numerous medical applications.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 200,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这种化学物质由稀有的 detatium 果实中的天然毒素提炼而成,具有许多医疗应用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "86d56bfc-c804-4db6-80bb-6ad48633bfc1",
+      "name": "Detatrine",
+      "nameZh": "得他啶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_ProcessedGoods_GenericExplosive_Detatrine",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8175,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "Refined from the natural toxin found within the rare detatium fruit, this chemical has numerous medical applications.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 150,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这种化学物质由稀有的 detatium 果实中的天然毒素提炼而成,具有许多医疗应用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "8dcbd3fd-e31d-45a8-802e-7e5767ee1cde",
+      "name": "Detatrine",
+      "nameZh": "得他啶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_ProcessedGoods_GenericExplosive_Detatrine",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1022,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "An extremely heat resistant epoxy often used in the mounting and repair of ship thrusters. It is considered very difficult to transport in its uncured state as it becomes explosively unstable when exposed to Chan-Eisen fields during quantum travel. Specialized containers must be used to safely transport the epoxy long distances. Once set and cured, the Diluthermex is no longer reactive.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 75,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "一种极耐热的环氧树脂,常用于安装和修理 飞船推进器。在未固化状态下运输被认为非常困难,因为在量子航行期间暴露于 Chan-Eisen 油田时,它会变得爆炸性不稳定。 必须使用专用容器来安全地长距离运输环氧树脂。一旦凝固并固化,Diluthermex 就不再具有反应性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c2c2840f-84f5-47c6-a4f8-6a14104c4330",
+      "name": "Detatrine",
+      "nameZh": "得他啶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_GenericExplosive_Detatrine",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "Refined from the natural toxin found within the rare detatium fruit, this chemical has numerous medical applications.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 250,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这种化学物质由稀有的 detatium 果实中的天然毒素提炼而成,具有许多医疗应用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f5287765-7ef1-40fd-958f-82a951433b22",
+      "name": "Detatrine",
+      "nameZh": "得他啶",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_ProcessedGoods_GenericExplosive_Detatrine",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4088,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "Refined from the natural toxin found within the rare detatium fruit, this chemical has numerous medical applications.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 125,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这种化学物质由稀有的 detatium 果实中的天然毒素提炼而成,具有许多医疗应用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0ce70251-0a51-4713-ba2d-1649206a0a7d",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_DegnousRoot",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3bcb41db-ece0-4e4f-904b-3b961c6d219e",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Degnous",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4e5abe32-e821-473c-9218-089674efbd8b",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_DegnousRoot",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "739bd503-6280-45d1-ba93-460389902460",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_DegnousRoot",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "99fa4805-42bd-44f6-a890-1eec22d31e99",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_DegnousRoot",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d8676266-51a0-47f6-badf-99afc69ea29a",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Degnous",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1383,
+        "height": 0.1042,
+        "length": 0.1073
+      },
+      "occupancyScu": 0.0011,
+      "description": "Degnous root is a macroalgae that was discovered in the shallow coastlines of Prime on Terra. Once harvested, degnous can be utilized as an ingredient in medical and health products thanks to its unique blend of amino acids.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "德古尼斯藻根是一种大型藻类,是在 Terra 的 Prime 浅水海岸线发现的。一旦收获,由于其独特的氨基酸混合物,degnous 可以用作医疗和保健产品的成分。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f5a8d50f-231b-40c6-9a3d-3ee9d40b08e3",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_DegnousRoot",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f82b890a-5bd4-48f3-b099-d5da66c73345",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_DegnousRoot",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fddf6632-f9f6-475b-8731-c9b80c252d13",
+      "name": "Degnous Root",
+      "nameZh": "德古尼斯藻根",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_DegnousRoot",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0a7737eb-3240-4017-b7f5-99843a7c5631",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "harvestable_base_Decari",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.01,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2fc44c1e-cab0-4a28-80cb-49c49f2f03bd",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Organic_DecariPod",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3864a4d3-20fe-4c79-9831-1d63c628637b",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Organic_DecariPod",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1875,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46ca075c-afe4-406d-b4d2-e1323025c582",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_Decari",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.1449,
+        "height": 0.2058,
+        "length": 0.1154
+      },
+      "occupancyScu": 0.0026,
+      "description": "A large spore pod harvested from the decari that can be collected and used as a food source. However, the decari pod cannot be consumed directly. It must have its thick out layer and spiny filaments removed, and the fibrous hymenium cooked for a long time before it can be safely digested by Humans.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "从 decari 中收获的大型孢子荚,可以收集并用作食物来源。然而,德卡利孢囊不能直接食用。 它必须去除其厚厚的外层和多刺的细丝,并且纤维状处女膜经过长时间的烹饪才能被人类安全消化。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4a53297d-6e42-43aa-a6a3-7c333d0fa17d",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Organic_DecariPod",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "528a07d5-ff1c-4c4c-acf4-09e235a66349",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Organic_DecariPod",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "802d3db3-9944-4fb7-92a6-a7b4af959efd",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Organic_DecariPod",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "95a01fda-e346-4df2-a452-8bdec078d967",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Organic_DecariPod",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3750,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ef13489c-9f45-43a2-aeb1-e012b02f209c",
+      "name": "Decari Pod",
+      "nameZh": "德卡利孢囊",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Organic_DecariPod",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d92f0f20-f67a-4ccd-877d-1a451bdf0a08",
+      "name": "Drake Ship Chair",
+      "nameZh": "德雷克 飞船椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_ANVIL_template",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Anvil Aerospace",
+      "manufacturerZh": "铁砧航天",
+      "manufacturerCode": "ANVL",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 1.11,
+        "height": 1.56,
+        "length": 1.23
+      },
+      "occupancyScu": 2.14,
+      "description": "Chair Decoration",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "椅子装饰",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ecf0e75e-f5d1-4631-a7f6-90e75c8f8ecc",
+      "name": "Drake Ship Chair",
+      "nameZh": "德雷克 飞船椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_DRAK_template",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 1.11,
+        "height": 1.56,
+        "length": 1.23
+      },
+      "occupancyScu": 2.14,
+      "description": "Chair Decoration",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "椅子装饰",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "4c2d5e75-598a-4854-a301-7bbffeb9794e",
+      "name": "Drake Ore Pod",
+      "nameZh": "德雷克 矿石吊舱",
+      "category": "other",
+      "type": "Container",
+      "typeZh": "货柜",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Cargo_ShipMining_Pod_Golem",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Drake Interplanetary",
+      "manufacturerZh": "德雷克行星际",
+      "manufacturerCode": "DRAK",
+      "image": "/图片/蓝图成品/c8d6496889ab2a88cdb5e1ca.avif",
+      "mass": 500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "Durable and designed to work with any compatible mining ship, the Drake ore pod holds an impressive 16 SCU. Providing miners with the space to hold more ore than standard containers.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "Capacity",
+          "label": "容量",
+          "value": "16 SCU",
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "经久耐用,设计可与任何兼容的采矿飞船配合使用,德雷克 矿石吊舱可容纳令人印象深刻的 16 SCU。为矿工提供比标准容器更多的矿石容纳空间。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "985b24ff-d7a1-4aad-8e27-5187c38fdaf4",
+      "name": "Recon Marine Action Figure",
+      "nameZh": "地球联合帝国 海军侦察兵 人物雕像",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Actn_Figure_UEE_Recon_Marine_Cen",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Outside of outright planetary invasion, the UEE Marines' Recon Division train extensively in infiltration operations when a smaller footprint is needed. These highly-trained soldiers are experts in sabotage, intelligence gathering, and close-quarter combat. This exclusive figure in Takuetsu's Military Might series depicts one of these ghost-like marines. Adorned in period accurate combat suit, this Recon Marine's ready to cause trouble wherever you put them.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "除了彻底的行星入侵之外,地球联合帝国海军陆战队的侦察师在需要缩小足迹时进行广泛的渗透行动训练。这些训练有素的士兵是破坏、情报收集和近距离战斗的专家。 这款独家人物在卓越 的 Military Might 系列中描绘了这些幽灵般的海军陆战队员之一。这款 Recon Marine 穿着时代精确的战斗套装,随时准备制造麻烦。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9f1bb9ff-022a-4f67-a362-3824437f13c6",
+      "name": "Recon Marine Action Figure (Imperator Edition)",
+      "nameZh": "地球联合帝国 海军侦察兵 人物雕像（帝皇版）",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Flair_Actn_Figure_UEE_Recon_Marine_Imp",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Outside of outright planetary invasion, the UEE Marines' Recon Division train extensively in infiltration operations when a smaller footprint is needed. These highly-trained soldiers are experts in sabotage, intelligence gathering, and close-quarter combat. This exclusive figure in Takuetsu's Military Might series depicts one of these ghost-like marines. Adorned in period accurate combat suit, this Recon Marine's ready to cause trouble wherever you put them.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "除了彻底的行星入侵之外,地球联合帝国海军陆战队的侦察师在需要缩小足迹时进行广泛的渗透行动训练。这些训练有素的士兵是破坏、情报收集和近距离战斗的专家。 这款独家人物在卓越 的 Military Might 系列中描绘了这些幽灵般的海军陆战队员之一。这款 Recon Marine 穿着时代精确的战斗套装,随时准备制造麻烦。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1eb7a4ce-3029-46ec-8264-01b562b32545",
+      "name": "UEE Holographic Flag",
+      "nameZh": "地球联合帝国 全息旗帜",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Flair_Hanger_Flag_UEE_1",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.6351874,
+        "height": 4.655866,
+        "length": 1.609657
+      },
+      "occupancyScu": 4.76,
+      "description": "Show your empire pride with this large standing holographic UEE flag.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "用这面大型全息地球联合帝国旗帜展示您的帝国自豪感。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "adc5a48b-ff05-4a1e-8f13-cec792ed8a87",
+      "name": "UEE 6th Platoon Medal (Worn)",
+      "nameZh": "地球联合帝国（地球联合帝国）六排勋章（磨损）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Trophy",
+      "subTypeZh": "奖杯",
+      "className": "Carryable_1H_CY_medal_1_worn_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "A medal given to members of the UEE Marines 6th Platoon for distinguished service. The esteemed 6th Platoon 'Phantoms' have received this honor on numerous occasions, including for operations during the Second Tevarin War, on the Vanduul front and for rescuing a UEE survey team taken hostage by the Outsiders on Leir III. The discoloration of the ribbon and corroded metal have left this medal in worn condition.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "授予地球联合帝国海军陆战队第 6 排成员的奖章,以表彰其杰出服务。 受人尊敬的第 6 排\"幻影\"曾多次获得这一荣誉,包括第二次特瓦林战争期间的行动、剜度前线以及营救在莱尔三号上被局外人劫持为人质的地球联合帝国调查队。 丝带的变色和腐蚀的金属使这枚奖章处于磨损状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "69ec5112-0ce4-4fc2-9b41-c6884cf9b15d",
+      "name": "UEE 6th Platoon Medal (Damaged)",
+      "nameZh": "地球联合帝国（地球联合帝国）六排勋章（损坏）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Trophy",
+      "subTypeZh": "奖杯",
+      "className": "Carryable_1H_CY_medal_1_damaged_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "A medal given to members of the UEE Marines 6th Platoon for distinguished service. The esteemed 6th Platoon 'Phantoms' have received this honor on numerous occasions, including for operations during the Second Tevarin War, on the Vanduul front and for rescuing a UEE survey team taken hostage by the Outsiders on Leir III. The discoloration of the ribbon and broken, corroded metal have left this medal in damaged condition.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "授予地球联合帝国海军陆战队第 6 排成员的奖章,以表彰其杰出服务。 受人尊敬的第 6 排\"幻影\"曾多次获得这一荣誉,包括第二次特瓦林战争期间的行动、剜度前线以及营救在莱尔三号上被局外人劫持为人质的地球联合帝国调查队。 丝带的变色和破碎、腐蚀的金属使这枚奖章处于损坏状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "366d803c-d830-4668-8375-01776d852519",
+      "name": "UEE 6th Platoon Medal (Pristine)",
+      "nameZh": "地球联合帝国（地球联合帝国）六排勋章（完好）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Trophy",
+      "subTypeZh": "奖杯",
+      "className": "Carryable_1H_CY_medal_1_pristine_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "A medal given to members of the UEE Marines 6th Platoon for distinguished service. The esteemed 6th Platoon 'Phantoms' have received this honor on numerous occasions, including for operations during the Second Tevarin War, on the Vanduul front and for rescuing a UEE survey team taken hostage by the Outsiders on Leir III. The excellent appearance of the ribbon and etchings on the observe have left this medal in pristine condition.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "授予地球联合帝国海军陆战队第 6 排成员的奖章,以表彰其杰出服务。 受人尊敬的第 6 排\"幻影\"曾多次获得这一荣誉,包括第二次特瓦林战争期间的行动、剜度前线以及营救在莱尔三号上被局外人劫持为人质的地球联合帝国调查队。 丝带和观察器上的蚀刻版画的出色外观使这枚奖牌处于原始状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "afc5ec24-4aa5-485e-b1e1-1565d4ccc7e8",
+      "name": "UEE Towel",
+      "nameZh": "地球联合帝国毛巾",
+      "category": "other",
+      "type": "Flair_Wall",
+      "typeZh": "装饰 墙",
+      "subType": "Flair_Wall_Interaction",
+      "subTypeZh": "墙面互动装饰",
+      "className": "Flair_Towel_42",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "(PH) S42 Towel Rod",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "(PH) S42 毛巾杆",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "0da6ef02-1468-4adf-bc88-79a62a931165",
+      "name": "United Empire of Earth Mini-Flag",
+      "nameZh": "地球联合帝国小旗帜",
+      "category": "other",
+      "type": "Flair_Cockpit",
+      "typeZh": "驾驶舱装饰",
+      "subType": "Flair_Static",
+      "subTypeZh": "静态装饰",
+      "className": "Flair_Dashboard_Flag_UEE_1_c",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Sakura Sun",
+      "manufacturerZh": "樱日集团",
+      "manufacturerCode": "SASU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Celebrate the United Empire of Earth (UEE) wherever you go by flying a holographic version of the flag. The small and sleek stands makes it an ideal accessory for a desk or ship. Featuring a vibrant blue color offset by white, this iconic symbol incorporated iconography from the previous UPE flag to represent the next phase of Humanity's united government as it grew into a massive empire.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "无论您走到哪里,都可以悬挂全息版的旗帜来庆祝地球联合帝国 (地球联合帝国)。小巧时尚的支架使其成为办公桌或飞船的理想配件。 这个标志性的符号以鲜艳的蓝色为特色,与白色相得益彰,融合了之前 UPE 旗帜的图像,代表了人类联合政府发展成为一个庞大帝国的下一阶段。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d783b246-49e2-4101-a189-22677a3a933b",
+      "name": "UNE Unification War Medal (Worn)",
+      "nameZh": "地球联合国（UNE）统一战争勋章（磨损）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Trophy",
+      "subTypeZh": "奖杯",
+      "className": "Carryable_1H_CY_medal_1_worn_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "A campaign medal from the United Nations of Earth (UNE) military that commemorates meritorious service during the Unification Wars (2380-2384). Considered to be in worn condition due to the faded ribbons colors and corroded metal.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "地球联合国 (UNE) 军队颁发的战役奖章,用于纪念统一战争期间的功勋 (2380-2384)。 由于色带褪色和金属腐蚀,被认为处于磨损状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ef61e680-d82b-4a99-8324-c4828c569f29",
+      "name": "UNE Unification War Medal (Worn)",
+      "nameZh": "地球联合国（UNE）统一战争勋章（磨损）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "Tutorial_McGuffin",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.07,
+        "height": 0.2,
+        "length": 0.07
+      },
+      "occupancyScu": 0.001,
+      "description": "A campaign medal from the United Nations of Earth (UNE) military that commemorates meritorious service during the Unification Wars (2380-2384). Considered to be in worn condition due to the faded ribbons colors and corroded metal.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "地球联合国 (UNE) 军队颁发的战役奖章,用于纪念统一战争期间的功勋 (2380-2384)。 由于色带褪色和金属腐蚀,被认为处于磨损状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "d6f8b191-d343-4b66-b611-8aa7802c7b42",
+      "name": "UNE Unification War Medal (Damaged)",
+      "nameZh": "地球联合国（UNE）统一战争勋章（损坏）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Trophy",
+      "subTypeZh": "奖杯",
+      "className": "Carryable_1H_CY_medal_1_damaged_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "A campaign medal from the United Nations of Earth (UNE) military that commemorates meritorious service during the Unification Wars (2380-2384). Considered to be in poor condition due to the faded ribbons colors and broken, corroded metal.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "地球联合国 (UNE) 军队颁发的战役奖章,用于纪念统一战争期间的功勋 (2380-2384)。 由于色带颜色褪色和金属破损、腐蚀,被认为状况不佳。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "747b7b5f-3fd2-42e3-acb3-7806149ce1d3",
+      "name": "UNE Unification War Medal (Pristine)",
+      "nameZh": "地球联合国（UNE）统一战争勋章（完好）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Pristine_Medal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0006,
+      "description": "A campaign medal from the United Nations of Earth (UNE) military that commemorates meritorious service during the Unification Wars (2380-2384). Considered to be in pristine condition thanks to the bright colors still present in the ribbon and well-preserved etching on the medal itself.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "地球联合国 (UNE) 军队颁发的战役奖章,用于纪念统一战争期间的功勋 (2380-2384)。 由于丝带上仍然存在鲜艳的色彩和奖牌本身上保存完好的蚀刻,因此被认为是原始状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "dc6265dd-c8f5-4d4e-a0c5-39a9d655a616",
+      "name": "UNE Unification War Medal (Pristine)",
+      "nameZh": "地球联合国（UNE）统一战争勋章（完好）",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Trophy",
+      "subTypeZh": "奖杯",
+      "className": "Carryable_1H_CY_medal_1_pristine_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "A campaign medal from the United Nations of Earth (UNE) military that commemorates meritorious service during the Unification Wars (2380-2384). Considered to be in pristine condition thanks to the bright colors still present in the ribbon and well-preserved etching on the medal itself.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "地球联合国 (UNE) 军队颁发的战役奖章,用于纪念统一战争期间的功勋 (2380-2384)。 由于丝带上仍然存在鲜艳的色彩和奖牌本身上保存完好的蚀刻,因此被认为是原始状态。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3de40834-b47a-4740-801b-b7344ef433e0",
+      "name": "United Nations of Earth Mini-Flag",
+      "nameZh": "地球联合国小旗帜",
+      "category": "other",
+      "type": "Flair_Cockpit",
+      "typeZh": "驾驶舱装饰",
+      "subType": "Flair_Static",
+      "subTypeZh": "静态装饰",
+      "className": "Flair_Dashboard_Flag_UEE_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Sakura Sun",
+      "manufacturerZh": "樱日集团",
+      "manufacturerCode": "SASU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "Fly the flag of the first united Human government, the United Nations of Earth (UNE). First revealed in 2380, the inaugural flag design features interlocking circles symbolizing Humanity's three main populations centers (Earth, Mars, and Croshaw system) and six stars representing the ambition to continue expanding into space. This small metal stand flies a holographic version of the UNE flag, making it an ideal accessory for history buffs to place on their desk or aboard their ships.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "悬挂第一个统一的人类政府——地球联合国 (UNE) 的旗帜。 首面旗帜设计于 2380 年首次亮相,其特点是环环相扣的圆圈,象征着人类的三个主要人口中心(地球、火星和克罗肖系统)和六颗星星,代表着继续向太空扩张的雄心。 这款小型金属支架悬挂着全息版本的 UNE 旗帜,使其成为历史爱好者放置在办公桌上或船上的理想配件。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9edbb4cd-ae1f-42e2-9884-072997d51378",
+      "name": "United Planets of Earth Mini-Flag",
+      "nameZh": "地球行星联合小旗帜",
+      "category": "other",
+      "type": "Flair_Cockpit",
+      "typeZh": "驾驶舱装饰",
+      "subType": "Flair_Static",
+      "subTypeZh": "静态装饰",
+      "className": "Flair_Dashboard_Flag_UEE_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Sakura Sun",
+      "manufacturerZh": "樱日集团",
+      "manufacturerCode": "SASU",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "This small metal stand flies a holographic flag of the United Planets of Earth (UPE). Designed in 2523 when Humanity replaced the United Nations of Earth (UNE) with a new political system better suited for its expanding governance over multiple systems. To symbolize this progression, the UPE flag kept the interlocking rings from the UNE flag while adding a circle with breaks to represent the continued desire to expand and laurel branches symbolizing the success of Humanity's space exploration.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "这个小型金属支架悬挂着地球行星联合 (UPE) 的全息旗帜。设计于 2523 年,当时人类用一种更适合其对多个系统进行扩大治理的新政治体系取代了地球联合国 (UNE)。 为了象征这一进步,UPE 旗帜保留了 UNE 旗帜的互锁环,同时添加了一个带中断的圆圈,以代表持续的扩张愿望和月桂树枝,象征着人类太空探索的成功。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1f024f7b-4b63-4b8f-897f-eede4f062ff0",
+      "name": "Plasma Battery",
+      "nameZh": "等离子体电池",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "canister_plasma_1_b",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": null,
+      "description": "A small plasma battery developed for use in ASD facilities.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 20,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "专为 ASD 设施而开发的小型等离子体电池。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "40ca027e-77a4-4bcc-b367-86efbac54150",
+      "name": "Plasma Battery",
+      "nameZh": "等离子体电池",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "canister_plasma_1_b_yormandi",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 40,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": null,
+      "description": "A small plasma battery developed for use in ASD facilities.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 50,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "专为 ASD 设施而开发的小型等离子体电池。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "6df61bd2-2485-4c3a-a4cc-23e095d6339e",
+      "name": "Plasma Battery",
+      "nameZh": "等离子体电池",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "canister_plasma_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": null,
+      "description": "A small plasma battery developed for use in ASD facilities.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 20,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "专为 ASD 设施而开发的小型等离子体电池。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "db3f2a2e-f599-4bea-95e8-fb16b3de44d1",
+      "name": "Plasma Fuel Cell",
+      "nameZh": "等离子体燃料电池",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "canister_plasma_2_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1360,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": null,
+      "description": "A large plasma fuel cell developed for use in ASD facilities.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 20,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "专为 ASD 设施而开发的大型等离子体燃料电池。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "29fcc6fa-d50e-4481-8fc6-77fb946ced9b",
+      "name": "Low End Dining Chair",
+      "nameZh": "低端餐椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Chair_LowEnd_Dining",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.65,
+        "height": 1.04,
+        "length": 0.75
+      },
+      "occupancyScu": 0.51,
+      "description": "Chair Decoration",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "椅子装饰",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "60c4dcd9-1dd2-4b54-9564-00963163b723",
+      "name": "Low End Arm Chair",
+      "nameZh": "低端扶手椅",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Seat_Armchair_Col_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 30,
+      "dimensions": {
+        "width": 0.83,
+        "height": 1.2,
+        "length": 1.02
+      },
+      "occupancyScu": 1.04,
+      "description": "Arm Chair Decoration",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "扶手椅装饰",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3b14e482-1587-4480-ac0f-af4ccf098c50",
+      "name": "One Empire 200th Anniversary Coin",
+      "nameZh": "帝国统一200周年纪念币",
+      "category": "other",
+      "type": "Flair_Surface",
+      "typeZh": "装饰 表面",
+      "subType": "Default",
+      "subTypeZh": "默认",
+      "className": "Flair_medal_200m_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "A coin commemorating the 200th anniversary for One Empire, a community-based government initiative.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "纪念 One Empire 成立 200 周年的硬币,这是一项以社区为基础的政府倡议。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "96a7c83d-ff8c-4fb1-9d44-c12c608a1103",
+      "name": "Enemy of the Empire Statue",
+      "nameZh": "帝国之敌雕像",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Statue_Stand_LifesizeVanduul",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 2,
+        "height": 2.2,
+        "length": 2
+      },
+      "occupancyScu": 6.69,
+      "description": "Based on the original model used as military propaganda after the UEE's first encounter with the Vanduul in 2681, this towering figure serves as a sombre reminder of the unrelenting destructive nature of the Vanduul species.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "以 2681 年地球联合帝国首次遇到剜度后用作军事宣传的原始模型为基础,这个高耸的人物令人沉痛地提醒人们剜度物种的无情破坏性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f52b200b-9708-4ade-b7b5-331f9fa8c091",
+      "name": "Enemy of the Empire Statue",
+      "nameZh": "帝国之敌雕像",
+      "category": "other",
+      "type": "Usable",
+      "typeZh": "可用",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "PlayerDeco_Statue_Figurine_LifesizeVanduul",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 10,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 1,
+      "description": "Based on the original model used as military propaganda after the UEE's first encounter with the Vanduul in 2681, this towering figure serves as a sombre reminder of the unrelenting destructive nature of the Vanduul species.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "以 2681 年地球联合帝国首次遇到剜度后用作军事宣传的原始模型为基础,这个高耸的人物令人沉痛地提醒人们剜度物种的无情破坏性。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1d18a4a6-57d2-44a7-a798-32aea920877a",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Nonmetal_Iodine",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 17250,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3ba44652-11e5-419e-9745-abe2f64d8dd8",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Nonmetal_Iodine",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 27223,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9011dd81-e4db-417c-9ead-8c220aeca45f",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Nonmetal_Iodine",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1078,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "b829c86c-6ff3-46cd-acbf-3a4fc101907e",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Small",
+      "subTypeZh": "小型",
+      "className": "Carryable_2H_FL_05x05x05_Commodity_gas_inert_iodine_a",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 23.4,
+      "dimensions": {
+        "width": 0.5018359,
+        "height": 0.5018359,
+        "length": 0.5018359
+      },
+      "occupancyScu": 0.1264,
+      "description": "The heaviest stable halogen. Sublimes from a purple-black metallic solid into a violet gas.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 5,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "最重的稳定卤素。从紫黑色金属固体升华为紫色气体。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "c786460a-e727-4c1c-9f39-fb743550fe03",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Nonmetal_Iodine",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 4313,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "efb6c7f4-ce53-433b-b782-968e663969a1",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Nonmetal_Iodine",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 2156,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "f9a771f3-6a75-4cd9-aaaa-9cede9e186cc",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Nonmetal_Iodine",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 34500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "fb219d2e-4a77-4dfb-91c3-a1df01b3e8ac",
+      "name": "Iodine",
+      "nameZh": "碘",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Nonmetal_Iodine",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 8625,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ce83f543-6233-4c20-9725-e6716cfa4fe7",
+      "name": "Battery",
+      "nameZh": "电池",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Personal",
+      "subTypeZh": "个人",
+      "className": "Carryable_2H_FL_05x05x05_CarraybleLootableItem_Pico_Health",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1,
+      "dimensions": {
+        "width": 0.4998961,
+        "height": 0.4998961,
+        "length": 0.4998961
+      },
+      "occupancyScu": 0.125,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 0,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "1b59493c-afd7-4548-aeeb-3cf42a41ddf7",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_4SCU_Commodity_Waste_CompBoard",
+      "size": 3,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 3875,
+      "dimensions": {
+        "width": 2.5,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 4,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2f99ff1c-bfcb-4dcd-a611-0b576a59bfc8",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_1SCU_Commodity_Waste_CompBoard",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 969,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 1.25
+      },
+      "occupancyScu": 1,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "3a6e04ed-9f93-48ca-aaa4-5d6ef5949a40",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_8SCU_Commodity_Waste_CompBoard",
+      "size": 4,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 7500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 2.5
+      },
+      "occupancyScu": 8,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "419b8e17-56f4-4e15-94da-0450da1b0f14",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_16SCU_Commodity_Waste_CompBoard",
+      "size": 5,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 15500,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 5
+      },
+      "occupancyScu": 16,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "46368312-37e3-4fb9-9eea-d8c3ac46b776",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Harvestable",
+      "subTypeZh": "可收获",
+      "className": "Harvestable_CompBoard",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.1,
+      "dimensions": {
+        "width": 0.25,
+        "height": 0.0202,
+        "length": 0.1605
+      },
+      "occupancyScu": 0.0008,
+      "description": "A main processing unit used inside various computers and electronics.",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "用于各种计算机和电子设备的主要处理单元。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9bfd6c92-851e-4f3d-97fb-526b23d5b45e",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_Waste_CompBoard",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26156,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "e93aba18-2fd2-4c9b-b650-ce3d4b869afa",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_2SCU_Commodity_Waste_CompBoard",
+      "size": 2,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 1938,
+      "dimensions": {
+        "width": 1.25,
+        "height": 1.25,
+        "length": 2.5
+      },
+      "occupancyScu": 2,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "ee30f79e-a0a4-4fd8-93f5-a6c90b9f1560",
+      "name": "Compboard",
+      "nameZh": "电路板",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_32SCU_Commodity_Waste_CompBoard",
+      "size": 7,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 31000,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 10
+      },
+      "occupancyScu": 32,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "17af79f8-1d8d-4dac-a205-818c14b96668",
+      "name": "Elevator",
+      "nameZh": "电梯",
+      "category": "other",
+      "type": "Elevator",
+      "typeZh": "电梯",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "RSI_Polaris_InnerBtn",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 4
+    },
+    {
+      "id": "1d0fb02e-6794-413a-a959-acd7a67b13fc",
+      "name": "Elevator Control",
+      "nameZh": "电梯控制",
+      "category": "other",
+      "type": "Elevator",
+      "typeZh": "电梯",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "ElevatorBase_OuterBtn_Lt_B_ElevatorTerminal",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 13
+    },
+    {
+      "id": "ea08b529-6dba-4893-baca-b2412482a31e",
+      "name": "Elevator Control",
+      "nameZh": "电梯控制",
+      "category": "other",
+      "type": "Elevator",
+      "typeZh": "电梯",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "CRUS_Hercules_Lift_Platform",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Crusader Industries",
+      "manufacturerZh": "十字军工业",
+      "manufacturerCode": "CRUS",
+      "image": "",
+      "mass": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.000001,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "2feafc37-9768-4ac3-9631-d35ec6f3cd2f",
+      "name": "Foundation Festival '54 Coin",
+      "nameZh": "奠基节 '54 纪念币",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "Utility",
+      "subTypeZh": "实用",
+      "className": "Carryable_1H_SQ_Flair_Coin_1_q",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.0618063,
+        "height": 0.0538462,
+        "length": 0.0031001
+      },
+      "occupancyScu": 0.0001,
+      "description": "This 2954 Foundation Festival coin honors those volunteers who endeavor to strengthen their community through charitable acts and features the program's distinct winged torch logo.",
+      "properties": [],
+      "detailPage": 6,
+      "descriptionZh": "这枚 2954 年奠基节硬币是为了纪念那些努力通过慈善行为加强社区的志愿者,并带有该计划独特的带翼火炬标志。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "9df44dd0-3fbf-4588-9088-a8301a5e56e9",
+      "name": "Condiment",
+      "nameZh": "调味品",
+      "category": "other",
+      "type": "Misc",
+      "typeZh": "杂物",
+      "subType": "",
+      "subTypeZh": "",
+      "className": "un_condiments_TEMPALTE",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": null,
+      "description": "",
+      "properties": [],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "bca16fd2-37fd-42ba-8aa9-bf7b78a3bd0f",
+      "name": "Ringaling",
+      "nameZh": "叮当饼干",
+      "category": "other",
+      "type": "Food",
+      "typeZh": "食物",
+      "subType": "Consumable",
+      "subTypeZh": "消耗品",
+      "className": "Food_Biscuit_1_a",
+      "size": 1,
+      "grade": "A",
+      "manufacturer": "Consumable",
+      "manufacturerZh": "消耗品",
+      "manufacturerCode": "GENF",
+      "image": "",
+      "mass": 0.25,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.15,
+        "length": 0.15
+      },
+      "occupancyScu": 0.0002,
+      "description": "This holiday favorite cookie features a crumbly shortbread ring filled with a sweet and tart jam. Often enjoyed during Luminalia.",
+      "properties": [
+        {
+          "group": "物品参数",
+          "key": "NDR",
+          "label": "NDR",
+          "value": "10",
+          "unit": ""
+        },
+        {
+          "group": "物品参数",
+          "key": "Effects",
+          "label": "效果",
+          "value": "Energizing, Hyper-Metabolic",
+          "unit": "",
+          "valueZh": "活力,高代谢"
+        },
+        {
+          "group": "食物",
+          "key": "Type",
+          "label": "种类",
+          "value": "fruit",
+          "unit": "",
+          "valueZh": "水果"
+        },
+        {
+          "group": "食物",
+          "key": "Closed",
+          "label": "关闭",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "CanBeReclosed",
+          "label": "可重新闭合",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "DiscardWhenConsumed",
+          "label": "消耗时丢弃",
+          "value": false,
+          "unit": ""
+        },
+        {
+          "group": "食物",
+          "key": "Volume",
+          "label": "体积",
+          "value": 1,
+          "unit": "m³"
+        },
+        {
+          "group": "食物",
+          "key": "OneShotConsume",
+          "label": "一次性消费",
+          "value": true,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "descriptionZh": "这款节日最受欢迎的饼干具有易碎的脆饼圈,里面装满了甜酸果酱。经常在光灯节期间享用。",
+      "sourceRecordCount": 1
+    },
+    {
+      "id": "005e35c5-62a2-441d-aabd-d81139b437cb",
+      "name": "Freeze",
+      "nameZh": "冻滞",
+      "category": "other",
+      "type": "Cargo",
+      "typeZh": "货物",
+      "subType": "Cargo",
+      "subTypeZh": "货物",
+      "className": "Carryable_TBO_FL_24SCU_Commodity_ProcessedGoods_Freeze",
+      "size": 6,
+      "grade": "A",
+      "manufacturer": "",
+      "manufacturerZh": "",
+      "manufacturerCode": "UNKN",
+      "image": "",
+      "mass": 26569,
+      "dimensions": {
+        "width": 2.5,
+        "height": 2.5,
+        "length": 7.5
+      },
+      "occupancyScu": 24,
+      "description": "",
+      "properties": [
+        {
+          "group": "耐久度",
+          "key": "Health",
+          "label": "耐久值",
+          "value": 1000,
+          "unit": "HP"
+        },
+        {
+          "group": "耐久度",
+          "key": "Salvageable",
+          "label": "可回收",
+          "value": 1,
+          "unit": ""
+        },
+        {
+          "group": "耐久度",
+          "key": "Repairable",
+          "label": "可维修",
+          "value": 1,
+          "unit": ""
+        }
+      ],
+      "detailPage": 6,
+      "sourceRecordCount": 1
+    }
+  ]
+}
