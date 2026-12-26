@@ -51327,69 +51327,69 @@
     },
     {
       "english": "Argo ATLS",
-      "chinese": "南船座 ATLS",
+      "chinese": "阿尔戈 ATLS",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameARGO_ATLS"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Argo ATLS GEO",
-      "chinese": "南船座 ATLS GEO",
+      "chinese": "阿尔戈 ATLS GEO",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameARGO_ATLS_GEO"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Argo ATLS GEO IKTI",
-      "chinese": "南船座 ATLS GEO IKTI",
+      "chinese": "阿尔戈 ATLS GEO IKTI",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameARGO_ATLS_GEO_IKTI"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Argo ATLS IKTI",
-      "chinese": "南船座 ATLS IKTI",
+      "chinese": "阿尔戈 ATLS IKTI",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameARGO_ATLS_IKTI"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Argo ATLS IKTI Akuma",
-      "chinese": "南船座 ATLS IKTI 恶魔",
+      "chinese": "阿尔戈 ATLS IKTI·阿库玛",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameARGO_ATLS_GEO_IKTI_NTLS"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Argo ATLS IKTI Rad",
-      "chinese": "南船座 ATLS IKTI Rad",
+      "chinese": "阿尔戈 ATLS IKTI Rad",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameARGO_ATLS_IKTI_Rad"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Argo CSV-SM\\n",
@@ -51658,14 +51658,14 @@
     },
     {
       "english": "ATLS IKTI Akuma",
-      "chinese": "ATLS IKTI 恶魔",
+      "chinese": "ATLS IKTI·阿库玛",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameARGO_ATLS_GEO_IKTI_NTLS_short"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "ATLS IKTI Rad",
@@ -54586,14 +54586,14 @@
     },
     {
       "english": "Lynx",
-      "chinese": "天猫座",
+      "chinese": "猞猁",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameRSI_Lynx_short"
       ],
-      "reviewStatus": "同一英文多译法需复核",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 同一英文对应多个中文译法，保留各源键译文供复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "M2 Hercules",
@@ -55427,25 +55427,25 @@
     },
     {
       "english": "Nox",
-      "chinese": "NOX",
+      "chinese": "诺克斯",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameXIAN_Nox_short"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Nox Kue",
-      "chinese": "Nox kue",
+      "chinese": "诺克斯·库",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameXIAN_Nox_Kue_short"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "Odin",
@@ -56443,14 +56443,14 @@
     },
     {
       "english": "RSI Lynx",
-      "chinese": "RSI 天猫座",
+      "chinese": "RSI 猞猁",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameRSI_Lynx"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "RSI Mantis",
@@ -57317,14 +57317,14 @@
     },
     {
       "english": "Ursa Medivac",
-      "chinese": "大熊座 医疗",
+      "chinese": "大熊座医疗车",
       "aliases": [],
       "category": "舰船与载具",
       "sourceKeys": [
         "vehicle_NameRSI_URSA_Medivac_short"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "UTV",
@@ -116983,14 +116983,14 @@
     },
     {
       "english": "Argo Astronautics",
-      "chinese": "南船座宇航",
+      "chinese": "阿尔戈宇航",
       "aliases": [],
       "category": "制造商",
       "sourceKeys": [
         "manufacturer_NameARGO"
       ],
-      "reviewStatus": "同键配对（译法待复核）",
-      "notes": "英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。 原有人工注释：英文与简体中文来自相同 INI 资源键；分类依据源键及物品类型字段，建议人工复核。"
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "依据舰船/载具语境校正，避免采用同形天文名、普通词或机器直译。"
     },
     {
       "english": "ArmaMod",
@@ -162946,6 +162946,42 @@
       ],
       "reviewStatus": "人工校对（舰船查询）",
       "notes": "舰船名称或限量变体，避免型号、涂装与活动后缀被通用模型按字面误译。"
+    },
+    {
+      "english": "Argo Astronautics",
+      "chinese": "阿尔戈宇航",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [],
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "用于舰船查询显示名的载具语境专名校订。"
+    },
+    {
+      "english": "Nox Wikelo Special",
+      "chinese": "诺克斯·Wikelo 特别版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [],
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "用于舰船查询显示名的载具语境专名校订。"
+    },
+    {
+      "english": "Ursa Medivac Wikelo Special",
+      "chinese": "大熊座医疗车·Wikelo 特别版",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [],
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "用于舰船查询显示名的载具语境专名校订。"
+    },
+    {
+      "english": "Dragonfly Yellowjacket",
+      "chinese": "蜻蜓·黄蜂",
+      "aliases": [],
+      "category": "舰船与载具",
+      "sourceKeys": [],
+      "reviewStatus": "舰船查询专名人工校订",
+      "notes": "用于舰船查询显示名的载具语境专名校订。"
     }
   ]
 }

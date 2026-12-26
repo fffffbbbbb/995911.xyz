@@ -10,7 +10,7 @@ test('舰船查询入口使用共用五秒加载动画并缓存目录数据', as
     read('../脚本/工具/舰船查询页面.js'),
   ]);
   assert.match(html, /id="ship-entry-loading"/);
-  assert.match(html, /舰船查询页面\.js\?v=ship-query-4/);
+  assert.match(html, /舰船查询页面\.js\?v=ship-query-6/);
   assert.match(page, /createMissionLoader\([^]*?minimumDurationMs:\s*5000/);
   assert.match(page, /readLocalResource\(catalogCacheKey\)/);
   assert.match(page, /writeLocalResource\(catalogCacheKey,\s*data\)/);

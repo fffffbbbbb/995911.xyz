@@ -1,31 +1,48 @@
 import { existsSync } from 'node:fs';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { createOfficialCtmMatcher } from './官方CTM匹配器.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const sourceUrl = 'https://raw.githubusercontent.com/StarCitizenWiki/scunpacked-data/master/ships.json';
 const sourcePath = process.env.SCUNPACKED_SHIPS_JSON || join(process.env.TEMP || process.env.TMP || root, 'scunpacked-ships.json');
-const outputPath = join(root, '脚本', '数据', '舰船查询.json');
+const catalogPath = join(root, '脚本', '数据', '舰船查询.json');
+const outputPath = process.env.SHIP_QUERY_OUTPUT || catalogPath;
 const taskPath = join(root, '_本地化源', '舰船翻译任务.json');
 const translationPath = join(root, '脚本', '数据', '舰船本地翻译.json');
 const glossaryPath = join(root, '脚本', '数据', '游戏术语表.json');
 const cargoPath = join(root, '脚本', '数据', '货舱目录.json');
+const manifestPath = join(root, '维护工具', '舰船查询', '官方舰船CTM清单.json');
+const ctmReportPath = join(root, '维护工具', '舰船查询', '舰船CTM处理报告.json');
+const externalDataPath = join(root, '维护工具', '舰船查询', '外部舰船数据补充.json');
 const isPlaceholder = (value) => !value || /^\s*(?:<=\s*PLACEHOLDER\s*=>|<\s*=.*?=\s*>|Unknown Manufacturer|N\/A|None)\s*$/i.test(String(value));
 const uniqueTexts = new Set();
 
+function resolvedManufacturer(ship) {
+  const className = String(ship.ClassName || ship.className || '');
+  // A few Argo ATLS variants are mislabeled as Banu/Unknown in SCUnpacked.
+  // Their source class IDs and official CTM names consistently identify Argo.
+  if (ship.IsSpaceship === false && /^ARGO_/i.test(className)) {
+    return { Name: 'Argo Astronautics', Code: 'ARGO' };
+  }
+  return ship.Manufacturer || { Name: ship.manufacturer, Code: ship.manufacturerCode };
+}
+
 function displayShipName(ship) {
   const name = String(ship.Name || ship.ClassName || '').trim();
-  const manufacturer = ship.Manufacturer || {};
+  const clean = (value) => value.replace(/^(?:HM6|C\.\s*O\.)\s*/i, '').trim();
+  const manufacturer = resolvedManufacturer(ship);
   const aliases = [manufacturer.Name, manufacturer.Code, String(manufacturer.Name || '').split(/\s+/)[0]]
     .map((value) => String(value || '').trim())
     .filter(Boolean)
     .sort((a, b) => b.length - a.length);
   for (const alias of aliases) {
     const prefix = new RegExp(`^${alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*[-–—:]?\\s*`, 'i');
-    if (prefix.test(name)) return name.replace(prefix, '').trim() || name;
+    if (prefix.test(name)) return clean(name.replace(prefix, '').trim()) || name;
   }
-  return name;
+  return clean(name) || name;
 }
 
 if (!existsSync(sourcePath)) {
@@ -36,13 +53,24 @@ if (!existsSync(sourcePath)) {
 
 const sourceBytes = await readFile(sourcePath);
 const sourceRows = JSON.parse(sourceBytes.toString('utf8'));
-const ships = sourceRows.filter((ship) => ship.IsSpaceship === true);
 const glossary = JSON.parse(await readFile(glossaryPath, 'utf8'));
 const cargo = JSON.parse(await readFile(cargoPath, 'utf8'));
+const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+const externalData = JSON.parse(await readFile(externalDataPath, 'utf8'));
+const ctmMatcher = createOfficialCtmMatcher(manifest);
+const ctmReport = existsSync(ctmReportPath) ? JSON.parse(await readFile(ctmReportPath, 'utf8')) : { result: [] };
+const ctmStatsByKey = new Map((ctmReport.result || []).map((entry) => [entry.key, entry]));
+const existingCatalog = existsSync(catalogPath) ? JSON.parse(await readFile(catalogPath, 'utf8')) : { ships: [] };
+const existingById = new Map((existingCatalog.ships || []).map((ship) => [ship.id, ship]));
+const existingByClass = new Map((existingCatalog.ships || []).map((ship) => [ship.className, ship]));
 const savedTranslations = existsSync(translationPath)
   ? JSON.parse(await readFile(translationPath, 'utf8'))
   : { schemaVersion: 1, translations: {} };
 const translated = savedTranslations.translations || {};
+const number = (value) => value === null || value === undefined || value === '' || !Number.isFinite(Number(value)) ? null : Number(value);
+const norm = (value) => String(value || '').toLocaleLowerCase('en-US').replace(/[^a-z0-9]/g, '');
+const sourceShips = sourceRows.filter((ship) => ship.IsSpaceship === true);
+const sourceGroundVehicles = sourceRows.filter((ship) => ship.IsSpaceship === false);
 
 function buildTermIndex(terms) {
   const groups = new Map();
@@ -152,21 +180,6 @@ function addCandidate(value) {
     && !/^[A-Z]{1,5}-\d+[A-Za-z0-9]*$/.test(text)) uniqueTexts.add(text);
 }
 
-for (const ship of ships) {
-  const shortName = displayShipName(ship);
-  if (!termIndex.categoryExact.has(`舰船与载具\0${shortName.toLocaleLowerCase('en-US')}`)) addCandidate(shortName);
-  addCandidate(ship.Manufacturer?.Name);
-  if (!termIndex.categoryExact.has(`舰船职业分类\0${String(ship.Career || '').toLocaleLowerCase('en-US')}`)) addCandidate(ship.Career);
-  if (!termIndex.categoryExact.has(`舰船定位\0${String(ship.Role || '').toLocaleLowerCase('en-US')}`)) addCandidate(ship.Role);
-  for (const item of ship.Loadout || []) {
-    addCandidate(item.Name);
-    addCandidate(item.ManufacturerName);
-    const typeLabel = String(item.Type || '').split('.')[0].replace(/([a-z])([A-Z])/g, '$1 $2');
-    addCandidate(typeLabel);
-  }
-  for (const weapon of ship.Weaponry?.FixedWeapons?.Weapons || []) addCandidate(weapon.Name);
-}
-
 function protectedText(value) {
   const result = glossarySubstitute(value, true);
   const tokens = [...result.tokens];
@@ -177,6 +190,91 @@ function protectedText(value) {
   });
   const hasUntranslatedEnglish = /[A-Za-z]{2,}/.test(text.replace(/SHIPTERM\d{5}QZ/g, ''));
   return { text, tokens, needsModel: hasUntranslatedEnglish };
+}
+
+const cargoById = new Map(cargo.ships.map((ship) => [norm(ship.id), ship]));
+const cargoByName = new Map();
+for (const ship of cargo.ships) {
+  for (const name of [ship.name, ship.nameZh]) {
+    const key = norm(name).replace(/^aegis/, 'aegs');
+    if (key && !cargoByName.has(key)) cargoByName.set(key, ship);
+  }
+}
+
+const officialByKey = new Map(ctmMatcher.models.map((model) => [model.key, model]));
+const modelInfoByKey = new Map(ctmMatcher.models.map((model) => {
+  const report = ctmStatsByKey.get(model.key);
+  return [model.key, {
+    url: `/货舱数据/models/${model.key}.glb`,
+    key: model.key,
+    revision: model.url ? crypto.createHash('sha256').update(model.url).digest('hex').slice(0, 16) : '',
+    triangles: number(report?.triangles),
+  }];
+}));
+
+function findModel(ship) {
+  const manufacturer = resolvedManufacturer(ship);
+  const officialUrl = ctmMatcher.resolveUrl({
+    name: ship.modelName || ship.Name || ship.name,
+    displayName: ship.modelName || ship.displayName,
+    manufacturer: manufacturer.Name || ship.manufacturer,
+    manufacturerCode: manufacturer.Code || ship.manufacturerCode,
+  });
+  const officialModel = officialUrl && ctmMatcher.getByUrl(officialUrl);
+  const old = existingById.get(ship.UUID || ship.id) || existingByClass.get(ship.ClassName || ship.className);
+  const oldModel = old?.model?.key && officialByKey.get(old.model.key);
+  const className = String(ship.ClassName || '');
+  const underscore = className.indexOf('_');
+  const classTail = underscore >= 0 ? className.slice(underscore + 1) : className;
+  const byClass = cargoById.get(norm(classTail)) || cargoById.get(norm(className));
+  const key = norm(ship.Name || ship.name).replace(/^aegis/, 'aegs');
+  const cargoModel = byClass || cargoByName.get(key) || null;
+  const cargoKey = cargoModel?.modelKey || cargoModel?.model?.key;
+  const cargoCtmModel = cargoKey && officialByKey.get(cargoKey);
+  const model = officialModel || oldModel || cargoCtmModel;
+  if (!model) return null;
+  const modelInfo = modelInfoByKey.get(model.key);
+  if (!modelInfo || !existsSync(join(root, '货舱数据', 'models', `${model.key}.glb`))) return null;
+  return { ...modelInfo, calibration: old?.model?.calibration || null };
+}
+
+const matchedGroundRows = sourceGroundVehicles.filter((vehicle) => findModel(vehicle));
+const externalVehicles = externalData.vehicles || [];
+for (const vehicle of externalVehicles) {
+  if (!findModel(vehicle)) throw new Error(`外部补充条目未关联到可用官方 CTM 或本地模型：${vehicle.name} (${vehicle.modelName})`);
+}
+
+const manufacturerByCode = new Map();
+for (const vehicle of [...sourceShips, ...sourceGroundVehicles]) {
+  const manufacturer = resolvedManufacturer(vehicle);
+  const code = String(manufacturer.Code || '').trim();
+  const name = String(manufacturer.Name || '').trim();
+  if (code && name && !manufacturerByCode.has(code)) manufacturerByCode.set(code, name);
+}
+
+for (const vehicle of [...sourceShips, ...matchedGroundRows]) {
+  const shortName = displayShipName(vehicle);
+  const manufacturer = resolvedManufacturer(vehicle);
+  if (!termIndex.categoryExact.has(`舰船与载具\0${shortName.toLocaleLowerCase('en-US')}`)) addCandidate(shortName);
+  addCandidate(manufacturer.Name);
+  if (!termIndex.categoryExact.has(`舰船职业分类\0${String(vehicle.Career || '').toLocaleLowerCase('en-US')}`)) addCandidate(vehicle.Career);
+  if (!termIndex.categoryExact.has(`舰船定位\0${String(vehicle.Role || '').toLocaleLowerCase('en-US')}`)) addCandidate(vehicle.Role);
+  for (const item of vehicle.Loadout || []) {
+    addCandidate(item.Name);
+    addCandidate(item.ManufacturerName);
+    const typeLabel = String(item.Type || '').split('.')[0].replace(/([a-z])([A-Z])/g, '$1 $2');
+    addCandidate(typeLabel);
+  }
+  for (const weapon of vehicle.Weaponry?.FixedWeapons?.Weapons || []) addCandidate(weapon.Name);
+}
+for (const vehicle of externalVehicles) {
+  addCandidate(vehicle.name);
+  addCandidate(manufacturerByCode.get(vehicle.manufacturerCode));
+  addCandidate(vehicle.career);
+  addCandidate(vehicle.role);
+  addCandidate(vehicle.sizeClass);
+  addCandidate(vehicle.productionState);
+  addCandidate(vehicle.productionStateNote);
 }
 
 const translationTasks = [...uniqueTexts].filter((text) => {
@@ -191,27 +289,6 @@ const translationTasks = [...uniqueTexts].filter((text) => {
   translation: '',
 }));
 
-const norm = (value) => String(value || '').toLocaleLowerCase('en-US').replace(/[^a-z0-9]/g, '');
-const cargoById = new Map(cargo.ships.map((ship) => [norm(ship.id), ship]));
-const cargoByName = new Map();
-for (const ship of cargo.ships) {
-  for (const name of [ship.name, ship.nameZh]) {
-    const key = norm(name).replace(/^aegis/, 'aegs');
-    if (key && !cargoByName.has(key)) cargoByName.set(key, ship);
-  }
-}
-
-function findModel(ship) {
-  const className = String(ship.ClassName || '');
-  const underscore = className.indexOf('_');
-  const classTail = underscore >= 0 ? className.slice(underscore + 1) : className;
-  const byClass = cargoById.get(norm(classTail)) || cargoById.get(norm(className));
-  if (byClass) return byClass;
-  const key = norm(ship.Name).replace(/^aegis/, 'aegs');
-  return cargoByName.get(key) || null;
-}
-
-const number = (value) => Number.isFinite(Number(value)) ? Number(value) : null;
 const componentType = (value) => String(value || '').split('.')[0].replace(/([a-z])([A-Z])/g, '$1 $2').trim();
 function compactEquipment(ship) {
   const groups = new Map();
@@ -247,18 +324,20 @@ function makeRecord(ship) {
   const quantum = ship.QuantumTravel || {};
   const insurance = ship.Insurance || {};
   const model = findModel(ship);
-  const modelExists = model?.modelUrl && existsSync(join(root, model.modelUrl.replace(/^\//, '').replaceAll('/', '\\')));
+  const manufacturer = resolvedManufacturer(ship);
+  const modelExists = model?.url && existsSync(join(root, model.url.replace(/^\//, '').replaceAll('/', '\\')));
   const cargoScu = typeof ship.Cargo === 'number' ? ship.Cargo
     : number(ship.Cargo?.Capacity ?? ship.Cargo?.SCU ?? ship.CargoGrids?.reduce((sum, grid) => sum + (number(grid.SCU) || 0), 0));
   return {
     id: ship.UUID,
     className: ship.ClassName,
+    vehicleCategory: ship.IsSpaceship === false ? 'ground' : 'ship',
     name: String(ship.Name || ship.ClassName || ''),
     displayName: displayShipName(ship),
     nameZh: localize(displayShipName(ship), '舰船与载具'),
-    manufacturer: ship.Manufacturer?.Name || '',
-    manufacturerZh: localize(ship.Manufacturer?.Name),
-    manufacturerCode: ship.Manufacturer?.Code || '',
+    manufacturer: manufacturer.Name || '',
+    manufacturerZh: localize(manufacturer.Name),
+    manufacturerCode: manufacturer.Code || '',
     career: ship.Career || '',
     careerZh: localize(ship.Career, '舰船职业分类'),
     role: ship.Role || '',
@@ -324,13 +403,71 @@ function makeRecord(ship) {
       expeditedCost: number(insurance.ExpeditedCost),
     },
     equipment: compactEquipment(ship),
-    model: modelExists ? {
-      url: model.modelUrl,
-      key: model.modelKey,
-      revision: model.modelRevision || '',
-      triangles: number(model.modelTriangles),
-      calibration: model.calibration || null,
-    } : null,
+    model: modelExists ? model : null,
+  };
+}
+
+function makeSupplementalRecord(vehicle) {
+  const manufacturer = manufacturerByCode.get(vehicle.manufacturerCode) || vehicle.manufacturer || '';
+  const model = findModel({
+    name: vehicle.name,
+    displayName: vehicle.modelName || vehicle.name,
+    modelName: vehicle.modelName || vehicle.name,
+    manufacturer,
+    manufacturerCode: vehicle.manufacturerCode,
+  });
+  const crewMin = number(vehicle.crewMin);
+  const crewMax = number(vehicle.crewMax);
+  const dimensions = {
+    length: number(vehicle.dimensions?.length),
+    width: number(vehicle.dimensions?.width),
+    height: number(vehicle.dimensions?.height),
+  };
+  return {
+    id: `supplemental:${norm(vehicle.name)}`,
+    className: `SUPPLEMENTAL_${norm(vehicle.name).toUpperCase()}`,
+    vehicleCategory: vehicle.category === 'ground' ? 'ground' : 'ship',
+    name: vehicle.name,
+    displayName: vehicle.name,
+    nameZh: localize(vehicle.name, '舰船与载具'),
+    manufacturer,
+    manufacturerZh: localize(manufacturer),
+    manufacturerCode: vehicle.manufacturerCode || '',
+    career: vehicle.career || '',
+    careerZh: localize(vehicle.career, '舰船职业分类'),
+    role: vehicle.role || '',
+    roleZh: localize(vehicle.role, '舰船定位'),
+    size: null,
+    sizeClass: vehicle.sizeClass || '',
+    sizeClassZh: localize(vehicle.sizeClass, '舰船尺寸'),
+    crew: crewMin !== null && crewMin === crewMax ? crewMin : null,
+    crewRange: { min: crewMin, max: crewMax },
+    passengerCapacity: number(vehicle.passengerCapacity),
+    dimensions,
+    cargoScu: number(vehicle.cargoScu),
+    externalSpecs: {
+      productionState: vehicle.productionState || '',
+      productionStateZh: localize(vehicle.productionState, '舰船生产状态'),
+      productionStateNote: vehicle.productionStateNote || '',
+      productionStateNoteZh: localize(vehicle.productionStateNote),
+      massKg: number(vehicle.massKg),
+    },
+    health: null,
+    shields: { hp: null, regen: null, regenerationTime: null, resistance: {} },
+    armor: { hp: null, damageMultipliers: {}, resistanceMultipliers: {} },
+    flight: { scmSpeed: null, maxSpeed: null, boostForward: null, boostBackward: null, pitch: null, yaw: null, roll: null, acceleration: {} },
+    propulsion: { fuelCapacity: null, fuelIntakeRate: null, fuelUsage: {}, thrustCapacity: {}, maneuveringTimeTillEmpty: null },
+    quantum: { fuelCapacity: null, range: null, speed: null, spoolTime: null, routeTime: null, routeFuel: null },
+    weaponry: { dps: null, sustainedDps: null, alpha: null, missiles: null, missileDamage: null, weapons: [] },
+    insurance: { standardClaimTime: null, expeditedClaimTime: null, expeditedCost: null },
+    equipment: [],
+    dataSource: {
+      kind: 'supplemental',
+      name: 'Star Citizen Wiki',
+      url: vehicle.wiki,
+      official: vehicle.official || [],
+    },
+    model,
   };
 }
 
@@ -363,9 +500,12 @@ function deduplicateRecords(records) {
   return [...bySignature.values()];
 }
 
-const sourceRecords = ships.map(makeRecord);
-const deduplicatedRecords = deduplicateRecords(sourceRecords);
-const duplicateRecordsMerged = sourceRecords.length - deduplicatedRecords.length;
+const spacecraftRecords = deduplicateRecords(sourceShips.map(makeRecord));
+const groundVehicleRecords = deduplicateRecords(matchedGroundRows.map(makeRecord));
+const supplementalRecords = externalVehicles.map(makeSupplementalRecord);
+const combinedRecords = [...spacecraftRecords, ...groundVehicleRecords, ...supplementalRecords];
+const deduplicatedRecords = deduplicateRecords(combinedRecords);
+const duplicateRecordsMerged = sourceShips.length + matchedGroundRows.length + externalVehicles.length - deduplicatedRecords.length;
 const records = deduplicatedRecords.sort((a, b) => (a.nameZh || a.name).localeCompare(b.nameZh || b.name, 'zh-CN'));
 const unresolvedTexts = [...uniqueTexts].filter((text) => {
   if (termIndex.exact.has(text.toLocaleLowerCase('en-US')) || translated[text]?.trim()) return false;
@@ -379,8 +519,14 @@ const output = {
   sourceBytes: sourceBytes.byteLength,
   stats: {
     sourceRecords: sourceRows.length,
-    sourceSpacecraftRecords: sourceRecords.length,
-    spacecraftRecords: records.length,
+    sourceSpacecraftRecords: sourceShips.length,
+    spacecraftRecords: spacecraftRecords.length,
+    sourceGroundVehicleRecords: sourceGroundVehicles.length,
+    matchedGroundVehicleSourceRecords: matchedGroundRows.length,
+    unmatchedGroundVehicleSourceRecords: sourceGroundVehicles.length - matchedGroundRows.length,
+    groundVehicleRecords: groundVehicleRecords.length,
+    supplementalRecords: supplementalRecords.length,
+    vehicleRecords: records.length,
     duplicateRecordsMerged,
     modeledRecords: records.filter((ship) => ship.model).length,
     uniqueModels: new Set(records.map((ship) => ship.model?.key).filter(Boolean)).size,

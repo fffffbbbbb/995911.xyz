@@ -7,6 +7,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { MeshoptSimplifier } from 'meshoptimizer/simplifier';
+import { createOfficialCtmMatcher } from './官方CTM匹配器.mjs';
 
 const toolDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(toolDir, '../..');
@@ -21,6 +22,7 @@ const execFileAsync = promisify(execFile);
 
 const manifest = JSON.parse(await fs.readFile(manifestPath, 'utf8'));
 const data = JSON.parse(await fs.readFile(dataPath, 'utf8'));
+const ctmMatcher = createOfficialCtmMatcher(manifest);
 let previousReport = null;
 try { previousReport = JSON.parse(await fs.readFile(reportPath, 'utf8')); } catch {}
 const previousResultsByUrl = new Map((previousReport?.result || []).map((item) => [item.url, item]));
@@ -32,58 +34,10 @@ globalThis.LZMA = {};
 vm.runInThisContext(await fs.readFile(path.join(toolDir, 'third-party', 'js-openctm', 'lzma.js'), 'utf8') + '\n;globalThis.__SHIP_LZMA=LZMA;');
 vm.runInThisContext(await fs.readFile(path.join(toolDir, 'third-party', 'js-openctm', 'ctm.js'), 'utf8') + '\n;globalThis.__SHIP_CTM=CTM;');
 
-const normalize = (value) => String(value || '').toLocaleLowerCase('en').replace(/[^a-z0-9]/g, '');
-const nameToModels = new Map();
 for (const model of manifest.models) {
   model.key = crypto.createHash('sha256').update(model.url).digest('hex').slice(0, 24);
-  for (const name of model.shipNames) {
-    const key = normalize(name);
-    const urls = nameToModels.get(key) || new Set();
-    urls.add(model.url);
-    nameToModels.set(key, urls);
-  }
 }
-
-const aliases = new Map([
-  ['a2herculesstarlifter', 'a2hercules'], ['c2herculesstarlifter', 'c2hercules'], ['m2herculesstarlifter', 'm2hercules'],
-  ['mercurystarrunner', 'mercury'], ['m50interceptor', 'm50'], ['f7cmhornetheartseekermki', 'f7cmsuperhornetmki'],
-  ['f7cmhornetheartseekermkii', 'f7cmsuperhornetmkii'],
-  ['gladiuspirate', 'gladiuspirateedition'], ['sabreravenex', 'sabreraven'],
-  ['aresstarfighterinferno', 'aresinferno'], ['aresstarfighterion', 'aresion'],
-  ['constellationmkivtaurus', 'constellationtaurus'], ['hornetf7amkii', 'f7ahornetmkii'],
-  ['comustangcitizencon2948edition', 'mustangalpha'],
-]);
-const variantSuffixes = [
-  /\s+wikelo\b.*$/i, /\s+teach'?s\s+special\b.*$/i, /\s+pyam\s+exec\b.*$/i,
-  /\s+alliance\b.*$/i, /\s+limited\b.*$/i, /\s+executive\s+edition\b.*$/i,
-  /\s+\d{4}\s+bis\b.*$/i, /\s+\d{4}\s+best\s+in\s+show\s+edition\b.*$/i,
-  /\s+best\s+in\s+show\s+edition\b.*$/i, /\s+dunlevy\b.*$/i,
-  /\s+starlifter\b.*$/i, /\s+interceptor\b.*$/i, /\s+rescue\b.*$/i,
-  /\s+emerald\b.*$/i, /\s+pirate\b.*$/i,
-];
-
-function resolveShipModel(ship) {
-  let candidate = String(ship.displayName || ship.name || '').trim();
-  let key = normalize(candidate);
-  const direct = nameToModels.get(key);
-  if (direct?.size === 1) return [...direct][0];
-  if (aliases.has(key)) key = aliases.get(key);
-  if (key.startsWith('comustang') || key.startsWith('conomad')) key = key.slice(2);
-  if (key.startsWith('vanduul')) key = key.slice('vanduul'.length);
-  const aliased = nameToModels.get(key);
-  if (aliased?.size === 1) return [...aliased][0];
-  for (const suffix of variantSuffixes) {
-    const simplified = candidate.replace(suffix, '').trim();
-    if (simplified === candidate) continue;
-    let simplifiedKey = normalize(simplified);
-    if (aliases.has(simplifiedKey)) simplifiedKey = aliases.get(simplifiedKey);
-    if (simplifiedKey.startsWith('comustang') || simplifiedKey.startsWith('conomad')) simplifiedKey = simplifiedKey.slice(2);
-    if (simplifiedKey.startsWith('vanduul')) simplifiedKey = simplifiedKey.slice('vanduul'.length);
-    const matches = nameToModels.get(simplifiedKey);
-    if (matches?.size === 1) return [...matches][0];
-  }
-  return null;
-}
+const resolveShipModel = (ship) => ctmMatcher.resolveUrl(ship);
 
 function targetForShip(ship) {
   const dimensions = Object.values(ship.dimensions || {}).map(Number).filter((value) => Number.isFinite(value) && value > 0);
@@ -339,23 +293,28 @@ for (const model of manifest.models) {
 }
 
 let newlyMapped = 0;
+let correctedBindings = 0;
 for (const ship of data.ships || []) {
-  if (ship.model) {
-    const updated = ship.model.key && modelByKey.get(ship.model.key);
-    if (updated?.triangles) ship.model = { ...ship.model, triangles: updated.triangles };
-    continue;
-  }
   const sourceUrl = resolveShipModel(ship);
   const model = sourceUrl && modelByUrl.get(sourceUrl);
   if (!model) continue;
-  ship.model = model;
-  newlyMapped++;
+  if (ship.model?.key === model.key) {
+    if (model.triangles && ship.model.triangles !== model.triangles) ship.model.triangles = model.triangles;
+    continue;
+  }
+  const wasBound = Boolean(ship.model);
+  ship.model = { ...model, calibration: ship.model?.calibration || null };
+  if (wasBound) correctedBindings++;
+  else newlyMapped++;
 }
 
 const previousSpacecraft = Number(data.stats?.spacecraftRecords) || (data.ships || []).length;
 data.stats = {
   ...(data.stats || {}),
   spacecraftRecords: previousSpacecraft,
+  vehicleRecords: (data.ships || []).length,
+  groundVehicleRecords: (data.ships || []).filter((ship) => ship.vehicleCategory === 'ground').length,
+  supplementalRecords: (data.ships || []).filter((ship) => ship.dataSource?.kind === 'supplemental').length,
   modeledRecords: (data.ships || []).filter((ship) => ship.model).length,
   uniqueModels: new Set((data.ships || []).filter((ship) => ship.model).map((ship) => ship.model.key || ship.model.url)).size,
 };
@@ -367,9 +326,10 @@ const report = {
   alreadyPresent: results.filter((item) => item?.status === 'exists').length,
   failed: results.filter((item) => item?.status === 'failed'),
   newlyMapped,
+  correctedBindings,
   modeledRecords: data.stats.modeledRecords,
   uniqueModelsInShipData: data.stats.uniqueModels,
   result: results,
 };
 await fs.writeFile(reportPath, `${JSON.stringify(report, null, 2)}\n`, 'utf8');
-console.log(`完成：新增映射 ${newlyMapped} 艘；舰船数据现有 ${data.stats.modeledRecords}/${previousSpacecraft} 艘具备本地模型；处理报告：${reportPath}`);
+console.log(`完成：新增映射 ${newlyMapped} 条，修正关联 ${correctedBindings} 条；舰船目录现有 ${data.stats.modeledRecords}/${data.stats.vehicleRecords} 条具备本地模型；处理报告：${reportPath}`);

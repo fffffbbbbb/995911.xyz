@@ -34,6 +34,7 @@ html,body{height:100%;overflow:hidden}
 .ship-query .model-guide{left:100px;right:170px;transform:none;max-width:none;width:auto;text-align:center}
 .ship-query-footer a{color:#70d9e5;text-decoration:none}
 .ship-query-footer a:hover{text-decoration:underline}
+.ship-source-detail{margin:5px 0 0;color:#a8c0c7;font-size:12px;line-height:1.5}
 .ship-query .summary-item span,.ship-query .data-metric span,.ship-query .data-row,.ship-query .data-row strong,.ship-query .claim-grid span{font-size:15px}
 .ship-query .summary-item b{font-size:20px}
 .ship-query .console-group h3,.ship-query .bottom-group h3{font-size:19px}
@@ -137,7 +138,7 @@ html,body{height:100%;overflow:hidden}
 }
 
 /* Compact list controls: four useful categories plus a lightweight sort selector. */
-.ship-query .ship-filters{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.ship-query .ship-filters{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
 .ship-query .ship-filters label{grid-template-columns:auto minmax(0,1fr);padding:3px 6px}
 .ship-query .ship-filters label>span{font-size:11px}
 .ship-query .ship-filters select{font-size:12px;padding-top:4px;padding-bottom:4px}

@@ -103,13 +103,21 @@ function armorRows(armor) {
 }
 
 function summary(ship) {
+  const crewRange = ship.crewRange || {};
+  const crewLabel = hasValue(ship.crew) ? fmt(ship.crew, 0)
+    : hasValue(crewRange.min) && hasValue(crewRange.max)
+      ? `${fmt(crewRange.min, 0)}–${fmt(crewRange.max, 0)}`
+      : hasValue(crewRange.max) ? `≤${fmt(crewRange.max, 0)}`
+        : hasValue(crewRange.min) ? `≥${fmt(crewRange.min, 0)}` : null;
   const items = [
-    ['尺寸', hasValue(ship.size) ? `S${fmt(ship.size, 0)}` : null, ''],
+    ['尺寸', hasValue(ship.size) ? `S${fmt(ship.size, 0)}` : (ship.sizeClassZh || ship.sizeClass || null), ''],
     ['货舱', ship.cargoScu, 'SCU'],
-    ['船员', ship.crew, '人'],
+    ['船员', crewLabel, '人'],
     ['长度', ship.dimensions?.length, 'm'],
     ['宽度', ship.dimensions?.width, 'm'],
     ['高度', ship.dimensions?.height, 'm'],
+    ['载客量', ship.passengerCapacity, '人'],
+    ['质量', ship.externalSpecs?.massKg, 'kg'],
   ].filter(([, value]) => hasValue(value));
   return items.map(([label, value, unit]) => `<div class="summary-item"><span>${esc(label)}</span><b>${esc(value)}${unit ? ` <small>${esc(unit)}</small>` : ''}</b></div>`).join('');
 }
@@ -260,15 +268,25 @@ function renderShip(hull) {
   ship._profiles = profiles;
   ship._activeProfileId = ship.id;
   $('#ship-title').innerHTML = `${esc(compactZh(ship.nameZh || ship.displayName || ship.name))} <span>${esc(ship.displayName || ship.name)}</span>`;
-  $('#ship-subtitle').textContent = [ship.careerZh, ship.roleZh].filter(Boolean).join(' · ') || '舰船性能与默认装配';
+  const vehicleType = ship.vehicleCategory === 'ground' ? '地面载具' : '星际舰船';
+  $('#ship-subtitle').textContent = [vehicleType, ship.careerZh, ship.roleZh].filter(Boolean).join(' · ') || '舰船性能与默认装配';
   const tags = [];
+  tags.push(`<span>类别 <b>${vehicleType}</b></span>`);
   if (ship.manufacturerCode) tags.push(`<span>制造商 <b>${esc(ship.manufacturerCode)}</b></span>`);
   if (hasValue(ship.size)) tags.push(`<span>尺寸 <b>S${esc(fmt(ship.size, 0))}</b></span>`);
+  else if (ship.sizeClassZh || ship.sizeClass) tags.push(`<span>尺寸 <b>${esc(ship.sizeClassZh || ship.sizeClass)}</b></span>`);
   if (hasValue(ship.cargoScu)) tags.push(`<span>货舱 <b>${esc(fmt(ship.cargoScu, 0))} SCU</b></span>`);
   $('#ship-tags').innerHTML = tags.join('');
   $('#ship-summary').innerHTML = summary(ship);
 
+  const externalSpecs = ship.dataSource?.kind === 'supplemental'
+    ? dataSection('外部补充资料', metrics([
+      ['生产状态', ship.externalSpecs?.productionStateZh || ship.externalSpecs?.productionState || null, ''],
+    ], 1) + (ship.externalSpecs?.productionStateNoteZh || ship.externalSpecs?.productionStateNote
+      ? `<p class="ship-source-detail">${esc(ship.externalSpecs.productionStateNoteZh || ship.externalSpecs.productionStateNote)}</p>` : ''))
+    : '';
   $('#ship-left').innerHTML = group('船体与作战', [
+    externalSpecs,
     dataSection('船体与防护', defenseContent(ship)),
     dataSection('武器效能', weaponContent(ship)),
   ].join(''), 'ship-combat-group');
@@ -281,7 +299,12 @@ function renderShip(hull) {
   const status = $('#model-triangles');
   status.hidden = !ship.model;
   status.textContent = ship.model ? `${fmt(ship.model.triangles, 0)} 面` : '';
-  $('#ship-source-note').innerHTML = `数据：<a href="https://github.com/StarCitizenWiki/scunpacked-data/blob/master/ships.json" target="_blank" rel="noopener noreferrer">SCUnpacked</a> 静态舰船库 · ${fmt(hull._totalCount, 0)} 艘　|　单位：耐久 HP、伤害值、燃料容量 SCU、消耗 L/s、速度 m/s、推力 MN、加速度 m/s²、索赔分钟。模型为项目本地 CTM 灰模；缺失数据不推算，数据库未提供游戏内售价与租赁价。`;
+  if (ship.dataSource?.kind === 'supplemental') {
+    const official = (ship.dataSource.official || []).map((url, index) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">官方资料${index + 1}</a>`).join(' · ');
+    $('#ship-source-note').innerHTML = `补充资料：<a href="${esc(ship.dataSource.url)}" target="_blank" rel="noopener noreferrer">Star Citizen Wiki</a>${official ? ` · ${official}` : ''}。只展示来源明确列出的字段，未提供的性能数据不推算。模型关联采用项目本地官方 CTM。`;
+  } else {
+    $('#ship-source-note').innerHTML = `数据：<a href="https://github.com/StarCitizenWiki/scunpacked-data/blob/master/ships.json" target="_blank" rel="noopener noreferrer">SCUnpacked</a> 静态舰船库 · ${fmt(hull._totalCount, 0)} 个条目　|　单位：耐久 HP、伤害值、燃料容量 SCU、消耗 L/s、速度 m/s、推力 MN、加速度 m/s²、索赔分钟。模型为项目本地官方 CTM 灰模；缺失数据不推算，数据库未提供游戏内售价与租赁价。`;
+  }
   loadShipModel(ship);
 }
 
@@ -340,7 +363,7 @@ function groupShipRecords(records) {
   for (const ship of records) {
     const modelIdentity = ship.model?.key || ship.model?.url
       || `no-model:${ship.size ?? ''}:${ship.dimensions?.length ?? ''}:${ship.dimensions?.width ?? ''}:${ship.dimensions?.height ?? ''}`;
-    const key = [ship.manufacturerCode || ship.manufacturer || '', ship.displayName || ship.nameZh || ship.name, modelIdentity]
+    const key = [ship.vehicleCategory || 'ship', ship.manufacturerCode || ship.manufacturer || '', ship.displayName || ship.nameZh || ship.name, modelIdentity]
       .map((value) => String(value || '').trim().toLocaleLowerCase('en-US')).join('|');
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(ship);
@@ -522,13 +545,16 @@ async function loadShipModel(ship) {
     const calibratedSize = calibratedBounds.getSize(new T.Vector3());
     const longAxis = ['x', 'y', 'z'].reduce((best, axis) =>
       calibratedSize[axis] > calibratedSize[best] ? axis : best, 'x');
+    const isGroundVehicle = ship.vehicleCategory === 'ground';
     // Align the hull's longest axis to the horizontal viewing plane. CTM meshes
     // use different local forward axes, while the standard root transform
     // turns local Y into the horizontal Z axis used by the reference view.
-    if (longAxis === 'x') orientation.rotation.z = Math.PI / 2;
-    else if (longAxis === 'z') orientation.rotation.x = -Math.PI / 2;
+    // Ground CTMs already use an upright vehicle frame. Applying the spacecraft
+    // Z-up conversion (and the ship-axis heuristic) tips them onto their side.
+    if (!isGroundVehicle && longAxis === 'x') orientation.rotation.z = Math.PI / 2;
+    else if (!isGroundVehicle && longAxis === 'z') orientation.rotation.x = -Math.PI / 2;
     root.add(orientation);
-    root.rotation.x = -Math.PI / 2;
+    root.rotation.x = isGroundVehicle ? 0 : -Math.PI / 2;
 
     const bounds = new T.Box3().setFromObject(root);
     const center = bounds.getCenter(new T.Vector3());
@@ -669,6 +695,7 @@ async function init() {
   const filterStatus = $('#ship-filter-status');
   const listToggle = $('#toggle-ship-list');
   const filters = {
+    category: $('#filter-category'),
     manufacturer: $('#filter-manufacturer'),
     size: $('#filter-size'),
     career: $('#filter-career'),
@@ -681,6 +708,19 @@ async function init() {
   let listOpen = false;
   let selectedHull = null;
 
+  function sizeFilterKey(ship) {
+    if (hasValue(ship.size)) return `size:${ship.size}`;
+    if (ship.sizeClass) return `class:${ship.sizeClass}`;
+    return '';
+  }
+
+  function searchableValues(ship) {
+    return [ship.nameZh, ship.displayName, ship.name, ship.manufacturerZh, ship.manufacturer,
+      ship.manufacturerCode, ship.careerZh, ship.roleZh, ship.sizeClassZh, ship.sizeClass,
+      ship.externalSpecs?.productionStateZh, ship.externalSpecs?.productionState,
+      ship.vehicleCategory === 'ground' ? '地面载具' : '星际舰船'];
+  }
+
   function fillFilter(select, values, labelForValue = (value) => value) {
     const options = [...new Set(values.filter((value) => value !== null && value !== undefined && value !== ''))]
       .sort((a, b) => String(a).localeCompare(String(b), 'zh-CN', { numeric: true }));
@@ -688,8 +728,9 @@ async function init() {
   }
 
   function matchesFilters(ship) {
-    return (!filters.manufacturer.value || ship.manufacturer === filters.manufacturer.value)
-      && (!filters.size.value || String(ship.size ?? '') === filters.size.value)
+    return (!filters.category.value || (ship.vehicleCategory || 'ship') === filters.category.value)
+      && (!filters.manufacturer.value || ship.manufacturer === filters.manufacturer.value)
+      && (!filters.size.value || sizeFilterKey(ship) === filters.size.value)
       && (!filters.career.value || ship.careerZh === filters.career.value)
       && (!filters.role.value || ship.roleZh === filters.role.value);
   }
@@ -728,12 +769,12 @@ async function init() {
     const count = ships.filter((ship) => {
       if (!matchesFilters(ship)) return false;
       if (!query) return true;
-      return [ship.nameZh, ship.displayName, ship.name, ship.manufacturerZh, ship.manufacturer, ship.manufacturerCode, ship.careerZh, ship.roleZh]
+      return searchableValues(ship)
         .some((value) => String(value || '').toLocaleLowerCase('zh-CN').includes(query));
     }).length;
     filterStatus.textContent = activeFilters || query
-      ? `符合筛选条件 ${fmt(count, 0)} / ${fmt(ships.length, 0)} 艘`
-      : `共 ${fmt(ships.length, 0)} 艘 · 点击选择舰船查看完整列表`;
+      ? `符合筛选条件 ${fmt(count, 0)} / ${fmt(ships.length, 0)} 项`
+      : `共 ${fmt(ships.length, 0)} 项 · 点击选择舰船或载具查看完整列表`;
     return { activeFilters, query, count };
   }
 
@@ -747,13 +788,17 @@ async function init() {
     }
     filtered = sortShips(ships.filter((ship) => {
       if (!matchesFilters(ship)) return false;
-      return !query || [ship.nameZh, ship.displayName, ship.name, ship.manufacturerZh, ship.manufacturer, ship.manufacturerCode, ship.careerZh, ship.roleZh]
+      return !query || searchableValues(ship)
         .some((value) => String(value || '').toLocaleLowerCase('zh-CN').includes(query));
     }));
     activeIndex = filtered.length ? 0 : -1;
-    results.innerHTML = filtered.length ? filtered.map((ship, index) => `<button type="button" class="ship-picker-option${index === activeIndex ? ' active' : ''}" role="option" aria-selected="${index === activeIndex}" data-index="${index}"><b>${esc(ship.nameZh || ship.displayName || ship.name)}</b><small>${esc(ship.displayName || ship.name)}${ship.manufacturerZh ? ` · ${esc(ship.manufacturerZh)}` : ''}</small><em>${ship._profiles?.length > 1 ? `${ship._profiles.length} 项配置` : ship.model ? '有模型' : '暂无模型'}</em></button>`).join('')
-      + `<div class="ship-picker-status">${fmt(filtered.length, 0)} 艘船型 · 同船数据配置收在详情内</div>`
-      : '<div class="ship-picker-status">没有匹配的舰船</div>';
+    results.innerHTML = filtered.length ? filtered.map((ship, index) => {
+      const categoryLabel = ship.vehicleCategory === 'ground' ? '地面载具' : '星际舰船';
+      const details = [categoryLabel, ship.manufacturerZh || ship.manufacturer].filter(Boolean).join(' · ');
+      return `<button type="button" class="ship-picker-option${index === activeIndex ? ' active' : ''}" role="option" aria-selected="${index === activeIndex}" data-index="${index}"><b>${esc(ship.nameZh || ship.displayName || ship.name)}</b><small>${esc(ship.displayName || ship.name)}${details ? ` · ${esc(details)}` : ''}</small><em>${ship._profiles?.length > 1 ? `${ship._profiles.length} 项配置` : ship.model ? '有模型' : '暂无模型'}</em></button>`;
+    }).join('')
+      + `<div class="ship-picker-status">${fmt(filtered.length, 0)} 个条目 · 同型号数据配置收在详情内</div>`
+      : '<div class="ship-picker-status">没有匹配的舰船或载具</div>';
     results.hidden = false;
     listToggle.setAttribute('aria-expanded', 'true');
   }
@@ -767,7 +812,7 @@ async function init() {
     listOpen = false;
     listToggle.setAttribute('aria-expanded', 'false');
     input.value = '';
-    input.placeholder = `${ship.nameZh || ship.displayName || ship.name} · 搜索其他舰船`;
+    input.placeholder = `${ship.nameZh || ship.displayName || ship.name} · 搜索其他条目`;
     empty.classList.remove('show');
     content.classList.remove('hidden');
     renderShip(ship);
@@ -828,7 +873,7 @@ async function init() {
   });
 
   try {
-    const catalogUrl = '/脚本/数据/舰船查询.json?v=ship-query-4';
+    const catalogUrl = '/脚本/数据/舰船查询.json?v=ship-query-5';
     const catalogCacheKey = `catalog:${catalogUrl}`;
     let data = await readLocalResource(catalogCacheKey);
     if (!Array.isArray(data?.ships)) {
@@ -846,7 +891,12 @@ async function init() {
       const ship = ships.find((entry) => entry.manufacturer === value);
       return ship?.manufacturerZh ? `${ship.manufacturerZh} · ${ship.manufacturerCode || value}` : value;
     });
-    fillFilter(filters.size, ships.map((ship) => ship.size), (value) => `S${fmt(value, 0)}`);
+    fillFilter(filters.size, ships.map(sizeFilterKey).filter(Boolean), (value) => {
+      if (value.startsWith('size:')) return `S${fmt(value.slice(5), 0)}`;
+      const sizeClass = value.slice(6);
+      const ship = ships.find((entry) => entry.sizeClass === sizeClass);
+      return ship?.sizeClassZh || sizeClass;
+    });
     fillFilter(filters.career, ships.map((ship) => ship.careerZh));
     fillFilter(filters.role, ships.map((ship) => ship.roleZh));
     status.textContent = '';

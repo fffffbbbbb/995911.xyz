@@ -149,7 +149,7 @@ export async function openCargoTool(body){
   state.loader=createMissionLoader('正在建立货舱扫描连接','正在读取货架目录并规划可用网格…',false,{minDurationMs:5000,minimumDurationMs:5000});
   body.replaceChildren(state.loader.element);
   async function finishIntro(){const loader=state.loader;if(loader){await loader.finish(state.controller.signal);loader.cancel();if(state.loader===loader)state.loader=null;}return !state.disposed&&current===state;}
-  const catalogUrl='/脚本/数据/货舱目录.json?v=cargo-grid-4',catalogCacheKey='catalog:'+catalogUrl;
+  const catalogUrl='/脚本/数据/货舱目录.json?v=cargo-grid-5',catalogCacheKey='catalog:'+catalogUrl;
   let ships;const cachedCatalog=await readLocalResource(catalogCacheKey);
   if(state.disposed)return;
   if(Array.isArray(cachedCatalog?.ships)){
@@ -164,27 +164,28 @@ export async function openCargoTool(body){
   if(!ships.length){if(await finishIntro())body.innerHTML='<p class="cargo-muted">没有可用的货舱目录。</p>';return;}
   if(!await finishIntro())return;
   const maxScu=Math.max(...ships.map(s=>s.totalScu));
-  body.innerHTML=`<div class="cargo-tool"><div class="cargo-heading"><div><h3>货物网格</h3><p>飞船货舱三维预览与配载规划</p></div><span class="cargo-badge">${ships.length} 个飞船配置</span></div>
-    <div class="cargo-filters"><label>搜索飞船<input data-search type="search" placeholder="输入中文船名、英文船名或型号"></label>
+  const groundCount=ships.filter(s=>s.vehicleCategory==='ground').length,shipCount=ships.length-groundCount;
+  body.innerHTML=`<div class="cargo-tool"><div class="cargo-heading"><div><h3>货物网格</h3><p>舰船与地面载具货舱三维预览和配载规划</p></div><span class="cargo-badge">${shipCount} 个舰船配置 · ${groundCount} 个地面载具</span></div>
+    <div class="cargo-filters"><label>搜索舰船或地面载具<input data-search type="search" placeholder="输入中文名、英文名或型号"></label>
     <div class="cargo-range"><div><strong>SCU 筛选</strong><span data-range-label></span><button type="button" data-range-reset>重置</button></div>
     <div class="cargo-range-track" data-track><div class="cargo-range-rail"><i></i></div>
       <input data-low type="range" aria-label="最低 SCU" min="0" max="${maxScu}" value="0" step="1">
       <input data-high type="range" aria-label="最高 SCU" min="0" max="${maxScu}" value="${maxScu}" step="1"></div>
     <div class="cargo-range-inputs"><label>最低 SCU<input data-low-number type="number" min="0" max="${maxScu}" step="1" value="0"></label>
     <label>最高 SCU<input data-high-number type="number" min="0" max="${maxScu}" step="1" value="${maxScu}"></label></div></div>
-    <div class="cargo-selects"><label>飞船 <small data-match-count></small><select data-select></select></label><label>货架范围<select data-scope></select></label></div></div>
-    <p class="cargo-muted" data-empty hidden>没有匹配的飞船，请调整搜索或 SCU 范围。</p>
+    <div class="cargo-selects"><label>类别<select data-kind><option value="all">全部载具</option><option value="ship">飞船</option><option value="ground">地面载具</option></select></label><label>飞船 / 载具 <small data-match-count></small><select data-select></select></label><label>货架范围<select data-scope></select></label></div></div>
+    <p class="cargo-muted" data-empty hidden>没有匹配的舰船或地面载具，请调整搜索、类别或 SCU 范围。</p>
     <div class="cargo-metrics"><div>当前装载<strong data-loaded></strong></div><div>规划箱数<strong data-count></strong></div><div>建议添加<strong data-rec-count></strong></div><div>格位占用<strong data-occupancy></strong></div></div>
-    <div class="cargo-layout"><section class="cargo-panel"><div class="cargo-panel-head"><div><h4>飞船与货舱 3D 预览</h4><p>左键旋转 · Shift + 左键平移 · 滚轮缩放</p></div>
+    <div class="cargo-layout"><section class="cargo-panel"><div class="cargo-panel-head"><div><h4>舰船 / 载具与货舱 3D 预览</h4><p>左键旋转 · Shift + 左键平移 · 滚轮缩放</p></div>
     <div class="cargo-actions"><button data-bay>聚焦货舱</button><button data-reset>重置视角</button></div></div>
-    <div class="cargo-toggles"><button data-hull aria-pressed="true">船体</button><button data-max class="cargo-primary">最大最优占用建议</button><button data-direction aria-pressed="true">货架堆叠方向</button></div>
-    <div class="cargo-scene"><canvas aria-label="飞船货舱三维预览" draggable="false"></canvas><div class="cargo-scene-status" role="status" aria-live="polite">正在准备货舱网格…</div>
+    <div class="cargo-toggles"><button data-hull aria-pressed="true">外形</button><button data-max class="cargo-primary">最大最优占用建议</button><button data-direction aria-pressed="true">货架堆叠方向</button></div>
+    <div class="cargo-scene"><canvas aria-label="舰船或地面载具货舱三维预览" draggable="false"></canvas><div class="cargo-scene-status" role="status" aria-live="polite">正在准备货舱网格…</div>
     <div class="cargo-zoom"><button data-zoom-out aria-label="缩小">−</button><span data-zoom>100%</span><button data-zoom-in aria-label="放大">+</button></div></div>
-    <div class="cargo-legend"><span>◌ 船体轮廓</span><span>■ 实际货箱</span><span class="cargo-suggestion-key"><i></i>待放位置</span>${[1,2,4,8,16,24,32].map(n=>`<span style="color:#${colors[n].toString(16)}">${n}</span>`).join('')}<span>SCU</span></div><p class="cargo-muted" data-review hidden></p>
+    <div class="cargo-legend"><span>◌ 外形轮廓</span><span>■ 实际货箱</span><span class="cargo-suggestion-key"><i></i>待放位置</span>${[1,2,4,8,16,24,32].map(n=>`<span style="color:#${colors[n].toString(16)}">${n}</span>`).join('')}<span>SCU</span></div><p class="cargo-muted" data-review hidden></p>
     </section>
     <aside class="cargo-panel cargo-side"><section><h4>货箱清单</h4><p class="cargo-muted">满载时自动换箱并重排</p><div class="cargo-boxes"></div><p class="cargo-muted" data-message role="status"></p></section>
     <section><h4>当前货舱</h4><div class="cargo-specs" data-specs></div><div class="cargo-meter"><i data-meter></i></div></section></aside></div>
-    <p class="cargo-muted">货架位置来自资料目录。船体使用参考模型配准，仍需游戏内核对。</p></div>`;
+    <p class="cargo-muted">货架容量和位置来自资料目录；舰船模型为参考配准，地面载具货网位置为初步对齐，均需游戏内核对。</p></div>`;
   const q=s=>body.querySelector(s),select=q('[data-select]'),search=q('[data-search]'),low=q('[data-low]'),high=q('[data-high]'),
     lowNumber=q('[data-low-number]'),highNumber=q('[data-high-number]'),track=q('[data-track]'),status=q('.cargo-scene-status');
   let requestedShip='';try{requestedShip=sessionStorage.getItem('995911-cargo-preselect-ship')||'';sessionStorage.removeItem('995911-cargo-preselect-ship');}catch{}
@@ -198,9 +199,9 @@ export async function openCargoTool(body){
     input.value=String(input===low?Math.max(0,Math.min(+high.value,n)):Math.min(maxScu,Math.max(+low.value,n)));syncRange(skip);filter();
   }
   function filter(){const a=+low.value,b=+high.value;
-    const term=search.value.trim().toLowerCase();const hits=ships.filter(s=>s.totalScu>=a&&s.totalScu<=b&&[s.nameZh,s.name,s.id].some(v=>String(v||'').toLowerCase().includes(term)));
+    const term=search.value.trim().toLowerCase(),kind=q('[data-kind]').value;const hits=ships.filter(s=>s.totalScu>=a&&s.totalScu<=b&&(kind==='all'||(s.vehicleCategory==='ground'?'ground':'ship')===kind)&&[s.nameZh,s.name,s.id].some(v=>String(v||'').toLowerCase().includes(term)));
     q('[data-range-label]').textContent=a.toLocaleString()+' – '+b.toLocaleString()+' SCU';q('[data-match-count]').textContent='· '+hits.length+' 个结果';
-    select.innerHTML=hits.map(s=>`<option value="${esc(s.id)}">${esc(s.nameZh||s.name)} · ${s.totalScu} SCU</option>`).join('');
+    select.innerHTML=hits.map(s=>`<option value="${esc(s.id)}">${s.vehicleCategory==='ground'?'地面载具':'飞船'} · ${esc(s.nameZh||s.name)} · ${s.totalScu} SCU</option>`).join('');
     q('[data-empty]').hidden=!!hits.length;q('.cargo-metrics').hidden=!hits.length;q('.cargo-layout').hidden=!hits.length;
     if(hits.length){if(!hits.some(s=>s.id===selected))selected=hits[0].id;select.value=selected;select.disabled=false;
       if(state.ship?.id!==selected)choose(selected);else if(noMatches&&shown)hull();noMatches=false;}
@@ -218,19 +219,20 @@ export async function openCargoTool(body){
     state.modelController?.abort();const request=new AbortController();state.modelController=request;state.loadingModelId=ship.id;
     const isCurrent=()=>!state.disposed&&!request.signal.aborted&&token===state.token&&ship===state.ship&&shown;
     const abortWithTool=()=>request.abort();if(state.controller.signal.aborted)request.abort();else state.controller.signal.addEventListener('abort',abortWithTool,{once:true});
-    status.textContent=`${ship.nameZh||ship.name} · 船体模型载入中`;
+    status.textContent=`${ship.nameZh||ship.name} · 外形模型载入中`;
     try{let g=state.geometry;if(!g){const model=await fetchCargoModel(ship,request.signal,(received,total)=>{if(!isCurrent())return;status.textContent=total?`${ship.nameZh||ship.name} · 模型数据载入 ${Math.min(99,Math.round(received/total*100))}%`:`${ship.nameZh||ship.name} · 模型数据载入 ${(received/1048576).toFixed(1)} MB`;});
       if(!isCurrent())return;status.textContent=model.fromLocalCache?`${ship.nameZh||ship.name} · 正在读取本机缓存模型…`:`${ship.nameZh||ship.name} · 正在解析船体网格…`;g=readGlb(model.buffer,window.THREE);if(!model.fromLocalCache)await writeLocalResource(model.cacheKey,model.buffer);if(!isCurrent()){g.dispose();return;}state.geometry=g;}
-      if(!isCurrent())return;const cal=ship.calibration;if(!validCal(cal))throw Error('缺少有效的船体坐标');
+      if(!isCurrent())return;const cal=ship.calibration;if(!validCal(cal))throw Error('缺少有效的模型坐标');
       const complete=await state.scene.setHull(g.clone(),cal,isCurrent,pct=>{if(isCurrent())status.textContent=`${ship.nameZh||ship.name} · 船体网格绘制 ${pct}%`;});
-      if(complete&&isCurrent())status.textContent=`${ship.nameZh||ship.name} · ${ship.modelTriangles?.toLocaleString()||''} 面 · ${cal.verified?'已校准':'配准待核对'}`;
+      if(complete&&isCurrent())status.textContent=`${ship.nameZh||ship.name} · ${ship.modelTriangles?.toLocaleString()||''} 面 · ${cal.verified?'已校准':'坐标待核对'}`;
     }catch(e){if(isCurrent())status.textContent='船体加载失败 · '+e.message;}
     finally{state.controller.signal.removeEventListener('abort',abortWithTool);if(state.modelController===request)state.modelController=null;if(state.loadingModelId===ship.id)state.loadingModelId=null;}}
   function scheduleHull(){const ship=state.ship,token=state.token;if(!ship)return;requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!state.disposed&&token===state.token&&ship===state.ship)void hull();}));}
   function choose(id){const s=ships.find(x=>x.id===id);if(!s)return;state.token++;state.modelController?.abort();state.modelController=null;state.loadingModelId=null;state.geometry?.dispose();state.geometry=null;state.scene?.clearHull();state.ship=s;state.scope='all';state.boxes=maxFill(s.racks);
-    q('[data-scope]').innerHTML='<option value="all">全船货架</option>'+s.racks.map((r,i)=>`<option value="${esc(r.id)}">货架 ${i+1} · ${r.capacityScu} SCU</option>`).join('');q('[data-scope]').value='all';
+    q('[data-scope]').innerHTML='<option value="all">全部货架</option>'+s.racks.map((r,i)=>`<option value="${esc(r.id)}">货架 ${i+1} · ${r.capacityScu} SCU</option>`).join('');q('[data-scope]').value='all';
+    q('[data-hull]').textContent=s.vehicleCategory==='ground'?'载具外形':'船体';
     const review=q('[data-review]'),outside=s.coordinateReview?.outsideRacks||0,err=s.calibration?.assessment?.relativeError||0;
-    const reasons=[];if(outside)reasons.push(`${outside} 个货架超出参考船体包围盒，可能为外置货架，需核对`);if(err>.02)reasons.push('船体表面配准误差较大，需重点核对');
+    const reasons=[];if(s.vehicleCategory==='ground'&&s.coordinateStatus!=='verified')reasons.push('地面载具货网位置为初步对齐，尚未逐车核对游戏内坐标');if(outside)reasons.push(`${outside} 个货架超出参考模型包围盒，可能为外置货架，需核对`);if(err>.02)reasons.push('模型表面配准误差较大，需重点核对');
     review.hidden=!reasons.length;review.textContent=reasons.join(' · ');
     shown=true;q('[data-hull]').setAttribute('aria-pressed','true');q('[data-message]').textContent='';refresh();state.scene?.view('ship');scheduleHull();}
   search.addEventListener('input',()=>{clearTimeout(filterTimer);filterTimer=setTimeout(filter,180);});
@@ -248,7 +250,7 @@ export async function openCargoTool(body){
   });
   track.addEventListener('pointermove',e=>{if(trackDrag)setRange(trackDrag,trackValue(e));});
   for(const event of ['pointerup','pointercancel','lostpointercapture'])track.addEventListener(event,()=>{trackDrag=null;});
-  syncRange();select.addEventListener('change',()=>{selected=select.value;choose(selected);});
+  syncRange();q('[data-kind]').addEventListener('change',filter);select.addEventListener('change',()=>{selected=select.value;choose(selected);});
   q('[data-scope]').addEventListener('change',e=>{state.scope=e.target.value;q('[data-message]').textContent='';refresh();state.scene?.view(state.scope==='all'?'ship':'bay');});
   const zoomEvent=e=>q('[data-zoom]').textContent=Math.round(e.detail*100)+'%';q('canvas').addEventListener('cargo-zoom',zoomEvent);
   function click(e){const b=e.target.closest('button');if(!b||!body.contains(b))return;
@@ -259,7 +261,7 @@ export async function openCargoTool(body){
       if(Object.values(plan.missing).some(Boolean)){const i=state.boxes.findIndex(b=>b.capacity===minus&&(state.scope==='all'||b.rack.id===state.scope));state.boxes=state.boxes.filter((_,j)=>i!==j);}else replaceActive(plan.boxes);
       q('[data-message]').textContent='';refresh();}
     else if(b.hasAttribute('data-max')){replaceActive(maxFill(activeRacks()));q('[data-message]').textContent='已应用最大最优占用方案';refresh();}
-    else if(b.hasAttribute('data-hull')){shown=!shown;b.setAttribute('aria-pressed',String(shown));if(!shown){state.token++;state.modelController?.abort();state.modelController=null;const wasLoading=!!state.loadingModelId;state.loadingModelId=null;if(wasLoading){state.geometry?.dispose();state.geometry=null;state.scene?.clearHull();}else state.scene?.showHull(false);status.textContent='船体已隐藏';}else if(state.geometry&&state.scene){state.scene.showHull(true);status.textContent='船体已显示';}else scheduleHull();}
+    else if(b.hasAttribute('data-hull')){shown=!shown;b.setAttribute('aria-pressed',String(shown));const shapeLabel=state.ship.vehicleCategory==='ground'?'载具外形':'船体';if(!shown){state.token++;state.modelController?.abort();state.modelController=null;const wasLoading=!!state.loadingModelId;state.loadingModelId=null;if(wasLoading){state.geometry?.dispose();state.geometry=null;state.scene?.clearHull();}else state.scene?.showHull(false);status.textContent=shapeLabel+'已隐藏';}else if(state.geometry&&state.scene){state.scene.showHull(true);status.textContent=shapeLabel+'已显示';}else scheduleHull();}
     else if(b.hasAttribute('data-direction')){showDirection=!showDirection;b.setAttribute('aria-pressed',String(showDirection));state.scene?.setToggles(true,showDirection);}
     else if(b.hasAttribute('data-bay'))state.scene?.view('bay');else if(b.hasAttribute('data-reset'))state.scene?.view('ship');
     else if(b.hasAttribute('data-zoom-in'))state.scene?.setZoom(state.scene.getZoom()*1.15);else if(b.hasAttribute('data-zoom-out'))state.scene?.setZoom(state.scene.getZoom()/1.15);

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#091722">
   <title>舰船信息查询</title>
-  <link rel="stylesheet" href="/样式/舰船查询.css?v=ship-query-4">
+  <link rel="stylesheet" href="/样式/舰船查询.css?v=ship-query-5">
 </head>
 <body>
 <main class="ship-query">
@@ -15,7 +15,7 @@
       <div>
         <div class="eyebrow">SHIP DATABASE</div>
         <h1>舰船查询</h1>
-        <p>搜索舰船，查看性能、装配与本地三维模型</p>
+        <p>搜索舰船或地面载具，查看资料、默认装配与本地三维模型</p>
       </div>
       <div id="ship-data-status" class="ship-data-status" role="status" hidden></div>
     </header>
@@ -30,6 +30,7 @@
         <button id="toggle-ship-list" class="ship-list-toggle" type="button" aria-expanded="false" aria-controls="ship-picker-results">选择舰船 <span aria-hidden="true">▾</span></button>
       </div>
       <div class="ship-filters" aria-label="舰船分类筛选">
+        <label><span>类别</span><select id="filter-category"><option value="">全部类别</option><option value="ship">星际舰船</option><option value="ground">地面载具</option></select></label>
         <label><span>制造商</span><select id="filter-manufacturer"><option value="">全部制造商</option></select></label>
         <label><span>尺寸</span><select id="filter-size"><option value="">全部尺寸</option></select></label>
         <label><span>用途</span><select id="filter-career"><option value="">全部用途</option></select></label>
@@ -89,6 +90,6 @@
   </div>
 </main>
 <script src="/脚本/第三方/three.min.js"></script>
-<script type="module" src="/脚本/工具/舰船查询页面.js?v=ship-query-4"></script>
+<script type="module" src="/脚本/工具/舰船查询页面.js?v=ship-query-6"></script>
 </body>
 </html>
