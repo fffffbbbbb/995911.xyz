@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import {
   MISSION_CATEGORY_LABELS, UNCLASSIFIED_CATEGORY, categoryKey,
-  missionCategoryValue, missionCategoryOptions, matchesMissionCategory, summarizeMissionCategories,
+  missionCategoryValue, missionCategoryOptions, missionCategoryGroups, matchesMissionCategory, summarizeMissionCategories,
 } from '../脚本/数据/任务分类.js';
 import { BLUEPRINT_TERMS } from '../脚本/数据/蓝图术语.js';
 
@@ -41,6 +41,34 @@ test('缺失和新分类可用未分类筛选，兼容对象形式', () => {
   assert.equal(matchesMissionCategory({}, UNCLASSIFIED_CATEGORY), true);
   assert.equal(matchesMissionCategory({ reward_scope: 'New Category' }, UNCLASSIFIED_CATEGORY), true);
   assert.equal(matchesMissionCategory({ reward_scope: 'Hauling' }, UNCLASSIFIED_CATEGORY), false);
+});
+
+test('层级分类把货运航程和采矿方式收在父类下，监狱任务使用正式中文名称', async () => {
+  const manifest = await readJson('静态快照/v1/任务/latest.json');
+  const groups = missionCategoryGroups(manifest.categoryCounts);
+  const publisherCategories = new Set(['wikelo - other items', 'wikelo - vehicles', 'battaglia']);
+  const movedCount = manifest.categoryCounts
+    .filter((entry) => publisherCategories.has(entry.name.toLowerCase()))
+    .reduce((sum, entry) => sum + entry.count, 0);
+  assert.equal(groups.reduce((sum, group) => sum + group.count, 0), manifest.total - movedCount);
+  assert.equal(MISSION_CATEGORY_LABELS.get('local'), '监狱任务');
+
+  const transport = groups.find((group) => group.key === 'transport');
+  const hauling = transport?.subgroups.find((group) => group.key === 'hauling');
+  assert.equal(transport?.count, 1829);
+  assert.equal(hauling?.categories.reduce((sum, item) => sum + item.count, 0), 1109);
+  assert.equal(hauling?.categories.find((item) => item.name === 'hauling - local')?.label, '本地货运');
+  assert.equal(matchesMissionCategory({ reward_scope: 'Hauling - Local' }, 'group:transport'), true);
+  assert.equal(matchesMissionCategory({ reward_scope: 'Hauling - Local' }, 'family:hauling'), true);
+  assert.equal(matchesMissionCategory({ reward_scope: 'Hauling - Local' }, 'hauling - local'), true);
+  assert.equal(matchesMissionCategory({ reward_scope: 'Local' }, 'local'), true);
+
+  const mining = groups.find((group) => group.key === 'work')?.subgroups.find((group) => group.key === 'mining');
+  assert.equal(mining?.categories.reduce((sum, item) => sum + item.count, 0), 159);
+  const special = groups.find((group) => group.key === 'special');
+  assert.equal(special?.count, 251);
+  assert.equal(matchesMissionCategory({ reward_scope: 'Wikelo - Other Items' }, 'group:special'), false);
+  assert.equal(matchesMissionCategory({ reward_scope: 'Battaglia' }, 'group:special'), false);
 });
 
 test('蓝图术语和共用词库一致，压缩词库与源文件同步', async () => {

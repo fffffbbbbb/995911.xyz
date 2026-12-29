@@ -26,19 +26,19 @@ try {
   const started = performance.now();
   openItemLookupTool(document.getElementById('modal-body'));
   await until(() => document.querySelector('.item-query'), '物品查询主界面');
-  check(performance.now() - started >= 4900, '初次打开动画短于 5 秒');
+  check(performance.now() - started >= 4900 && performance.now() - started <= 8000, '首次进入应播放完整的五秒共享加载动画');
   check(document.querySelector('.item-query-summary').textContent.includes('9,999'), '索引总数不正确');
-  const armorTab = document.querySelector('.item-category-button[data-category="armor"]');
-  check(armorTab?.querySelector('.item-category-count')?.textContent === '2,545', '防具分类数量不正确');
-  check(!document.querySelector('.item-category-button[data-category="other"]'), '旧的“其他”主分类仍显示');
-  check(document.querySelectorAll('.item-subcategory-section').length === 3, '物品细分类应按三组直接展示');
-  const miscGroup = [...document.querySelectorAll('.item-subcategory-section')]
-    .find(section => section.querySelector('.item-subcategory-heading')?.textContent.includes('杂物'));
-  check(miscGroup?.querySelector('.item-subcategory-group-count')?.textContent === '440', '杂物应显示合并后的 440 条');
-  const usableGroup = [...document.querySelectorAll('.item-subcategory-section')]
-    .find(section => section.querySelector('.item-subcategory-heading')?.textContent.includes('可用物品'));
-  check(usableGroup?.querySelector('.item-subcategory-group-count')?.textContent === '75', '可用物品细分应覆盖全部 75 条');
-  armorTab.click();
+  const category = document.querySelector('.item-parent-select');
+  const subcategory = document.querySelector('.item-child-select');
+  check(category?.options.length === 8, '物品父级分类应使用两级目录');
+  check(category.options[1].textContent.includes('防具') && category.options[1].textContent.includes('2,545'), '防具父级数量不正确');
+  check(category.querySelector('option[value="other-goods"]')?.textContent.includes('2,891'), '货物与设备父级数量不正确');
+  check(category.querySelector('option[value="other-misc"]')?.textContent.includes('440'), '杂物父级数量不正确');
+  check(category.querySelector('option[value="other-usable"]')?.textContent.includes('75'), '可用物品父级数量不正确');
+  check(!document.querySelector('.item-category-nav, .item-subcategory-nav'), '旧的平铺分类区域仍显示');
+  category.value = 'armor';
+  category.dispatchEvent(new Event('change', { bubbles: true }));
+  check([...subcategory.options].some(option => option.value.startsWith('type:')), '防具子级类型没有填充');
   const search = document.querySelector('.item-search-input');
   search.value = 'Artimex Arms';
   search.dispatchEvent(new Event('input', { bubbles: true }));
@@ -68,22 +68,20 @@ try {
   await wait(150);
   check(calls.filter(url => decodeURIComponent(url).includes('/物品/details/')).length === detailRequests, '重复查看详情没有命中本机缓存');
   check(document.querySelector('.item-detail-section')?.textContent.includes('基本信息'), '详情没有显示基础信息');
-  const subcategoryButtons = await until(() => {
-    const buttons = [...document.querySelectorAll('.item-subcategory-button')];
-    return buttons.length === 18 ? buttons : null;
-  }, '直显细分类');
-  check(!subcategoryButtons.some(button => button.dataset.subcategory === 'all'), '仍显示“全部其他”入口');
-  const subcategoryTotal = subcategoryButtons
-    .filter(button => button.dataset.subcategory)
-    .reduce((sum, button) => sum + Number(button.querySelector('.item-subcategory-count').textContent.replaceAll(',', '')), 0);
-  check(subcategoryTotal === 3406, '物品直显细分类没有覆盖全部条目');
   const searchInput = document.querySelector('.item-search-input');
   searchInput.value = '';
   searchInput.dispatchEvent(new Event('input', { bubbles: true }));
   await wait(150);
-  subcategoryButtons.find(button => button.dataset.subcategory === 'paints').click();
+  category.value = 'other-goods';
+  category.dispatchEvent(new Event('change', { bubbles: true }));
+  check([...subcategory.options].some(option => option.value === 'other:paints'), '货物与设备子级没有提供涂装');
+  subcategory.value = 'other:paints';
+  subcategory.dispatchEvent(new Event('change', { bubbles: true }));
   check(document.querySelector('.item-list-count').textContent.includes('1,041'), '涂装细分类数量不正确');
-  subcategoryButtons.find(button => button.dataset.subcategory === 'misc-daily').click();
+  category.value = 'other-misc';
+  category.dispatchEvent(new Event('change', { bubbles: true }));
+  subcategory.value = 'other:misc-daily';
+  subcategory.dispatchEvent(new Event('change', { bubbles: true }));
   await until(() => document.querySelector('.item-result .item-chip')?.textContent === '杂物', '杂物中文标签');
   cancelItemLookupTool();
   await nativeFetch('/__result', { method: 'POST', body: JSON.stringify({ ok: true }) });
@@ -93,7 +91,7 @@ try {
 }
 </script></body></html>`;
 
-test('物品查询 5 秒入口、图片复用、详情按需读取与本机缓存', {
+test('物品查询五秒入口、图片复用、详情按需读取与本机缓存', {
   skip: process.platform !== 'win32' || !existsSync(EDGE), timeout: 40000,
 }, async () => {
   const temp = path.resolve(os.tmpdir());

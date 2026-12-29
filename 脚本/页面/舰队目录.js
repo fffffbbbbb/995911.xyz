@@ -1,4 +1,4 @@
-import { setInlineLoading } from '../公共/接口请求.js?v=loading-animation-6';
+import { setInlineLoading } from '../公共/接口请求.js?v=loading-animation-7';
 
 const RSI_ORIGIN = 'https://robertsspaceindustries.com';
 const RSI_LISTING_URL = `${RSI_ORIGIN}/en/community/orgs/listing?sort=size_desc&search=&language%5B%5D=zh&pagesize=32&page=1`;

@@ -1,5 +1,5 @@
 // 众筹金额和支持者数量更新与本地兜底
-import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js';
+import { checkRateLimit, fetchWithTimeout } from '../公共/接口请求.js?v=loading-animation-7';
 import { nextSnapshotRefreshAt, readLocalSnapshot, SNAPSHOT_CACHE_VERSION, startSnapshotRefreshLoop } from '../公共/快照缓存.js?v=14';
 
 // FUNDING STATS

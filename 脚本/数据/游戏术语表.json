@@ -10,8 +10,8 @@
     "bytes": 10228176,
     "englishBytes": 10608804,
     "matchedKeys": 91358,
-    "termCount": 14154,
-    "indexedSourceKeys": 15283,
+    "termCount": 14238,
+    "indexedSourceKeys": 15361,
     "syncedAt": "2026-12-11T09:08:23.615Z",
     "notes": "另含任务分类与蓝图制造界面的人工补译。完整候选表来自两份公开 global.ini 的同资源键配对；同一英文的不同中文译文均保留并标记复核。覆盖物品、舰船、配件、护甲、武器、货币、地点、制造商、商店、阵营声望和游戏机制等类。 另补充 19 条任务声望等级名称，译法采用简译；Not Eligible 统一为“不符合资格”。"
   },
@@ -162982,6 +162982,38 @@
       "sourceKeys": [],
       "reviewStatus": "舰船查询专名人工校订",
       "notes": "用于舰船查询显示名的载具语境专名校订。"
+    },
+    {
+      "english": "Connor's",
+      "chinese": "康纳哨站",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工翻译（星图专名）",
+      "notes": "SCUnpacked 星图中的 Yela 地表哨站名称。"
+    },
+    {
+      "english": "TPF",
+      "chinese": "TPF 哨站",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工翻译（星图专名）",
+      "notes": "保留游戏内缩写 TPF，并补充地点类型，来自 SCUnpacked 星图。"
+    },
+    {
+      "english": "The Garden",
+      "chinese": "花园哨站",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工翻译（星图专名）",
+      "notes": "SCUnpacked 星图中的 Daymar 地表哨站名称。"
+    },
+    {
+      "english": "Pyro Jump Point Wreck Site",
+      "chinese": "派罗跳跃点残骸地点",
+      "aliases": [],
+      "category": "星系与地点",
+      "reviewStatus": "人工翻译（星图专名）",
+      "notes": "星图跳跃点残骸地点描述，避免复合名称残留英文。"
     }
   ]
 }

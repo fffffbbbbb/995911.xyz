@@ -1,4 +1,4 @@
-import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-47';
+import { createMissionLoader, exactGlossaryTerm, loadMissionTranslationBundle, loadTermIndexes } from './任务查询.js?v=mission-query-51';
 import { isFreshBlueprintRecord, readBlueprintCache, writeBlueprintCache } from './蓝图本地缓存.js?v=1';
 import { loadBlueprintDetail } from './蓝图接口.js?v=8';
 import { blueprintEffectStyle } from './蓝图属性方向.js?v=5';
@@ -8,7 +8,7 @@ import { BLUEPRINT_TYPES as TYPE_LABELS, BLUEPRINT_TERMS as TERMS } from '../数
 
 const STATIC_BLUEPRINT_BASE = '/脚本/数据/静态快照/v1/蓝图';
 const CATALOG_URL = STATIC_BLUEPRINT_BASE + '/catalog.json';
-const BLUEPRINT_IMAGE_INDEX_URL = '/图片/蓝图成品/索引.json?v=1';
+const BLUEPRINT_IMAGE_INDEX_URL = '/图片/蓝图成品/索引.json?v=4';
 const PAGE_SIZE = 30;
 const BASELINE = 500;
 const RATINGS = [
@@ -219,7 +219,7 @@ function getBlueprintImageIndex() {
   if (!blueprintImageIndexPromise) {
     blueprintImageIndexPending = true;
     blueprintImageIndexPromise = (async () => {
-      const cached = await readBlueprintCache('image-index');
+      const cached = await readBlueprintCache('image-index-v4');
       if (cached?.value && typeof cached.value === 'object' && !Array.isArray(cached.value)) {
         blueprintImageIndexRecord = cached;
         return cached.value;
@@ -235,7 +235,7 @@ function getBlueprintImageIndex() {
         if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(uuid)
             && typeof file === 'string' && /^[0-9a-f]{24}\.avif$/i.test(file)) clean[uuid.toLowerCase()] = file.toLowerCase();
       }
-      blueprintImageIndexRecord = await writeBlueprintCache('image-index', clean);
+      blueprintImageIndexRecord = await writeBlueprintCache('image-index-v4', clean);
       return clean;
     })().catch((error) => {
       blueprintImageIndexPromise = null;

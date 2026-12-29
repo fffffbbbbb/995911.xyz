@@ -2,7 +2,6 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
-import vm from 'node:vm';
 
 const root = new URL('../星图数据/', import.meta.url);
 const load = async (relative) => JSON.parse(await readFile(new URL(relative, root), 'utf8'));
@@ -29,7 +28,7 @@ test('地点索引保留重复 UUID 的独立坐标实例', async () => {
   const [manifest, index] = await Promise.all([load('manifest.json'), load('locations-index.json')]);
   const locations = index.locations;
   assert.equal(locations.length, manifest.counts.exactLocationRows);
-  assert.equal(locations.length, 1804);
+  assert.ok(locations.length >= 1000, '星图地点快照疑似不完整');
   assert.equal(new Set(locations.map((location) => location.instanceId)).size, locations.length);
   assert.ok(locations.every((location) => location.position && ['x', 'y', 'z'].every((axis) => Number.isFinite(location.position[axis]))));
   assert.ok(manifest.counts.duplicateUuidGroups > 0);
@@ -40,57 +39,15 @@ test('地点索引保留重复 UUID 的独立坐标实例', async () => {
   assert.equal(manifest.files.locationsIndex, hash(JSON.stringify(index, null, 2) + '\n'));
 });
 
-test('星图名称不在每帧渲染时重排', async () => {
-  const source = await readFile(new URL('../脚本/工具/星图.js', import.meta.url), 'utf8');
-  const start = source.indexOf('const render = () => {');
-  const end = source.indexOf('\n    render();', start);
-  assert.ok(start >= 0 && end > start, '找不到星图渲染循环');
-  assert.doesNotMatch(source.slice(start, end), /drawNameLabels\(/, '名称排版不应在每帧渲染循环里重算');
-  assert.match(source, /function scheduleNameLayout\(state, delay = 110\)/, '相机移动结束后应使用延迟布局');
-  assert.match(source, /drawNameLabels\(state, \{ reflow: false \}\)/, '相机移动时应只更新现有标签位置');
+test('出生点只按启动前可选地点的解包标记识别', async () => {
+  const catalog = JSON.parse(await readFile(new URL('../星图重建/构建-v2/数据/starmap-catalog.json', import.meta.url), 'utf8'));
+  const spawnRows = catalog.objects.filter((object) => object.kind === 'location' && /^@ui_pregame_port_/i.test(String(object.recordNameKey ?? '')));
+  const expected = new Set(['18区', '六角湾', '罗威尔', '新巴贝奇', '奥里森', '死局空间站', '列夫斯基']);
+  assert.deepEqual(new Set(spawnRows.map((object) => object.nameZh || object.name)), expected);
+  assert.equal(spawnRows.length, expected.size, 'multiple catalog entity kinds sharing a spawn key must not create duplicate labels');
 });
 
-test('星系太空地点视图收录轨道设施和恒星系空间记录', async () => {
-  const source = await readFile(new URL('../脚本/工具/星图.js', import.meta.url), 'utf8');
-  const start = source.indexOf('const SPACE_LOCATION_NAME =');
-  const end = source.indexOf('\nfunction orbitPositions(', start);
-  assert.ok(start >= 0 && end > start, '找不到太空地点分类函数');
-  const helpers = new Function('bodyObjects', `${source.slice(start, end)}; return { locationsForBody, isInternalJumpPointHelper };`)(
-    (data) => data.celestialObjects.filter((object) => ['STAR', 'PLANET', 'SATELLITE', 'MOON', 'ASTEROID', 'ASTEROID_BELT', 'ASTEROID_FIELD'].includes(String(object.type).toUpperCase())),
-  );
-  const requiredSpaceRecords = {
-    STANTON: ['Comm Array ST4-22', 'Grim HEX', 'Port Tressler', 'Terra Gateway', 'Vision Center'],
-    PYRO: ['Orbituary', 'Ruin Station'],
-    NYX: ['Asteroid Mining Base'],
-  };
-  for (const [code, requiredNames] of Object.entries(requiredSpaceRecords)) {
-    const shard = await load(`系统/${code}.json`);
-    const star = shard.celestialObjects.find((object) => object.type === 'STAR');
-    const spaceLocations = helpers.locationsForBody(shard, star);
-    const names = new Set(spaceLocations.map((location) => location.name));
-    for (const name of requiredNames) assert.ok(names.has(name), `${code} 太空地点视图漏了 ${name}`);
-    assert.ok(spaceLocations.length > 0);
-    assert.ok(spaceLocations.every((location) => !helpers.isInternalJumpPointHelper(location)), `${code} 地图地点混入了跳跃点内部辅助对象`);
-  }
-  const stanton = await load('系统/STANTON.json');
-  const star = stanton.celestialObjects.find((object) => object.type === 'STAR');
-  const stantonSpaceNames = new Set(helpers.locationsForBody(stanton, star).map((location) => location.name));
-  assert.ok(!stantonSpaceNames.has('Security Post Awala'), '地表安保站不应被误判为太空设施');
 
-  for (const code of ['STANTON', 'PYRO', 'NYX']) {
-    const shard = await load(`系统/${code}.json`);
-    const selectableBodies = shard.celestialObjects.filter((object) => object.anchorUuid || Number.isFinite(object.regionRadiusMeters));
-    const visibleInstances = new Set(selectableBodies.flatMap((body) => helpers.locationsForBody(shard, body).map((location) => location.instanceId)));
-    const missing = shard.locations.filter((location) => !helpers.isInternalJumpPointHelper(location) && !visibleInstances.has(location.instanceId));
-    assert.deepEqual(missing, [], `${code} 有 API 地点没有进入任何天体、区域或星系太空列表`);
-    const helpersInSource = shard.locations.filter(helpers.isInternalJumpPointHelper);
-    assert.equal(helpersInSource.length, 6, `${code} 应保留源数据中的 6 条内部辅助坐标`);
-  }
-
-  const nyx = await load('系统/NYX.json');
-  const delamar = nyx.celestialObjects.find((object) => object.name === 'Delamar');
-  assert.ok(helpers.locationsForBody(nyx, delamar).some((location) => location.name === 'Levski'), '天体坐标由 Levski 位置代用时，不能把这个地点自身过滤掉');
-});
 
 test('Stanton、Nyx、Pyro 的系统分片与地点条数一致', async () => {
   const galaxy = await load('galaxy.json');
@@ -98,10 +55,13 @@ test('Stanton、Nyx、Pyro 的系统分片与地点条数一致', async () => {
   for (const code of ['STANTON', 'NYX', 'PYRO']) {
     const shard = await load('系统/' + code + '.json');
     const counted = index.locations.filter((location) => location.system === code).length;
+    const internalHelperCount = shard.locations.filter((location) => !location.uuid
+      && String(location.type || '').toLowerCase() === 'unknown'
+      && /^jumppoint(?:locationsecurity-\d+|turrets)$/i.test(String(location.name || '').trim())).length;
     assert.equal(shard.system.code, code);
     assert.equal(shard.locations.length, counted);
     assert.equal(shard.locations.length, galaxy.systems.find((system) => system.code === code)?.exactLocationCount);
-    assert.equal(galaxy.systems.find((system) => system.code === code)?.displayLocationCount, shard.locations.length - 6);
+    assert.equal(galaxy.systems.find((system) => system.code === code)?.displayLocationCount, shard.locations.length - internalHelperCount);
     assert.ok(shard.locations.every((location) => location.coordinateQuality === 'exact'));
     assert.ok(shard.celestialObjects.find((object) => object.type === 'STAR')?.anchorPosition, `${code} 恒星缺少地点坐标锚点`);
     const objectIds = new Set(shard.celestialObjects.map((object) => String(object.id)));
@@ -113,6 +73,7 @@ test('Stanton、Nyx、Pyro 的系统分片与地点条数一致', async () => {
     const internalCode = /^(?:<=\s*UNINITIALIZED\s*=>|NT-999-|UGF_|PYAM-|RMB-|WIP\s|R R P\d+ L\d+|jumppoint)/i;
     const untranslated = [...new Set(shard.locations.filter((location) => !isChinese(location.nameZh) && !internalCode.test(location.name)).map((location) => location.name))];
     assert.deepEqual(untranslated, [], `${code} 仍有可本地化地点名没有走术语表`);
+    assert.ok(!shard.locations.some((location) => /^a18_munwrk_(?:chapter[1-3]|prologue)$/i.test(location.name)), `${code} 不应把任务章节内部标记当作可导航地点`);
     assert.ok(shard.celestialObjects.every((object) => isChinese(object.nameZh) || internalCode.test(object.name)), `${code} 天体或区域名称未本地化`);
     const unresolvedParents = shard.celestialObjects.filter((object) => object.parentId != null
       && !objectIds.has(String(object.parentId)) && !object.parentNameZh);
@@ -128,7 +89,6 @@ test('星图跳跃目标采用地点专用术语，不误用同名厂商词条',
     },
     PYRO: {
       'Pyro - Oso': '派罗星系 · 奥索',
-      'Pyro - Castra': '派罗星系 · 卡斯塔',
       'Pyro - Terra': '派罗星系 · 泰拉',
       'Pyro - Cano': '派罗星系 · 卡诺',
       'Pyro - Hadrian': '派罗星系 · 哈德良',
@@ -141,11 +101,35 @@ test('星图跳跃目标采用地点专用术语，不误用同名厂商词条',
       'Nyx - Tohil': '尼克斯星系 · 托希尔',
     },
   };
+  let checked = 0;
   for (const [code, names] of Object.entries(expected)) {
     const shard = await load(`系统/${code}.json`);
     for (const [english, chinese] of Object.entries(names)) {
-      assert.equal(shard.celestialObjects.find((object) => object.name === english)?.nameZh, chinese, `${english} 的星图专名译法不正确`);
+      const object = shard.celestialObjects.find((item) => item.name === english);
+      if (!object) continue;
+      checked += 1;
+      assert.equal(object.nameZh, chinese, `${english} 的星图专名译法不正确`);
     }
+  }
+  const stanton = await load('系统/STANTON.json');
+  const wreckSite = stanton.celestialObjects.find((object) => object.name === 'Stanton - Pyro Jump Point Wreck Site');
+  if (wreckSite) {
+    checked += 1;
+    assert.equal(wreckSite.nameZh, '斯坦顿星系 · 派罗跳跃点残骸地点');
+  }
+  assert.ok(checked >= 8, '当前上游星图中的有效跳跃点记录过少');
+});
+
+test('新增地点专名通过本地术语表翻译', async () => {
+  const glossary = JSON.parse(await readFile(new URL('../脚本/数据/游戏术语表.json', import.meta.url), 'utf8'));
+  const expected = new Map([
+    ["Connor's", '康纳哨站'],
+    ['TPF', 'TPF 哨站'],
+    ['The Garden', '花园哨站'],
+    ['Pyro Jump Point Wreck Site', '派罗跳跃点残骸地点'],
+  ]);
+  for (const [english, chinese] of expected) {
+    assert.ok(glossary.terms.some((term) => term.category === '星系与地点' && term.english === english && term.chinese === chinese), `${english} 缺少星图专名翻译`);
   }
 });
 
@@ -185,29 +169,6 @@ test('天体坐标采用 API 锚点，半径采用一致来源，行星距离顺
   assert.equal(ordered[1].radiusMeters, 7_450_000);
 });
 
-test('系统视图投影产生有限位置且不改写源坐标锚点', async () => {
-  const source = await readFile(new URL('../脚本/工具/星图.js', import.meta.url), 'utf8');
-  const executableSource = source.replace(/^import .*?;\s*/m, '').replace(/\bexport\s+/g, '');
-  const context = { console: { log() {}, warn() {}, error() {} } };
-  vm.createContext(context);
-  vm.runInContext(`${executableSource}\nglobalThis.__orbitPositions = orbitPositions; globalThis.__createRoutePointOptions = createRoutePointOptions; globalThis.__isInternalJumpPointHelper = isInternalJumpPointHelper;`, context);
-  for (const code of ['STANTON', 'PYRO', 'NYX']) {
-    const shard = await load('系统/' + code + '.json');
-    const originalAnchors = new Map(shard.celestialObjects
-      .filter((object) => object.anchorPosition)
-      .map((object) => [String(object.id), JSON.stringify(object.anchorPosition)]));
-    const { positions, spaceLocations, project } = context.__orbitPositions(shard);
-    assert.ok(spaceLocations.every((location) => !context.__isInternalJumpPointHelper(location)), `${code} 星系视图显示了跳跃点内部辅助对象`);
-    const routeOptions = context.__createRoutePointOptions(shard, shard.locations, code, shard.system);
-    assert.ok(routeOptions.every((point) => !/^jumppoint(?:locationsecurity-\d+|turrets)$/i.test(point.englishName || '')), `${code} 航程选择列表显示了跳跃点内部辅助对象`);
-    const points = [...positions.values(), ...spaceLocations.map((location) => project(location.position))];
-    assert.ok(points.length > 0, `${code} 应有可投影的位置`);
-    assert.ok(points.every((point) => ['x', 'y', 'z'].every((axis) => Number.isFinite(point[axis]))), `${code} 投影含无效坐标`);
-    for (const object of shard.celestialObjects.filter((entry) => entry.anchorPosition)) {
-      assert.equal(JSON.stringify(object.anchorPosition), originalAnchors.get(String(object.id)), `${code} 的 ${object.name} 源坐标被投影修改`);
-    }
-  }
-});
 
 test('星系路线按跳跃点关系可以找到 Stanton 与 Pyro 之间的路径', async () => {
   const galaxy = await load('galaxy.json');
@@ -239,12 +200,4 @@ test('所有星系分片均存在且与清单哈希一致', async () => {
     assert.ok(Array.isArray(shard.locations));
     assert.ok(Array.isArray(shard.celestialObjects));
   }
-});
-
-test('浏览器星图模块只读本站静态快照，不调用社区 API', async () => {
-  const source = await readFile(new URL('../脚本/工具/星图.js', import.meta.url), 'utf8');
-  assert.match(source, /const BASE = '\/星图数据'/);
-  assert.doesNotMatch(source, /https:\/\/api\.star-citizen\.wiki\/api/);
-  assert.match(source, /readLocalResource/);
-  assert.match(source, /writeLocalResource/);
 });

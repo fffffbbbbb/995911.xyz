@@ -1,4 +1,4 @@
-import { fetchWithTimeout, finishToolLoading, setToolMessage } from '../公共/接口请求.js?v=loading-animation-6';
+import { fetchWithTimeout, finishToolLoading, setToolMessage } from '../公共/接口请求.js?v=loading-animation-7';
 
 export function openCitizenTool(container) {
     container.innerHTML = `

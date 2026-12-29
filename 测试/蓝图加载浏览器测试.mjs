@@ -46,7 +46,7 @@ try {
   const intro = await until('.mission-loader');
   check(!intro.classList.contains('compact'), '每次打开应使用任务同款完整过场');
   await opening;
-  check(performance.now() - started >= 4900, '打开过场不足 5 秒');
+  check(performance.now() - started >= 4900 && performance.now() - started <= 8000, '每次打开都应播放完整的五秒共享加载动画');
   const card = await until('.bp-list-card');
   const afterIntro = loaders;
   if (reloaded) {

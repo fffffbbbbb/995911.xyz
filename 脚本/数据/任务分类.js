@@ -16,10 +16,43 @@ export const MISSION_CATEGORY_LABELS = new Map([
   ['battaglia', '巴塔利亚'], ['rsi discovery event', 'RSI 探索活动'],
   ['appointment', '预约任务'], ['job', '工作'], ['other', '其他'],
   ['contractgeneratorhandler_career', '职业任务'], ['contractgeneratorhandler_list', '任务列表'],
-  ['local', '本地任务'],
+  ['local', '监狱任务'],
 ]);
-
 export const UNCLASSIFIED_CATEGORY = '__unclassified__';
+
+const MISSION_CATEGORY_GROUP_DEFINITIONS = [
+  {
+    key: 'combat', label: '战斗与安保',
+    categories: ['mercenary', 'bounty hunter', 'assassination', 'combat', 'dark ops', 'security', 'patrol', 'pvp missions', 'ecn alert'],
+  },
+  {
+    key: 'transport', label: '运输与货运', categories: ['delivery', 'courier', 'transport'],
+    subgroups: [{
+      key: 'hauling', label: '货运',
+      categories: ['hauling', 'hauling - local', 'hauling - planetary', 'hauling - stellar', 'hauling - interstellar'],
+      labels: { hauling: '常规货运' },
+    }],
+  },
+  {
+    key: 'work', label: '采矿、打捞与调查',
+    categories: ['collection', 'salvage', 'recovery', 'investigation', 'search', 'maintenance', 'research'],
+    subgroups: [{
+      key: 'mining', label: '采矿',
+      categories: ['mining', 'ship mining', 'ground vehicle mining', 'hand mining'],
+      labels: { mining: '其他采矿' },
+    }],
+  },
+  {
+    key: 'services', label: '服务与活动',
+    categories: ['refueling', 'service beacon', 'service beacons', 'racing', 'appointment', 'job'],
+  },
+  {
+    key: 'special', label: '阵营与特殊任务',
+    categories: ['priority', 'rsi discovery event',
+      'contractgeneratorhandler_career', 'contractgeneratorhandler_list', 'local', 'other', UNCLASSIFIED_CATEGORY],
+  },
+];
+const PUBLISHER_OWNED_CATEGORIES = new Set(['wikelo - other items', 'wikelo - vehicles', 'battaglia']);
 
 export function categoryKey(value) {
   return typeof value === 'string' ? value.trim().toLocaleLowerCase('en-US') : '';
@@ -75,9 +108,61 @@ export function missionCategoryOptions(counts) {
   return options;
 }
 
+function flattenCategoryNames(group) {
+  return [
+    ...(group.categories || []),
+    ...(group.subgroups || []).flatMap(flattenCategoryNames),
+  ];
+}
+
+export function missionCategoryGroups(counts) {
+  const available = new Map(missionCategoryOptions(counts).map((option) => [option.name, option]));
+  for (const name of PUBLISHER_OWNED_CATEGORIES) available.delete(name);
+  const take = (names, labels = {}) => names
+    .map((name) => available.has(name) ? { ...available.get(name), label: labels[name] || available.get(name).label } : null)
+    .filter(Boolean)
+    .map((option) => {
+      available.delete(option.name);
+      return option;
+    });
+  const groups = [];
+  for (const definition of MISSION_CATEGORY_GROUP_DEFINITIONS) {
+    const categories = take(definition.categories || []);
+    const subgroups = (definition.subgroups || []).map((subgroup) => ({
+      key: subgroup.key,
+      label: subgroup.label,
+      categories: take(subgroup.categories || [], subgroup.labels),
+    })).filter((subgroup) => subgroup.categories.length);
+    const count = [...categories, ...subgroups.flatMap((subgroup) => subgroup.categories)]
+      .reduce((sum, option) => sum + (option.count || 0), 0);
+    if (categories.length || subgroups.length) {
+      groups.push({ key: definition.key, label: definition.label, count, categories, subgroups });
+    }
+  }
+  if (available.size) {
+    const categories = [...available.values()];
+    groups.push({
+      key: 'other', label: '其他任务', count: categories.reduce((sum, option) => sum + (option.count || 0), 0),
+      categories, subgroups: [],
+    });
+  }
+  return groups;
+}
+
 export function matchesMissionCategory(mission, selection) {
   const actual = categoryKey(missionCategoryValue(mission));
   const expected = categoryKey(selection);
   if (expected === UNCLASSIFIED_CATEGORY) return !MISSION_CATEGORY_LABELS.has(actual);
+  if (expected.startsWith('group:')) {
+    const group = MISSION_CATEGORY_GROUP_DEFINITIONS.find((item) => item.key === expected.slice('group:'.length));
+    return Boolean(group && flattenCategoryNames(group).some((name) => name === UNCLASSIFIED_CATEGORY
+      ? !MISSION_CATEGORY_LABELS.has(actual) : actual === name));
+  }
+  if (expected.startsWith('family:')) {
+    const key = expected.slice('family:'.length);
+    const subgroup = MISSION_CATEGORY_GROUP_DEFINITIONS.flatMap((group) => group.subgroups || [])
+      .find((item) => item.key === key);
+    return Boolean(subgroup && subgroup.categories.some((name) => actual === name));
+  }
   return actual === expected;
 }

@@ -29,7 +29,7 @@ try {
   const loader=await until('.mission-loader');
   check(!loader.classList.contains('compact'),'首次进入应使用完整加载动画');
   const standaloneCommodity=await until('[data-commodity]');
-  check(performance.now()-start>=4900,'首次打开动画不足 5 秒');
+  check(performance.now()-start>=2900&&performance.now()-start<=3800,'首次打开动画应为单次三秒周期');
 
   const commodity=standaloneCommodity;
   commodity.click();

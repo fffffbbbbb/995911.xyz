@@ -85,6 +85,7 @@ const LOCATION_NAME_TRANSLATIONS = {
   'Greycat Stanton I Production Complex-B': '灰猫斯坦顿 I 生产综合体-B',
   'QV Extraction Station Area': 'QV 采矿站区域',
   'MIC L1': 'MIC-L1 拉格朗日点',
+  'Pyro Jump Point Wreck Site': '派罗跳跃点残骸地点',
 };
 
 function sha256(value) {
@@ -200,6 +201,11 @@ function translateCelestialName(value, systemName, systemNameZh, translationInde
 function isInternalJumpPointHelper(location) {
   if (location?.uuid || String(location?.type || '').toLowerCase() !== 'unknown') return false;
   return /^jumppoint(?:locationsecurity-\d+|turrets)$/i.test(String(location?.name || '').trim());
+}
+
+function isInternalMissionLocation(location) {
+  if (String(location?.type || '').toLowerCase() !== 'unknown') return false;
+  return /^a18_munwrk_(?:chapter[1-3]|prologue)$/i.test(String(location?.name || '').trim());
 }
 
 async function loadScunpackedSource() {
@@ -863,13 +869,14 @@ async function main() {
   const locationsBySystem = new Map();
   for (const location of source.positions.entities) {
     const code = String(location.system || '').toUpperCase();
-    if (!OPEN_SYSTEM_CODES.has(code)) continue;
+    if (!OPEN_SYSTEM_CODES.has(code) || isInternalMissionLocation(location)) continue;
     const list = locationsBySystem.get(code) || [];
     list.push(location);
     locationsBySystem.set(code, list);
   }
 
-  const activeLocations = source.positions.entities.filter((item) => OPEN_SYSTEM_CODES.has(String(item.system || '').toUpperCase()));
+  const activeLocations = source.positions.entities.filter((item) =>
+    OPEN_SYSTEM_CODES.has(String(item.system || '').toUpperCase()) && !isInternalMissionLocation(item));
   if (!activeLocations.length) throw new Error('SCUnpacked 坐标文件没有 Stanton、Pyro、Nyx 的地点记录');
   const sourceEntriesBySystem = new Map();
   for (const entry of sourceEntries) {

@@ -1,4 +1,4 @@
-import { createMissionLoader } from './任务查询.js?v=mission-query-47';
+import { createMissionLoader } from './任务查询.js?v=mission-query-51';
 import { readItemCache, writeItemCache } from './物品本地缓存.js?v=1';
 
 const DATA_BASE = '/脚本/数据/静态快照/v1/物品';
@@ -13,7 +13,6 @@ const CATEGORIES = [
   { id: 'other', label: '物品与杂物' },
 ];
 const CATEGORY_MARKS = { armor: '盾', ship: '◇', weapons: '⌁', clothing: '衣', other: '·' };
-const PRIMARY_CATEGORIES = CATEGORIES.filter(({ id }) => id !== 'other');
 const CLASSIFIED_OTHER_TYPES = new Set([
   'Cargo', 'Container', 'InventoryContainer', 'Paints', 'Food', 'Drink', 'Bottle',
   'Flair_Surface', 'Flair_Wall', 'Flair_Floor', 'Flair_Cockpit', 'Display',
@@ -21,14 +20,14 @@ const CLASSIFIED_OTHER_TYPES = new Set([
   'Currency', 'Crafter', 'Usable', 'Misc',
 ]);
 const OTHER_FILTER_GROUPS = [
-  { label: '货物、涂装与设备', filters: [
+  { id: 'other-goods', label: '货物、涂装与设备', filters: [
     { id: 'cargo', label: '货物与货箱', matches: (item) => ['Cargo', 'Container', 'InventoryContainer'].includes(item.type) },
     { id: 'paints', label: '涂装', matches: (item) => item.type === 'Paints' },
     { id: 'supplies', label: '食品与饮料', matches: (item) => ['Food', 'Drink', 'Bottle'].includes(item.type) },
     { id: 'decor', label: '装饰与展示', matches: (item) => ['Flair_Surface', 'Flair_Wall', 'Flair_Floor', 'Flair_Cockpit', 'Display'].includes(item.type) },
     { id: 'devices', label: '设备与模块', matches: (item) => ['RemovableChip', 'Module', 'MobiGlas', 'Gadget', 'AttachedPart', 'Elevator', 'Currency', 'Crafter'].includes(item.type) },
   ] },
-  { label: '可用物品', filters: [
+  { id: 'other-usable', label: '可用物品', filters: [
     { id: 'usable-furniture', label: '家具与座椅', matches: (item) => item.type === 'Usable' && !/medical bed|hospital bed/i.test(`${item.name} ${item.className}`) && /seat|chair|bed|stool|bench|couch|sofa|table|nightstand|armchair|bunk/i.test(`${item.name} ${item.className}`) },
     { id: 'usable-medical', label: '医疗床', matches: (item) => item.type === 'Usable' && /medical bed|hospital bed/i.test(`${item.name} ${item.className}`) },
     { id: 'usable-racks', label: '武器架', matches: (item) => item.type === 'Usable' && /weapon rack/i.test(`${item.name} ${item.className}`) },
@@ -36,7 +35,7 @@ const OTHER_FILTER_GROUPS = [
     { id: 'usable-display', label: '摆件与互动', matches: (item) => item.type === 'Usable' && /statue|display|model|flag|banner|vending|ride|plush|trophy|vase|plant pot|specimen tank|bust|drill head|playerdeco_/i.test(`${item.name} ${item.className}`) },
     { id: 'usable-misc', label: '其他可用物品', matches: (item) => item.type === 'Usable' && item.subType !== 'Cargo' },
   ] },
-  { label: '杂物', filters: [
+  { id: 'other-misc', label: '杂物', filters: [
     { id: 'misc-resources', label: '资源与可采集', matches: (item) => item.type === 'Misc' && ['Harvestable', 'Mineable'].includes(item.subType) },
     { id: 'misc-personal', label: '个人物品', matches: (item) => item.type === 'Misc' && item.subType === 'Personal' },
     { id: 'misc-tools', label: '工具与实用', matches: (item) => item.type === 'Misc' && ['Utility', 'Gadget'].includes(item.subType) },
@@ -47,6 +46,11 @@ const OTHER_FILTER_GROUPS = [
   ] },
 ];
 const OTHER_SUBCATEGORIES = OTHER_FILTER_GROUPS.flatMap((group) => group.filters);
+const DIRECT_CATEGORIES = CATEGORIES.filter(({ id }) => !['all', 'other'].includes(id));
+const PARENT_CATEGORIES = [
+  ...DIRECT_CATEGORIES,
+  ...OTHER_FILTER_GROUPS.map(({ id, label }) => ({ id, label })),
+];
 let activeState = null;
 
 function addStylesheet() {
@@ -54,7 +58,7 @@ function addStylesheet() {
   const link = document.createElement('link');
   link.id = STYLE_ID;
   link.rel = 'stylesheet';
-  link.href = '/样式/物品查询.css?v=item-catalog-6';
+  link.href = '/样式/物品查询.css?v=item-catalog-7';
   document.head.append(link);
 }
 
@@ -182,12 +186,26 @@ function buildSearchEntries(items) {
 }
 
 function matchesFilter(item, state, query) {
-  return (!state.category || item.category === state.category)
-    && (!state.otherSubcategory || otherSubcategoryId(item) === state.otherSubcategory)
-    && (!state.typeFilter || item.type === state.typeFilter)
+  return matchesParentCategory(item, state.category)
+    && matchesSubcategory(item, state.subcategory)
     && (!state.manufacturerFilter || item.manufacturer === state.manufacturerFilter)
     && (!state.sizeFilter || String(item.size ?? '') === state.sizeFilter)
     && (!query || item.searchText.includes(query));
+}
+
+function matchesParentCategory(item, categoryId) {
+  if (!categoryId) return true;
+  if (DIRECT_CATEGORIES.some(({ id }) => id === categoryId)) return item.category === categoryId;
+  const group = OTHER_FILTER_GROUPS.find(({ id }) => id === categoryId);
+  return Boolean(group && item.category === 'other'
+    && group.filters.some(({ id }) => id === otherSubcategoryId(item)));
+}
+
+function matchesSubcategory(item, value) {
+  if (!value) return true;
+  if (value.startsWith('type:')) return item.type === value.slice(5);
+  if (value.startsWith('other:')) return item.category === 'other' && otherSubcategoryId(item) === value.slice(6);
+  return false;
 }
 
 function createImage(item, className, alt) {
@@ -245,61 +263,71 @@ function renderList(state, reset = true) {
       renderList(state, false);
     }));
   }
-  state.count.textContent = query || state.category || state.typeFilter || state.manufacturerFilter || state.sizeFilter
+  state.count.textContent = query || state.category || state.subcategory || state.manufacturerFilter || state.sizeFilter
     ? `符合条件 ${state.filtered.length.toLocaleString()} 件 · 已显示 ${Math.min(state.visibleCount, state.filtered.length).toLocaleString()} 件`
     : `共 ${state.filtered.length.toLocaleString()} 件 · 已显示 ${Math.min(state.visibleCount, state.filtered.length).toLocaleString()} 件`;
-  updateCategoryCounts(state);
 }
 
-function updateCategoryCounts(state) {
-  for (const button of state.categoryButtons.values()) {
-    const id = button.dataset.category;
-    const count = id === 'all'
-      ? state.entries.length
-      : state.manifest.categories[id]?.total || 0;
-    button.querySelector('.item-category-count').textContent = count.toLocaleString();
-    button.setAttribute('aria-pressed', String((id === 'all' && !state.category) || state.category === id));
+function countedLabel(label, count) {
+  return `${label} · ${Number(count || 0).toLocaleString()}`;
+}
+
+function fillCategoryOptions(state) {
+  const select = state.categorySelect;
+  select.replaceChildren(new Option(countedLabel('全部分类', state.entries.length), ''));
+  for (const category of PARENT_CATEGORIES) {
+    const count = OTHER_FILTER_GROUPS.some(({ id }) => id === category.id)
+      ? state.entries.filter((item) => matchesParentCategory(item, category.id)).length
+      : Number(state.manifest.categories[category.id]?.total) || 0;
+    select.add(new Option(countedLabel(category.label, count), category.id));
   }
-  for (const [id, button] of state.subcategoryButtons || []) {
-    button.setAttribute('aria-pressed', String(state.category === 'other' && id === state.otherSubcategory));
+  select.value = state.category;
+}
+
+function addTypeOptions(select, items) {
+  const types = new Map();
+  for (const item of items) {
+    if (!item.type) continue;
+    const row = types.get(item.type) || { label: item.typeZh || item.type, count: 0 };
+    row.count += 1;
+    if (!row.label || row.label === item.type) row.label = item.typeZh || item.type;
+    types.set(item.type, row);
+  }
+  const rows = [...types].sort((a, b) => a[1].label.localeCompare(b[1].label, 'zh-CN') || a[0].localeCompare(b[0]));
+  for (const [value, row] of rows) {
+    select.add(new Option(countedLabel(row.label, row.count), `type:${value}`));
   }
 }
 
-function renderOtherSubcategories(state) {
-  if (!state.subcategoryNav) return;
-  state.subcategoryNav.replaceChildren();
-  state.subcategoryButtons.clear();
-  const otherItems = state.entries.filter((item) => item.category === 'other');
-  for (const group of OTHER_FILTER_GROUPS) {
-    const section = node('section', 'item-subcategory-section');
-    const heading = node('h3', 'item-subcategory-heading', group.label);
-    const groupIds = new Set(group.filters.map((filter) => filter.id));
-    const groupCount = otherItems.filter((item) => groupIds.has(otherSubcategoryId(item))).length;
-    heading.append(node('span', 'item-subcategory-group-count', groupCount.toLocaleString()));
-    section.append(heading);
-    const buttons = node('div', 'item-subcategory-buttons');
+function addOtherSubcategoryOptions(select, items, groups = OTHER_FILTER_GROUPS) {
+  for (const group of groups) {
+    const optionGroup = document.createElement('optgroup');
+    optionGroup.label = group.label;
+    let added = false;
     for (const subcategory of group.filters) {
-      const count = otherItems.filter((item) => otherSubcategoryId(item) === subcategory.id).length;
-      const button = makeButton('', 'item-subcategory-button', () => {
-        state.category = 'other';
-        state.otherSubcategory = subcategory.id;
-        state.typeFilter = '';
-        state.typeSelect.value = '';
-        state.selectedId = '';
-        populateFilters(state);
-        state.detail.replaceChildren(node('div', 'item-detail-placeholder', '从物品列表中选择一项，查看可用属性和说明。'));
-        renderList(state);
-      });
-      button.dataset.subcategory = subcategory.id;
-      button.setAttribute('aria-pressed', String(state.category === 'other' && state.otherSubcategory === subcategory.id));
-      button.append(node('span', 'item-subcategory-name', subcategory.label));
-      button.append(node('span', 'item-subcategory-count', count.toLocaleString()));
-      state.subcategoryButtons.set(subcategory.id, button);
-      buttons.append(button);
+      const count = items.filter((item) => item.category === 'other'
+        && otherSubcategoryId(item) === subcategory.id).length;
+      if (!count) continue;
+      optionGroup.append(new Option(countedLabel(subcategory.label, count), `other:${subcategory.id}`));
+      added = true;
     }
-    section.append(buttons);
-    state.subcategoryNav.append(section);
+    if (added) select.append(optionGroup);
   }
+}
+
+function fillSubcategoryOptions(state) {
+  const select = state.subcategorySelect;
+  const selected = state.subcategory;
+  select.replaceChildren(new Option('全部类型', ''));
+  const group = OTHER_FILTER_GROUPS.find(({ id }) => id === state.category);
+  const source = state.entries.filter((item) => matchesParentCategory(item, state.category));
+  if (group) addOtherSubcategoryOptions(select, source, [group]);
+  else {
+    addTypeOptions(select, source);
+    if (!state.category) addOtherSubcategoryOptions(select, source);
+  }
+  if ([...select.options].some((option) => option.value === selected)) select.value = selected;
+  else state.subcategory = '';
 }
 
 function renderSpecProperties(item) {
@@ -414,47 +442,49 @@ async function selectItem(state, summary) {
 
 function createFilterBar(state, parent) {
   const filters = node('div', 'item-filters');
-  const type = document.createElement('select');
-  type.className = 'item-select';
-  type.setAttribute('aria-label', '按物品类型筛选');
   const maker = document.createElement('select');
   maker.className = 'item-select';
   maker.setAttribute('aria-label', '按制造商筛选');
   const size = document.createElement('select');
   size.className = 'item-select item-size-select';
   size.setAttribute('aria-label', '按尺寸筛选');
-  state.typeSelect = type;
   state.makerSelect = maker;
   state.sizeSelect = size;
-  filters.append(type, maker, size, makeButton('清除筛选', 'item-clear-filters', () => {
-    state.typeFilter = '';
+  filters.append(maker, size, makeButton('清除筛选', 'item-clear-filters', () => {
+    state.category = '';
+    state.subcategory = '';
     state.manufacturerFilter = '';
     state.sizeFilter = '';
-    type.value = maker.value = size.value = '';
+    state.categorySelect.value = '';
+    fillSubcategoryOptions(state);
+    maker.value = size.value = '';
+    populateFilters(state);
     renderList(state);
   }));
   parent.append(filters);
-  type.addEventListener('change', () => { state.typeFilter = type.value; renderList(state); });
   maker.addEventListener('change', () => { state.manufacturerFilter = maker.value; renderList(state); });
   size.addEventListener('change', () => { state.sizeFilter = size.value; renderList(state); });
 }
 
 function populateFilters(state) {
-  const types = new Map();
   const makers = new Map();
   const sizes = new Set();
-  const source = state.entries.filter((item) => (!state.category || item.category === state.category)
-    && (!state.otherSubcategory || otherSubcategoryId(item) === state.otherSubcategory));
+  const source = state.entries.filter((item) => matchesParentCategory(item, state.category)
+    && matchesSubcategory(item, state.subcategory));
   for (const item of source) {
-    if (item.type) types.set(item.type, item.typeZh || item.type);
     const maker = item.manufacturer;
     if (maker) makers.set(maker, item.manufacturerZh || maker);
     if (item.size) sizes.add(item.size);
   }
   const sortRows = (rows) => [...rows].sort((a, b) => a[1].localeCompare(b[1], 'zh-CN') || a[0].localeCompare(b[0]));
-  fillSelect(state.typeSelect, sortRows(types), '全部类型');
+  const previousMaker = state.manufacturerFilter;
+  const previousSize = state.sizeFilter;
   fillSelect(state.makerSelect, sortRows(makers), '全部制造商');
   fillSelect(state.sizeSelect, [...sizes].sort((a, b) => a - b).map((value) => [String(value), `S${value}`]), '全部尺寸');
+  state.manufacturerFilter = [...state.makerSelect.options].some((option) => option.value === previousMaker) ? previousMaker : '';
+  state.sizeFilter = [...state.sizeSelect.options].some((option) => option.value === previousSize) ? previousSize : '';
+  state.makerSelect.value = state.manufacturerFilter;
+  state.sizeSelect.value = state.sizeFilter;
 }
 
 function buildInterface(state) {
@@ -484,38 +514,17 @@ function buildInterface(state) {
     renderList(state);
   });
   clearSearch.setAttribute('aria-label', '清除搜索');
-  searchRow.append(searchIcon, search, clearSearch);
-
-  const categories = node('nav', 'item-category-nav');
-  categories.setAttribute('aria-label', '物品分类');
-  state.categoryButtons = new Map();
-  for (const category of PRIMARY_CATEGORIES) {
-    const button = makeButton('', 'item-category-button', () => {
-      state.category = category.id === 'all' ? '' : category.id;
-      state.otherSubcategory = '';
-      state.typeFilter = '';
-      state.manufacturerFilter = '';
-      state.sizeFilter = '';
-      state.typeSelect.value = '';
-      state.makerSelect.value = '';
-      state.sizeSelect.value = '';
-      populateFilters(state);
-      state.selectedId = '';
-      state.detail.replaceChildren(node('div', 'item-detail-placeholder', '从物品列表中选择一项，查看可用属性和说明。'));
-      renderList(state);
-    });
-    button.dataset.category = category.id;
-    button.append(node('span', 'item-category-name', category.label));
-    button.append(node('span', 'item-category-count', '0'));
-    state.categoryButtons.set(category.id, button);
-    categories.append(button);
-  }
-
-  const subcategoryNav = node('nav', 'item-subcategory-nav');
-  subcategoryNav.setAttribute('aria-label', '物品细分分类');
-  state.subcategoryNav = subcategoryNav;
-  state.subcategoryButtons = new Map();
-  renderOtherSubcategories(state);
+  const categorySelect = document.createElement('select');
+  categorySelect.className = 'item-classification-select item-parent-select';
+  categorySelect.setAttribute('aria-label', '物品父级分类');
+  state.categorySelect = categorySelect;
+  const subcategorySelect = document.createElement('select');
+  subcategorySelect.className = 'item-classification-select item-child-select';
+  subcategorySelect.setAttribute('aria-label', '物品子级分类');
+  state.subcategorySelect = subcategorySelect;
+  searchRow.append(searchIcon, search, clearSearch, categorySelect, subcategorySelect);
+  fillCategoryOptions(state);
+  fillSubcategoryOptions(state);
 
   const layout = node('div', 'item-query-layout');
   const listPanel = node('section', 'item-list-panel');
@@ -533,16 +542,34 @@ function buildInterface(state) {
   state.detail.append(node('div', 'item-detail-placeholder', '从物品列表中选择一项，查看可用属性和说明。'));
   layout.append(listPanel, state.detail);
 
-  root.append(intro, searchRow, categories, subcategoryNav, layout);
+  root.append(intro, searchRow, layout);
   state.root.replaceChildren(root);
 
   search.addEventListener('input', () => {
     clearTimeout(state.searchTimer);
     state.searchTimer = setTimeout(() => renderList(state), 100);
   });
-  for (const button of state.categoryButtons.values()) button.setAttribute('aria-pressed', String(button.dataset.category === 'all'));
   populateFilters(state);
   renderList(state);
+
+  categorySelect.addEventListener('change', () => {
+    state.category = categorySelect.value;
+    state.subcategory = '';
+    fillSubcategoryOptions(state);
+    state.manufacturerFilter = '';
+    state.sizeFilter = '';
+    state.selectedId = '';
+    populateFilters(state);
+    state.detail.replaceChildren(node('div', 'item-detail-placeholder', '从物品列表中选择一项，查看可用属性和说明。'));
+    renderList(state);
+  });
+  subcategorySelect.addEventListener('change', () => {
+    state.subcategory = subcategorySelect.value;
+    state.selectedId = '';
+    populateFilters(state);
+    state.detail.replaceChildren(node('div', 'item-detail-placeholder', '从物品列表中选择一项，查看可用属性和说明。'));
+    renderList(state);
+  });
 }
 
 export function cancelItemLookupTool() {
@@ -576,12 +603,10 @@ export function openItemLookupTool(body) {
     filtered: [],
     visibleCount: PAGE_LIMIT,
     category: '',
-    otherSubcategory: '',
-    typeFilter: '',
+    subcategory: '',
     manufacturerFilter: '',
     sizeFilter: '',
     selectedId: '',
-    categoryButtons: new Map(),
   };
   activeState = state;
   body.replaceChildren(state.root);

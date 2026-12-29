@@ -25,14 +25,15 @@ jobs:
       CF_PAGES_DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
     steps:
       - name: Check out project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
+          package-manager-cache: false
 
       - name: Check SCUnpacked source revision
         id: upstream
@@ -55,7 +56,7 @@ jobs:
 
       - name: Check out SCUnpacked star map files
         if: steps.upstream.outputs.changed == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: StarCitizenWiki/scunpacked-data
           ref: ${{ steps.upstream.outputs.sha }}
