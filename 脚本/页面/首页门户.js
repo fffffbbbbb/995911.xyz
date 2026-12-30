@@ -99,7 +99,9 @@ async function loadCommLinkNews() {
     const stamp = document.getElementById('portal-news-stamp');
     if (!host) return;
     try {
-        const response = await fetch('/脚本/数据/CommLink最新新闻.json', { cache: 'no-cache' });
+        const localPreview = ['localhost', '127.0.0.1', '::1'].includes(location.hostname);
+        const newsApi = localPreview ? 'https://995911.xyz/api/commlink-news-v2' : '/api/commlink-news-v2';
+        const response = await fetch(newsApi, { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const snapshot = await response.json();
         if (!Array.isArray(snapshot.entries) || !snapshot.entries.length) throw new Error('新闻快照为空');
@@ -461,3 +463,4 @@ export function initPortalHome() {
     initHeroData();
     void loadCommLinkNews();
 }
+
