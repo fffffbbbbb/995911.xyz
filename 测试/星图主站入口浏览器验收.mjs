@@ -103,9 +103,9 @@ try {
     await delay(25);
   }
   assert.ok(mapLoaderDurationMs >= 4900, `the shared opening animation completes its five-second entrance duration before the loading layer closes: ${mapLoaderDurationMs}ms`);
-  const loaderAndCache = await evaluate("(async()=>{const frame=document.querySelector('.starmap-v2-frame'),doc=frame.contentDocument,cache=await caches.open('starmap-v2-4.10.3-LIVE.13165946-r29'),entry=await cache.match(new URL('../数据/starmap-catalog.json',doc.location.href).href),loaderModule=await cache.match(new URL('../../../脚本/工具/任务查询.js?v=mission-query-51',doc.location.href).href);return{runtimeUrl:frame.src,loaderHidden:doc.querySelector('#loading-overlay')?.getAttribute('aria-hidden')==='true',catalogCached:!!entry,cachedAt:entry?.headers.get('X-Starmap-Cached-At')??null,sharedLoaderCached:!!loaderModule,loaderCachedAt:loaderModule?.headers.get('X-Starmap-Cached-At')??null}})()");
+  const loaderAndCache = await evaluate("(async()=>{const frame=document.querySelector('.starmap-v2-frame'),doc=frame.contentDocument,cache=await caches.open('starmap-v2-4.10.3-LIVE.13165946-r30'),entry=await cache.match(new URL('../数据/starmap-catalog.json',doc.location.href).href),loaderModule=await cache.match(new URL('../../../脚本/工具/任务查询.js?v=mission-query-52',doc.location.href).href);return{runtimeUrl:frame.src,loaderHidden:doc.querySelector('#loading-overlay')?.getAttribute('aria-hidden')==='true',catalogCached:!!entry,cachedAt:entry?.headers.get('X-Starmap-Cached-At')??null,sharedLoaderCached:!!loaderModule,loaderCachedAt:loaderModule?.headers.get('X-Starmap-Cached-At')??null}})()");
   assert.equal(loaderAndCache.loaderHidden, true, 'the loading animation clears after the catalog and map initialize');
-  assert.match(loaderAndCache.runtimeUrl, /v=starmap-v2-site-9/, 'the host opens the current preview build, not a cached prior iframe URL');
+  assert.match(loaderAndCache.runtimeUrl, /v=starmap-v2-site-10/, 'the host opens the current preview build, not a cached prior iframe URL');
   assert.equal(loaderAndCache.catalogCached, true, 'the static map catalog is stored in the local 24-hour cache');
   assert.ok(Number(loaderAndCache.cachedAt) > 0, 'the local cache records its freshness timestamp');
   assert.equal(loaderAndCache.sharedLoaderCached, true, 'the shared animation module is also included in the local cache');

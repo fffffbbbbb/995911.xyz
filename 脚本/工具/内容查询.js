@@ -562,7 +562,7 @@ export async function openErrorCodeLookup(container) {
     let bankData = { records: [], snapshotDate: '', translationNote: '' };
     const [curatedResult, bankResult] = await Promise.allSettled([
         import('../数据/错误码社区补充.js?v=error-bank-full-20261220-1'),
-        fetch('/脚本/数据/错误码问题库.json?v=error-bank-2026-12-20', { cache: 'force-cache' })
+        fetch('/脚本/数据/错误码问题库.json?v=error-bank-2026-12-20-2', { cache: 'force-cache' })
             .then((response) => {
                 if (!response.ok) throw new Error(`问题库读取失败（HTTP ${response.status}）`);
                 return response.json();

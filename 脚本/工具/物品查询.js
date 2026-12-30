@@ -1,4 +1,4 @@
-import { createMissionLoader } from './任务查询.js?v=mission-query-51';
+import { createMissionLoader } from './任务查询.js?v=mission-query-52';
 import { readItemCache, writeItemCache } from './物品本地缓存.js?v=1';
 
 const DATA_BASE = '/脚本/数据/静态快照/v1/物品';

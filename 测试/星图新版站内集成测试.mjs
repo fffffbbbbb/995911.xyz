@@ -18,12 +18,12 @@ const [menu, startup, index, entry, entryCss, runtime, runtimeCss, runtimeJs, se
   read('星图重建/构建-v2/运行时/sw.js'),
 ]);
 
-assert.match(menu, /星图新版入口\.js\?v=starmap-v2-site-7/);
+assert.match(menu, /星图新版入口\.js\?v=starmap-v2-site-8/);
 assert.doesNotMatch(menu, /from\s+['"].*星图\.js/);
-assert.match(startup, /工具菜单\.js\?v=starmap-v2-site-7/);
-assert.match(index, /启动\.js\?v=starmap-v2-site-7/);
+assert.match(startup, /工具菜单\.js\?v=starmap-v2-site-8/);
+assert.match(index, /启动\.js\?v=starmap-v2-site-8/);
 assert.match(entry, /构建-v2\/运行时\/index\.html/);
-assert.match(entry, /runtime\.searchParams\.set\('v', 'starmap-v2-site-9'\)/, 'the embedded map URL is cache-busted when rebuilt');
+assert.match(entry, /runtime\.searchParams\.set\('v', 'starmap-v2-site-10'\)/, 'the embedded map URL is cache-busted when rebuilt');
 assert.match(entry, /event\.source !== activeFrame\.contentWindow/);
 assert.match(entry, /event\.data\?\.type === 'starmap-v2:close'/);
 assert.match(entryCss, /\.starmap-v2-frame[\s\S]*height:\s*100%/);
@@ -32,7 +32,7 @@ assert.match(runtime, /星际星图/);
 assert.match(runtime, /postMessage\(\{ type: 'starmap-v2:close' \}/);
 assert.match(runtimeCss, /\.embedded \.embedded-close/);
 assert.match(runtimeJs, /createMissionLoader/);
-assert.match(runtimeJs, /mission-query-51/);
+assert.match(runtimeJs, /mission-query-52/);
 assert.match(runtimeJs, /minimumDurationMs:5000/);
 assert.match(runtimeJs, /registration\.update\(\)/, 'the map forces a service-worker update check');
 assert.match(runtimeJs, /function installLabelInteractions\(\)/);
@@ -45,7 +45,7 @@ assert.match(runtimeCss, /\.map-label\.spawn-label/);
 assert.match(runtimeCss, /\.spawn-only-toggle/);
 assert.match(runtimeCss, /#loading-host>\.mission-loader/);
 assert.doesNotMatch(runtimeCss, /loading-spinner/);
-assert.match(serviceWorker, /starmap-v2-4\.10\.3-LIVE\.13165946-r29/);
+assert.match(serviceWorker, /starmap-v2-4\.10\.3-LIVE\.13165946-r30/);
 assert.match(runtimeJs, /labelNodes=new Map\(\),labelOffsets=new Map\(\)/, 'map labels keep persistent DOM nodes and stable offsets across animation frames');
 assert.match(serviceWorker, /CACHE_TTL=24\*60\*60\*1000/);
 assert.match(runtime, /id="loading-overlay"/);
