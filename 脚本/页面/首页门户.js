@@ -84,7 +84,7 @@ function createToolCards() {
 
 }
 
-const COMM_LINK_LOCAL_CACHE_KEY = 'portal_commlink_news_v1';
+const COMM_LINK_LOCAL_CACHE_KEY = 'portal_commlink_news_v2';
 
 function readCommLinkLocalCache() {
     try {
@@ -159,7 +159,7 @@ async function loadCommLinkNews() {
 
     try {
         const localPreview = ['localhost', '127.0.0.1', '::1'].includes(location.hostname);
-        const newsApi = localPreview ? 'https://995911.xyz/api/commlink-news-v2' : '/api/commlink-news-v2';
+        const newsApi = localPreview ? 'https://995911.xyz/api/commlink-news-v3' : '/api/commlink-news-v3';
         const response = await fetch(newsApi, { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const snapshot = await response.json();
