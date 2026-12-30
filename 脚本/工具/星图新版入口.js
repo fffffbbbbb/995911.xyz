@@ -39,7 +39,7 @@ export function openStarMapTool(body) {
   frame.title = '星际星图';
   frame.allow = 'fullscreen';
   frame.referrerPolicy = 'same-origin';
-  const runtime = new URL('../../星图重建/构建-v2/运行时/index.html', import.meta.url);
+  const runtime = new URL('../../星图引擎/构建-v2/运行时/index.html', import.meta.url);
   runtime.searchParams.set('embed', '1');
   runtime.searchParams.set('v', 'starmap-v2-site-10');
   frame.src = runtime.href;

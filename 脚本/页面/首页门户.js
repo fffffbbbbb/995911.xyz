@@ -84,6 +84,61 @@ function createToolCards() {
 
 }
 
+const COMM_LINK_LOCAL_CACHE_KEY = 'portal_commlink_news_v1';
+
+function readCommLinkLocalCache() {
+    try {
+        const cached = JSON.parse(localStorage.getItem(COMM_LINK_LOCAL_CACHE_KEY) || 'null');
+        if (!cached || cached.version !== 1 || !Array.isArray(cached.snapshot?.entries) || !cached.snapshot.entries.length) return null;
+        return { snapshot: cached.snapshot, expiresAt: Number(cached.expiresAt) || 0 };
+    } catch {
+        return null;
+    }
+}
+
+function writeCommLinkLocalCache(snapshot, response) {
+    const now = Date.now();
+    const headerExpiry = Number(response?.headers?.get('X-Snapshot-Refresh-At'));
+    const expiresAt = Number.isFinite(headerExpiry) && headerExpiry > now
+        ? headerExpiry
+        : now + 24 * 60 * 60 * 1000;
+    try {
+        localStorage.setItem(COMM_LINK_LOCAL_CACHE_KEY, JSON.stringify({ version: 1, savedAt: now, expiresAt, snapshot }));
+    } catch {}
+}
+
+function renderCommLinkSnapshot(host, stamp, snapshot) {
+    const fragment = document.createDocumentFragment();
+    snapshot.entries.slice(0, 3).forEach((entry, index) => {
+        const article = document.createElement('article');
+        article.className = 'portal-news-item';
+        const indexLabel = document.createElement('span');
+        indexLabel.className = 'portal-news-index';
+        indexLabel.textContent = String(index + 1).padStart(2, '0');
+        const copy = document.createElement('div');
+        copy.className = 'portal-news-copy';
+        const link = document.createElement('a');
+        link.href = entry.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = entry.title_zh || entry.title;
+        if (entry.title_zh && entry.title) link.title = `原文：${entry.title}`;
+        const description = document.createElement('p');
+        description.textContent = entry.description_zh || entry.description || '打开 RSI 官方 Comm-Link 查看这条公告。';
+        if (entry.description_zh && entry.description) description.title = `原文：${entry.description}`;
+        const meta = document.createElement('small');
+        meta.textContent = entry.published ? `RSI Comm-Link · ${entry.published}` : 'RSI 官方 Comm-Link';
+        copy.append(link, description, meta);
+        article.append(indexLabel, copy);
+        fragment.appendChild(article);
+    });
+    host.replaceChildren(fragment);
+    if (stamp && snapshot.fetchedAt) {
+        const fetched = new Date(snapshot.fetchedAt);
+        stamp.textContent = `官方新闻快照 · ${fetched.toLocaleDateString('zh-CN')}`;
+    }
+}
+
 function createNewsFallback(host) {
     const link = document.createElement('a');
     link.className = 'portal-news-fallback';
@@ -98,6 +153,10 @@ async function loadCommLinkNews() {
     const host = document.getElementById('portal-news-list');
     const stamp = document.getElementById('portal-news-stamp');
     if (!host) return;
+    const cached = readCommLinkLocalCache();
+    if (cached?.snapshot) renderCommLinkSnapshot(host, stamp, cached.snapshot);
+    if (cached?.snapshot && cached.expiresAt > Date.now()) return;
+
     try {
         const localPreview = ['localhost', '127.0.0.1', '::1'].includes(location.hostname);
         const newsApi = localPreview ? 'https://995911.xyz/api/commlink-news-v2' : '/api/commlink-news-v2';
@@ -105,39 +164,15 @@ async function loadCommLinkNews() {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const snapshot = await response.json();
         if (!Array.isArray(snapshot.entries) || !snapshot.entries.length) throw new Error('新闻快照为空');
-
-        const fragment = document.createDocumentFragment();
-        snapshot.entries.slice(0, 3).forEach((entry, index) => {
-            const article = document.createElement('article');
-            article.className = 'portal-news-item';
-            const indexLabel = document.createElement('span');
-            indexLabel.className = 'portal-news-index';
-            indexLabel.textContent = String(index + 1).padStart(2, '0');
-            const copy = document.createElement('div');
-            copy.className = 'portal-news-copy';
-            const link = document.createElement('a');
-            link.href = entry.url;
-            link.target = '_blank';
-            link.rel = 'noopener noreferrer';
-            link.textContent = entry.title_zh || entry.title;
-            if (entry.title_zh && entry.title) link.title = `原文：${entry.title}`;
-            const description = document.createElement('p');
-            description.textContent = entry.description_zh || entry.description || '打开 RSI 官方 Comm-Link 查看这条公告。';
-            if (entry.description_zh && entry.description) description.title = `原文：${entry.description}`;
-            const meta = document.createElement('small');
-            meta.textContent = entry.published ? `RSI Comm-Link · ${entry.published}` : 'RSI 官方 Comm-Link';
-            copy.append(link, description, meta);
-            article.append(indexLabel, copy);
-            fragment.appendChild(article);
-        });
-        host.replaceChildren(fragment);
-        if (stamp && snapshot.fetchedAt) {
-            const fetched = new Date(snapshot.fetchedAt);
-            stamp.textContent = `官方新闻快照 · ${fetched.toLocaleDateString('zh-CN')}`;
-        }
+        writeCommLinkLocalCache(snapshot, response);
+        renderCommLinkSnapshot(host, stamp, snapshot);
     } catch {
-        createNewsFallback(host);
-        if (stamp) stamp.textContent = '快照暂不可用，可直接打开 RSI 官方 Comm-Link';
+        if (cached?.snapshot) {
+            if (stamp) stamp.textContent = '本地缓存 · 新闻更新暂不可用，显示最近快照';
+        } else {
+            createNewsFallback(host);
+            if (stamp) stamp.textContent = '快照暂不可用，可直接打开 RSI 官方 Comm-Link';
+        }
     }
 }
 
