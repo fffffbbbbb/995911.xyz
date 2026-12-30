@@ -39,7 +39,7 @@ test('地点索引保留重复 UUID 的独立坐标实例', async () => {
   assert.equal(manifest.files.locationsIndex, hash(JSON.stringify(index, null, 2) + '\n'));
 });
 
-test('出生点只按启动前可选地点的解包标记识别', async () => {
+test('出生点只按启动前可选地点的初始标记识别', async () => {
   const catalog = JSON.parse(await readFile(new URL('../星图重建/构建-v2/数据/starmap-catalog.json', import.meta.url), 'utf8'));
   const spawnRows = catalog.objects.filter((object) => object.kind === 'location' && /^@ui_pregame_port_/i.test(String(object.recordNameKey ?? '')));
   const expected = new Set(['18区', '六角湾', '罗威尔', '新巴贝奇', '奥里森', '死局空间站', '列夫斯基']);

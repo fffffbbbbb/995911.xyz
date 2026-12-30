@@ -2051,7 +2051,7 @@ function getMissionSearchIndex(mission, glossary, pretranslation) {
       searchableField([mission.title, mission.search_titles, mission.debug_name, glossaryTitle, translatedTitle], glossary?.english),
       searchableField([mission.mission_giver, mission.faction?.name, mission.faction?.code], glossary?.english),
       searchableField([mission.mission_type, category, missionCategoryLabel(category), mission.reward_scope], glossary?.english),
-      // search_locations 是解包生成的候选地点池，可能混入该任务不会实际使用的地点。
+      // search_locations 是静态快照生成的候选地点池，可能混入该任务不会实际使用的地点。
       // 搜索只使用任务实际关联的系统与地点，避免由候选池造成无关命中。
       searchableField([mission.star_systems, mission.starmap_locations, mission.merged_locations,
         locations.map((entry) => entry.name), translatedLocations], glossary?.english),

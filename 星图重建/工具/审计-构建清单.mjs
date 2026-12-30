@@ -1,12 +1,12 @@
 /*
  * 星图资产审计清单构建器（第一步：资产与对象关联）
  *
- * 输入（均为本仓库或解包导出的静态产物）：
+ * 输入（均为本仓库或本地资源导出的静态产物）：
  *   星图数据/locations-index.json、星图数据/系统/*.json、星图数据/galaxy.json
  *   星图重建/审计/星图记录索引.json           DataForge Starmap 记录
  *   星图重建/审计/容器清单.json              所有 .socpak 的 starMapRecord 场景根
  *   星图重建/审计/容器摘要索引.json + 容器摘要/*.json
- *   解包根/Data/ObjectContainers/...         仅用于校验模型文件是否存在
+ *   资源根/Data/ObjectContainers/...         仅用于校验模型文件是否存在
  *
  * 输出：
  *   星图重建/审计/星图资产审计清单.json
@@ -458,7 +458,7 @@ function bodyMeshEvidenceFor(body) {
       candidateCount: 0,
       note: body.type === 'STAR'
         ? '尚未定位恒星本体网格。Stanton 的 stantonstar.socpak 只有 manifest（无 .soc，指向空轨道容器），不是恒星网格。'
-        : '尚未在解包资产中定位到与该天体名称/目录可对应的可加载本体网格；不能以星图 UI 全息球、系统容器或其它天体的网格替代。',
+        : '尚未在本地资源库中找到与该天体名称/目录可对应的可加载本体网格；不能以星图 UI 全息球、系统容器或其它天体的网格替代。',
     };
   }
   if (['ASTEROID_FIELD', 'ASTEROID_BELT'].includes(body.type)) {
@@ -754,7 +754,7 @@ const summary = {
     'D. 天体本体网格：独立于场景容器，只认实际加载探测；4 条为候选（candidate_probed_not_uuid_closed），不是 UUID→模型闭环。',
     '超时/缺失/未读容器均不按“无模型”计入；geometry_empty 仅表示目标容器已成功读取且 PlacementCount=0。',
     '星图记录中的 starMapGeomPath/starMapMaterialPath 是 UI 标记/全息球线索，不参与场景模型证据。',
-    '路径/位置/旋转/缩放保持解包原始值；本清单不做坐标重算、不修改任何模型或旧版星图。',
+    '路径/位置/旋转/缩放保持原始值；本清单不做坐标重算、不修改任何模型或旧版星图。',
   ],
 };
 

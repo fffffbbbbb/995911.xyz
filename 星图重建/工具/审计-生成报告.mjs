@@ -1,6 +1,6 @@
 // 由 星图资产审计清单.json 及容器摘要生成第一阶段中文审计报告。
 // 用法: node 审计-生成报告.mjs
-// 只读审计产物，不修改工作区星图数据、旧版脚本、解包资产或模型。
+// 只读审计产物，不修改工作区星图数据、旧版脚本、本地资源或模型。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -77,8 +77,8 @@ const p = (...xs) => L.push(...xs);
 p('# 星图功能重建 · 第一阶段：资产与对象关联审计报告', '');
 p(`- 审计时间：${auditTime}（Asia/Shanghai；审计产物时间戳 \`${S.auditedAt}\`）`);
 p(`- 星图数据版本：\`${S.sourceVersion}\`，系统范围：STANTON / PYRO / NYX`);
-p(`- 解包目录：\`${S.sources.extractedRoot}\``);
-p('- 交付性质：方案第 1 步“解包模型、材质、贴图、场景引用和坐标的审计清单”。本阶段**不修改旧版星图、不生成或替换任何星图模型、不切换入口**。', '');
+p(`- 本地资源目录：\`${S.sources.extractedRoot}\``);
+p('- 交付性质：方案第 1 步“星图模型、材质、贴图、场景引用和坐标的审计清单”。本阶段**不修改旧版星图、不生成或替换任何星图模型、不切换入口**。', '');
 p('> **阅读约定**：本报告把“星图记录中的几何路径”“场景容器里确实有模型放置”“天体本体网格”严格分开。下文的“已到模型层”仅指该对象的直接目标容器已读完且至少有一条模型放置，**不等于**已经确认站体外壳或天体本体模型、也不等于已经完成减面或可渲染。', '');
 
 // ---------- 一、结论 ----------
@@ -260,7 +260,7 @@ if (wb.noSoc) {
   p(`- \`unknown kind\` 仅涉及 Levski 相关容器：${(K.unknownPlacementKindContainers ?? []).map((c) => `\`${shortContainer(c)}\``).join('、')}。因此 Levski 的放置/模型合计可能偏低，**不能把 Levski 当前统计当作完整模型集**。`);
 }
 p(`- \`已读但 0 放置\` 的 ${fmt(K.completeZeroGeometry)} 个容器是“成功读取且没有放置”，不等同于“读取失败”，也不等同于“该对象没有模型”；例如一些容器只承载引用关系，真正的几何在其子容器或其他模块。`);
-p(`- ${fmt(K.missing)} 个缺失容器（路径中的目标容器在解包目录不存在）：`);
+p(`- ${fmt(K.missing)} 个缺失容器（路径中的目标容器在本地资源目录中不存在）：`);
 for (const c of K.missingContainers ?? []) p(`  - \`${c}\``);
 if ((K.timeoutContainers ?? []).length) {
   p(`- ${fmt(K.timeout)} 个超时容器（最终索引口径）：`);
@@ -443,16 +443,16 @@ p(`node '星图重建\\工具\\审计-星图记录索引.mjs'`);
 p(`node '星图重建\\工具\\审计-构建清单.mjs'`);
 p(`node '星图重建\\工具\\审计-生成报告.mjs'`);
 p('```', '');
-p('- DataForge 全量导出在解包工作目录完成：在 `D:\\StarCitizen_P4K_Extract_2026-12-27\\starmap-rebuild-work\\` 中链接 `Game2.dcb` 后运行 `D:\\StarCitizen_P4K_Extract_2026-12-27\\tool\\unforge.cli.exe <work>\\Game2.dcb`，生成 `libs/foundry/records`。本报告使用的记录目录含 66,770 个 XML（222 个类别）。');
+p('- DataForge 全量导出在资源导出目录完成：在 `D:\\StarCitizen_P4K_Extract_2026-12-27\\starmap-rebuild-work\\` 中链接 `Game2.dcb` 后运行 `D:\\StarCitizen_P4K_Extract_2026-12-27\\tool\\unforge.cli.exe <work>\\Game2.dcb`，生成 `libs/foundry/records`。本报告使用的记录目录含 66,770 个 XML（222 个类别）。');
 p('- 原生探针命令：`& $d \'D:\\cargo-grid-research\\inspect\\bin\\Debug\\net10.0\\inspect.dll\' $root \'Data/Objects/space/3d/planet/stanton/daymar/3d_planet_stanton_Daymar.cgf\'`。');
-p('- 脚本中的解包/记录绝对路径是本次机器的路径（`D:\\StarCitizen_P4K_Extract_2026-12-27\\...`）；换机复现时修改对应常量/参数即可。', '');
+p('- 脚本中的资源/记录绝对路径是本次机器的路径（`D:\\StarCitizen_P4K_Extract_2026-12-27\\...`）；换机复现时修改对应常量/参数即可。', '');
 
 p('### 9.3 已知限制（避免过度解读）', '');
 p('1. 本审计是**关联与统计审计**，不是模型质量验收：没有对所有 GLB/cgf 做视觉检查、没有生成贴图/减面结果、没有做三角面预算和帧率测试。');
 p('2. “容器已读且有放置”使用 `ObjectContainer.Read` 的模型路径/放置计数；`IncludeChildren=true`、最大深度 8；同一场景可能在多个容器文件中重复出现，汇总不是场景去重实例数，也不直接等于最终渲染三角面数。');
 p('3. 容器摘要只有聚合（路径/次数/材质覆盖/告警），**没有输出每个放置的矩阵**；本阶段未据此计算世界坐标、包围盒或实例变换。原始 `pos/rot` 保留在根/子项与工作区数据中，后续建模要先补完整的放置变换提取。');
 p('4. 根级 `starMapRecord` 匹配是精确 UUID（大小写归一）；没有做模糊/名称匹配。未匹配根单独列出，不对应到相似地点。');
-p('5. 对星体的“未定位”是“在本阶段已扫描的解包目录/记录中没有找到按名称/目录/记录可对应的本体网格”，不是证明游戏运行时不存在该资产；需要后续按 EntityClass/环境/专用场景记录继续追踪。');
+p('5. 对星体的“未定位”是“在本阶段已扫描的资源目录/记录中没有找到按名称/目录/记录可对应的本体网格”，不是证明游戏运行时不存在该资产；需要后续按 EntityClass/环境/专用场景记录继续追踪。');
 p('6. UI `starMapGeomPath/starMapMaterialPath` 只作展示线索；旧 GLB 的复核是 GLB JSON 结构/材质/贴图级，不是对 UI cgf 的逐字节比对。');
 p('7. 旧星图与旧版数据/模型未改动；本阶段没有执行“减面、贴图转换、LOD 分级、搜索 UI、航程计算接入”等后续步骤。', '');
 p('---');
