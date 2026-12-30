@@ -7,7 +7,7 @@ import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from
 import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
 import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-cache-4';
 import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
-import { cancelStarMapTool, openStarMapTool } from './星图新版入口.js?v=starmap-v2-site-6';
+import { cancelStarMapTool, openStarMapTool } from './星图新版入口.js?v=starmap-v2-site-7';
 import { cancelShipQueryTool, openShipQueryTool } from './舰船查询.js?v=ship-query-3';
 import { cancelItemLookupTool, openItemLookupTool } from './物品查询.js?v=item-query-8';
 import { setToolMessage } from '../公共/接口请求.js?v=loading-animation-7';

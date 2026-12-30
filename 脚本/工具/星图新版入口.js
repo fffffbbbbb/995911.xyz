@@ -41,7 +41,7 @@ export function openStarMapTool(body) {
   frame.referrerPolicy = 'same-origin';
   const runtime = new URL('../../星图重建/构建-v2/运行时/index.html', import.meta.url);
   runtime.searchParams.set('embed', '1');
-  runtime.searchParams.set('v', 'starmap-v2-site-8');
+  runtime.searchParams.set('v', 'starmap-v2-site-9');
   frame.src = runtime.href;
   activeFrame = frame;
   body.replaceChildren(frame);
