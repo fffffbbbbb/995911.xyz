@@ -5,7 +5,7 @@ function ensureStyles() {
   if (styleReady || document.querySelector('[data-starmap-v2-site-style]')) return;
   const link = document.createElement('link');
   link.rel = 'stylesheet';
-  link.href = new URL('../../样式/星图新版入口.css?v=starmap-v2-site-5', import.meta.url).href;
+  link.href = new URL('../../样式/星图新版入口.css?v=starmap-v2-site-7', import.meta.url).href;
   link.dataset.starmapV2SiteStyle = 'true';
   document.head.append(link);
   styleReady = true;
@@ -41,7 +41,7 @@ export function openStarMapTool(body) {
   frame.referrerPolicy = 'same-origin';
   const runtime = new URL('../../星图引擎/构建-v2/运行时/index.html', import.meta.url);
   runtime.searchParams.set('embed', '1');
-  runtime.searchParams.set('v', 'starmap-v2-site-10');
+  runtime.searchParams.set('v', 'starmap-v2-site-29');
   frame.src = runtime.href;
   activeFrame = frame;
   body.replaceChildren(frame);

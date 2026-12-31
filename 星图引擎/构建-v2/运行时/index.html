@@ -2,15 +2,15 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>星际星图</title><link rel="stylesheet" href="starmap.css?v=starmap-v2-site-7">
-  <script src="../../../脚本/第三方/three.min.js"></script><script defer src="starmap.js?v=starmap-v2-site-10"></script>
+  <title>星际星图</title><link rel="stylesheet" href="starmap.css?v=starmap-v2-site-23">
+  <script src="../../../脚本/第三方/three.min.js"></script><script defer src="starmap.js?v=starmap-v2-site-29"></script>
 </head>
 <body>
   <div id="loading-overlay" class="loading-overlay" aria-hidden="false"><div id="loading-host"></div></div>
-  <header class="header"><div><div class="eyebrow">STAR CITIZEN · STARMAP</div><h1>星际星图</h1><p>真实坐标 · 分层浏览 · 快速搜索定位</p></div><div class="header-actions"><div id="dataset-status" class="status">读取本地目录…</div><button id="embedded-close" class="embedded-close" type="button" aria-label="关闭星际星图" title="关闭">×</button></div></header>
+  <header class="header"><div class="header-brand"><div class="eyebrow">STAR CITIZEN · STARMAP</div><h1>星际星图</h1><p>真实坐标 · 分层浏览 · 快速搜索定位</p></div><section class="searchbar"><select id="system-select" aria-label="选择星系"></select><div class="searchbox"><span>⌕</span><input id="search" type="text" placeholder="搜索星系、天体、空间站、地面站、地点或代码"><button id="clear-search">×</button></div><div class="object-filters" aria-label="星图三级筛选"><select id="object-kind-filter" aria-label="第一级，按对象类型筛选"><option value="all">全部类型</option><option value="star">恒星</option><option value="planet">行星与卫星</option><option value="manmade">空间站与设施</option><option value="location">地点</option><option value="jump">跃迁点</option><option value="other">其他</option></select><select id="object-parent-filter" aria-label="第二级，按所属星系或天体筛选"><option value="all">全部所属天体</option></select><select id="object-target-filter" aria-label="第三级，选择具体对象"><option value="">选择具体对象</option></select></div><div class="view-buttons"><button id="view-galaxy">星系总览</button><button id="reset-view">重置视角</button><span class="lod-hint">恒星、主行星与跃迁点常显 · 周边对象随缩放逐层显示</span></div><div id="search-results" class="search-results" hidden></div></section><div class="header-actions"><div id="dataset-status" class="status" hidden aria-hidden="true"></div><button id="embedded-close" class="embedded-close" type="button" aria-label="关闭星际星图" title="关闭">×</button></div></header>
   <main>
-    <section class="route-card">
-      <div class="route-title"><strong>航程与油量估算</strong><span>沿已知跃迁连接计算，坐标和油耗使用原始数据</span></div>
+    <section class="route-card collapsed">
+      <div class="route-title"><div class="route-title-main route-toggle" id="route-toggle" role="button" tabindex="0" aria-expanded="false" aria-label="展开航程与油量估算"><strong>航程与油量估算</strong><span>沿已知跃迁连接计算，坐标和油耗使用原始数据</span></div><button id="route-close" class="route-close" type="button" aria-label="收起航程与油量估算" title="收起">×</button></div>
       <div class="route-fields">
         <label>起点<input id="route-from" list="route-points" autocomplete="off" placeholder="输入或选择星系、天体或地点"><button data-clear="from" aria-label="清除起点">×</button></label>
         <span class="arrow">→</span>
@@ -21,15 +21,9 @@
       </div>
       <datalist id="route-points"></datalist><div id="route-result" class="route-result">填写起点和终点，再选择驱动器或手动输入耗油率。</div>
     </section>
-    <section class="searchbar">
-      <div class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="搜索星系、天体、空间站、地面站、地点或代码"><button id="clear-search">×</button></div>
-      <div class="view-buttons"><button id="view-galaxy">星系总览</button><select id="system-select" aria-label="选择星系"></select><button id="reset-view">重置视角</button><span class="lod-hint">恒星、主行星与跃迁点常显 · 周边对象随缩放逐层显示</span></div>
-    </section>
-    <div id="search-results" class="search-results" hidden></div>
     <section class="layout">
-      <aside class="panel object-panel"><div class="panel-head"><div><div class="eyebrow">OPEN STAR SYSTEMS</div><h2>开放星系</h2></div><span id="visible-count" class="count">—</span></div><div class="object-filters"><select id="object-kind-filter" aria-label="按对象类型筛选"><option value="all">全部类型</option><option value="star">恒星</option><option value="planet">行星与卫星</option><option value="manmade">空间站与设施</option><option value="location">地点</option><option value="jump">跃迁点</option><option value="other">其他</option></select><select id="object-parent-filter" aria-label="按所属天体筛选"><option value="all">全部天体</option></select></div><div id="object-list" class="object-list"></div></aside>
       <section class="map-panel"><div class="map-head"><div><div class="eyebrow" id="map-eyebrow">GALAXY VIEW</div><h2 id="map-title">星系总览</h2></div><div class="map-tools"><button id="hierarchy-back" hidden>‹ 返回星系</button><button id="zoom-out">−</button><button id="zoom-in">＋</button></div></div><div class="canvas-wrap"><canvas id="map"></canvas><div id="labels" class="labels"></div><div id="map-hint" class="map-hint">单击星系聚焦 · 滚轮缩放进入 · 拖动旋转 · 双击标签定位</div></div><div id="selection-summary" class="selection-summary">对象的坐标、大小、所属天体和真实坐标会显示在右侧。</div></section>
-      <aside class="panel detail-panel"><div class="panel-head"><div><div class="eyebrow">OBJECT DETAILS</div><h2>对象详情</h2></div></div><div id="details" class="details empty">选择星图对象以查看位置、尺寸、环境与所属信息。</div></aside>
+      <aside id="detail-panel" class="panel detail-panel"><div class="panel-head"><div><div class="eyebrow">OBJECT DETAILS</div><h2>对象详情</h2></div><button id="detail-panel-toggle" type="button" aria-expanded="true" aria-label="收起对象详情" title="收起详情">×</button></div><div id="details" class="details empty">选择星图对象以查看位置、尺寸、环境与所属信息。</div></aside><aside id="place-panel" class="panel place-panel" hidden aria-label="本行星地点与设施"><div id="place-details" class="place-details"></div></aside>
     </section>
   </main>
 <script>
