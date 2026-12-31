@@ -1,5 +1,5 @@
 import {sizes,dimensions,shapes,countBoxes,rackBox,repack,maxFill,addAndRepack} from './货舱配载算法.js?v=cargo-grid-4';
-import {createMissionLoader} from './任务查询.js?v=mission-query-52';
+import {createMissionLoader} from './任务查询.js?v=mission-query-53';
 import {readLocalResource,writeLocalResource} from '../公共/本地资源缓存.js?v=cargo-cache-1';
 
 const colors={1:0x54d4e9,2:0x5db7f2,4:0x7bdcb4,8:0xaf9bff,16:0xf0c879,24:0xf49a76,32:0xf379a7};

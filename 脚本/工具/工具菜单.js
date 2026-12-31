@@ -1,5 +1,5 @@
 import { openCitizenTool } from './公民查询.js?v=loading-animation-7';
-import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-52';
+import { cancelMissionTool, openMissionTool } from './任务查询.js?v=mission-query-53';
 import { cancelBlueprintTool, openBlueprintTool } from './蓝图查询.js?v=blueprint-query-30';
 import { openExchangeRateTool } from './汇率查询.js?v=live-snapshot-10';
 import { openToolModal } from './弹窗.js?v=4b362bf-111';
@@ -7,7 +7,7 @@ import { openErrorCodeLookup, openWebsiteLookup, openMerchantReportLookup } from
 import { cancelExecutiveHangarTool, openExecutiveHangarTool } from './行政机库.js?v=avif-assets-1';
 import { cancelCargoTool, openCargoTool } from './货舱网格.js?v=cargo-cache-4';
 import { openMerchantCalculator } from './奸商计算器.js?v=merchant-2';
-import { cancelStarMapTool, openStarMapTool } from './星图新版入口.js?v=starmap-v2-site-8';
+import { cancelStarMapTool, openStarMapTool } from './星图新版入口.js?v=starmap-v2-site-20';
 import { cancelShipQueryTool, openShipQueryTool } from './舰船查询.js?v=ship-query-3';
 import { cancelItemLookupTool, openItemLookupTool } from './物品查询.js?v=item-query-8';
 import { setToolMessage } from '../公共/接口请求.js?v=loading-animation-7';

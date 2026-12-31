@@ -9,7 +9,7 @@ const NO_DATA = '未知';
 const MISSION_PLACEHOLDER_PATTERN = /^(?:\[[^\]\r\n]+\]|<\s*=.*?=\s*>|<(?:none|unknown)>)$/i;
 const SNAPSHOT_LOCAL_CACHE_TTL = 24 * 60 * 60 * 1000;
 const SNAPSHOT_MANIFEST_TTL = SNAPSHOT_LOCAL_CACHE_TTL;
-const SNAPSHOT_LOCAL_DB_NAME = 'sc-mission-snapshot-cache-v2';
+const SNAPSHOT_LOCAL_DB_NAME = 'sc-mission-snapshot-cache-v3';
 const SNAPSHOT_LOCAL_STORE = 'entries';
 const SEARCH_PAGE_CONCURRENCY = 4;
 const TERM_INDEX_TIMEOUT_MS = 15_000;

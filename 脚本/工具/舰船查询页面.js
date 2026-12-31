@@ -1,4 +1,4 @@
-import { createMissionLoader } from './任务查询.js?v=mission-query-52';
+import { createMissionLoader } from './任务查询.js?v=mission-query-53';
 import { readLocalResource, writeLocalResource } from '../公共/本地资源缓存.js?v=cargo-cache-1';
 
 const $ = (selector, root = document) => root.querySelector(selector);
